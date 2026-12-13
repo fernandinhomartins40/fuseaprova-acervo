@@ -27,3 +27,6 @@ O `deploy.yml` roda o deploy completo em todo push na main, até quando só muda
 
 ## 2026-12-13 — Um PR por etapa
 O `PROMPT-DUET-PUBLICACAO.md` pede um PR por etapa. A etapa 1 é o PR #2 (branch `claude/project-thread-vjc8kw`). A etapa 2 vai num PR empilhado (branch `claude/project-thread-vjc8kw-etapa2`, com base no da etapa 1). Faça o merge na ordem: primeiro o #2, depois o da etapa 2.
+
+## 2026-12-13 — Etapa 2 (PR #3): conferir a banca das provas antes do merge
+O PR #3 faz cada concurso ver só as questões das suas bancas. Palmital continua vendo tudo que começa com "FAU" no nome da banca. Antes do merge, rode em produção `select banca, status, count(*) from provas_origem group by 1, 2;`: se alguma prova de Palmital tiver banca com outra grafia, ela sumiria para o aluno e precisa entrar na lista do edital antes. Merge do #2 primeiro, depois o #3.
