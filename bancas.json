@@ -56,11 +56,11 @@
       "robots_permite": true,
       "verificado": true,
       "prioridade": 1,
-      "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos/fase/encerrado (448 eventos, 2014-2026) e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Prova de certo/errado vai para revisão no extrator atual.",
+      "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos (todas as fases: Novos, Inscrições Abertas, Em Andamento e Encerrados; PF 2025 e TCU 2025 ainda estão em 'Em Andamento') e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Cobre 2021-2026 (INSS, PF, PRF, TCU, Bacen, Serpro, CNU-judiciário, Petrobras, Banrisul...). Prova de certo/errado: o app aceita como A) Certo / B) Errado; a extração é feita à parte.",
       "onda": 3,
       "coleta": {
-        "max_certames": 40,
-        "ano_minimo": 2014
+        "max_certames": 400,
+        "ano_minimo": 2021
       },
       "verificado_em": "2026-12-13"
     },
@@ -111,14 +111,20 @@
         "nacional"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 3,
-      "observacoes": "Bancos e estatais; risco jurídico semelhante à FGV.",
-      "onda": 3
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 1,
+      "observacoes": "Portal novo: API JSON pública concursos.cesgranrio.org.br/api/PortalEventos e /PortalEventoConteudos/publico/<id> (2023-2026: Caixa, BNDES, BNB, BASA, BANESE, Transpetro, IPEA, CMB, UNEMAT, PC-AP...); concursos anteriores (BB 2021/2022, Banrisul 2022, Caixa 2021, CFC, AgeRio...) pelas páginas www.cesgranrio.org.br/concurso/<slug>/ que linkam PDFs em inscricao.cesgranrio.com.br/storage.ashx?file=pdf/... (só o PDF; a home do host pede reCAPTCHA e não é tocada). Adaptador coletor/bancas/cesgranrio.py. CPNU 2024 (CNU) fica em cpnu.cesgranrio.org.br, que exige login: fora. Gabarito 'definitivo' = título com final/definitivo/após recurso/alterado.",
+      "onda": 3,
+      "coleta": {
+        "ano_minimo": 2021,
+        "max_certames": 200,
+        "max_paginas": 8
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "ibfc",
@@ -137,7 +143,8 @@
       "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF.",
       "onda": 3,
       "bloqueada": true,
-      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.ibfc.org.br/."
+      "motivo_bloqueio": "Sonda de 13/12: www.ibfc.org.br e ibfc.org.br respondem HTTP 403 (inclusive o robots.txt). O portal concursos.ibfc.org.br abre e o robots libera (/admin, /painel, /uploads), mas só lista editais e comunicados: os cadernos e gabaritos (Correios 2024, IBGE 2026, EBSERH 2023, TRF5) ficam em anexos.cdn.selecao.net.br (robots 'Disallow: /'), area-candidato-*.ibfc.org.br e sistema-consulta-folha.ibfc.org.br (login) e servidor-arquivos.ibfc.org.br (403). Nada foi baixado. Correios/EBSERH: as páginas do órgão (gov.br/hubrasil, ex-EBSERH) só têm editais, comunicados e resultados, sem caderno.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "idecan",

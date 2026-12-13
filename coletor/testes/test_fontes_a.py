@@ -64,3 +64,11 @@ def test_estudegratis_links_e_certame():
                                       'prova-administrador-tj-sp-2019')
     assert c['bancaNome'] == 'VUNESP' and c['ano'] == 2019
     assert sorted(d['tipo'] for d in c['documentos']) == ['caderno', 'edital', 'gabarito_preliminar']
+
+
+def test_cebraspe_junta_todas_as_fases_sem_repetir_evento():
+    lista = json.dumps([
+        {'faseEvento': 'Em Andamento', 'eventos': [{'eventoURL': 'PF_25', 'eventoAno': 2025}]},
+        {'faseEvento': 'Encerrados', 'eventos': [{'eventoURL': 'INSS_22', 'eventoAno': 2022}, {'eventoURL': 'INSS_22', 'eventoAno': 2022},
+                                                 {'eventoURL': 'PF_21', 'eventoAno': 2021}]}])
+    assert [e['eventoURL'] for e in cebraspe.eventos_encerrados(lista)] == ['PF_25', 'INSS_22', 'PF_21']
