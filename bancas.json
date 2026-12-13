@@ -1,6 +1,6 @@
 {
   "gerado_em": "2026-12-13",
-  "aviso": "Rascunho feito de memória: o sandbox do agente não alcançou os sites das bancas (proxy 403). Todos os campos null/verificado:false precisam ser confirmados (robots.txt, captcha, URL de encerrados) antes de ligar o coletor.",
+  "aviso": "Rascunho feito de memória: o sandbox do agente não alcançou os sites das bancas (proxy 403). Todos os campos null/verificado:false precisam ser confirmados (robots.txt, captcha, URL de encerrados) antes de ligar o coletor. Campos \"verificado\", \"robots_permite\", \"publica_caderno\", \"publica_gabarito_definitivo\" e \"bloqueada\" são atualizados sozinhos pelo coletor Python quando ele roda no Actions.",
   "bancas": [
     {
       "slug": "fau",
@@ -34,7 +34,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Diz que o caderno é dela: passar por advogado antes de vender (PLANO-EXPANSAO §1). Coletar só catálogo por ora."
+      "observacoes": "Diz que o caderno é dela: passar por advogado antes de vender (PLANO-EXPANSAO §1). Coletar só catálogo por ora.",
+      "onda": 3
     },
     {
       "slug": "cebraspe",
@@ -50,7 +51,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Idem FGV: risco jurídico sobre o caderno. Provas em formato Certo/Errado, exige tratamento próprio na importação."
+      "observacoes": "Idem FGV: risco jurídico sobre o caderno. Provas em formato Certo/Errado, exige tratamento próprio na importação.",
+      "onda": 3
     },
     {
       "slug": "fcc",
@@ -66,7 +68,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Publica cadernos de concursos encerrados; verificar termos de uso."
+      "observacoes": "Publica cadernos de concursos encerrados; verificar termos de uso.",
+      "onda": 3
     },
     {
       "slug": "vunesp",
@@ -82,7 +85,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Muitas prefeituras paulistas. Verificar área de provas anteriores."
+      "observacoes": "Muitas prefeituras paulistas. Verificar área de provas anteriores. Em 12/12/2026 respondeu 403 até ao robots.txt (testado pelo dono): fora por enquanto; procurar as provas nos sites das prefeituras.",
+      "onda": 2
     },
     {
       "slug": "cesgranrio",
@@ -98,7 +102,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Bancos e estatais; risco jurídico semelhante à FGV."
+      "observacoes": "Bancos e estatais; risco jurídico semelhante à FGV.",
+      "onda": 3
     },
     {
       "slug": "ibfc",
@@ -114,7 +119,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 1,
-      "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF."
+      "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF.",
+      "onda": 3
     },
     {
       "slug": "idecan",
@@ -130,7 +136,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 1,
-      "observacoes": "Muitas prefeituras; verificar PDFs abertos."
+      "observacoes": "Muitas prefeituras; verificar PDFs abertos.",
+      "onda": 3
     },
     {
       "slug": "institutoaocp",
@@ -146,7 +153,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 1,
-      "observacoes": "Muitas prefeituras e hospitais universitários (Ebserh); PDFs abertos."
+      "observacoes": "Muitas prefeituras e hospitais universitários (Ebserh); PDFs abertos.",
+      "onda": 3
     },
     {
       "slug": "quadrix",
@@ -162,7 +170,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Conselhos profissionais; verificar PDFs."
+      "observacoes": "Conselhos profissionais; verificar PDFs.",
+      "onda": 3
     },
     {
       "slug": "consulplan",
@@ -178,7 +187,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 1,
-      "observacoes": "Muitas prefeituras de MG, RJ, ES e outras."
+      "observacoes": "Muitas prefeituras de MG, RJ, ES e outras.",
+      "onda": 3
     },
     {
       "slug": "fundatec",
@@ -196,7 +206,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Prefeituras do Sul."
+      "observacoes": "Prefeituras do Sul. Em 12/12/2026 respondeu 202 sem conteúdo (provável desafio anti-robô; testado pelo dono): fora por enquanto.",
+      "onda": 1
     },
     {
       "slug": "ibam",
@@ -214,12 +225,13 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Prefeituras do Sudeste."
+      "observacoes": "Prefeituras do Sudeste.",
+      "onda": 2
     },
     {
       "slug": "objetivas",
       "nome": "Objetivas Concursos",
-      "site": "https://www.objetivas.com.br",
+      "site": "https://concursos.objetivas.com.br",
       "uf_atuacao": [
         "RS"
       ],
@@ -230,7 +242,14 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Prefeituras gaúchas."
+      "observacoes": "Prefeituras gaúchas. Páginas de certame em /informacoes/<id>/; os links de PDF podem depender de JavaScript (especificação, 12/12/2026).",
+      "onda": 1,
+      "coleta": {
+        "listas": [
+          "https://concursos.objetivas.com.br/"
+        ],
+        "padrao_certame": "/informacoes/\\d+/?"
+      }
     },
     {
       "slug": "ibade",
@@ -249,7 +268,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Norte e Centro-Oeste."
+      "observacoes": "Norte e Centro-Oeste.",
+      "onda": 3
     },
     {
       "slug": "cetro",
@@ -297,7 +317,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Universidade e prefeituras de SC."
+      "observacoes": "Universidade e prefeituras de SC.",
+      "onda": 1
     },
     {
       "slug": "ieses",
@@ -331,7 +352,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Pará e Norte."
+      "observacoes": "Pará e Norte.",
+      "onda": 4
     },
     {
       "slug": "fumarc",
@@ -347,7 +369,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Minas Gerais."
+      "observacoes": "Minas Gerais.",
+      "onda": 2
     },
     {
       "slug": "copeve-ufal",
@@ -379,7 +402,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Conferir atividade atual."
+      "observacoes": "Conferir atividade atual.",
+      "onda": 3
     },
     {
       "slug": "iades",
@@ -396,7 +420,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Distrito Federal e Centro-Oeste."
+      "observacoes": "Distrito Federal e Centro-Oeste.",
+      "onda": 3
     },
     {
       "slug": "ibgp",
@@ -412,7 +437,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Prefeituras mineiras."
+      "observacoes": "Prefeituras mineiras.",
+      "onda": 2
     },
     {
       "slug": "legalle",
@@ -429,7 +455,8 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 3,
-      "observacoes": "Prefeituras pequenas do Sul."
+      "observacoes": "Prefeituras pequenas do Sul.",
+      "onda": 1
     },
     {
       "slug": "nossorumo",
@@ -478,6 +505,159 @@
       "verificado": false,
       "prioridade": 3,
       "observacoes": "Conferir."
+    },
+    {
+      "slug": "lasalle",
+      "nome": "Fundação La Salle",
+      "site": "https://www.fundacaolasalle.org.br",
+      "uf_atuacao": [
+        "RS"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 1,
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "ncufpr",
+      "nome": "NC-UFPR – Núcleo de Concursos da UFPR",
+      "site": "https://servicos.nc.ufpr.br",
+      "uf_atuacao": [
+        "PR"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 1,
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "fauel",
+      "nome": "FAUEL – Fundação de Apoio à UEL",
+      "site": "https://www.fauel.org.br",
+      "uf_atuacao": [
+        "PR"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 1,
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "fafipa",
+      "nome": "Fafipa",
+      "site": "https://www.fafipa.org",
+      "uf_atuacao": [
+        "PR"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 1,
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "iobv",
+      "nome": "IOBV – Instituto o Barriga Verde",
+      "site": "https://www.iobv.org.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 1,
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "institutomais",
+      "nome": "Instituto Mais (IMAIS)",
+      "site": "https://www.institutomais.org.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "url_encerrados": "https://www.institutomais.org.br/Concursos/ConcursosAbertos",
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "onda": 2,
+      "observacoes": "Primeiro adaptador (especificação do coletor). Lido em 13/12/2026 pelo agente: a página do certame (/Concursos/Detalhe/<id>) publica o \"Gabarito Final e Definitivo\" em /ckfinder/userfiles/files/, mas não traz link do caderno de questões. Os cadernos precisam vir de outra fonte pública (site da prefeitura/câmara)."
+    },
+    {
+      "slug": "avancasp",
+      "nome": "Avança SP",
+      "site": "https://avancasp.org.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 2,
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "consesp",
+      "nome": "Consesp",
+      "site": "https://www.consesp.com.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 2,
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+    },
+    {
+      "slug": "fundep",
+      "nome": "Fundep (Gestão de Concursos)",
+      "site": "https://www.gestaodeconcursos.com.br",
+      "uf_atuacao": [
+        "MG"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "onda": 2,
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
     }
   ]
 }
