@@ -154,11 +154,38 @@ def catalogar_config(cliente, banca: dict, config: dict, log=print, raiz=None, m
         if not c['documentos']:
             salvar_amostra(raiz, banca['slug'], 'certame-' + ident, r.texto)
         certames.append(c)
+    return paginas_extras(cliente, banca, certames, log)
+
+
+def paginas_extras(cliente, banca: dict, certames: list, log=print) -> list:
+    """Etapa 5: provas que a banca não publica mais, achadas no site do órgão ou no diário oficial.
+
+    Em bancas.json, `coleta.paginas_extras`: [{"url": página pública do concurso, "certame": id (opcional)}].
+    Os PDFs da página entram no certame de mesmo id (ou num certame novo, com o id da URL). Só páginas
+    públicas e sempre pelo mesmo cliente (robots.txt e 2 s por domínio valem também aqui).
+    """
+    extras = (banca.get('coleta') or {}).get('paginas_extras') or []
+    por_id = {c['id']: c for c in certames}
+    for e in extras:
+        r = cliente.obter_texto(e['url'])
+        docs = documentos_da_pagina(r.texto, r.url)
+        ident = slug(e.get('certame') or urlsplit(r.url).netloc + urlsplit(r.url).path)
+        alvo = por_id.get(ident)
+        if alvo is None:
+            alvo = certame_da_pagina(r.texto, r.url, ident)
+            por_id[ident] = alvo
+            certames.append(alvo)
+        else:
+            urls = {d['url'] for d in alvo['documentos']}
+            alvo['documentos'] += [d for d in docs if d['url'] not in urls]
+        log(f'{banca["slug"]}: {len(docs)} documentos na página extra {e["url"]}')
     return certames
 
 
 def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
     config = banca.get('coleta')
+    if config and config.get('paginas_extras') and not config.get('listas'):
+        return paginas_extras(cliente, banca, [], log)
     if not config or not config.get('listas') or not config.get('padrao_certame'):
         raise LookupError(f'A banca {banca["slug"]} não tem adaptador nem configuração "coleta" em bancas.json.')
     return catalogar_config(cliente, banca, config, log, raiz)

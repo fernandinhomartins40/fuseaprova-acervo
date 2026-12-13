@@ -74,3 +74,23 @@ def test_generico_com_configuracao(relogio, raiz):
     banca = json.loads((raiz / 'bancas.json').read_text())['bancas'][1]
     certames = generico.catalogar(cliente(rotas, relogio), banca, log=lambda *_: None, raiz=raiz)
     assert len(certames) == 1 and certames[0]['uf'] == 'PR' and certames[0]['ano'] == 2025
+
+
+def test_paginas_extras_do_orgao(relogio, raiz):
+    """Etapa 5: caderno publicado só no site da prefeitura entra no certame da banca."""
+    pref = 'https://www.teste.pr.gov.br'
+    rotas = {
+        f'{pref}/robots.txt': ROBOTS,
+        f'{pref}/concursos/2025': (200, '<h1>Prefeitura de Teste</h1>'
+                                        '<a href="/files/caderno-contador.pdf">Prova Objetiva - Contador</a>'),
+    }
+    banca = {'slug': 'institutomais', 'coleta': {'paginas_extras': [{'url': f'{pref}/concursos/2025', 'certame': '450'}]}}
+    certames = [{'id': '450', 'nome': 'x', 'orgao': 'Prefeitura de Teste', 'uf': 'PR', 'ano': 2025,
+                 'urlPagina': 'https://www.institutomais.org.br/Concursos/Detalhe/450',
+                 'documentos': [{'tipo': 'gabarito_definitivo', 'titulo': 'Gabarito Final', 'url': 'g.pdf', 'cargo': None}]}]
+    saida = generico.paginas_extras(cliente(rotas, relogio), banca, certames, log=lambda *_: None)
+    tipos = [(d['tipo'], d['cargo']) for d in saida[0]['documentos']]
+    assert ('caderno', 'Contador') in tipos and len(saida) == 1
+    # Só com páginas extras, sem lista da banca:
+    assert len(generico.catalogar(cliente(rotas, relogio), {'slug': 'x', 'coleta': {
+        'paginas_extras': [{'url': f'{pref}/concursos/2025'}]}}, log=lambda *_: None)) == 1

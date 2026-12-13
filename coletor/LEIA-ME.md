@@ -118,6 +118,11 @@ lote. Prova de certo/errado (estilo Cebraspe) também vai para `revisao`: ainda 
 2. Se o site precisa de regra própria, crie `bancas/<slug>.py` com
    `catalogar(cliente, banca, log=print, raiz=None) -> list[certame]`. Use sempre o `cliente` recebido
    (ele cuida de robots, espera e bloqueio). Veja `bancas/institutomais.py`.
-3. Escreva um teste em `testes/` com a página salva como fixture. Quando a lista ou o certame vem sem
+3. Provas que a banca não publica mais (etapa 5): achada a página pública do concurso no site da prefeitura,
+   da câmara ou no diário oficial, acrescente em `coleta.paginas_extras`
+   `[{"url": "https://...", "certame": "<id do certame no catálogo>"}]`. Os PDFs dessa página entram no
+   certame (o caderno, por exemplo, pareia com o gabarito definitivo publicado pela banca). Vale para
+   qualquer banca, com ou sem adaptador próprio.
+4. Escreva um teste em `testes/` com a página salva como fixture. Quando a lista ou o certame vem sem
    nada, o coletor guarda até 3 páginas reais em `catalogo/_amostras/<banca>/` para virar fixture.
-4. `python -m pytest -q coletor/testes`.
+5. `python -m pytest -q coletor/testes`.

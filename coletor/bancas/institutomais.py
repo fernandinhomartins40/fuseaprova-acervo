@@ -19,4 +19,5 @@ CONFIG = {
 
 def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
     config = {**CONFIG, **(banca.get('coleta') or {})}
+    # As páginas extras (coleta.paginas_extras, etapa 5) entram em catalogar_config.
     return generico.catalogar_config(cliente, banca, config, log, raiz)
