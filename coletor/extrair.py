@@ -1,0 +1,367 @@
+"""Caderno de questões (texto) -> questões. Porte de packages/crawler/src/importacao/caderno.ts.
+
+Regras para não confundir listas internas com questões:
+- a numeração tem de ser sequencial (a próxima questão é sempre a anterior + 1);
+- o formato do número (zero à esquerda e separador) é aprendido na 1ª questão;
+- as alternativas vêm na ordem A, B, C, D, E ("A)", "(A)", "a)").
+O texto nunca é reescrito: só se juntam as linhas quebradas pelo PDF ("palavra-" + "ção").
+"""
+from __future__ import annotations
+
+import re
+
+from texto import chave, limpar_espacos
+
+LETRAS = 'ABCDE'
+SECAO = '\x00SECAO'
+
+# ----------------------------------------------------------------- limpeza de páginas
+
+NUMERO_PAGINA = re.compile(r'^(p[áa]g(ina)?\.?\s*)?\d{1,3}(\s*(de|/)\s*\d{1,3})?$', re.I)
+PONTAS = 3
+
+
+def linhas_limpas(texto: str) -> tuple[list, set]:
+    """Linhas do documento sem números de página e sem cabeçalhos/rodapés repetidos.
+    Devolve (linhas, fim_de_pagina) — índices das linhas vazias que fecham cada página."""
+    from gabarito import normalizar_texto_pdf
+    paginas = [[l.rstrip() for l in p.split('\n')] for p in normalizar_texto_pdf(texto).split('\f')]
+
+    def pontas(ls):
+        idx = [i for i, l in enumerate(ls) if l.strip()]
+        return list(dict.fromkeys(idx[:PONTAS] + idx[-PONTAS:]))
+
+    com_conteudo = [p for p in paginas if any(l.strip() for l in p)]
+    contagem: dict[str, int] = {}
+    for p in com_conteudo:
+        vistas = set()
+        for i in pontas(p):
+            if re.match(r'^\s*(\(?[A-Ea-e]\)|\d{1,3}\s*[.)])', p[i]):
+                continue
+            k = chave(p[i])
+            if k and k not in vistas:
+                vistas.add(k)
+                contagem[k] = contagem.get(k, 0) + 1
+    limiar = max(3, -(-len(com_conteudo) // 2))
+    repetidas = {k for k, n in contagem.items() if len(com_conteudo) >= 3 and n >= limiar}
+    saida, fim = [], set()
+    for p in paginas:
+        ps = set(pontas(p))
+        for i, l in enumerate(p):
+            t = l.strip()
+            if i in ps and (NUMERO_PAGINA.match(t) or chave(t) in repetidas):
+                continue
+            saida.append(t)
+        fim.add(len(saida))
+        saida.append('')
+    return saida, fim
+
+
+# ----------------------------------------------------------------- reconhecimento de linhas
+
+RE_QUESTAO = re.compile(r'^(?:QUEST[ÃA]O\s+)(\d{1,3})\s*[.):–-]?\s*(.*)$|^(\d{1,3})\s*([.)]|\s-|–)\s*(.*)$', re.I)
+RE_ALTERNATIVA = re.compile(r'^\(?([A-Ea-e])\)\s*(.*)$')
+RE_ITEM_LISTA = re.compile(r'^(\d{1,2}|[IVX]{1,4})\s*[.)–-]\s|^\(\s*[VFXvf]?\s*\)\s')
+RE_INICIO_APOIO = re.compile(
+    r'^(Leia|Texto\b|TEXTO\b|Observe|Considere o (texto|trecho|gr[áa]fico|quadro|tabela)|Analise o (texto|trecho)|Instru[çc][ãa]o)')
+RE_CITA_TEXTO = re.compile(
+    r'\b(d?o|n?o|ao|pelo) texto\b|\b(d?o|n?o) (trecho|excerto|fragmento)\b|\bo autor\b|\ba autora\b|\bpar[áa]grafo\b', re.I)
+RE_IMAGEM = re.compile(
+    r'\b(figura|imagem|gr[áa]fico|charge|tirinha|ilustra[çc][ãa]o|mapa|quadro abaixo|tabela abaixo|tabela a seguir|'
+    r'observe a|conforme a figura)\b', re.I)
+LIGACAO = set('a ao aos as com contra da das de do dos e em entre na nas no nos o os ou para pela pelas pelo pelos '
+              'por que se sem sob sobre um uma uns umas à às seu sua seus suas como mais menos não ser é foi são'.split())
+
+
+def eh_titulo_secao(linha: str) -> bool:
+    """"LÍNGUA PORTUGUESA", "CONHECIMENTOS DE INFORMÁTICA": tudo maiúsculo, curto, sem pontuação final."""
+    t = linha.strip()
+    return (4 <= len(t) <= 80 and re.search(r'[A-ZÀ-Þ]{3}', t) is not None and not re.search(r'[a-zß-ÿ]', t)
+            and not re.search(r'[.!?;:,]$', t) and not RE_INICIO_APOIO.match(t) and match_questao(t) is None
+            and match_alternativa(t) is None)
+
+
+def match_questao(linha: str):
+    m = RE_QUESTAO.match(linha.strip())
+    if not m:
+        return None
+    if m.group(1):
+        return {'numero': int(m.group(1)), 'bruto': m.group(1), 'sep': 'QUESTAO', 'resto': m.group(2) or ''}
+    resto = m.group(5) or ''
+    if m.group(4) == '.' and re.match(r'\d', resto):  # "1.000 pessoas"
+        return None
+    return {'numero': int(m.group(3)), 'bruto': m.group(3), 'sep': m.group(4).strip(), 'resto': resto}
+
+
+def match_alternativa(linha: str):
+    m = RE_ALTERNATIVA.match(linha.strip())
+    return (m.group(1).upper(), m.group(2) or '') if m else None
+
+
+def dividir_alternativas(primeira: str, resto: str) -> list:
+    """"A) 10 B) 12 C) 14" numa linha só -> partes na ordem."""
+    partes, letra, txt = [], primeira, resto
+    while LETRAS.index(letra) + 1 < len(LETRAS):
+        prox = LETRAS[LETRAS.index(letra) + 1]
+        m = re.search(rf'(^|\s)\(?[{prox}{prox.lower()}]\)\s', txt)
+        if not m:
+            break
+        partes.append((letra, txt[:m.start()].strip()))
+        txt = txt[m.end():]
+        letra = prox
+    partes.append((letra, txt.strip()))
+    return partes
+
+
+def termina_no_meio(texto: str) -> bool:
+    t = texto.strip()
+    if not t:
+        return False
+    if t.endswith(','):
+        return True
+    if re.search(r'[.!?;:)"”»…]$', t):
+        return False
+    m = re.search(r'([A-Za-zÀ-ÿ]+)$', t)
+    return bool(m and m.group(1).lower() in LIGACAO)
+
+
+def intervalo_do_apoio(texto: str):
+    k = chave(texto)
+    m = re.search(r'QUESTOES (?:DE )?(\d{1,3}) (?:A|ATE|E) (?:A )?(\d{1,3})', k)
+    if m:
+        a, b = int(m.group(1)), int(m.group(2))
+        return (a, b) if a <= b else (b, a)
+    m = re.search(r'QUESTAO (\d{1,3})\b', k)
+    return (int(m.group(1)), int(m.group(1))) if m else None
+
+
+def juntar_linhas(linhas: list) -> str:
+    """Junta linhas quebradas ("palavra-" + "ção" -> "palavração"); linha vazia separa parágrafos."""
+    paragrafos, atual = [], ''
+    for l in linhas:
+        t = l.strip()
+        if not t:
+            if atual:
+                paragrafos.append(atual)
+            atual = ''
+            continue
+        if not atual:
+            atual = t
+        elif re.search(r'[A-Za-zÀ-ÿ]-$', atual) and re.match(r'[a-zà-ÿ]', t):
+            atual = atual[:-1] + t
+        elif RE_ITEM_LISTA.match(t):
+            atual = f'{atual}\n{t}'
+        else:
+            atual = f'{atual} {t}'
+    if atual:
+        paragrafos.append(atual)
+    return '\n\n'.join('\n'.join(limpar_espacos(x) for x in p.split('\n')) for p in paragrafos)
+
+
+def cargo_da_capa(linhas: list):
+    for l in linhas[:60]:
+        m = re.match(r'^\s*(?:CARGO|EMPREGO|FUN[CÇ][AÃ]O)\s*:\s*(.+?)\s*$', l, re.I)
+        if m:
+            return limpar_espacos(m.group(1))
+    return None
+
+
+def formato_certo_errado(texto: str) -> bool:
+    """Prova no estilo Cebraspe (itens julgados certo/errado), sem alternativas A a E."""
+    k = chave(texto[:20000])
+    return ('CERTO OU ERRADO' in k or 'JULGUE OS ITENS' in k or 'CAMPO DESIGNADO COM O CODIGO C' in k) \
+        and not re.search(r'(?m)^\s*\(?[AB]\)\s', texto)
+
+
+# ----------------------------------------------------------------- parser
+
+def parse_caderno(texto: str) -> dict:
+    """{'cargo', 'questoes': [{numero, textoApoio, enunciado, alternativas, avisos}], 'avisos'}."""
+    linhas, fim_pagina = linhas_limpas(texto)
+    avisos: list[str] = []
+    montadas: list[dict] = []
+    apoios: list[dict] = []
+    st = {'formato': None, 'esperado': None, 'atual': None, 'estado': 'capa',
+          'apoio': {'linhas': [], 'capa': True}, 'branco': False, 'quebra': False}
+
+    def fechar():
+        if st['atual']:
+            montadas.append(st['atual'])
+        st['atual'] = None
+
+    def mesmo_formato(q, f):
+        if q['sep'] != f['sep'] and not (q['sep'] == 'QUESTAO' or f['sep'] == 'QUESTAO'):
+            return False
+        if q['numero'] < 10 and q['sep'] != 'QUESTAO' and (len(q['bruto']) >= 2) != f['padded']:
+            return False
+        return True
+
+    def alternativa_adiante(q, i):
+        f = {'padded': len(q['bruto']) >= 2, 'sep': q['sep']}
+        for j in range(i + 1, len(linhas)):
+            if not linhas[j]:
+                continue
+            a = match_alternativa(linhas[j])
+            if a and a[0] == 'A':
+                return True
+            p = match_questao(linhas[j])
+            if p and p['numero'] == q['numero'] + 1 and mesmo_formato(p, f):
+                return False
+        return False
+
+    def aceita(q, i):
+        if st['esperado'] is None:
+            return q['numero'] == 1 and alternativa_adiante(q, i)
+        if q['numero'] != st['esperado']:
+            return False
+        return not st['formato'] or mesmo_formato(q, st['formato'])
+
+    def registrar_apoio(proxima):
+        ls = st['apoio']['linhas']
+        if st['apoio']['capa']:
+            inicios = [i for i, l in enumerate(ls) if RE_INICIO_APOIO.match(l)]
+            secoes = [i + 1 for i, l in enumerate(ls) if l == SECAO]
+            corte = max(inicios[-1:] + secoes[-1:], default=None)
+            ls = ls[corte:] if corte is not None else []
+        ls = [l for l in ls if l != SECAO]
+        txt = juntar_linhas(ls)
+        st['apoio'] = {'linhas': [], 'capa': False}
+        if not txt:
+            return
+        faixa = intervalo_do_apoio(txt)
+        valida = faixa and faixa[1] >= proxima
+        de = max(faixa[0], proxima) if valida else proxima
+        ate = faixa[1] if valida else proxima
+        partes = txt.split('\n\n')
+        if len(partes) > 1 and re.search(r'\bquest(ões|ão|oes|ao)\b', partes[0], re.I) and RE_INICIO_APOIO.match(partes[0]):
+            txt = '\n\n'.join(partes[1:])
+        apoios.append({'de': de, 'ate': ate, 'texto': txt, 'explicito': bool(valida), 'extras': []})
+
+    for i, linha in enumerate(linhas):
+        if not linha:
+            st['branco'] = True
+            if i in fim_pagina:
+                st['quebra'] = True
+            if st['estado'] == 'enunciado' and st['atual']:
+                st['atual']['enunciado'].append('')
+            elif st['estado'] in ('apoio', 'capa'):
+                st['apoio']['linhas'].append('')
+            continue
+        branco_antes, nova_pagina = st['branco'], st['quebra']
+        st['branco'] = st['quebra'] = False
+
+        q = match_questao(linha)
+        if q and aceita(q, i):
+            fechar()
+            registrar_apoio(q['numero'])
+            if not st['formato']:
+                st['formato'] = {'padded': len(q['bruto']) >= 2, 'sep': q['sep']}
+            st['esperado'] = q['numero'] + 1
+            st['atual'] = {'numero': q['numero'], 'enunciado': [q['resto']] if q['resto'] else [], 'alternativas': [],
+                           'secao': st.get('secao', False)}
+            st['secao'] = False
+            st['estado'] = 'enunciado'
+            continue
+
+        cur = st['atual']
+        alt = match_alternativa(linha) if cur else None
+        prox_letra = LETRAS[len(cur['alternativas'])] if cur and len(cur['alternativas']) < 5 else None
+        if cur and alt and alt[0] == prox_letra and st['estado'] in ('enunciado', 'alternativa'):
+            for letra, txt in dividir_alternativas(alt[0], alt[1]):
+                cur['alternativas'].append({'letra': letra, 'linhas': [txt] if txt else []})
+            st['estado'] = 'alternativa'
+            continue
+
+        if st['estado'] == 'enunciado' and cur:
+            cur['enunciado'].append(linha)
+        elif st['estado'] == 'alternativa' and cur:
+            ultima = cur['alternativas'][-1]
+            texto_e = ' '.join(ultima['linhas'])
+            continua_e = ultima['letra'] == 'E' and (
+                (not re.search(r'[.!?;:)"”]\s*$', texto_e) and re.match(r'[a-zà-ÿ(]', linha))
+                or (nova_pagina and termina_no_meio(texto_e) and not RE_INICIO_APOIO.match(linha)))
+            terminou = ultima['letra'] == 'E' and branco_antes and not continua_e
+            if ultima['letra'] == 'E' and eh_titulo_secao(linha) and not termina_no_meio(texto_e):
+                st['estado'] = 'apoio'
+                st['secao'] = True
+            elif terminou or RE_INICIO_APOIO.match(linha):
+                st['estado'] = 'apoio'
+                st['apoio']['linhas'].append(linha)
+            else:
+                ultima['linhas'].append(linha)
+        elif eh_titulo_secao(linha):
+            st['secao'] = True
+            if st['estado'] == 'capa':
+                st['apoio']['linhas'].append(SECAO)
+        else:
+            st['apoio']['linhas'].append(linha)
+    fechar()
+
+    # Texto de apoio sem "questões X a Y": vale para as seguintes que citam "o texto".
+    for a in apoios:
+        if a['explicito']:
+            continue
+        idx = next((k for k, q in enumerate(montadas) if q['numero'] == a['de']), None)
+        if idx is None:
+            continue
+        for q in montadas[idx + 1:]:
+            if q['secao'] or any(b is not a and b['de'] == q['numero'] for b in apoios):
+                break
+            corpo = ' '.join(q['enunciado'] + [l for x in q['alternativas'] for l in x['linhas']])
+            if RE_CITA_TEXTO.search(corpo):
+                a['extras'].append(q['numero'])
+
+    questoes = []
+    for q in montadas:
+        av = []
+        ap = [a for a in apoios if a['de'] <= q['numero'] <= a['ate'] or q['numero'] in a['extras']]
+        apoio = '\n\n'.join(a['texto'] for a in ap) if ap else None
+        if any(not a['explicito'] for a in ap):
+            av.append('texto de apoio sem indicação das questões; confira')
+        enunciado = juntar_linhas(q['enunciado'])
+        alternativas = [{'letra': a['letra'], 'texto': juntar_linhas(a['linhas']).replace('\n\n', ' ')}
+                        for a in q['alternativas']]
+        if not enunciado:
+            av.append('enunciado vazio')
+        if any(not a['texto'] for a in alternativas):
+            av.append('alternativa sem texto (pode ser imagem)')
+        if RE_IMAGEM.search(f'{enunciado} {apoio or ""}'):
+            av.append('cita figura/gráfico/tabela: confira se depende de imagem')
+        questoes.append({'numero': q['numero'], 'textoApoio': apoio, 'enunciado': enunciado,
+                         'alternativas': alternativas, 'avisos': av})
+    for a, b in zip(questoes, questoes[1:]):
+        if b['numero'] != a['numero'] + 1:
+            avisos.append(f'numeração com salto entre {a["numero"]} e {b["numero"]}')
+    if not questoes:
+        avisos.append('Nenhuma questão encontrada (o padrão é "01." e alternativas "A)" a "E)").')
+    return {'cargo': cargo_da_capa(linhas), 'questoes': questoes, 'avisos': avisos}
+
+
+# ----------------------------------------------------------------- validação
+
+def validar(questoes: list, gabarito: dict) -> list:
+    """Problemas que impedem o lote (lista vazia = ok). `gabarito` = {numero: resposta}."""
+    erros = []
+    if not questoes:
+        return ['nenhuma questão extraída']
+    if len(questoes) != len(gabarito):
+        erros.append(f'{len(questoes)} questões extraídas, mas o gabarito tem {len(gabarito)}')
+    numeros = [q['numero'] for q in questoes]
+    if numeros != list(range(1, len(questoes) + 1)):
+        erros.append('numeração das questões não é 1, 2, 3… sem saltos')
+    faltam = sorted(set(gabarito) - set(numeros))
+    if faltam:
+        erros.append('questões do gabarito sem enunciado: ' + ', '.join(map(str, faltam[:10])))
+    for q in questoes:
+        n = q['numero']
+        if not q['enunciado'].strip():
+            erros.append(f'questão {n}: enunciado vazio')
+        if not 4 <= len(q['alternativas']) <= 5:
+            erros.append(f'questão {n}: {len(q["alternativas"])} alternativas (esperado 4 ou 5)')
+        textos = [chave(a['texto']) for a in q['alternativas'] if a['texto'].strip()]
+        if len(set(textos)) != len(textos):
+            erros.append(f'questão {n}: alternativas repetidas')
+        r = gabarito.get(n)
+        if r and r.get('letra') and r['letra'] not in [a['letra'] for a in q['alternativas']]:
+            erros.append(f'questão {n}: o gabarito ({r["letra"]}) não está entre as alternativas')
+    return erros
