@@ -18,3 +18,4 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 13/12/2026 | Etapa 3 da publicação: acesso pago conferido no concurso ativo (PR #4 do fuseaprova) | 5 | 45 |
 | 13/12/2026 | Radar: tabelas radar_fontes e radar_concursos (branch claude/project-thread-vjc8kw-radar) | 2 | 47 |
 | 13/12/2026 | Radar: job semanal no worker (coleta, IA, nota; branch claude/project-thread-vjc8kw-radar) | 6 | 53 |
+| 13/12/2026 | Radar: rotas do super admin e chave da IA com teto (branch claude/project-thread-vjc8kw-radar) | 7 | 60 |
