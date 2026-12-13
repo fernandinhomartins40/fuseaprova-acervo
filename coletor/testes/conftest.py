@@ -63,7 +63,7 @@ def raiz(tmp_path):
          'prioridade': 1, 'verificado': False},
         {'slug': 'teste', 'nome': 'Banca Teste', 'site': 'https://banca.exemplo', 'prioridade': 1,
          'verificado': False, 'coleta': {'listas': ['https://banca.exemplo/encerrados'],
-                                          'padrao_certame': '/concurso/\\d+'}},
+                                          'padrao_certame': '/concurso/(\\d+)'}},
     ]}), encoding='utf-8')
     (tmp_path / 'FILA.json').write_text('[]\n', encoding='utf-8')
     return tmp_path
