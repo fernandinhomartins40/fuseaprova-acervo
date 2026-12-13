@@ -1,1 +1,483 @@
-[]
+{
+  "gerado_em": "2026-12-13",
+  "aviso": "Rascunho feito de memória: o sandbox do agente não alcançou os sites das bancas (proxy 403). Todos os campos null/verificado:false precisam ser confirmados (robots.txt, captcha, URL de encerrados) antes de ligar o coletor.",
+  "bancas": [
+    {
+      "slug": "fau",
+      "nome": "FAU – Fundação de Apoio Universitário",
+      "site": "https://www.fau.org.br",
+      "uf_atuacao": [
+        "PR",
+        "SP",
+        "SC"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "observacoes": "Já coberta pelo coletor packages/crawler/src/fau. Manter ativa."
+    },
+    {
+      "slug": "fgv",
+      "nome": "FGV Conhecimento",
+      "site": "https://conhecimento.fgv.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Diz que o caderno é dela: passar por advogado antes de vender (PLANO-EXPANSAO §1). Coletar só catálogo por ora."
+    },
+    {
+      "slug": "cebraspe",
+      "nome": "Cebraspe (ex-Cespe/UnB)",
+      "site": "https://www.cebraspe.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Idem FGV: risco jurídico sobre o caderno. Provas em formato Certo/Errado, exige tratamento próprio na importação."
+    },
+    {
+      "slug": "fcc",
+      "nome": "Fundação Carlos Chagas",
+      "site": "https://www.concursosfcc.com.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Publica cadernos de concursos encerrados; verificar termos de uso."
+    },
+    {
+      "slug": "vunesp",
+      "nome": "Vunesp",
+      "site": "https://www.vunesp.com.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Muitas prefeituras paulistas. Verificar área de provas anteriores."
+    },
+    {
+      "slug": "cesgranrio",
+      "nome": "Cesgranrio",
+      "site": "https://www.cesgranrio.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Bancos e estatais; risco jurídico semelhante à FGV."
+    },
+    {
+      "slug": "ibfc",
+      "nome": "IBFC",
+      "site": "https://www.ibfc.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF."
+    },
+    {
+      "slug": "idecan",
+      "nome": "IDECAN",
+      "site": "https://www.idecan.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "observacoes": "Muitas prefeituras; verificar PDFs abertos."
+    },
+    {
+      "slug": "institutoaocp",
+      "nome": "Instituto AOCP",
+      "site": "https://www.institutoaocp.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "observacoes": "Muitas prefeituras e hospitais universitários (Ebserh); PDFs abertos."
+    },
+    {
+      "slug": "quadrix",
+      "nome": "Instituto Quadrix",
+      "site": "https://www.quadrix.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Conselhos profissionais; verificar PDFs."
+    },
+    {
+      "slug": "consulplan",
+      "nome": "Instituto Consulplan",
+      "site": "https://www.consulplan.net",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 1,
+      "observacoes": "Muitas prefeituras de MG, RJ, ES e outras."
+    },
+    {
+      "slug": "fundatec",
+      "nome": "Fundatec",
+      "site": "https://www.fundatec.org.br",
+      "uf_atuacao": [
+        "RS",
+        "SC",
+        "PR"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Prefeituras do Sul."
+    },
+    {
+      "slug": "ibam",
+      "nome": "IBAM",
+      "site": "https://www.ibam-concursos.org.br",
+      "uf_atuacao": [
+        "RJ",
+        "ES",
+        "MG"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Prefeituras do Sudeste."
+    },
+    {
+      "slug": "objetivas",
+      "nome": "Objetivas Concursos",
+      "site": "https://www.objetivas.com.br",
+      "uf_atuacao": [
+        "RS"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Prefeituras gaúchas."
+    },
+    {
+      "slug": "ibade",
+      "nome": "IBADE",
+      "site": "https://www.ibade.org.br",
+      "uf_atuacao": [
+        "RO",
+        "AC",
+        "AM",
+        "MT"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Norte e Centro-Oeste."
+    },
+    {
+      "slug": "cetro",
+      "nome": "Instituto Cetro",
+      "site": "https://www.cetroconcursos.org.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Prefeituras de SP; sinais de menor atividade recente, conferir."
+    },
+    {
+      "slug": "amauc",
+      "nome": "AMAUC",
+      "site": "https://www.amauc.org.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Municípios de SC."
+    },
+    {
+      "slug": "fepese",
+      "nome": "Fepese",
+      "site": "https://www.fepese.org.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Universidade e prefeituras de SC."
+    },
+    {
+      "slug": "ieses",
+      "nome": "IESES",
+      "site": "https://www.ieses.org",
+      "uf_atuacao": [
+        "SC",
+        "PR",
+        "RS"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Prefeituras do Sul."
+    },
+    {
+      "slug": "fadesp",
+      "nome": "Fadesp",
+      "site": "https://www.fadesp.org.br",
+      "uf_atuacao": [
+        "PA"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Pará e Norte."
+    },
+    {
+      "slug": "fumarc",
+      "nome": "Fumarc (PUC Minas)",
+      "site": "https://www.fumarc.com.br",
+      "uf_atuacao": [
+        "MG"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Minas Gerais."
+    },
+    {
+      "slug": "copeve-ufal",
+      "nome": "Copeve/UFAL",
+      "site": "https://copeve.ufal.br",
+      "uf_atuacao": [
+        "AL"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Alagoas."
+    },
+    {
+      "slug": "selecon",
+      "nome": "Selecon",
+      "site": "https://www.selecon.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Conferir atividade atual."
+    },
+    {
+      "slug": "iades",
+      "nome": "Iades",
+      "site": "https://www.iades.com.br",
+      "uf_atuacao": [
+        "DF",
+        "GO"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Distrito Federal e Centro-Oeste."
+    },
+    {
+      "slug": "ibgp",
+      "nome": "IBGP",
+      "site": "https://www.ibgpconcursos.com.br",
+      "uf_atuacao": [
+        "MG"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 2,
+      "observacoes": "Prefeituras mineiras."
+    },
+    {
+      "slug": "legalle",
+      "nome": "Legalle Concursos",
+      "site": "https://www.legalleconcursos.com.br",
+      "uf_atuacao": [
+        "PR",
+        "SC"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Prefeituras pequenas do Sul."
+    },
+    {
+      "slug": "nossorumo",
+      "nome": "Instituto Nosso Rumo",
+      "site": "https://www.nossorumo.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Prefeituras pequenas; conferir."
+    },
+    {
+      "slug": "avalia",
+      "nome": "Avalia Assessoria",
+      "site": "https://www.avalia.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Conferir."
+    },
+    {
+      "slug": "seletiva",
+      "nome": "Seletiva Concursos",
+      "site": "https://www.seletiva.com.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "url_encerrados": null,
+      "publica_caderno": null,
+      "publica_gabarito_definitivo": null,
+      "captcha_ou_login": null,
+      "robots_permite": null,
+      "verificado": false,
+      "prioridade": 3,
+      "observacoes": "Conferir."
+    }
+  ]
+}

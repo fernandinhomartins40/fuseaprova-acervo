@@ -1,2 +1,5 @@
 # Para o dono decidir
 
+
+## 2026-12-13 — bancas.json sem verificação
+O sandbox do agente Programador bloqueia (HTTP 403 do proxy) os sites das bancas (cebraspe, fgv, ibade, fau etc.). Por isso `bancas.json` foi escrito de memória: `url_encerrados`, `captcha_ou_login` e `robots_permite` estão `null` e `verificado:false`. Decisão: liberar os domínios das bancas na política de rede do ambiente da rotina, ou rodar a verificação (robots.txt) num workflow do GitHub Actions. Também confirmar com advogado FGV/Cebraspe/Cesgranrio (prioridade 3).
