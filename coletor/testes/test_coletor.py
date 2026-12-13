@@ -131,7 +131,7 @@ def test_extracao_ruim_vai_para_revisao(raiz, relogio, tmp_path, monkeypatch):
     gab3 = pdf_bytes(['GABARITO DEFINITIVO', 'AGENTE ADMINISTRATIVO', '1    2    3', 'B    *    A'])
     assert rodar(raiz, relogio, rotas(**{f'{BASE}/arquivos/gab-def.pdf': (200, gab3, PDF)}))[0] == 0
     item = ler(raiz, 'FILA.json')[0]
-    assert item['estado'] == 'revisao' and '2 questões extraídas, mas o gabarito tem 3' in item['motivo']
+    assert item['estado'] == 'revisao' and 'questões boas' in item['motivo']
 
 
 def test_captcha_marca_bloqueada(raiz, relogio):

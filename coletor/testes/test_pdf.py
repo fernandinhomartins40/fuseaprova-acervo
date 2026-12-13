@@ -74,3 +74,22 @@ def test_escaneada_sem_ocr(tmp_path, monkeypatch):
     monkeypatch.setattr(pdf, 'tem_tesseract', lambda: True)
     monkeypatch.setattr(pdf, '_ocr_pagina', lambda p: 'texto do ocr')
     assert pdf.texto(caminho) == ('texto do ocr\ftexto do ocr', True)
+
+
+def test_texto_sobreposto(tmp_path):
+    import pymupdf
+    import pdf
+
+    def gerar(nome, dobrar):
+        doc = pymupdf.open()
+        for _ in range(3):
+            p = doc.new_page()
+            for i in range(30):
+                p.insert_text((40, 40 + 20 * i), f'Linha {i} de um texto de prova qualquer.', fontsize=10)
+                if dobrar and i % 2:
+                    p.insert_text((40, 40 + 20 * i), f'Linha {i} de', fontsize=10)
+        doc.save(tmp_path / nome)
+        return tmp_path / nome
+
+    assert pdf.sobreposto(gerar('ruim.pdf', True))
+    assert not pdf.sobreposto(gerar('bom.pdf', False))

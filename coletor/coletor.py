@@ -25,6 +25,7 @@ AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 
 import acervo  # noqa: E402
+import blocos  # noqa: E402
 import extrair  # noqa: E402
 import figuras  # noqa: E402
 import gabarito  # noqa: E402
@@ -37,6 +38,19 @@ from texto import chave  # noqa: E402
 from rede import Cliente, ErroBloqueio, ErroColeta, ErroHttp, ErroRede, ErroRobots  # noqa: E402
 
 SAIDA_OK, SAIDA_ERRO, SAIDA_USO, SAIDA_BLOQUEIO = 0, 1, 2, 3
+
+
+def respostas(texto_g: str, gab: dict, texto_c: str, cad: dict, cargo: str | None) -> dict:
+    """{número: resposta} do caderno: o leitor de blocos (vários formatos de banca) e, se ele não decidir,
+    o leitor antigo (bloco por cargo). Os dois recusam na dúvida (ErroGabarito)."""
+    total = len(cad['questoes'])
+    try:
+        return blocos.escolher(blocos.ler_blocos(texto_g), texto_c, cargo or cad['cargo'], total, cad.get('marcas'))
+    except gabarito.ErroGabarito as e:
+        try:
+            return parear.bloco_do_caderno(gab, cargo, cad['cargo'], total)['respostas']
+        except gabarito.ErroGabarito:
+            raise e from None
 
 
 class Coleta:
@@ -180,38 +194,42 @@ class Coleta:
             return None, cert
         try:
             cam, _ = self.pdf_local(doc['url'])
-            return gabarito.parse_gabarito(pdf.texto(cam, layout=True)[0]), cert
+            return pdf.texto(cam, layout=True)[0], cert
         except (ErroColeta, pdf.ErroPdf):
             return None, cert
 
     def _extrair_item(self, item) -> dict | None:
         cam_c, _ = self.pdf_local(item['urlCaderno'], item.get('sha256Caderno'))
         cam_g, _ = self.pdf_local(item['urlGabarito'], item.get('sha256Gabarito'))
+        if pdf.sobreposto(cam_c):
+            acervo.mudar_estado(item, 'revisao', 'PDF com o texto partido em pedaços sobrepostos (letras repetidas)')
+            return None
         texto_c, ocr = pdf.texto(cam_c)
         if extrair.formato_certo_errado(texto_c):
             acervo.mudar_estado(item, 'revisao', 'prova de certo/errado (estilo Cebraspe): tratada à parte')
             return None
         cad = extrair.parse_caderno(texto_c)
-        gab = gabarito.parse_gabarito(pdf.texto(cam_g, layout=True)[0])
+        texto_g = pdf.texto(cam_g, layout=True)[0]
+        gab = gabarito.parse_gabarito(texto_g)
         if gab['preliminar'] and not gab['definitivo']:
             acervo.mudar_estado(item, 'descoberto', 'sem definitivo', urlGabarito='')
             self.r['sem_definitivo'] += 1
             return None
         try:
-            bloco = parear.bloco_do_caderno(gab, item.get('cargo'), cad['cargo'], len(cad['questoes']))
+            resp = respostas(texto_g, gab, texto_c, cad, item.get('cargo'))
         except gabarito.ErroGabarito as e:
             acervo.mudar_estado(item, 'revisao', f'pareamento: {e}'[:300])
             return None
-        resp = bloco['respostas']
-        erros = extrair.validar(cad['questoes'], resp)
-        if erros:
-            acervo.mudar_estado(item, 'revisao', 'extração: ' + '; '.join(erros[:4])[:290])
+        boas, ruins, erro = extrair.aproveitar(cad['questoes'], resp)
+        if erro:
+            acervo.mudar_estado(item, 'revisao', f'extração: {erro}'[:300])
             return None
+        cad['questoes'] = boas
         prel, cert = self._preliminar(item)
         if prel:
             try:
-                b_prel = parear.bloco_do_caderno(prel, item.get('cargo'), cad['cargo'], len(cad['questoes']))
-                difs = parear.divergencias_sem_marca(resp, b_prel['respostas'])
+                difs = parear.divergencias_sem_marca(
+                    resp, respostas(prel, gabarito.parse_gabarito(prel), texto_c, cad, item.get('cargo')))
             except gabarito.ErroGabarito:
                 difs = []
             explicado = any(d['tipo'] == 'recursos' or 'RETIFIC' in chave(d['titulo'])
@@ -234,7 +252,7 @@ class Coleta:
             if ocr:
                 avisos.append('texto lido por OCR: confira com o PDF')
             questoes.append({**q, 'gabarito': r.get('letra'), 'anulada': bool(r.get('anulada')), 'avisos': avisos})
-        acervo.mudar_estado(item, 'extraido')
+        acervo.mudar_estado(item, 'extraido', **({'questoesFora': {str(n): d for n, d in ruins.items()}} if ruins else {}))
         return {'prova': {'url': item['urlCaderno'], 'cargo': item.get('cargo') or cad['cargo'] or '',
                           'ano': item.get('ano'), 'orgao': item.get('orgao') or '', 'certame': item['certame'],
                           'banca': item.get('bancaNome')},

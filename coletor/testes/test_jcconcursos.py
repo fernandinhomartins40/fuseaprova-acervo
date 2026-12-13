@@ -36,6 +36,10 @@ def test_cargo_e_o_titulo_e_nao_o_texto_do_link():
     html = PROVA.replace('>Prova<', '>Download<').replace('>Gabarito<', '>Download<')
     c = jcconcursos.certame_da_prova(html, 'https://jcconcursos.com.br/provas/x-55668', '55668', 'vunesp', False, 'Vunesp')
     assert {d['cargo'] for d in c['documentos']} == {c['nome']}
+    texto = html.replace('<html>', '<html><p>Confira a prova anterior do Concurso Prefeitura para o cargo '
+                                   'Agente Administrativo com o gabarito, organizada pela Vunesp</p>')
+    c = jcconcursos.certame_da_prova(texto, 'https://jcconcursos.com.br/provas/x-55668', '55668', 'vunesp', False, 'Vunesp')
+    assert {d['cargo'] for d in c['documentos']} == {'Agente Administrativo'} and c['orgao'] == 'Prefeitura'
 
 
 class _Cliente:

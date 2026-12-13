@@ -21,7 +21,7 @@ NUMERO_PAGINA = re.compile(r'^(p[áa]g(ina)?\.?\s*)?\d{1,3}(\s*(de|/)\s*\d{1,3})
 PONTAS = 3
 
 
-def linhas_limpas(texto: str) -> tuple[list, set]:
+def linhas_limpas(texto: str, manter_numeros: bool = False) -> tuple[list, set]:
     """Linhas do documento sem números de página e sem cabeçalhos/rodapés repetidos.
     Devolve (linhas, fim_de_pagina) — índices das linhas vazias que fecham cada página."""
     from gabarito import normalizar_texto_pdf
@@ -39,7 +39,7 @@ def linhas_limpas(texto: str) -> tuple[list, set]:
             if re.match(r'^\s*(\(?[A-Ea-e]\)|\d{1,3}\s*[.)])', p[i]):
                 continue
             k = chave(p[i])
-            if k and k not in vistas:
+            if k and k not in vistas and not k.isdigit():
                 vistas.add(k)
                 contagem[k] = contagem.get(k, 0) + 1
     limiar = max(3, -(-len(com_conteudo) // 2))
@@ -49,7 +49,7 @@ def linhas_limpas(texto: str) -> tuple[list, set]:
         ps = set(pontas(p))
         for i, l in enumerate(p):
             t = l.strip()
-            if i in ps and (NUMERO_PAGINA.match(t) or chave(t) in repetidas):
+            if i in ps and ((NUMERO_PAGINA.match(t) and not (manter_numeros and RE_SO_NUMERO.match(t))) or chave(t) in repetidas):
                 continue
             saida.append(t)
         fim.add(len(saida))
@@ -60,6 +60,7 @@ def linhas_limpas(texto: str) -> tuple[list, set]:
 # ----------------------------------------------------------------- reconhecimento de linhas
 
 RE_QUESTAO = re.compile(r'^(?:QUEST[ÃA]O\s+)(\d{1,3})\s*[.):–-]?\s*(.*)$|^(\d{1,3})\s*([.)]|\s-|–)\s*(.*)$', re.I)
+RE_SO_NUMERO = re.compile(r'^\d{1,3}$')
 RE_ALTERNATIVA = re.compile(r'^\(?([A-Ea-e])\)\s*(.*)$')
 RE_ITEM_LISTA = re.compile(r'^(\d{1,2}|[IVX]{1,4})\s*[.)–-]\s|^\(\s*[VFXvf]?\s*\)\s')
 RE_INICIO_APOIO = re.compile(
@@ -81,7 +82,10 @@ def eh_titulo_secao(linha: str) -> bool:
             and match_alternativa(t) is None)
 
 
-def match_questao(linha: str):
+def match_questao(linha: str, so_numero: bool = False):
+    if so_numero:
+        t = linha.strip()
+        return {'numero': int(t), 'bruto': t, 'sep': 'SO', 'resto': ''} if RE_SO_NUMERO.match(t) else None
     m = RE_QUESTAO.match(linha.strip())
     if not m:
         return None
@@ -175,9 +179,47 @@ def formato_certo_errado(texto: str) -> bool:
 
 # ----------------------------------------------------------------- parser
 
+def preparar(texto: str) -> tuple[str, dict]:
+    """Uniformiza variações de forma, sem tocar no texto: "QUESTÃO" e o número em linhas separadas, e a
+    alternativa com caixa de marcar ("a. (  ) texto"). Devolve também as letras que vieram marcadas com X
+    (algumas bancas publicam o caderno já respondido): a marca sai do texto, para não entregar a resposta."""
+    texto = re.sub(r'(?mi)(^|\f)([ \t]*QUEST[ÃA]O)[ \t]*\n[^\S\f]*(\d{1,3})[ \t]*$', r'\1\2 \3', texto or '')
+    marcas, seq = {}, []
+
+    def caixa(m):
+        seq.append((m.group(1).upper(), bool(m.group(2).strip())))
+        return f'{m.group(1)}) '
+
+    texto = re.sub(r'(?m)^[^\S\n]*([A-Ea-e])[.)][^\S\n]*\([^\S\n]*([Xx]?)[^\S\n]*\)[^\S\n]*', caixa, texto)
+    n = 0
+    for letra, marcada in seq:
+        n += letra == 'A'
+        if marcada:
+            marcas[n] = None if n in marcas else letra
+    return texto, {k: v for k, v in marcas.items() if v}
+
+
+def _completas(cad: dict) -> int:
+    return sum(4 <= len(q['alternativas']) <= 5 and bool(q['enunciado']) for q in cad['questoes'])
+
+
 def parse_caderno(texto: str) -> dict:
-    """{'cargo', 'questoes': [{numero, textoApoio, enunciado, alternativas, avisos}], 'avisos'}."""
-    linhas, fim_pagina = linhas_limpas(texto)
+    """{'cargo', 'questoes': [{numero, textoApoio, enunciado, alternativas, avisos}], 'avisos', 'marcas'}.
+
+    Tenta o formato comum ("01." / "QUESTÃO 01"); se sobrar pouca questão completa, tenta o número sozinho
+    na linha (FGV, IDECAN, Quadrix) e fica com a leitura que achou mais questões completas."""
+    texto, marcas = preparar(texto)
+    cad = _parse(texto)
+    if _completas(cad) < max(10, 0.9 * len(cad['questoes'])):
+        outra = _parse(texto, so_numero=True)
+        if _completas(outra) > _completas(cad):
+            cad = outra
+    cad['marcas'] = marcas if len(marcas) and max(marcas) == len(cad['questoes']) else {}
+    return cad
+
+
+def _parse(texto: str, so_numero: bool = False) -> dict:
+    linhas, fim_pagina = linhas_limpas(texto, manter_numeros=so_numero)
     avisos: list[str] = []
     montadas: list[dict] = []
     apoios: list[dict] = []
@@ -204,7 +246,7 @@ def parse_caderno(texto: str) -> dict:
             a = match_alternativa(linhas[j])
             if a and a[0] == 'A':
                 return True
-            p = match_questao(linhas[j])
+            p = match_questao(linhas[j], so_numero)
             if p and p['numero'] == q['numero'] + 1 and mesmo_formato(p, f):
                 return False
         return False
@@ -250,7 +292,14 @@ def parse_caderno(texto: str) -> dict:
         branco_antes, nova_pagina = st['branco'], st['quebra']
         st['branco'] = st['quebra'] = False
 
-        q = match_questao(linha)
+        q = match_questao(linha, so_numero)
+        if q and st['atual'] and q['numero'] == st['atual']['numero'] and not st['atual']['alternativas'] \
+                and (so_numero or mesmo_formato(q, st['formato'])):
+            # A primeira vez era a folha de respostas ou um número de página; a questão começa aqui.
+            st['atual']['enunciado'] = [q['resto']] if q['resto'] else []
+            continue
+        if so_numero and q and st['atual'] and len(st['atual']['alternativas']) < 4:
+            q = None  # número dentro da questão (linha do texto, tabela)
         if q and aceita(q, i):
             fechar()
             registrar_apoio(q['numero'])
@@ -358,10 +407,58 @@ def validar(questoes: list, gabarito: dict) -> list:
             erros.append(f'questão {n}: enunciado vazio')
         if not 4 <= len(q['alternativas']) <= 5:
             erros.append(f'questão {n}: {len(q["alternativas"])} alternativas (esperado 4 ou 5)')
-        textos = [chave(a['texto']) for a in q['alternativas'] if a['texto'].strip()]
+        textos = [limpar_espacos(a['texto']).lower() for a in q['alternativas'] if a['texto'].strip()]
         if len(set(textos)) != len(textos):
             erros.append(f'questão {n}: alternativas repetidas')
         r = gabarito.get(n)
         if r and r.get('letra') and r['letra'] not in [a['letra'] for a in q['alternativas']]:
             erros.append(f'questão {n}: o gabarito ({r["letra"]}) não está entre as alternativas')
     return erros
+
+
+TAMANHO_ENUNCIADO, TAMANHO_ALTERNATIVA = 6000, 1500
+
+
+def defeito(q: dict, resposta: dict | None, n_alternativas: int) -> str | None:
+    """Por que a questão sozinha não serve (None = serve)."""
+    if resposta is None:
+        return 'sem resposta no gabarito'
+    if not q['enunciado'].strip():
+        return 'enunciado vazio'
+    if len(q['alternativas']) != n_alternativas:
+        return f'{len(q["alternativas"])} alternativas (a prova tem {n_alternativas})'
+    textos = [limpar_espacos(a['texto']).lower() for a in q['alternativas'] if a['texto'].strip()]
+    if len(set(textos)) != len(textos):
+        return 'alternativas repetidas'
+    grudou = re.compile(r'(^|\s)\(?[A-E]\)\s|(^|\s)\d{1,3}\.\s+[A-ZÀ-Ý]')
+    if any(re.search(r'(^|\s)\(?[A-E]\)\s', a['texto']) for a in q['alternativas']) \
+            or re.search(r'(^|\s)\(A\)\s.*\(B\)\s', q['enunciado']) \
+            or any(grudou.search(a['texto']) and re.search(r'\d{1,3}\.\s+[A-ZÀ-Ý]', a['texto']) and
+                   int(re.search(r'(\d{1,3})\.\s+[A-ZÀ-Ý]', a['texto']).group(1)) > q['numero'] for a in q['alternativas']):
+        return 'texto de outra questão grudado (ordem de leitura)'
+    if len(q['enunciado']) > TAMANHO_ENUNCIADO or any(len(a['texto']) > TAMANHO_ALTERNATIVA for a in q['alternativas']):
+        return 'texto grande demais (juntou com outra parte da prova)'
+    if resposta.get('letra') and resposta['letra'] not in [a['letra'] for a in q['alternativas']]:
+        return f'o gabarito ({resposta["letra"]}) não está entre as alternativas'
+    return None
+
+
+def aproveitar(questoes: list, gabarito: dict) -> tuple[list, dict, str | None]:
+    """(questões boas, {número: defeito}, erro da prova inteira). O número vem impresso na questão, então
+    uma questão ruim não desloca as outras; a prova só é recusada se metade dela não serve."""
+    if not questoes:
+        return [], {}, 'nenhuma questão extraída'
+    moda = max({4, 5}, key=lambda k: sum(len(q['alternativas']) == k for q in questoes))
+    boas, ruins = [], {}
+    for q in questoes:
+        d = defeito(q, gabarito.get(q['numero']), moda)
+        if d is None and q['numero'] == questoes[-1]['numero'] and max(gabarito) > q['numero']:
+            d = 'última lida antes de uma falha: pode ter juntado a seguinte'
+        if d:
+            ruins[q['numero']] = d
+        else:
+            boas.append(q)
+    if len(boas) < 0.5 * len(gabarito):
+        amostra = '; '.join(f'{n}: {d}' for n, d in list(ruins.items())[:3])
+        return boas, ruins, f'só {len(boas)} de {len(gabarito)} questões boas ({amostra})'
+    return boas, ruins, None

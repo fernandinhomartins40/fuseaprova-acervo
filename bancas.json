@@ -22,37 +22,47 @@
     },
     {
       "slug": "fgv",
-      "nome": "FGV Conhecimento",
+      "nome": "FGV",
       "site": "https://conhecimento.fgv.br",
       "uf_atuacao": [
         "nacional"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 3,
-      "observacoes": "Diz que o caderno é dela: passar por advogado antes de vender (PLANO-EXPANSAO §1). Coletar só catálogo por ora.",
-      "onda": 3
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 1,
+      "observacoes": "conhecimento.fgv.br/concursos?page=0..13 (2022-2026), /concursos/<id>. Só parte dos certames publica 'Prova Objetiva – <cargo/grupo>' (…-tipo-1.pdf) e 'Gabarito Oficial Definitivo/Preliminar da Prova Objetiva' (PDF único com todos os cargos). Adaptador coletor/bancas/fgv.py; certame sem caderno e gabarito fica fora.",
+      "onda": 3,
+      "coleta": {
+        "max_paginas": 14,
+        "max_certames": 40
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "cebraspe",
-      "nome": "Cebraspe (ex-Cespe/UnB)",
+      "nome": "Cebraspe",
       "site": "https://www.cebraspe.org.br",
       "uf_atuacao": [
         "nacional"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 3,
-      "observacoes": "Idem FGV: risco jurídico sobre o caderno. Provas em formato Certo/Errado, exige tratamento próprio na importação.",
-      "onda": 3
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 1,
+      "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos/fase/encerrado (448 eventos, 2014-2026) e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Prova de certo/errado vai para revisão no extrator atual.",
+      "onda": 3,
+      "coleta": {
+        "max_certames": 40,
+        "ano_minimo": 2014
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "fcc",
@@ -66,10 +76,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Publica cadernos de concursos encerrados; verificar termos de uso.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: o robots.txt proíbe /concursos/ (as páginas dos certames). Só o agregador JC Concursos serve a FCC.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "vunesp",
@@ -138,10 +151,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 1,
       "observacoes": "Muitas prefeituras; verificar PDFs abertos.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: concurso.idecan.org.br/editais responde com desafio Cloudflare (cf-mitigated: challenge).",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "institutoaocp",
@@ -155,10 +171,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 1,
       "observacoes": "Muitas prefeituras e hospitais universitários (Ebserh); PDFs abertos.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: a API pública (www.institutoaocp.org.br/api/concursos e link.institutoaocp.org.br/api/concursos/<id>) lista 315 concursos finalizados, mas só traz editais e resultados; 'Cadernos de Questões e Gabarito Definitivo' fica em link.institutoaocp.org.br/open-link?identificador=.., que respondeu HTTP 404 ao coletor.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "quadrix",
@@ -172,10 +191,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Conselhos profissionais; verificar PDFs.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: site abre e o robots libera (quadrix.org.br?situacao=3&pg=1..60, /concurso/<id>-..., gabarito preliminar/definitivo em PDF), mas o caderno só é publicado como 'Provas aplicadas' em arquivo .zip (anexos.cdn.selecao.net.br), e certames de 2018 e antes não têm caderno. O coletor só lê PDF.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "consulplan",
@@ -227,10 +249,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Prefeituras do Sudeste.",
-      "onda": 2
+      "onda": 2,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: ibam.org.br/concursos-encerrados pede reCAPTCHA (ErroBloqueio).",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "objetivas",
@@ -392,13 +417,17 @@
         "AL"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 3,
-      "observacoes": "Alagoas."
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 2,
+      "observacoes": "Adaptador coletor/bancas/copeve_ufal.py. Lista /index.php?opcao=todosConcursos (239 certames, ~211 depois do filtro de vestibular/SiSU); prefeituras de AL (Maceió GCM 2026, Viçosa 2024, Marechal Deodoro 2022, SEMED 2026) e UFAL/IFAL. Cadernos por tipo/cargo; gabarito definitivo e preliminar. Testado em 13/12/2026.",
+      "coleta": {
+        "max_certames": 15
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "selecon",
@@ -721,6 +750,97 @@
         "max_certames": 300,
         "aceitar_gabarito_oficial": false
       },
+      "verificado_em": "2026-12-13",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": false
+    },
+    {
+      "slug": "upenet",
+      "nome": "UPENET/UPE",
+      "site": "https://www.upenet.com.br",
+      "uf_atuacao": [
+        "PE"
+      ],
+      "prioridade": 3,
+      "coleta": {
+        "max_certames": 15
+      },
+      "observacoes": "Adaptador coletor/bancas/upenet.py. /Paginas/UPE.html lista ~17 concursos (UPE, guardas e prefeituras de PE, 2022-2026); caderno por cargo e gabarito preliminar/definitivo em Provas_e_gaba. Sem robots.txt (404). Testado em 13/12/2026.",
+      "verificado": true,
+      "verificado_em": "2026-12-13",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true
+    },
+    {
+      "slug": "gl-consultoria",
+      "nome": "GL Consultoria",
+      "site": "https://portal.glconsultoria.com.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "prioridade": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Abre e liga robots, mas as 3 páginas de edital lidas (2022-2026) publicam só gabarito, nenhum caderno de prova. Mesma plataforma Gestor Editais de Alternative e FAPEC: idem. Reprovada por falta de caderno, não por bloqueio.",
+      "verificado": true,
+      "verificado_em": "2026-12-13"
+    },
+    {
+      "slug": "alternative",
+      "nome": "Alternative Concursos",
+      "site": "https://portal.alternativeconcursos.com.br",
+      "uf_atuacao": [
+        "SP"
+      ],
+      "prioridade": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Publica gabarito definitivo, mas não o caderno (3 certames 2021-2023 conferidos).",
+      "verificado": true,
+      "verificado_em": "2026-12-13"
+    },
+    {
+      "slug": "idib",
+      "nome": "IDIB",
+      "site": "https://concurso.idib.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "prioridade": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Só gabarito e editais na página do certame; sem caderno (conferido ID=368).",
+      "verificado": true,
+      "verificado_em": "2026-12-13"
+    },
+    {
+      "slug": "estudegratis",
+      "nome": "Estude Grátis (agregador)",
+      "site": "https://www.estudegratis.com.br",
+      "uf_atuacao": [
+        "BR"
+      ],
+      "prioridade": 2,
+      "observacoes": "Agregador aberto (robots libera /provas e /images). Provas de 2005 a 2019 (nada de 2020+); caderno + gabarito em /images/provas/. O site não rotula o gabarito: entra como preliminar. Banca real em bancaNome (lida do texto da página; pode vir o nome da instituição, p. ex. IF-ES). Pula FAU/Unicentro. Adaptador coletor/bancas/estudegratis.py.",
+      "coleta": {
+        "anos": [
+          2019,
+          2018,
+          2017,
+          2016,
+          2015,
+          2014,
+          2013,
+          2012,
+          2011,
+          2010,
+          2009,
+          2008
+        ],
+        "max_paginas_por_ano": 60,
+        "max_certames": 40,
+        "aceitar_gabarito_oficial": false
+      },
+      "verificado": true,
       "verificado_em": "2026-12-13",
       "robots_permite": true,
       "publica_caderno": true,

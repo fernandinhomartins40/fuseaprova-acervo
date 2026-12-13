@@ -45,6 +45,11 @@ def links_de_provas(html: str) -> list:
 
 def certame_da_prova(html: str, url: str, ident: str, organizadora: str, aceitar: bool, nome_banca: str = '') -> dict:
     c = generico.certame_da_pagina(html, url, f'{organizadora}-{ident}')
+    texto = limpar_espacos(BeautifulSoup(html, 'html.parser').get_text(' '))
+    m = re.search(r'prova anterior do Concurso (.*?) para o cargo (.*?) com o gabarito', texto)
+    cargo = limpar_espacos(m.group(2)) if m and limpar_espacos(m.group(2)) else limpar_espacos(c['nome'])
+    if m and limpar_espacos(m.group(1)):
+        c['orgao'] = limpar_espacos(m.group(1))
     docs = []
     for d in c['documentos']:
         if '/media/uploads/provas/provas/' in d['url']:
@@ -55,7 +60,7 @@ def certame_da_prova(html: str, url: str, ident: str, organizadora: str, aceitar
         else:
             continue
         # Um caderno e um gabarito por página: o cargo é o título da prova (o texto do link é só "Download").
-        d['cargo'] = limpar_espacos(c['nome'])[:120]
+        d['cargo'] = cargo[:120]
         docs.append(d)
     c['documentos'] = docs
     c['organizadora'] = organizadora

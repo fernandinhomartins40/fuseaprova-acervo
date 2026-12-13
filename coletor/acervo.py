@@ -17,7 +17,7 @@ FUSO = ZoneInfo('America/Sao_Paulo')
 TIPOS_DOCUMENTO = ('edital', 'caderno', 'gabarito_preliminar', 'gabarito_definitivo', 'recursos', 'outro')
 ESTADOS = ('descoberto', 'baixado', 'extraido', 'resolvido', 'conferido', 'publicado', 'revisao', 'descartado')
 CAMPOS_FILA = ('id', 'banca', 'bancaNome', 'certame', 'orgao', 'cargo', 'ano', 'urlCaderno', 'urlGabarito', 'estado',
-               'sha256Caderno', 'sha256Gabarito', 'motivo', 'atualizadoEm')
+               'sha256Caderno', 'sha256Gabarito', 'motivo', 'questoesFora', 'atualizadoEm')
 
 
 def agora() -> str:
@@ -159,9 +159,13 @@ def mesclar_fila(atual: list, novos: list, quando: str) -> tuple[list, int]:
     """Junta itens novos sem mexer no estado dos existentes. Um item `descoberto` com motivo
     `sem definitivo` ganha o gabarito quando ele aparece no catálogo."""
     por_id = {i['id']: i for i in atual}
+    # O mesmo caderno com outro id (o cargo do catálogo melhorou): é o mesmo item.
+    por_url = {(i['banca'], i['urlCaderno']): i for i in atual}
     adicionados = 0
     for n in novos:
-        velho = por_id.get(n['id'])
+        velho = por_id.get(n['id']) or por_url.get((n['banca'], n['urlCaderno']))
+        if velho is not None and velho['id'] != n['id'] and velho['estado'] == 'descoberto':
+            velho.update({k: n[k] for k in ('cargo', 'orgao', 'ano', 'bancaNome') if n.get(k)})
         if velho is None:
             atual.append(n)
             por_id[n['id']] = n

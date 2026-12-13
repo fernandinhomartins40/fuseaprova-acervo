@@ -117,3 +117,28 @@ def texto(caminho, layout: bool = False, permitir_ocr: bool = True) -> tuple[str
         return '\f'.join(f(p) for p in doc), False
     finally:
         doc.close()
+
+
+def sobreposto(caminho, paginas: int = 4, limite: float = 0.005) -> bool:
+    """PDF que desenha a mesma letra duas vezes no mesmo lugar (ex.: "Microsoft Print to PDF" parte as palavras
+    em pedaços que se sobrepõem): o texto sai como "accabou", "Se tu m me amas". Medido em 13/12/2026:
+    cadernos assim ficam acima de 1,3% de letras repetidas; os bons, abaixo de 0,2%."""
+    doc = abrir(caminho)
+    dup = tot = 0
+    try:
+        for pagina in list(doc)[1:paginas + 1] or list(doc)[:1]:
+            vistos = set()
+            for b in pagina.get_text('rawdict')['blocks']:
+                for linha in b.get('lines', []):
+                    for s in linha['spans']:
+                        for c in s['chars']:
+                            if not c['c'].strip():
+                                continue
+                            tot += 1
+                            x, y = round(c['origin'][0]), round(c['origin'][1])
+                            if any((c['c'], x + dx, y + dy) in vistos for dx in (-1, 0, 1) for dy in (-1, 0, 1)):
+                                dup += 1
+                            vistos.add((c['c'], x, y))
+    finally:
+        doc.close()
+    return tot > 200 and dup / tot > limite

@@ -4,7 +4,7 @@ name: Coleta de provas
 
 on:
   schedule:
-    - cron: '0 6 * * *' # 3h em Brasília (UTC-3, sem horário de verão)
+    - cron: '23 * * * *' # de hora em hora (repositório público: Actions sem custo); uma de cada vez
   workflow_dispatch:
     inputs:
       banca:
@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 340
     env:
       COLETOR_CACHE_DIR: /home/runner/cache-pdfs
+      COLETOR_MINUTOS: '50' # por banca, para a execução caber na hora
     steps:
       - uses: actions/checkout@v4
 
