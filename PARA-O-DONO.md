@@ -30,3 +30,7 @@ O `PROMPT-DUET-PUBLICACAO.md` pede um PR por etapa. A etapa 1 é o PR #2 (branch
 
 ## 2026-12-13 — Etapa 2 (PR #3): conferir a banca das provas antes do merge
 O PR #3 faz cada concurso ver só as questões das suas bancas. Palmital continua vendo tudo que começa com "FAU" no nome da banca. Antes do merge, rode em produção `select banca, status, count(*) from provas_origem group by 1, 2;`: se alguma prova de Palmital tiver banca com outra grafia, ela sumiria para o aluno e precisa entrar na lista do edital antes. Merge do #2 primeiro, depois o #3.
+
+## 2026-12-13 — Etapa 3 (PR #4) e etapa 4 da publicação
+A etapa 3 está no PR #4 (empilhado no #3): o acesso pago passa a ser conferido no concurso ativo. Antes do merge, a consulta da descrição do PR tem de dar 0 em produção. Ordem dos merges: #2, #3, #4.
+A etapa 4 (publicar as questões) não é minha: ela pede o workflow `aplicar.yml` com o Environment `producao`, a chave da VPS como secret e um ensaio com dump da produção. Workflows, VPS e dumps ficam com você. Quando quiser, eu escrevo o roteiro do workflow num `.md` para você revisar e criar.

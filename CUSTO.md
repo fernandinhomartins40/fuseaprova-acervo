@@ -15,3 +15,4 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 13/12/2026 | Etapa 1 da publicação: quarentena e teste de não regressão de Palmital (PR #2 do fuseaprova) | 8 | 28 |
 | 13/12/2026 | fontes.json: páginas de inscrições abertas do PCI e das bancas de prioridade 1 | 2 | 30 |
 | 13/12/2026 | Etapa 2 da publicação: escopo por concurso e teste entre concursos (PR #3 do fuseaprova) | 10 | 40 |
+| 13/12/2026 | Etapa 3 da publicação: acesso pago conferido no concurso ativo (PR #4 do fuseaprova) | 5 | 45 |
