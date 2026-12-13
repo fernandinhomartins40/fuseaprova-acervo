@@ -1,0 +1,35 @@
+# Como resolver (passo a passo do Resolvedor)
+
+Vale para qualquer banca. `RAIZ` = a raiz deste repositório; `B` = o slug da banca (de `bancas.json`).
+Python sempre com `-I -X utf8`. Regras do plano: gabarito **definitivo** apenas; enunciado, alternativas e
+gabarito **nunca** mudam; só questões novas entram; nada de PDF no repositório.
+
+## Layout
+| Pasta | Conteúdo | Quem grava |
+|---|---|---|
+| `trabalho/B/lote-NNN.json` | até 40 questões **com** gabarito: `provas{url:{cargo,ano,orgao}}` e `questoes[]` (`numero, textoApoio, enunciado, alternativas[{letra,texto}], gabaritoOficial, anulada, conflito, avisos, ocorrencias[{url,numero,gabarito,anulada}]`) | script de extração (futuro `crawler extrair`) |
+| `cego/B/lote-NNN.json` | o mesmo, sem gabarito | `ferramentas/cegar.py` |
+| `enriquecido/B/lote-NNN.json` | a resolução | você |
+| `lotes/B/lote-NNN.json` | pacote `fuse-aprova/conteudo@1`, o que o `conteudo:aplicar` lê | `ferramentas/pacote.py` |
+| `assuntos-prod.tsv` | `disciplina\|slug\|nome` dos assuntos que a produção já usa | exportado da produção (ver `PARA-O-DONO.md`) |
+
+## Passo a passo
+1. Em `FILA.json`, pegue até 5 itens `extraido` da banca (o primeiro da lista). Se a semana já passou do teto no `CUSTO.md`, pare.
+2. Gere o lote cego (se ainda não existe): `python -I -X utf8 ferramentas/cegar.py RAIZ B lote-NNN`.
+3. **Resolva às cegas:** `python -I -X utf8 ferramentas/mostrar.py RAIZ B lote-NNN`. Não abra `trabalho/` antes de terminar.
+4. Escreva `enriquecido/B/lote-NNN.json`: `{"assuntosNovos":[{disciplina,slug,nome}], "questoes":[...]}`, uma entrada por questão, com:
+   `n` posição, `r` resposta própria, `d` disciplina, `a` assunto (slug existente), `ar` áreas (só em `especificos`),
+   `f` dificuldade 1 a 3, `di` dica, `ex` explicação, `db` dica de bolso, e quando couber `img` (depende de imagem),
+   `des` (lei mudou), `rev` (mandar para revisão), `obs`, `seg` (letra da segunda leitura), `fx`, `corta`.
+   Exemplo completo: `ferramentas/fau-2026/exemplo-lote-enriquecido.json`.
+5. Confira: `python -I -X utf8 ferramentas/conferir.py RAIZ B lote-NNN`. Corrija os ERRO (sai com código 1). Para cada DIVERGE,
+   releia a questão: se o gabarito definitivo está certo, anote a letra em `seg`; se parece errado, ponha `rev:true` e `obs`.
+   Nunca "ajuste" a resposta para bater.
+6. Monte o pacote: `python -I -X utf8 ferramentas/pacote.py RAIZ B lotes/B/lote-NNN.json NNN NNN`.
+   Regras: `publicada` só se `r` (ou `seg`) bate com o definitivo, sem imagem/lei mudada; senão `revisao`; anulada pela banca: `anulada`;
+   mesma questão em outro cargo: `rascunho`. Questão de lei que mudou (licitações, reforma tributária) → `des:true`.
+7. Atualize o item da `FILA.json` para `conferido` (ou `revisao`/`descartado` com o motivo) e some o lote em `CUSTO.md`.
+8. Commit no acervo (`feat(acervo): lote NNN da banca B`) e push. **Quem publica é o workflow `acervo-aplicar.yml`**, com backup e `--simular`. Você nunca aplica em produção.
+
+## Em caso de dúvida
+Gabarito suspeito, banca duvidosa ou questão sem como resolver: `rev:true` + `obs`, e anote em `PARA-O-DONO.md` se for decisão de dono.
