@@ -74,7 +74,7 @@ def gravar(raiz, banca: str, cadernos: list) -> dict:
 
     for cad in cadernos:
         p = cad['prova']
-        info = {'cargo': p['cargo'], 'ano': p['ano'], 'orgao': p['orgao']}
+        info = {'cargo': p['cargo'], 'ano': p['ano'], 'orgao': p['orgao'], **({'banca': p['banca']} if p.get('banca') else {})}
         for q in cad['questoes']:
             k = hash_questao(q['enunciado'], q['alternativas'])
             oc = {'url': p['url'], 'numero': q['numero'], 'gabarito': None if q['anulada'] else q['gabarito'],

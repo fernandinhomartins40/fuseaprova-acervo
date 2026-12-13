@@ -236,7 +236,8 @@ class Coleta:
             questoes.append({**q, 'gabarito': r.get('letra'), 'anulada': bool(r.get('anulada')), 'avisos': avisos})
         acervo.mudar_estado(item, 'extraido')
         return {'prova': {'url': item['urlCaderno'], 'cargo': item.get('cargo') or cad['cargo'] or '',
-                          'ano': item.get('ano'), 'orgao': item.get('orgao') or '', 'certame': item['certame']},
+                          'ano': item.get('ano'), 'orgao': item.get('orgao') or '', 'certame': item['certame'],
+                          'banca': item.get('bancaNome')},
                 'questoes': questoes}
 
     def extrair(self):

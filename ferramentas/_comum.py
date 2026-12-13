@@ -26,3 +26,10 @@ def assuntos_prod(raiz, banca=None):
             for a in ler(g).get('assuntosNovos', []):
                 nomes.setdefault((a['disciplina'], a['slug']), a['nome'])
     return nomes
+
+def nome_da_banca(raiz, slug):
+    """Nome da banca em bancas.json (o que vai para provas_origem.banca no app)."""
+    f = pathlib.Path(raiz) / 'bancas.json'
+    if not f.exists():
+        return None
+    return next((b.get('nome') for b in ler(f).get('bancas', []) if b.get('slug') == slug), None)

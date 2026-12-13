@@ -4,10 +4,10 @@
 #   leitura confirmou) e não depende de imagem nem de lei mudada; senão `revisao`; anulada: `anulada`.
 # - a mesma questão em outras provas (cargos): `rascunho`, só para guardar a origem.
 # - enunciado, alternativas e gabarito nunca mudam. `fx` só corrige negrito (texto sem * idêntico).
-import json, pathlib, sys
+import json, pathlib, re, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from _comum import ler, pasta, assuntos_prod
+from _comum import ler, pasta, assuntos_prod, nome_da_banca
 
 raiz, banca, saida = sys.argv[1], sys.argv[2], pathlib.Path(sys.argv[3])
 ini, fim = int(sys.argv[4]), int(sys.argv[5])
@@ -61,7 +61,17 @@ for k in dict.fromkeys(usados):
     if k not in nomes:
         raise SystemExit(f'assunto sem nome: {k[0]}:{k[1]}')
 assuntos = [{'disciplina': k[0], 'slug': k[1], 'nome': nomes[k]} for k in dict.fromkeys([*usados, *nomes])]
-lista = [{'url': u, 'cargo': p['cargo'], 'ano': p['ano'], 'orgao': p['orgao']} for u, p in sorted(provas.items())]
+def banca_da_prova(p):
+    # Segurança (D57): prova sem banca vira FAU ativa no app. Só a banca `fau` pode sair como FAU.
+    nome = (p.get('banca') or nome_da_banca(raiz, banca) or '').strip()
+    if not nome:
+        raise SystemExit(f'prova sem banca e {banca} sem nome em bancas.json: não monto o pacote')
+    if banca != 'fau' and re.match(r'(?i)^\s*fau\b', nome):
+        raise SystemExit(f'prova da banca {banca} com nome FAU ({nome}): ela ficaria visível em Palmital')
+    return nome
+
+lista = [{'url': u, 'cargo': p['cargo'], 'ano': p['ano'], 'orgao': p['orgao'], 'banca': banca_da_prova(p)}
+         for u, p in sorted(provas.items())]
 saida.parent.mkdir(parents=True, exist_ok=True)
 saida.write_text(json.dumps({'formato': 'fuse-aprova/conteudo@1', 'assuntos': assuntos, 'provas': lista, 'questoes': questoes}, ensure_ascii=False), encoding='utf-8')
 print(f'lotes {ini}–{fim}: únicas {dict(conta)}; linhas {len(questoes)} ({dict(Counter(q["status"] for q in questoes))}); provas {len(lista)}')

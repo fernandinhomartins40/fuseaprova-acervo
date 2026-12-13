@@ -16,7 +16,7 @@ from texto import limpar_espacos, sem_acentos
 FUSO = ZoneInfo('America/Sao_Paulo')
 TIPOS_DOCUMENTO = ('edital', 'caderno', 'gabarito_preliminar', 'gabarito_definitivo', 'recursos', 'outro')
 ESTADOS = ('descoberto', 'baixado', 'extraido', 'resolvido', 'conferido', 'publicado', 'revisao', 'descartado')
-CAMPOS_FILA = ('id', 'banca', 'certame', 'orgao', 'cargo', 'ano', 'urlCaderno', 'urlGabarito', 'estado',
+CAMPOS_FILA = ('id', 'banca', 'bancaNome', 'certame', 'orgao', 'cargo', 'ano', 'urlCaderno', 'urlGabarito', 'estado',
                'sha256Caderno', 'sha256Gabarito', 'motivo', 'atualizadoEm')
 
 
@@ -134,6 +134,8 @@ def itens_da_fila(banca: str, certames: list, quando: str) -> list:
                 'urlCaderno': d['url'], 'urlGabarito': g['url'] if g else '',
                 'estado': 'descoberto', 'atualizadoEm': quando,
             }
+            if c.get('bancaNome'):
+                item['bancaNome'] = c['bancaNome']
             if not g:
                 item['motivo'] = 'sem definitivo'
             itens.append(item)

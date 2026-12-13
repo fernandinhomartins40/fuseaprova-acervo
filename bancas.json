@@ -86,7 +86,9 @@
       "verificado": false,
       "prioridade": 2,
       "observacoes": "Muitas prefeituras paulistas. Verificar área de provas anteriores. Em 12/12/2026 respondeu 403 até ao robots.txt (testado pelo dono): fora por enquanto; procurar as provas nos sites das prefeituras.",
-      "onda": 2
+      "onda": 2,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.vunesp.com.br/."
     },
     {
       "slug": "cesgranrio",
@@ -120,7 +122,9 @@
       "verificado": false,
       "prioridade": 1,
       "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.ibfc.org.br/."
     },
     {
       "slug": "idecan",
@@ -301,7 +305,9 @@
       "robots_permite": null,
       "verificado": false,
       "prioridade": 2,
-      "observacoes": "Municípios de SC."
+      "observacoes": "Municípios de SC.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.amauc.org.br/."
     },
     {
       "slug": "fepese",
@@ -318,7 +324,9 @@
       "verificado": false,
       "prioridade": 2,
       "observacoes": "Universidade e prefeituras de SC.",
-      "onda": 1
+      "onda": 1,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroBloqueio: A página https://fepese.org.br/ pede um captcha (reCAPTCHA). O coletor não contorna captcha nem login."
     },
     {
       "slug": "ieses",
@@ -353,7 +361,9 @@
       "verificado": false,
       "prioridade": 3,
       "observacoes": "Pará e Norte.",
-      "onda": 4
+      "onda": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroRobots: O robots.txt não permite buscar https://www.fadesp.org.br/ (não foi possível ler o robots.txt (ConnectionError: HTTPSConnectionPool(host='www.fadesp"
     },
     {
       "slug": "fumarc",
@@ -370,7 +380,9 @@
       "verificado": false,
       "prioridade": 2,
       "observacoes": "Minas Gerais.",
-      "onda": 2
+      "onda": 2,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroRobots: O robots.txt não permite buscar https://www.fumarc.com.br/ (não foi possível ler o robots.txt (SSLError: HTTPSConnectionPool(host='www.fumarc.com.br"
     },
     {
       "slug": "copeve-ufal",
@@ -456,7 +468,9 @@
       "verificado": false,
       "prioridade": 3,
       "observacoes": "Prefeituras pequenas do Sul.",
-      "onda": 1
+      "onda": 1,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroRobots: O robots.txt não permite buscar https://www.legalleconcursos.com.br/ (Disallow). Nada foi baixado."
     },
     {
       "slug": "nossorumo",
@@ -521,7 +535,9 @@
       "verificado": false,
       "prioridade": 2,
       "onda": 1,
-      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroBloqueio: A página https://fundacaolasalle.org.br/concursos/ pede um captcha (Cloudflare Turnstile). O coletor não contorna captcha nem login."
     },
     {
       "slug": "ncufpr",
@@ -572,7 +588,9 @@
       "verificado": false,
       "prioridade": 2,
       "onda": 1,
-      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.fafipa.org/."
     },
     {
       "slug": "iobv",
@@ -623,7 +641,9 @@
       "verificado": false,
       "prioridade": 2,
       "onda": 2,
-      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: páginas abertas e com PROVA + GABARITO DEFINITIVO, mas os PDFs ficam em anexos.cdn.selecao.net.br, cujo robots.txt é \"Disallow: /\". Adaptador pronto (bancas/avancasp.py), só catálogo. Mesma plataforma da Objetiva."
     },
     {
       "slug": "consesp",
@@ -640,7 +660,9 @@
       "verificado": false,
       "prioridade": 2,
       "onda": 2,
-      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroBloqueio: A página https://www.consesp.com.br/ pede um captcha (reCAPTCHA). O coletor não contorna captcha nem login."
     },
     {
       "slug": "fundep",
@@ -657,7 +679,48 @@
       "verificado": false,
       "prioridade": 2,
       "onda": 2,
-      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Incluída pelo coletor Python (onda 2 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroBloqueio: A página https://www.gestaodeconcursos.com.br/site/site/default.aspx pede login (formulário com senha). O coletor não contorna captcha nem login."
+    },
+    {
+      "slug": "jcconcursos",
+      "nome": "JC Concursos (agregador)",
+      "site": "https://jcconcursos.com.br",
+      "uf_atuacao": [
+        "BR"
+      ],
+      "prioridade": 1,
+      "verificado": true,
+      "observacoes": "Agregador com robots.txt liberado e sem captcha: caderno + gabarito oficial por prova, ~200 organizadoras (Vunesp, FCC, Cespe com várias páginas de 50). O gabarito quase nunca diz \"definitivo\": só entra na fila com coleta.aceitar_gabarito_oficial=true (decisão do dono, ver PARA-O-DONO). A banca real vai em bancaNome.",
+      "coleta": {
+        "organizadoras": {
+          "vunesp": "Vunesp",
+          "fundacao-carlos-chagas": "FCC",
+          "fepese": "FEPESE",
+          "fundatec": "Fundatec",
+          "ieses": "IESES",
+          "amauc": "AMAUC",
+          "ibfc": "IBFC",
+          "idecan": "IDECAN",
+          "aocp": "Instituto AOCP",
+          "quadrix": "Quadrix",
+          "ibam": "IBAM",
+          "consesp": "CONSESP",
+          "fundep": "Fundep",
+          "fumarc": "Fumarc",
+          "fauel": "FAUEL",
+          "unioeste": "Unioeste",
+          "uem": "UEM",
+          "acafe": "ACAFE",
+          "furb": "FURB",
+          "fundacao-cesgranrio": "Cesgranrio",
+          "cesgranrio": "Cesgranrio"
+        },
+        "max_paginas": 20,
+        "max_certames": 300,
+        "aceitar_gabarito_oficial": false
+      }
     }
   ]
 }

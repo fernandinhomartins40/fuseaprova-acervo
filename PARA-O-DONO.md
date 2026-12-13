@@ -37,3 +37,13 @@ A etapa 4 (publicar as questões) não é minha: ela pede o workflow `aplicar.ym
 
 ## 2026-12-13 — Radar de concursos (PR #5)
 A frente 3 inteira está no PR #5 do fuseaprova (empilhado no #4): tabelas, job semanal, rotas e a tela `/super/radar`. Ordem dos merges: #2, #3, #4 e #5. Antes do merge, o worker precisa do mesmo `SESSION_SECRET` da API no `.env`; sem chave da IA o radar só lista os títulos. Parei a sessão aqui porque o dia chegou a US$ 68 estimados e o próximo item (frente 5) passaria do limite de US$ 70.
+
+## 2026-12-13 — Sonda das bancas e JC Concursos (Claude Code, PC do dono)
+Sonda de 36 sites com o próprio coletor (resultado em bancas.json, campo motivo_bloqueio):
+- **Bloqueiam robô** (captcha, 403 ou robots.txt): Legalle, FEPESE, La Salle, Fafipa, AMAUC, IBFC, Consesp, Fundep, Fumarc, Vunesp, Fadesp. A Objetiva bloqueia no Actions (Cloudflare).
+- **Avança SP:** as páginas têm a PROVA e o GABARITO DEFINITIVO, mas os PDFs ficam num CDN com robots "Disallow: /". Por isso fica fora.
+- **Restantes:** os sites montam a página com JavaScript ou não mostram a prova na página do certame. Cada um precisa de adaptador próprio.
+- **Melhor fonte achada: JC Concursos** (jcconcursos.com.br/provas/por-organizadora). Robots liberado, sem captcha, com caderno e gabarito oficial em cerca de 200 organizadoras. Adaptador pronto: `coletor/bancas/jcconcursos.py`, com testes.
+  - **DECISÃO DO DONO:** o gabarito do JC é o PDF oficial da banca, mas quase nunca diz "definitivo". Para usar o JC, é preciso aceitar esse gabarito (`coleta.aceitar_gabarito_oficial: true` em bancas.json). Assim, o Resolvedor confere às cegas, e o que divergir vai para revisão.
+  - **Para o Duet:** o primeiro teste (FEPESE, Câmara de Palhoça) baixou caderno e gabarito, mas o pareamento falhou. O caderno de nível superior serve aos cargos S1 a S4, e o gabarito tem um bloco por código ("S1 Direito", "S2 Contador"...). O `gabarito.py` não leu os nomes dos blocos ("sem nome"). Também é preciso descobrir pelo texto do caderno quais códigos ele cobre. Esse é o próximo trabalho do coletor: um leitor de gabarito por formato de banca, começando pelos formatos de Vunesp, FCC e FEPESE.
+- **SEGURANÇA, corrigido:** o `pacote.py` não gravava a banca das provas. O `conteudo:aplicar` trata prova sem banca como FAU, ativa e visível em Palmital. Agora a banca vai da fila (`bancaNome`) até o pacote, e o pacote se recusa a sair sem banca ou com uma banca que não é a FAU usando o nome FAU. Há testes em `coletor/testes/test_jcconcursos.py`.
