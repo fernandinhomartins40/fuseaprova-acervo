@@ -191,11 +191,21 @@ def preparar(texto: str) -> tuple[str, dict]:
         return f'{m.group(1)}) '
 
     texto = re.sub(r'(?m)^[^\S\n]*([A-Ea-e])[.)][^\S\n]*\([^\S\n]*([Xx]?)[^\S\n]*\)[^\S\n]*', caixa, texto)
+    setas = {}
+    if '►' in texto:  # NC-UFPR: a prova definitiva traz a correta como "►d) texto", ligada ao número da questão
+        atual = None
+        for linha in texto.split('\n'):
+            if m := re.match(r'^[^\S\n]*(\d{1,3})[^\S\n]*[-–][^\S\n]', linha):
+                atual = int(m.group(1))
+            elif (m := re.match(r'^[^\S\n]*►[^\S\n]*([A-Ea-e])\)', linha)) and atual:
+                setas[atual] = None if atual in setas else m.group(1).upper()
+        texto = re.sub(r'(?m)^([^\S\n]*)►[^\S\n]*([A-Ea-e]\))', r'\1\2', texto)
     n = 0
     for letra, marcada in seq:
         n += letra == 'A'
         if marcada:
             marcas[n] = None if n in marcas else letra
+    marcas.update(setas)
     return texto, {k: v for k, v in marcas.items() if v}
 
 

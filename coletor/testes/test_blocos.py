@@ -120,3 +120,12 @@ def test_aproveita_as_boas_e_recusa_prova_ruim():
     ok, fora, erro = extrair.aproveitar([boa(1), ruim, boa(3), boa(4)], gab)
     assert erro is None and [q['numero'] for q in ok] == [1, 3, 4] and 2 in fora
     assert extrair.aproveitar([boa(1)], gab)[2]
+
+
+def test_marca_seta_ncufpr_liga_ao_numero_e_sai_do_texto():
+    texto = ('Texto de apoio com lista:\na) item solto do texto\n\n'
+             '01 - Pergunta um:\n\na) \num\n►b) dois\nc) \ntrês\nd) \nquatro\ne) \ncinco\n\n'
+             '02 - Pergunta dois:\n►a) alfa\nb) \nbeta\nc) \ngama\nd) \ndelta\ne) \népsilon\n')
+    limpo, marcas = extrair.preparar(texto)
+    assert marcas == {1: 'B', 2: 'A'}
+    assert '►' not in limpo and 'b) dois' in limpo

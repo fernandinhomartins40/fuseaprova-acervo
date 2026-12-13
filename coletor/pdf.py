@@ -5,6 +5,7 @@ OCR: se a prova é escaneada (página quase sem texto), cada página vira PNG a 
 """
 from __future__ import annotations
 
+import re
 import shutil
 import subprocess
 import tempfile
@@ -103,6 +104,16 @@ def precisa_ocr(doc) -> bool:
     return vazias > doc.page_count / 2
 
 
+# "fi nalidade", "refl exão": a ligadura fi/fl da fonte sai com um espaço. Palavra em português não
+# termina em fi/fl, então "fi " + minúscula é sempre o defeito ("wi-fi" fica, pelo hífen).
+_LIGADURA = re.compile(r'(?<![-\w])([^\W\d_]*(?:fi|fl|ff)) (?=[a-zà-ÿ])')
+
+
+def ligaduras(t: str) -> str:
+    t = t.translate({0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl'})
+    return _LIGADURA.sub(r'\1', t)
+
+
 def texto(caminho, layout: bool = False, permitir_ocr: bool = True) -> tuple[str, bool]:
     """(texto com as páginas separadas por \\f, usou_ocr)."""
     doc = abrir(caminho)
@@ -114,7 +125,7 @@ def texto(caminho, layout: bool = False, permitir_ocr: bool = True) -> tuple[str
                 raise ErroPdf('prova escaneada (sem texto) e o tesseract não está instalado')
             return '\f'.join(_ocr_pagina(p) for p in doc), True
         f = _linhas_layout if layout else _ordem_de_leitura
-        return '\f'.join(f(p) for p in doc), False
+        return ligaduras('\f'.join(f(p) for p in doc)), False
     finally:
         doc.close()
 

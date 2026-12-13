@@ -2,8 +2,10 @@
 
 Lido em 13/12/2026 (sem login, sem token; o www.cebraspe.org.br tem robots.txt "Disallow:" vazio e o
 host da API não tem robots.txt, 404 = liberado):
-    GET https://apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos/fase/encerrado
-        -> [{faseEvento, eventos: [{eventoURL, eventoNomeAbreviado, eventoAno, ...}]}]  (448 eventos, 2014-2026)
+    GET https://apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos
+        -> [{faseEvento, eventos: [{eventoURL, eventoNomeAbreviado, eventoAno, ...}]}]  (fases Novos, Inscrições
+           Abertas, Em Andamento e Encerrados; 501 eventos, 2014-2026). Concursos grandes como PF 2025 e TCU 2025
+           ainda estão em "Em Andamento", por isso a lista completa e não só /fase/encerrado.
     GET https://apis.cebraspe.org.br/cebraspe/eventos/<eventoURL>
         -> arquivosGabarito[{nomeArquivo, descricaoArquivo, isGuid, tipoExtensaoArquivo}]
 O arquivo está em https://cdn.cebraspe.org.br/concursos/<eventoURL>/arquivos/<nomeArquivo>
@@ -11,7 +13,7 @@ O arquivo está em https://cdn.cebraspe.org.br/concursos/<eventoURL>/arquivos/<n
 ("Conhecimentos básicos", "Específicos – Cargo N"), "PROVA OBJETIVA – ..." e "GABARITO DEFINITIVO – ...".
 Itens "PROVA E GABARITO DEFINITIVO" (um PDF só com os dois) e discursivas são ignorados.
 
-Configuração (`coleta`): max_certames (padrão 40; os mais recentes primeiro), ano_minimo (padrão 2014).
+Configuração (`coleta`): max_certames (padrão 400; os mais recentes primeiro), ano_minimo (padrão 2021).
 """
 import json
 import re
@@ -26,10 +28,10 @@ _BLOCO = re.compile(r'^(PROVA OBJETIVA|GABARITO DEFINITIVO|GABARITO FINAL)\b[\s\
 
 
 def eventos_encerrados(texto: str) -> list:
-    """Eventos da resposta de /fase/encerrado, os de ano maior primeiro."""
+    """Eventos de todas as fases da resposta, sem repetir o eventoURL, os de ano maior primeiro."""
     grupos = json.loads(texto)
-    evs = [e for g in grupos for e in g.get('eventos', []) if e.get('eventoURL')]
-    return sorted(evs, key=lambda e: (-(e.get('eventoAno') or 0), e['eventoURL']))
+    evs = {e['eventoURL']: e for g in grupos for e in g.get('eventos', []) if e.get('eventoURL')}
+    return sorted(evs.values(), key=lambda e: (-(e.get('eventoAno') or 0), e['eventoURL']))
 
 
 def url_do_arquivo(evento: str, a: dict) -> str:
@@ -61,11 +63,11 @@ def certame_do_evento(ev: dict, detalhe: dict) -> dict:
 
 def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
     cfg = banca.get('coleta') or {}
-    maximo, ano_min = int(cfg.get('max_certames', 40)), int(cfg.get('ano_minimo', 2014))
+    maximo, ano_min = int(cfg.get('max_certames', 400)), int(cfg.get('ano_minimo', 2021))
     prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])}
-    lista = cliente.obter_texto(f'{API}/tipo/concursos/fase/encerrado', permitir_bloqueio=True)
+    lista = cliente.obter_texto(f'{API}/tipo/concursos', permitir_bloqueio=True)
     evs = [e for e in eventos_encerrados(lista.texto) if (e.get('eventoAno') or 0) >= ano_min]
-    log(f'cebraspe: {len(evs)} eventos encerrados')
+    log(f'cebraspe: {len(evs)} eventos desde {ano_min}')
     certames = []
     for ev in evs:
         if ev['eventoURL'].lower() in prontas:
