@@ -20,3 +20,9 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 13/12/2026 | Radar: job semanal no worker (coleta, IA, nota; branch claude/project-thread-vjc8kw-radar) | 6 | 53 |
 | 13/12/2026 | Radar: rotas do super admin e chave da IA com teto (branch claude/project-thread-vjc8kw-radar) | 7 | 60 |
 | 13/12/2026 | Radar: tela /super/radar com abas Concursos, Fontes e IA; PR #5 do fuseaprova | 8 | 68 |
+
+## Coleta (script, sem IA)
+
+| Data | Banca | Cadernos extraídos | Questões novas | Observação |
+|---|---|---|---|---|
+| 2026-12-13 | jcconcursos | 0 | 0 |  |
