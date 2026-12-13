@@ -34,3 +34,6 @@ O PR #3 faz cada concurso ver só as questões das suas bancas. Palmital continu
 ## 2026-12-13 — Etapa 3 (PR #4) e etapa 4 da publicação
 A etapa 3 está no PR #4 (empilhado no #3): o acesso pago passa a ser conferido no concurso ativo. Antes do merge, a consulta da descrição do PR tem de dar 0 em produção. Ordem dos merges: #2, #3, #4.
 A etapa 4 (publicar as questões) não é minha: ela pede o workflow `aplicar.yml` com o Environment `producao`, a chave da VPS como secret e um ensaio com dump da produção. Workflows, VPS e dumps ficam com você. Quando quiser, eu escrevo o roteiro do workflow num `.md` para você revisar e criar.
+
+## 2026-12-13 — Radar de concursos (PR #5)
+A frente 3 inteira está no PR #5 do fuseaprova (empilhado no #4): tabelas, job semanal, rotas e a tela `/super/radar`. Ordem dos merges: #2, #3, #4 e #5. Antes do merge, o worker precisa do mesmo `SESSION_SECRET` da API no `.env`; sem chave da IA o radar só lista os títulos. Parei a sessão aqui porque o dia chegou a US$ 68 estimados e o próximo item (frente 5) passaria do limite de US$ 70.
