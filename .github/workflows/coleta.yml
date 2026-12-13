@@ -62,7 +62,10 @@ jobs:
           cache-dependency-path: coletor/requirements.txt
 
       - name: Dependências do sistema (OCR)
-        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-por
+        run: |
+          # O repositório da Microsoft às vezes responde 403 e derruba o update; o Tesseract vem do Ubuntu.
+          sudo apt-get update -q || true
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-por
 
       - name: Dependências Python
         run: pip install -r coletor/requirements.txt
