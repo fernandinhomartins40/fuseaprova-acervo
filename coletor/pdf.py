@@ -111,6 +111,7 @@ _LIGADURA = re.compile(r'(?<![-\w])([^\W\d_]*(?:fi|fl|ff)) (?=[a-zà-ÿ])')
 
 def ligaduras(t: str) -> str:
     t = t.translate({0xFB00: 'ff', 0xFB01: 'fi', 0xFB02: 'fl', 0xFB03: 'ffi', 0xFB04: 'ffl'})
+    t = re.sub('\xad[^\\S\n]*\n[^\\S\n]*(?=[a-zà-ÿ])', '', t)  # hífen invisível na quebra: "comuni\\xad\\ncação"
     return _LIGADURA.sub(r'\1', t)
 
 

@@ -33,6 +33,7 @@ import lotes  # noqa: E402
 import parear  # noqa: E402
 import pdf  # noqa: E402
 import pci  # noqa: E402
+import provas_cebraspe  # noqa: E402
 from bancas import adaptador  # noqa: E402
 from texto import chave  # noqa: E402
 from rede import Cliente, ErroBloqueio, ErroColeta, ErroHttp, ErroRede, ErroRobots  # noqa: E402
@@ -205,11 +206,25 @@ class Coleta:
             acervo.mudar_estado(item, 'revisao', 'PDF com o texto partido em pedaços sobrepostos (letras repetidas)')
             return None
         texto_c, ocr = pdf.texto(cam_c)
-        if extrair.formato_certo_errado(texto_c):
-            acervo.mudar_estado(item, 'revisao', 'prova de certo/errado (estilo Cebraspe): tratada à parte')
-            return None
-        cad = extrair.parse_caderno(texto_c)
-        if item['urlGabarito'] == item['urlCaderno']:
+        # Modelo Cebraspe: o gabarito diz se é certo/errado ("Item") ou múltipla escolha ("Questão").
+        resp, texto_g = None, pdf.texto(cam_g, layout=True)[0]
+        try:
+            lido = provas_cebraspe.gabarito(texto_g) if 'DEFINITIV' in chave(texto_g) else None
+            if lido:
+                cad = {'questoes': provas_cebraspe.caderno(cam_c, lido[0], lido[1]), 'cargo': None}
+                resp = lido[1]
+        except provas_cebraspe.ErroCebraspe as e:
+            if extrair.formato_certo_errado(texto_c):
+                acervo.mudar_estado(item, 'revisao', f'modelo Cebraspe: {e}'[:300])
+                return None
+        if resp is None:
+            if extrair.formato_certo_errado(texto_c):
+                acervo.mudar_estado(item, 'revisao', 'prova de certo/errado sem gabarito definitivo no modelo Cebraspe')
+                return None
+            cad = extrair.parse_caderno(texto_c)
+        if resp is not None:
+            pass
+        elif item['urlGabarito'] == item['urlCaderno']:
             # A banca publica a prova definitiva com a correta marcada (NC-UFPR): as marcas são o gabarito.
             marcas = cad.get('marcas') or {}
             if len(marcas) < 0.9 * max(1, len(cad['questoes'])):
@@ -217,7 +232,6 @@ class Coleta:
                 return None
             resp = {n: {'letra': l, 'anulada': False, 'alterada': False, 'bruto': l} for n, l in marcas.items()}
         else:
-            texto_g = pdf.texto(cam_g, layout=True)[0]
             gab = gabarito.parse_gabarito(texto_g)
             if gab['preliminar'] and not gab['definitivo']:
                 acervo.mudar_estado(item, 'descoberto', 'sem definitivo', urlGabarito='')

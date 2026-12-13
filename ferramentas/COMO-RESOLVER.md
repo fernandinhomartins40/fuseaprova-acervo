@@ -33,5 +33,12 @@ gabarito **nunca** mudam; só questões novas entram; nada de PDF no repositóri
 7. Atualize o item da `FILA.json` para `conferido` (ou `revisao`/`descartado` com o motivo) e some o lote em `CUSTO.md`.
 8. Commit no acervo (`feat(acervo): lote NNN da banca B`) e push. **Quem publica é o workflow `acervo-aplicar.yml`**, com backup e `--simular`. Você nunca aplica em produção.
 
+## Formatos de questão
+- **5 ou 4 alternativas:** responda com a letra, só entre as que existem na questão.
+- **Certo/errado (Cebraspe):** a questão vem com duas alternativas, A) Certo e B) Errado. O enunciado é o comando
+  ("julgue os itens a seguir") seguido da afirmação. Julgue a afirmação: `r` é `A` se estiver certa e `B` se estiver errada.
+  Na explicação, diga por que a afirmação está certa ou errada, sem citar "letra A" ou "letra B".
+  Um detalhe errado torna a afirmação inteira errada.
+
 ## Em caso de dúvida
 Gabarito suspeito, banca duvidosa ou questão sem como resolver: `rev:true` + `obs`, e anote em `PARA-O-DONO.md` se for decisão de dono.

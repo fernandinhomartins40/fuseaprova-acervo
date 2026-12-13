@@ -458,7 +458,7 @@ def aproveitar(questoes: list, gabarito: dict) -> tuple[list, dict, str | None]:
     uma questão ruim não desloca as outras; a prova só é recusada se metade dela não serve."""
     if not questoes:
         return [], {}, 'nenhuma questão extraída'
-    moda = max({4, 5}, key=lambda k: sum(len(q['alternativas']) == k for q in questoes))
+    moda = max({2, 4, 5}, key=lambda k: sum(len(q['alternativas']) == k for q in questoes))  # 2 = certo/errado
     boas, ruins = [], {}
     for q in questoes:
         d = defeito(q, gabarito.get(q['numero']), moda)
