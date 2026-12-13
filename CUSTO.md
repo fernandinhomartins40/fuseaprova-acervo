@@ -11,3 +11,5 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | Data | Item | Estimativa (US$) | Acumulado no dia (US$) |
 |---|---|---|---|
 | 13/12/2026 | Coletor Python: rede, PCI, gabarito, classificação, adaptadores, PDF, extração, figuras, lotes, CLI, LEIA-ME | 18 | 18 |
+| 13/12/2026 | Ferramentas do Resolvedor conferidas com a saída do coletor | 2 | 20 |
+| 13/12/2026 | Etapa 1 da publicação: quarentena e teste de não regressão de Palmital (PR #2 do fuseaprova) | 8 | 28 |
