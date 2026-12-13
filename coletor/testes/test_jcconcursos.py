@@ -1,6 +1,7 @@
 """Adaptador do JC Concursos e a banca que vai até o pacote (segurança de Palmital)."""
 import json, pathlib, subprocess, sys
 
+import acervo
 from bancas import jcconcursos
 
 LISTA = '''<a href="/provas/por-organizadora/vunesp">Vunesp</a>
@@ -29,6 +30,39 @@ def test_gabarito_do_jc_e_preliminar_por_padrao():
 def test_gabarito_oficial_aceito_quando_o_dono_liga():
     c = jcconcursos.certame_da_prova(PROVA, 'https://jcconcursos.com.br/provas/x-55668', '55668', 'vunesp', True, 'Vunesp')
     assert sorted(d['tipo'] for d in c['documentos']) == ['caderno', 'gabarito_definitivo']
+
+
+def test_cargo_e_o_titulo_e_nao_o_texto_do_link():
+    html = PROVA.replace('>Prova<', '>Download<').replace('>Gabarito<', '>Download<')
+    c = jcconcursos.certame_da_prova(html, 'https://jcconcursos.com.br/provas/x-55668', '55668', 'vunesp', False, 'Vunesp')
+    assert {d['cargo'] for d in c['documentos']} == {c['nome']}
+
+
+class _Cliente:
+    """Duas organizadoras com 3 provas cada, numa página só."""
+    def obter_texto(self, url):
+        class R: pass
+        r = R(); r.url = url; r.texto = PROVA
+        if 'por-organizadora' in url:
+            base = 100 if '/aaa' in url else 200
+            r.texto = '' if 'page=' in url else ''.join(f'<a href="/provas/prova-{base + n}">p</a>' for n in range(3))
+        return r
+
+
+def test_cada_coleta_avanca_e_rele_quando_o_gabarito_passa_a_valer(tmp_path):
+    banca = {'slug': 'jcconcursos', 'coleta': {'organizadoras': {'aaa': 'A', 'bbb': 'B'}, 'max_certames': 4}}
+
+    def rodar():
+        novos = jcconcursos.catalogar(_Cliente(), banca, log=lambda *_: None, raiz=tmp_path)
+        acervo.gravar_catalogo(tmp_path, 'jcconcursos',
+                               acervo.mesclar_catalogo(acervo.ler_catalogo(tmp_path, 'jcconcursos'), novos))
+        return [c['id'] for c in novos]
+
+    assert rodar() == ['aaa-100', 'aaa-101', 'aaa-102', 'bbb-200']
+    assert rodar() == ['bbb-201', 'bbb-202']
+    assert rodar() == []
+    banca['coleta']['aceitar_gabarito_oficial'] = True
+    assert len(rodar()) == 4 and len(rodar()) == 2 and rodar() == []
 
 
 def _pacote(tmp_path, slug, nome_bancas, banca_prova=None):

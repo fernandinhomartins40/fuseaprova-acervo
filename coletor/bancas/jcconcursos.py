@@ -22,6 +22,7 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
+import acervo
 from bancas import generico
 from rede import ErroColeta
 from texto import limpar_espacos
@@ -53,8 +54,8 @@ def certame_da_prova(html: str, url: str, ident: str, organizadora: str, aceitar
             d = {**d, 'tipo': 'gabarito_definitivo' if definitivo else 'gabarito_preliminar'}
         else:
             continue
-        # Um caderno e um gabarito por página: o cargo é o título da prova.
-        d['cargo'] = d.get('cargo') or limpar_espacos(c['nome'])[:120]
+        # Um caderno e um gabarito por página: o cargo é o título da prova (o texto do link é só "Download").
+        d['cargo'] = limpar_espacos(c['nome'])[:120]
         docs.append(d)
     c['documentos'] = docs
     c['organizadora'] = organizadora
@@ -73,25 +74,31 @@ def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
     max_pag = int(config.get('max_paginas', 20))
     maximo = int(config.get('max_certames', 300))
     aceitar = bool(config.get('aceitar_gabarito_oficial', False))
+    # Já catalogadas não são lidas de novo, a não ser que o gabarito oficial tenha passado a valer.
+    prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])
+               if not (aceitar and any(d['tipo'] == 'gabarito_preliminar' for d in c['documentos']))}
     certames = []
-    for org, nome_banca in orgs.items():
-        if org in ('fau', 'unicentro'):
-            continue  # FAU já está no app; com o nome FAU a prova apareceria em Palmital
-        vistos_org = set()
-        for pag in range(1, max_pag + 1):
+    vistos = {org: set() for org in orgs if org not in ('fau', 'unicentro')}  # com o nome FAU apareceria em Palmital
+    # Uma página de cada organizadora por vez, para nenhuma banca grande gastar sozinha o limite do dia.
+    for pag in range(1, max_pag + 1):
+        for org in list(vistos):
             url = f'{BASE}/provas/por-organizadora/{org}' + (f'?page={pag}' if pag > 1 else '')
             try:
                 r = cliente.obter_texto(url)
             except ErroColeta as e:
                 if getattr(e, 'bloqueante', False):
                     raise
-                break
-            novos = [(i, u) for i, u in links_de_provas(r.texto) if i not in vistos_org]
+                del vistos[org]
+                continue
+            novos = [(i, u) for i, u in links_de_provas(r.texto) if i not in vistos[org]]
             log(f'jcconcursos/{org}: página {pag}, {len(novos)} provas')
             if not novos:
-                break
+                del vistos[org]
+                continue
             for ident, u in novos:
-                vistos_org.add(ident)
+                vistos[org].add(ident)
+                if f'{org}-{ident}' in prontas:
+                    continue
                 if len(certames) >= maximo:
                     return certames
                 try:
@@ -100,7 +107,7 @@ def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
                     if getattr(e, 'bloqueante', False):
                         raise
                     continue
-                c = certame_da_prova(rp.texto, rp.url, ident, org, aceitar, nome_banca)
+                c = certame_da_prova(rp.texto, rp.url, ident, org, aceitar, orgs[org])
                 if c['documentos']:
                     certames.append(c)
     return certames
