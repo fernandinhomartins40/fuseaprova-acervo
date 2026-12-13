@@ -1,1 +1,157 @@
-[]
+[
+  {
+    "id": "pci-abertos",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Brasil)",
+    "url": "https://www.pciconcursos.com.br/concursos/",
+    "o_que_tem": "lista de concursos com inscrições abertas em todo o país, com órgão, vagas, salário e prazo",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-nacional",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Nacional)",
+    "url": "https://www.pciconcursos.com.br/concursos/nacional/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Nacional",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-sul",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Sul)",
+    "url": "https://www.pciconcursos.com.br/concursos/sul/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Sul",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-sudeste",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Sudeste)",
+    "url": "https://www.pciconcursos.com.br/concursos/sudeste/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Sudeste",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-centrooeste",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Centro-Oeste)",
+    "url": "https://www.pciconcursos.com.br/concursos/centrooeste/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Centro-Oeste",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-nordeste",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Nordeste)",
+    "url": "https://www.pciconcursos.com.br/concursos/nordeste/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Nordeste",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "pci-abertos-norte",
+    "tipo": "agregador",
+    "nome": "PCI Concursos: concursos abertos (Norte)",
+    "url": "https://www.pciconcursos.com.br/concursos/norte/",
+    "o_que_tem": "a mesma lista, só da região",
+    "regiao": "Norte",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "fau-abertos",
+    "tipo": "banca",
+    "nome": "FAU (Unicentro): concursos em aberto",
+    "url": "https://www.concursosfau.com.br/novo/concursos/",
+    "o_que_tem": "concursos da FAU com inscrições abertas ou em andamento",
+    "banca": "fau",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "Mesmo site que o coletor TS da FAU já lê (packages/crawler/src/fau); a lista de encerrados fica em /novo/encerrados/. URL também confirmada por busca em 13/12/2026."
+  },
+  {
+    "id": "ibfc-abertos",
+    "tipo": "banca",
+    "nome": "IBFC: concursos",
+    "url": "https://concursos.ibfc.org.br/",
+    "o_que_tem": "página inicial do portal de concursos do IBFC, com os certames abertos; a lista completa fica em /index/todos/",
+    "banca": "ibfc",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "idecan-abertos",
+    "tipo": "banca",
+    "nome": "IDECAN: inscrições abertas",
+    "url": "https://concursando.idecan.org.br/index/abertos/",
+    "o_que_tem": "concursos do IDECAN com inscrições abertas (título da página: \"Concursos - Inscrições Abertas\")",
+    "banca": "idecan",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "aocp-abertos",
+    "tipo": "banca",
+    "nome": "Instituto AOCP: inscrições abertas",
+    "url": "https://www.institutoaocp.org.br/concursos/status/inscricoes-abertas",
+    "o_que_tem": "concursos do Instituto AOCP com inscrições abertas",
+    "banca": "institutoaocp",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "consulplan-abertos",
+    "tipo": "banca",
+    "nome": "Consulplan: concursos",
+    "url": "https://www.consulplan.net/concursos.aspx",
+    "o_que_tem": "lista de concursos da Consulplan; cada certame fica em /Concurso/Index/<id>",
+    "banca": "consulplan",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "URL achada em busca na web em 13/12/2026; a página não foi lida (o proxy desta sessão bloqueia o site). Conferir no Actions antes de usar."
+  },
+  {
+    "id": "institutomais-abertos",
+    "tipo": "banca",
+    "nome": "Instituto Mais: concursos abertos",
+    "url": "https://www.institutomais.org.br/Concursos/ConcursosAbertos",
+    "o_que_tem": "concursos abertos do Instituto Mais; cada certame fica em /Concursos/Detalhe/<id>",
+    "banca": "institutomais",
+    "formato": "html",
+    "verificado": false,
+    "robots_permite": null,
+    "observacoes": "Mesma página que o adaptador do coletor Python usa (coletor/bancas/institutomais.py). URL do bancas.json; não lida por esta sessão (proxy)."
+  }
+]

@@ -15,3 +15,9 @@ A coleta diária (coleta.yml) só roda bancas com verificado:true, e hoje todas 
 
 ## 2026-12-13 — Fixtures reais das bancas
 Os testes do coletor usam páginas sintéticas no formato observado, porque esta sessão não acessa os sites das bancas (o proxy do ambiente recusa). Na primeira execução no Actions, o coletor guarda até 3 páginas reais por banca em catalogo/_amostras/<banca>/ quando não acha certames ou PDFs; com elas dá para ajustar os adaptadores e criar fixtures reais.
+
+## 2026-12-13 — Site da FAU no bancas.json
+O `bancas.json` diz que a FAU é a "Fundação de Apoio Universitário", em www.fau.org.br. A FAU das provas do app é a FAU da Unicentro, e o coletor TS lê www.concursosfau.com.br. Não mudei o `bancas.json`; se você confirmar, troco o site e o nome. O `fontes.json` já usa concursosfau.com.br.
+
+## 2026-12-13 — fontes.json com páginas não conferidas
+As 13 páginas de inscrições abertas (PCI e as 6 bancas de prioridade 1) vieram de busca na web, porque o proxy desta sessão não abre esses sites. Todas estão com `verificado: false`. Elas precisam ser lidas uma vez (no Actions ou por você) antes de o radar usá-las.
