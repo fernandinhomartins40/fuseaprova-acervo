@@ -47,3 +47,12 @@ Sonda de 36 sites com o próprio coletor (resultado em bancas.json, campo motivo
   - **DECISÃO DO DONO:** o gabarito do JC é o PDF oficial da banca, mas quase nunca diz "definitivo". Para usar o JC, é preciso aceitar esse gabarito (`coleta.aceitar_gabarito_oficial: true` em bancas.json). Assim, o Resolvedor confere às cegas, e o que divergir vai para revisão.
   - **Para o Duet:** o primeiro teste (FEPESE, Câmara de Palhoça) baixou caderno e gabarito, mas o pareamento falhou. O caderno de nível superior serve aos cargos S1 a S4, e o gabarito tem um bloco por código ("S1 Direito", "S2 Contador"...). O `gabarito.py` não leu os nomes dos blocos ("sem nome"). Também é preciso descobrir pelo texto do caderno quais códigos ele cobre. Esse é o próximo trabalho do coletor: um leitor de gabarito por formato de banca, começando pelos formatos de Vunesp, FCC e FEPESE.
 - **SEGURANÇA, corrigido:** o `pacote.py` não gravava a banca das provas. O `conteudo:aplicar` trata prova sem banca como FAU, ativa e visível em Palmital. Agora a banca vai da fila (`bancaNome`) até o pacote, e o pacote se recusa a sair sem banca ou com uma banca que não é a FAU usando o nome FAU. Há testes em `coletor/testes/test_jcconcursos.py`.
+
+## 2026-12-13 — fgv:dataprev26:analista-de-processamento:lista-de-processamento-cns013-tipo-1-pdf: definitivo contradiz o preliminar
+No caderno https://conhecimento.fgv.br/sites/default/files/concursos/analista-de-processamento-cns013-tipo-1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 4, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-13 — fgv:prefeiturademacae26:cirurgiao-dentista-pacientes-com-necessidades-especiais:necessidades-especiais-cns103-tipo-1-pdf: definitivo contradiz o preliminar
+No caderno https://conhecimento.fgv.br/sites/default/files/concursos/cirurgiao-dentista-pacientes-com-necessidades-especiais-cns103-tipo-1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 29, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-13 — fgv:cprm:pesquisador-em-geociencias-engenharia-ambiental:engenharia-ambiental-cns01e01-tipo-1-pdf: definitivo contradiz o preliminar
+No caderno https://conhecimento.fgv.br/sites/default/files/concursos/pesquisador-em-geociencias-engenharia-ambiental-cns01e01-tipo-1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 58, sem marcar alteração e sem retificação publicada. O item ficou em revisao.

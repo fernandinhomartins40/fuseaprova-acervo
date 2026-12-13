@@ -1,0 +1,1849 @@
+{
+ "lote": "lote-014",
+ "provas": {
+  "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf": {
+   "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+   "ano": null,
+   "orgao": "Concurso Público para a Prefeitura de São José dos Campos",
+   "banca": "FGV"
+  },
+  "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf": {
+   "cargo": "Auditor Tributário Municipal",
+   "ano": null,
+   "orgao": "Concurso Público para a Prefeitura de São José dos Campos",
+   "banca": "FGV"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "3bfc2785f14a461009f36a25948f85cab1380d34ce77dd55fd7f3f97b567cbdb",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A combinação de CPU (Central Processing Unit) e GPU (Graphics Processing Unit), em conjunto com RAM suficiente, oferece um excelente ambiente de testes para aprendizagem profunda e IA. Neste contexto de computação de alto desempenho (HPC, Highperformance computing), desponta a programação paralela empregando uma ampla classe de poderosos sistemas de computação que variam de simples (por ex., 1 CPU + 8 GPUs) até supercomputadores com multicores, multi GPU e multi Nós. Considerando as diferenças básicas entre as arquiteturas de CPU e GPU, analise os itens a seguir. I. As arquiteturas a GPU e a CPU diferem de modo significativo pois foram desenvolvidas e otimizadas para dois tipos significativamente diferentes de aplicações, tendo baixa similaridade na quantidade relativa de área da pastilha (número de transistores) dedicada à cache, à lógica de controle e à lógica de processamento.\nII. As GPUs podem esconder a latência da memória ao administrar a execução de mais threads do que os cores processadores disponíveis, além de simplesmente serem capazes de executar os mesmos threads de código em grandes quantidades de dados.\nIII. O conhecimento das nuances de várias memórias de uma GPU são importantes no desenvolvimento da programação paralela, em especial quanto aos tempos de acesso relativos, as limitações de acessibilidade e a quantidade de MMU (Memory Management Unit). Está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 51,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "37e4e32aa9c42ea2a94853a663ed6956d19b65dcd8f129b59b51ad824994c334",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "MapReduce é um framework de processamento paralelo para clusters inspirado em programação funcional, que teve seu artigo seminal publicado em 2004 no artigo : “MapReduce: Simplified Data Processing on Large Clusters”. Com relação à tecnologia MapReduce, assinale V para a afirmativa verdadeira e F para a falsa.\n( ) A ideia principal do MapReduce é dividir e processar tarefas e depois juntar as informações, o que permite dividir um grande problema em vários pedaços e distribuí-los em diversos computadores.\n( ) Os principais passos correspondem a: (i) Input split, onde a entrada é dividida em várias partes, onde cada parte será consumida por um Map; (ii) Map, onde é criada uma lista de pares chave-valor; (iii) Shuffling , onde se classifica e agrupa a saída da etapa anterior para servir de entrada para a seguinte; (iv) Reduce, onde se processa a saída da etapa anterior e se agregam as informações; (v) Output, quando as informações são retornadas.\n( ) As principais características do MapReduce se referem a esconder os detalhes do processamento em série, tolerância a falhas, otimização de localidade e balanceamento de memória, que resultam em modelo fácil de usar, mesmo para programadores sem experiência com sistemas paralelos e distribuídos. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – V."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 52,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f163e9fd351669376e06d30b513b4695048b6e6b761963a4416d3a6d6c1c9674",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": "",
+   "enunciado": "A integração do sistema ORACLE com a linguagem de programação R foi resultado da adesão da empresa ao R Consortium R/Database. A integração do R com Oracle Database e Oracle Autonomous Database, promovida por R API (Application Programming Interface) é denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Oracle Exadata"
+    },
+    {
+     "letra": "B",
+     "texto": "Oracle Database API for R (ODAPI4R)"
+    },
+    {
+     "letra": "C",
+     "texto": "Oracle Hyperion"
+    },
+    {
+     "letra": "D",
+     "texto": "Oracle API for R (OAPI4R)"
+    },
+    {
+     "letra": "E",
+     "texto": "Oracle Machine Learning for R (OML4R)"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "c873e503a06f02ef4f0d0ce2a96d17efc90ca326323d07a2620d70e165a4ef51",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O gerenciamento de API é uma atividade crítica em aplicações IoT (Internet of Things) e pode demandar a contratação de uma plataforma de gerenciamento híbrida e multinuvem. Neste contexto, tem sido amplamente utilizados os protocolos de comunicação: REST (Representational State Transfer) e MQTT (Message Queue Telemetry Transport). Identifique o serviço do AZURE que usa o protocolo MQTT, para implementar um MQTT Broker, como base para a camada de mensagens:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Azure MQTT Broker"
+    },
+    {
+     "letra": "B",
+     "texto": "Azure IoT Edge"
+    },
+    {
+     "letra": "C",
+     "texto": "Azure IoT Broker"
+    },
+    {
+     "letra": "D",
+     "texto": "Azure Mosquitto"
+    },
+    {
+     "letra": "E",
+     "texto": "Azure IoT MQ"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a1a53fb8d05cf5c1a038611a5933fd78f097753e65562760e18786862d0d16ed",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos frameworks Java, assinale V para a afirmativa verdadeira e F para a falsa.\n( ) Frameworks Java funcionam em múltiplas linguagens, portanto, não são específicos a essa linguagem de programação.\n( ) O gerenciamento de bancos de dados relacionais pode ser implementado por mapeamento objeto-relacional (ORM) usando o framework hibernate, que pode executar consultas SQL com a ajuda das APIs da Java Database Connectivity (JDBC).\n( ) A criação de aplicativos stand-alone é intuitiva com o Spring Boot pois ele emprega recursos que automatizam muitas das tarefas de configuração e implantação de aplicativos, e funciona sem nenhuma geração de código e nenhum requisito para configuração XML. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – F – V."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "21c1c89ec8013ba72301a43250fcf7cc9f41607f4ccc7bb0806caec3845e738e",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O API Security Top 10 da Open Worldwide Application Security Project (OWASP) foi projetado para ajudar os desenvolvedores a entender e lidar com os riscos de segurança mais comuns associados às APIs. Relacione os vetores de ataque da OWASP com a explicação do cenário de ameaças de API relacionado a vulnerabilidade menciona na lista de 2023:\n1. Broken Authentication\n2. Broken Function Level Authorization\n3. Improper Inventory Management\n4. Server Side Request Forgery\n( ) Invasores podem obter acesso aos recursos e/ou funções administrativas de outros usuários ao explorarem políticas complexas de controle de acesso com diferentes hierarquias, grupos e papéis, bem como sistemas com pouco clara separação entre funções administrativas e regulares.\n( ) Falha explorada quando uma API está buscando um recurso remoto sem validar o URI fornecido pelo usuário, resultando em uma falsificação de solicitação permitindo que um invasor force a aplicação a enviar uma solicitação criada para um destino inesperado, mesmo quando protegido por um firewall ou VPN.\n( ) Implementações incorretas podem comprometem a capacidade de um sistema de identificar o cliente/usuário, permitindo que os invasores comprometam os tokens de autenticação ou explorem falhas de implementação para assumir as identidades de outros usuários temporária ou permanentemente.\n( ) Acessos não autorizados podem ser prevenidos ao focar a segurança na importância de rastrear e gerenciar as superfícies de ataque da organização, em especial realizando o manejo adequado de hosts e manutenção do versionamento atualizado de API implantadas. Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 – 4 – 2 – 1."
+    },
+    {
+     "letra": "B",
+     "texto": "4 – 2 – 3 – 1."
+    },
+    {
+     "letra": "C",
+     "texto": "2 – 4 – 1 – 3."
+    },
+    {
+     "letra": "D",
+     "texto": "1 – 3 – 4 – 2."
+    },
+    {
+     "letra": "E",
+     "texto": "3 – 1 – 2 – 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "981c2b87bf0ef8bd1bfff70129a0be7d540057eb038ed01afa5e079cc0c7f066",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": "",
+   "enunciado": "As tecnologias de contêiner têm sido amplamente empregadas em ambientes de nuvem, em especial para implantação de microsserviços em diferentes plataformas. Com relação às tecnologias de contêiner, assinale V para a afirmativa verdadeira e F para a falsa.\n( ) O Docker é uma tecnologia de tempo de execução de contêineres que empacota o software em unidades dinâmicas e flexíveis.\n( ) Kubernetes é uma ferramenta de orquestração de contêineres para executar aplicações de nível de produção, sendo exclusiva para operação em grande escala por datacenters de nuvem.\n( ) O Docker pode executar e escalar um ou vários contêineres ao mesmo tempo, sendo a ferramenta mais adequada para gerenciando de um cluster de instâncias de computação realizando a programação da execução de contêineres no cluster com base nos recursos computacionais disponíveis e nos requisitos de recursos de cada contêiner. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ca2aec45519ce2a74fca94c78f843903e891a7db03ae3f12668a25ad457531fa",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A linguagem python tem sido empregada para automatização de processos, como por exemplo, fechar a conexão de um banco ao tratar um erro. No tratamento de exceções, a seguinte cláusula (ou bloco) garante a execução independentemente de uma exceção ter ocorrido ou não no código anterior:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "except"
+    },
+    {
+     "letra": "B",
+     "texto": "termination"
+    },
+    {
+     "letra": "C",
+     "texto": "try"
+    },
+    {
+     "letra": "D",
+     "texto": "finally"
+    },
+    {
+     "letra": "E",
+     "texto": "raise"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "47cd329f47e5a3c447192545a387ea4e0f5cae08c2f6ce6d3444ecbeffde8918",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O ransomware é um malware (programa malicioso) de extorsão – do estilo cavalo de troia – capaz de bloquear seu computador/banco de dados e, depois, exigir resgate para desbloqueá-lo. Este tipo de ataque foi o ataque que mais cresceu nos últimos anos. Alguns dos mais utilizados são: Crypto ransomware, Locker ransomware, Bad Rabbit, B0r0nt0k, CryptoWall, Doxware e Medusa. Entre as estratégias de gestão de segurança da informação, após identificação de artefatos maliciosos hospedados em endereços de redes no Brasil, deve ser encaminhada notificação com o seguinte regramento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mensagem para ‘SEC.MIL.BR’, devendo ser realizado descritivo da ação do artefato malicioso para o qual se pede a remoção, com os registros de log anexos"
+    },
+    {
+     "letra": "B",
+     "texto": "mensagem para ‘CERT.BR’, devendo ser realizado relato descritivo do artefato malicioso para o qual se pede a remoção, esclarecendo como foi detectado, e devem ser encaminhadas as entradas de log anexas."
+    },
+    {
+     "letra": "C",
+     "texto": "mensagem para ‘secu-CERT’, devendo somente ser realizado o pedido de remoção, informando como foi detectado o agente."
+    },
+    {
+     "letra": "D",
+     "texto": "mensagem para ‘S-CERT’, devendo ser realizado o descritivo do artefato malicioso para o qual se pede a remoção, e de como foi detectado, a fim de permitir o entendimento do problema e das entradas de log anexas."
+    },
+    {
+     "letra": "E",
+     "texto": "mensagem para ‘CERT RS’ , devendo ser realizado o descritivo do sistema local e o invasor, com envio das entradas de log anexas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "babd424b47c3ab4dfc7b2440052621d67374b9bb5a3e1bf462feb9b4d6a9d18a",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Contas de redes sociais são valiosas para atacantes, que tentam invadi-las e usá-las para espalhar malware e aplicar golpes na rede de contatos. Uma estratégia que vem sendo aplicada por grandes corporações é a verificação em duas etapas. São exemplos de softwares e dispositivos para autenticação com segundo fator: Authy, Google Authenticator e Yubikey. Com relação à demanda de cuidados no uso da tecnologia de verificação em duas etapas, assinale V para a afirmativa verdadeira e F para a falsa.\n( ) Os dados usados na verificação da identidade devem ser atualizados frequentemente, em especial o número principal do telefone celular para recebimento de códigos de verificação e os cadastros alternativos, como e-mails e números de telefone adicionais.\n( ) Em caso de extravio de dispositivo cadastrado como confiável é contraindicada a imediata exclusão do equipamento nos serviços em que estiver configurado, devendo ser reportado a perda dos mecanismos de autenticação ao portal administrador do sistema, aguardando a apuração para efetivar a exclusão do equipamento nos serviços.\n( ) Em caso de perda da chave de segurança física ela deve ser revogada e o serviço onde ela é usada deve ser notificado imediatamente, e em caso de perda ou desconfiança de acesso não autorizado, devem ser gerados novamente os códigos de backup. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – V – V."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "d1af520a0910b1228d3d0a393c5cd399e811718486ddffdf280b9ed0f8230af4",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": "",
+   "enunciado": "A Visão Computacional (CV) é um subdomínio da inteligência artificial (IA) que treina o sistema para identificar e interpretar o mundo visual. CV envolve várias tarefas importantes, como modelagem de cena tridimensional, geometria de câmera multimodelo, correspondência estéreo baseada em movimento, processamento de nuvem de pontos, estimativa de movimento e muito mais. Avalie se as três etapas básicas envolvidas nesse processo são as seguintes: I. Aquisição da imagem.\nII. Processamento da imagem.\nIII. Segmentação da imagem. Está correto o que se apresenta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 61,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "bbcb9a08a270cc05a0aa8bead8b2b204468ace01a1ca39683f358ddee0dbb1e4",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identificar o tipo de dados ausentes é crucial para se encontrar soluções que os resolvam. Avalie se os dados ausentes são categorizados como I. MCAR. Valores ausentes completamente aleatórios.\nII. Valores ausentes aleatórios.\nIII. MICE. Valores ausentes usando imputação múltipla usando equações encadeadas. Está correto o que se apresenta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "303f4c2d21118314dc4ee8b4e82d1fa7920d0639f68b59981c649296e679441c",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Avalie se a ingestão de dados é um processo que consiste em: I. Extrair dados de uma fonte e carregá-los no destino, sem qualquer transformação.\nII. Extrair dados de uma fonte, transformá-los de acordo com as necessidades do sistema e carregá-los no destino.\nIII. Transformar dados de uma fonte de acordo com as necessidades do sistema e carregá-los no destino. Está correto apenas o que se apresenta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "I."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "31cf3dc3669a26f16efb1261534ace8300900253b630a9b35fe7a773f30add6e",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Algumas das características da linguagem de programação orientada a objetos são as listadas a seguir, à exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os programas são decompostos em objetos."
+    },
+    {
+     "letra": "B",
+     "texto": "O foco é mais em um dado do que no procedimento."
+    },
+    {
+     "letra": "C",
+     "texto": "Objetos podem comunicar com os demais por meio de métodos."
+    },
+    {
+     "letra": "D",
+     "texto": "Dados podem ser protegidos por funções externas."
+    },
+    {
+     "letra": "E",
+     "texto": "POO segue uma abordagem de cima para baixo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 64,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "d540b8fe05b5569e639ff60f76f448e71a52b6c002e4d27fa5c2aa42aa31c588",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Independente do modelo utilizado, um sistema de software passa por cinco fases, que constituem o ciclo de vida de desenvolvimento de software. As opções a seguir se referem corretamente acerca dessas fases, à exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Investigação e análise: requerimentos iniciais do sistema; especificação dos requerimentos necessários."
+    },
+    {
+     "letra": "B",
+     "texto": "Projeto: especificação do modelo."
+    },
+    {
+     "letra": "C",
+     "texto": "Desenvolvimento: sistema de software real; documentação do produto."
+    },
+    {
+     "letra": "D",
+     "texto": "Implementação: sistema de software validado; documentação convalidada."
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciamento: sistema de software aprimorado; documentação revisada."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "529af227579660a93c9a9e53a4fa3bba04985ba97af0eac9448b7a34db45f406",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Avalie o fragmento de texto a seguir e, em seguida, assinale com\n(V) para a técnica verdadeira e (F) para a falsa. O Web Design Responsivo é uma técnica de web design que permite que um site se adapte e seja exibido adequadamente em diferentes dispositivos, como smartphones, tablets e desktops. A criação de um layout que possa ajustar e otimizar sua apresentação em uma variedade de telas envolve o uso de técnicas como\n( ) layout de grade rígido; Imagens e mídias flexíveis; Consultas a bancos de dados.\n( ) layout de grade flexível; Imagens e mídias flexíveis; Consultas midiáticas.\n( ) layout de grade rígido; Imagens e mídias rígidas; Consultas midiáticas. As técnicas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – F – V."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "5c854c5c7763286c1a027d860325d25d8690e97067c2ede42462d35a09c5c0c3",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Associe as atividades da gestão da mudança organizacional listadas a seguir a aspectos que elas ajudam a obter. I. Criação de um senso de urgência.\nII. Comunicação.\nIII. Gestão de patrocinadores.\nIV. Empoderamento.\n( ) Objetivos claros e relevantes.\n( ) Boa vontade dos participantes.\n( ) Liderança forte e comprometida.\n( ) Participantes preparados. A associação correta, na ordem apresentada, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 – 3 – 4 – 1."
+    },
+    {
+     "letra": "B",
+     "texto": "1 – 3 – 2 – 4."
+    },
+    {
+     "letra": "C",
+     "texto": "2 – 1 – 4 – 3."
+    },
+    {
+     "letra": "D",
+     "texto": "1 – 4 – 3 – 2."
+    },
+    {
+     "letra": "E",
+     "texto": "1 – 2 – 3 – 4."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 67,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "5c3138fac817a1ac372c729d3875ce1fcc7ae7abc4782f30700acc894a58a284",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Avalie o fragmento de texto a seguir e assinale (V) para a afirmativa verdadeira e (F) para a falsa. H.323 é uma especificação abrangente que se refere a muitos outros documentos da União Internacional de Telecomunicações (ITU). Este protocolo descreve a arquitetura completa e a operação de um sistema de videoconferência em uma rede de pacotes. A estrutura do H.323 inclui a especificação de I. terminais de videoconferência.\nII. gateways entre uma rede H.323 e outras redes de voz e vídeo.\nIII. unidades de controle multiponto, que são usadas para conferências multiponto e incluem uma unidade de controle chamada controlador de um ponto e uma ou mais unidades de mixagem de mídia chamadas processadores multiponto. Está correto apenas o que se apresenta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II."
+    },
+    {
+     "letra": "D",
+     "texto": "I."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 68,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "ef1a32b1a5115f928d2c1595aff1e8f7743dc7712b3220d6750d00115b3de52e",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O risco de segurança da informação abrange os possíveis eventos ou circunstâncias que podem levar a perturbações dentro de uma organização, prejudicar a sua reputação ou resultar em perdas financeiras devido a falhas nos sistemas de informação. Avalie se, para evitar esses eventos, as seguintes ações podem ser executadas: I. Identificar riscos potenciais e avaliar a sua gravidade e probabilidade de ocorrência.\nII. Priorizar os riscos identificados e desenvolver estratégias para aceitá-los, transferi-los, mitigá-los ou evitá-los.\nIII. A organização deve verificar os esforços de gestão de riscos ao finalizar o evento. Está correto o que se propõe em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "7511b35a8fe01060121f63ab445accbc1ad0627d1b4af4628357d9166211b811",
+   "cargos": [
+    "Analista em Gestão Municipal (Tecnologia da Informação) (prefsjc-analistaetecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A política de resposta a incidentes descreve as ações necessárias relacionadas à comunicação, resposta e tratamento de incidentes de segurança da informação. Avalie se as afirmativas a seguir, destinadas a se obter uma política eficaz de resposta a incidentes, estão corretas. I. É um conjunto de procedimentos e processos que a empresa estabelece para detectar e responder a vulnerabilidades de segurança e incidentes.\nII. O objetivo principal é minimizar o impacto do incidente, conter a ameaça e restabelecer as operações normais tão rápido quanto possível.\nIII. Estabelece uma abordagem estruturada e sistemática para lidar com incidentes de segurança.\nIV. Um plano de resposta bem documentado e testado é essencial. Estão corretas as afirmativas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/analista-em-gestao-municipal-tecnologia-da-informacao-cns001-tipo-1.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista em Gestão Municipal (Tecnologia da Informação)",
+     "certame": "prefsjc-analistaetecnico"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "061b60e3f2f58881541f4c873bd9fd720d6748d18168e4636293e7ef2a43b5b5",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "Língua Portuguesa",
+   "enunciado": "Observe o seguinte texto: “Só é possível pensar com palavras, isto é, com imagens. Por isso as palavras dominam o mundo, e as ideias, em sua ação imediata, pertencem a elas.” Assinale a opção que apresenta uma frase em que a palavra sublinhada mostra o mesmo significado que nesta frase original.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ninguém pode ficar com alguém que faça com que se sinta inferior."
+    },
+    {
+     "letra": "B",
+     "texto": "Em duas ocasiões as mulheres não sabem o que dizer, isto é, no início e no fim de um amor."
+    },
+    {
+     "letra": "C",
+     "texto": "É preciso viver como se pensa, opinião expressa por alguém de grande peso intelectual."
+    },
+    {
+     "letra": "D",
+     "texto": "A contradição não consente o arrependimento e o pecado ao mesmo tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "A opinião é determinada, em qualquer lugar, pelos sentimentos e não pelo intelecto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 1,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "ed9baf6fa18e811ec64824cf8fb8aa2151423bbc28d2f94e2914bb38e3d7f467",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a única frase a seguir de construção aceitável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escutei ontem à noite toda a partida de futebol do meu time, mas infelizmente eles perderam de novo."
+    },
+    {
+     "letra": "B",
+     "texto": "A lei foi finalmente votada no fim da noite. Enfim eles a aprovaram depois de longas discussões."
+    },
+    {
+     "letra": "C",
+     "texto": "A patinação artística é uma atividade muito exigente, pois elas devem treinar várias horas por dia."
+    },
+    {
+     "letra": "D",
+     "texto": "A piscina municipal será inaugurada no início do verão, por isso eles já começaram a limpá-la."
+    },
+    {
+     "letra": "E",
+     "texto": "Os maratonistas da prova deste ano correrão pelo meio da floresta e eles devem estar preparados contra as mordidas dos mosquitos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "cbf548e65a9e059137021699da3b084a8eb6760e5972b27144f74ac1b9d1ed03",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em todas as opções abaixo há uma oração adjetiva sublinhada; aquela em que essa oração foi adequadamente substituída por um adjetivo, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não se pode falar mal senão das pessoas que se conhece bem. / célebres."
+    },
+    {
+     "letra": "B",
+     "texto": "Há quatro coisas que eu de bom grado dispensaria: amor, curiosidade, sardas e dúvidas. / bem dispensáveis."
+    },
+    {
+     "letra": "C",
+     "texto": "O homem livre é aquele que não tem medo de ir até o fim do seu pensamento. / temeroso."
+    },
+    {
+     "letra": "D",
+     "texto": "As atitudes que mostram retidão geralmente conduzem as coisas a bom termo. / diretas."
+    },
+    {
+     "letra": "E",
+     "texto": "Homem absurdo é aquele que não muda. / radical."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 3,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e30039e86465a4ba5cd7d71d2fdde0e036acd0f2b93c3b0bed85fdd0e0b7c1ef",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase abaixo que deve ser incluída entre os textos injuntivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Boas opiniões não têm valor. Depende de quem as tem."
+    },
+    {
+     "letra": "B",
+     "texto": "Toda nova fé começa com uma heresia."
+    },
+    {
+     "letra": "C",
+     "texto": "Não suba ou desça escadas na escuridão."
+    },
+    {
+     "letra": "D",
+     "texto": "Um radical é um homem com os pés firmemente plantados no ar."
+    },
+    {
+     "letra": "E",
+     "texto": "Os paradoxos de hoje são os preconceitos de amanhã."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 4,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ],
+   "figuras": [
+    "figuras/fgv/fgv-prefsjc-auditor-auditor-tributario-municipal-auditor-tributarions001-tipo-1-pdf-q04.png"
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "73b432e11e4c4700cbc65084b1b6c6e53fb625beb894ba2ab1992beda91c5c81",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Assinale a frase cuja vírgula está corretamente justificada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todas as especulações são cinza, meu amigo, mas a árvore de ouro da vida é eternamente verde. / separar o vocativo."
+    },
+    {
+     "letra": "B",
+     "texto": "Fui passear com as árvores, e o resultado é que fiquei mais alto. / separar uma oração reduzida."
+    },
+    {
+     "letra": "C",
+     "texto": "A ave canta, mesmo quando o galho começa a estalar. / marcar a elipse do verbo."
+    },
+    {
+     "letra": "D",
+     "texto": "Mesmo quando uma ave anda, sente que tem asas. / separar elementos de mesma função."
+    },
+    {
+     "letra": "E",
+     "texto": "A flor do vaso sorri, mas já não está sorrindo mais. / evitar ambiguidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "60e357b0b70885a9c9eed796a471d646c6cd05ccc25b7c84831a5b96e01ddd5e",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Todas as frases abaixo, exceto uma, mostram o mesmo problema na utilização de pronomes; assinale a frase que está inteiramente correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para se encontrar um emprego dentro de nossa especialidade, meus amigos de trabalho e eu temos de batalhar"
+    },
+    {
+     "letra": "B",
+     "texto": "Decidimos nos opor a esse projeto do governo e faremos todo o possível de se opor a ele."
+    },
+    {
+     "letra": "C",
+     "texto": "Em torno da fogueira do acampamento, estávamos todos sentados e perguntando-nos o que faríamos no dia seguinte."
+    },
+    {
+     "letra": "D",
+     "texto": "Heloísa nos disse no último minuto que ele tinha decidido retirar-se do projeto. Nós devíamos, então, se organizar pra encontrar uma substituta."
+    },
+    {
+     "letra": "E",
+     "texto": "Poderemos voltar ao campo para se descansar porque o serviço de meteorologia anuncia bom tempo para amanhã."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "5c3a32360b4d955d3023f329cc80211d06426b1479b3c147123138793846e3dc",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "Direito Constitucional",
+   "enunciado": "O Presidente da Câmara dos Vereadores do Município Alfa recebeu, do Tribunal de Contas do Estado, manifestação no sentido da rejeição das contas de gestão apresentadas pelo Prefeito do referido Município. Ao solicitar que sua assessoria analisasse os efeitos dessa manifestação em relação à atuação do Poder Legislativo, foi-lhe corretamente informado que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ela pode ser livremente analisada, considerando que compete privativamente ao Poder Legislativo a análise das contas anuais do Chefe do Poder Executivo."
+    },
+    {
+     "letra": "B",
+     "texto": "ela apresenta contornos decisórios, considerando a natureza das contas apresentadas, sendo que seria alcançada conclusão diversa caso estivéssemos perante contas de governo."
+    },
+    {
+     "letra": "C",
+     "texto": "a Câmara Municipal pode dispor, em seu regimento interno, sobre a atribuição de definitividade à manifestação do Tribunal de Contas caso nenhum vereador se insurja contra o seu teor."
+    },
+    {
+     "letra": "D",
+     "texto": "apesar de atuar como órgão auxiliar da Câmara Municipal, a manifestação do Tribunal de Contas ocupa uma posição preferente, só deixando de prevalecer por decisão de uma maioria qualificada de vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "ela é mera manifestação do federalismo cooperativo, considerando a autonomia política do Estado e do Município, não sendo possível que juízos de valor de órgãos vinculados a um ente prevaleçam sobre os de outro."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "551e2c4794fd4af43e0c43824677e9326e43ef997e8adcd0604f23dbbc78c3a7",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos termos do Art. 224 da Constituição da República, “para os efeitos do disposto neste capítulo, o Congresso Nacional instituirá, como seu órgão auxiliar, o Conselho de Comunicação Social, na forma da lei. Considerando a classificação das normas constitucionais, a intepretação do referido preceito conduz à obtenção de uma norma de eficácia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "plena."
+    },
+    {
+     "letra": "B",
+     "texto": "contida."
+    },
+    {
+     "letra": "C",
+     "texto": "imediata."
+    },
+    {
+     "letra": "D",
+     "texto": "limitada, de princípio institutivo."
+    },
+    {
+     "letra": "E",
+     "texto": "limitada, de princípio programático."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "1f3aebdb5a7836183ff9112838cd4a2abfe92e0303ab38cd38bcac51b7efe135",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "João almejava concorrer a um cargo eletivo nas próximas eleições. Ao procurar um advogado e descrever os distintos aspectos afetos à sua trajetória, João recebeu a informação de que era alcançado por uma causa de inelegibilidade prevista na Constituição da República. Ao questionar o advogado em relação às consequências de uma causa de inelegibilidade como a referida, foi-lhe corretamente respondido que, pelas características desse instituto, ele",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não pode concorrer a nenhum cargo eletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "somente não pode concorrer aos cargos eletivos indicados."
+    },
+    {
+     "letra": "C",
+     "texto": "somente não pode concorrer a cargos eletivos em certas esferas territoriais."
+    },
+    {
+     "letra": "D",
+     "texto": "pode afastar a incidência da causa de inelegibilidade valendose da desincompatibilização."
+    },
+    {
+     "letra": "E",
+     "texto": "preserva os direitos políticos, ainda que haja restrições em relação à possibilidade de concorrer a cargo eletivo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 9,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "7cc1909c9006765a5aa469dcfa33deb129ff8750e9609b5fab8d99f3d6eb29b9",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O recém-empossado Prefeito do Município Alfa, por ser um entusiasta do patrimônio histórico-cultural local, solicitou que sua assessoria promovesse um detalhado levantamento das propriedades existentes no Município e realizasse um detalhado plano de proteção. Além disso, solicitou que fosse analisado se a atuação do Município sofreria ingerência de alguma estrutura de poder vinculada a ente federativo diverso. Foi corretamente esclarecido ao Prefeito Municipal que, à luz da ordem constitucional, nas circunstâncias indicadas,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Município Alfa tem autonomia política para adotar as medidas necessárias à proteção do referido patrimônio, sem a ingerência de outros entes federativos."
+    },
+    {
+     "letra": "B",
+     "texto": "apesar de o Município Alfa ter autonomia política para adotar as medidas necessárias à proteção do referido patrimônio, está adstrito apenas à legislação federal e estadual."
+    },
+    {
+     "letra": "C",
+     "texto": "o Município Alfa deve promover a proteção do referido patrimônio, devendo não só observar a legislação federal e estadual como se sujeitar à fiscalização desses níveis de governo."
+    },
+    {
+     "letra": "D",
+     "texto": "a ordem constitucional estabelece não só a competência da União para proteger o patrimônio-histórico cultural como a competência protetiva suplementar dos demais entes federativos."
+    },
+    {
+     "letra": "E",
+     "texto": "como todo patrimônio histórico-cultural existente no território brasileiro é considerado patrimônio nacional, a competência para protegê-lo é da União, o que se se estende aos demais entes federativos conforme lei federal."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 10,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "800ffa5778c18ad363aae07399632de685341c7c04dd44a35235e05c1ac9cca8",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "João, Antônio e Pedro analisaram o alcance das competências do Supremo Tribunal Federal, considerando os balizamentos estabelecidos pela Constituição da República. João defendia que essas competências não poderiam ser ampliadas pela legislação infraconstitucional. Antônio, por sua vez, entendia que o Tribunal, em determinada situação, é competente para processar e julgar recurso interposto contra sentença de juiz monocrático. Pedro, por fim, afirmava que o Tribunal somente apreciava recursos de fundamentação vinculada. Ao analisar as assertivas de João, Antônio e Pedro, Marcos concluiu corretamente que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas estão certas."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas a assertiva de Pedro está certa."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas a assertiva de Antônio está certa."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas as assertivas de João e Pedro estão certas."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas as assertivas de João e Antônio estão certas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 11,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "ddaf2cbef94c4f9dc0c102967b7ac9b3a9e391724d1348ed76a0afb900363826",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Jonas, Vereador no Município Sigma, solicitou que sua assessoria analisasse a possibilidade de ser apresentado projeto de lei visando a fixar a sistemática de subsídios em relação a todos os servidores públicos municipais que são alcançados pelos institutos da progressão e da promoção funcional. A assessoria de Jonas, à luz dos balizamentos estabelecidos pela Constituição da República, respondeu corretamente que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o projeto de lei alvitrado por Jonas, embora seja compatível com a ordem constitucional, somente pode ser apresentado pelo Prefeito Municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "a sistemática de subsídios somente pode ser aplicada aos denominados agentes políticos, não se compatibilizando com a generalidade dos servidores públicos."
+    },
+    {
+     "letra": "C",
+     "texto": "é possível a aplicação dos subsídios a todos os servidores públicos, que serão remunerados em parcela única, absorvendo verbas remuneratórias e indenizatórias."
+    },
+    {
+     "letra": "D",
+     "texto": "a sistemática de subsídios pode ser instituída, passando a coexistir com gratificações, adicionais e verbas de representação a que fazem jus os servidores públicos."
+    },
+    {
+     "letra": "E",
+     "texto": "por se tratar de norma-quadro, que não terá a funcionalidade de fixar os estipêndios a serem recebidos, apenas de definir a respectiva sistemática, Jonas tem legitimidade para o projeto."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 12,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a40fa05d7680d76316afd91c3df2f3ab1131a21fa0a7f453f599377d44e0d809",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "Direito Administrativo",
+   "enunciado": "A Administração Pública do Município Alfa pretende contratar, por meio de empresário exclusivo, João, profissional do setor artístico, consagrado pela crítica especializada, para realizar uma performance durante as festividades de fim de ano. Por outro lado, a União Federal pretende comprar bem produzido no país e que envolva, cumulativamente, alta complexidade tecnológica e defesa nacional. Nesse cenário, considerando as disposições da Lei no 14.133/2021, é correto afirmar ser",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispensável a licitação para a contratação de João por parte do Município Alfa. Igualmente, é dispensável o procedimento licitatório para a compra que a União Federal pretende realizar, desde que os valores não ultrapassem duzentos e cinquenta mil reais."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensável a licitação para a contratação de João por parte do Município Alfa. Por sua vez, é inexigível o procedimento licitatório para a compra que a União Federal pretende realizar, desde que os valores não ultrapassem duzentos e cinquenta mil reais."
+    },
+    {
+     "letra": "C",
+     "texto": "inexigível a licitação para a contratação de João por parte do Município Alfa. Igualmente, é inexigível o procedimento licitatório para a compra que a União Federal pretende realizar."
+    },
+    {
+     "letra": "D",
+     "texto": "inexigível a licitação para a contratação de João por parte do Município Alfa. Por sua vez, é dispensável o procedimento licitatório para a compra que a União Federal pretende realizar."
+    },
+    {
+     "letra": "E",
+     "texto": "dispensável a licitação para a contratação de João por parte do Município Alfa. Por sua vez, é inexigível o procedimento licitatório para a compra que a União Federal pretende realizar."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 13,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "3d6c67e7c45deb15f4aeb9d993af5e1cd55f1b6848f4d4713cd1e2171c8f6f2a",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Jonas, candidato ao cargo de Prefeito do Município Alfa, divulga, nas suas redes sociais, projetos que pretende implementar no âmbito da municipalidade – relacionados aos serviços públicos de iluminação pública, de calçamento e de fornecimento domiciliar de água – caso se torne o Chefe do Poder Executivo local. Nesse cenário, à luz da classificação dos serviços públicos quanto aos destinatários, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a iluminação pública e o fornecimento domiciliar de água são considerados serviços públicos uti universi. Por sua vez, o calçamento é reputado um serviço público uti singuli."
+    },
+    {
+     "letra": "B",
+     "texto": "a iluminação pública é considerada um serviço público uti universi. Por sua vez, o calçamento e o fornecimento domiciliar de água são reputados serviços públicos uti singuli."
+    },
+    {
+     "letra": "C",
+     "texto": "a iluminação pública e o calçamento são considerados serviços públicos uti universi. Por sua vez, o fornecimento domiciliar de água é reputado um serviço público uti singuli."
+    },
+    {
+     "letra": "D",
+     "texto": "a iluminação pública, o calçamento e o fornecimento domiciliar de água são considerados serviços públicos uti universi."
+    },
+    {
+     "letra": "E",
+     "texto": "a iluminação pública, o calçamento e o fornecimento domiciliar de água são considerados serviços públicos uti singuli."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 14,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "f73b858988ea0864be92b5d52154d27af2a92d17d7a2cac213dd6ced4dba4d5d",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "A Administração Pública do Município Alfa editou ato administrativo proibindo os servidores públicos de se ausentarem da municipalidade, mesmo durante os períodos de folga. Ao tomar ciência dos fatos, João, Vereador, juntou diversas pessoas para que todos protestassem, em conjunto, contra o ato da Prefeitura. Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que a Administração Pública poderá",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "revogar o ato administrativo, em razão do seu caráter inconveniente e inoportuno, sem prejuízo da possibilidade de revogação pelo Poder Judiciário."
+    },
+    {
+     "letra": "B",
+     "texto": "anular o ato administrativo, em razão do seu caráter inconveniente e inoportuno, vedada a intervenção do Poder Judiciário."
+    },
+    {
+     "letra": "C",
+     "texto": "revogar o ato administrativo, em razão da sua ilegalidade, sem prejuízo da possibilidade de revogação pelo Poder Judiciário."
+    },
+    {
+     "letra": "D",
+     "texto": "anular o ato administrativo, em razão da sua ilegalidade, sem prejuízo da possibilidade de anulação pelo Poder Judiciário."
+    },
+    {
+     "letra": "E",
+     "texto": "anular o ato administrativo, em razão da sua ilegalidade, vedada a intervenção do Poder Judiciário."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 15,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "e22deb91a980487cef892d3bacee72a821d0e5b11ed9768f6ccee8ca942f2eb4",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após a observância do procedimento licitatório, a Administração Pública concorda, atendido o interesse público, com a utilização privativa de bem público pela sociedade empresária XYZ, visando à exploração de grande infraestrutura pela entidade, por prazo determinado. Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, o uso privativo do bem público darse-á por meio de uma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autorização de uso de bem público, caracterizando-se como um ato administrativo discricionário e precário."
+    },
+    {
+     "letra": "B",
+     "texto": "concessão de uso de bem público, caracterizando-se como um ato administrativo discricionário e precário."
+    },
+    {
+     "letra": "C",
+     "texto": "permissão de uso de bem público, caracterizando-se como um ato administrativo discricionário e precário."
+    },
+    {
+     "letra": "D",
+     "texto": "concessão de uso de bem público, caracterizando-se como um contrato administrativo."
+    },
+    {
+     "letra": "E",
+     "texto": "permissão de uso de bem público, caracterizando-se como um contrato administrativo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 16,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "5ab5fdc4317df2c5e6a50e711aefcd0b55c57c152c6a0cc24daa1e18197a74ce",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Caio, guarda municipal no âmbito do Município Alfa, é chamado para auxiliar na contenção a um determinado homem, que se encontra embriagado e destruindo o patrimônio público. Ao comparecer ao local, Caio saca a sua arma de choque e efetua um disparo que atinge o olho do particular, cegando-o. Nesse contexto, deflagra-se um processo administrativo para apurar a conduta do agente público. Instado pela Administração Pública a nomear o advogado Caio, por acreditar piamente na sua inocência, não o faz. Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que a responsabilidade administrativa do agente público é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetiva, sendo certo que eventual ausência de defesa técnica no procedimento administrativo disciplinar não é fato gerador de ilegalidade, salvo se demonstrado prejuízo por Caio."
+    },
+    {
+     "letra": "B",
+     "texto": "subjetiva, sendo certo que eventual ausência de defesa técnica no procedimento administrativo disciplinar não é fato gerador de ilegalidade, salvo se demonstrado prejuízo por Caio."
+    },
+    {
+     "letra": "C",
+     "texto": "subjetiva, sendo certo que eventual ausência de defesa técnica no procedimento administrativo disciplinar não é fato gerador de ilegalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "subjetiva, sendo certo que eventual ausência de defesa técnica no procedimento administrativo disciplinar é fato gerador de ilegalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "objetiva, sendo certo que eventual ausência de defesa técnica no procedimento administrativo disciplinar é fato gerador de ilegalidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 17,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "1609328a9c0cbecf058812df352cf0d088744139ab5d4996b50193995afbdde4",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Município Alfa, após a observância de todas as formalidades constitucionais e legais, celebrará contrato administrativo, sem investimento, com a sociedade empresária XYZ, o qual gerará receita para a Administração Pública. Nesse cenário, considerando as disposições da Lei no 14.133/2021, é correto afirmar que o contrato a ser celebrado poderá ter vigência máxima de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vinte e cinco anos."
+    },
+    {
+     "letra": "B",
+     "texto": "quinze anos."
+    },
+    {
+     "letra": "C",
+     "texto": "cinco anos."
+    },
+    {
+     "letra": "D",
+     "texto": "vinte anos."
+    },
+    {
+     "letra": "E",
+     "texto": "dez anos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 18,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "34f6138caa5bc9337c9b7f7608fc090d9bb8cca13b6413a7b2eba8cc0a4a41e9",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": " Direito Civil",
+   "enunciado": "Com a incorporação da sociedade XYZ pela sociedade ABC, ocorreu a transmissão das obrigações civis da empresa incorporada, gerando, por conseguinte, diversas polêmicas entre os membros do corpo jurídico da sociedade incorporadora. A respeito do tema transmissão das obrigações, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A cessão de crédito independe de notificação do devedor, desde que realizada por instrumento público, em virtude da eficácia erga omnes."
+    },
+    {
+     "letra": "B",
+     "texto": "A assunção de dívida exonera o devedor primitivo, quando houver o consentimento expresso do credor, salvo se aquele, ao tempo da assunção, era insolvente e o credor o ignorava."
+    },
+    {
+     "letra": "C",
+     "texto": "Salvo estipulação em contrário, o cedente responde pela solvência do devedor."
+    },
+    {
+     "letra": "D",
+     "texto": "As exceções pessoais que competiam ao devedor primitivo na assunção de dívida podem ser opostas ao novo devedor."
+    },
+    {
+     "letra": "E",
+     "texto": "Na cessão de crédito, os atos conservatórios do direito cedido não podem ser exercidos pelo cessionário, por falta de legitimidade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 19,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "2e07c1e570b1964c2520b1a294be98605ced70b0a17be420f0f9eae4a16ddb28",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Marcelo Rocha relata à sua advogada, Gabriela Ruth, que é proprietário e possuidor do apartamento 72, da Rua do Céu, 99999, Bairro Paraíso da Lua, desde 2002, sendo que João Catapimba é o proprietário da unidade 62, que se encontra localizada imediatamente embaixo da sua. Entre 2002 e 2010, a unidade 62 ficou alugada, sendo que de 2010 a 2022, a tia do proprietário habitou o apartamento (unidade 62). Durante os dois períodos, nenhuma reclamação houve a respeito de barulho ou qualquer incômodo que pudesse ter sido causado por Marcelo. Com a morte da tia, João Catapimba passou a habitar o imóvel. Desde então, injustificadamente, João passou a desferir golpes no teto de sua residência, ou seja, no piso da residência de Marcelo. Com o passar do tempo, os incidentes pioraram, ocasionando até em xingamentos e ameaças de morte praticados por João contra Marcelo. Esses atos eram realizados, a partir da janela do apartamento 62, em direção à unidade 72. Diante da situação hipotética narrada, com base no tema Direitos de Vizinhança, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O exercício das prerrogativas de proprietário e possuidor não pode extravasar os limites da razoabilidade e da normalidade de modo a prejudicar a segurança, o sossego e a saúde das pessoas que habitam a propriedades vizinha."
+    },
+    {
+     "letra": "B",
+     "texto": "Na situação narrada, não se configura qualquer forma de abuso, pois discussões por barulhos fazem parte das relações de vizinhança, se tratando de transtorno passageiro do cotidiano."
+    },
+    {
+     "letra": "C",
+     "texto": "A violação do Direito de Vizinhança só se caracteriza quando o uso da propriedade violar normas administrativas emanadas da autoridade municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "O dissabor cotidiano é o fato contumaz e imperceptível que não atinge a esfera jurídica personalíssima do indivíduo, por conseguinte, as atitudes de João são normais e aceitáveis na relação entre vizinhos."
+    },
+    {
+     "letra": "E",
+     "texto": "As atitudes de João são legítimas e válidas, se realizadas até as 22 horas, pois se encontram no limite legal para o exercício pleno do direito de uso do proprietário."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 20,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  }
+ ]
+}

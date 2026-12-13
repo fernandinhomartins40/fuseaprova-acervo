@@ -1,0 +1,1856 @@
+{
+ "lote": "lote-016",
+ "provas": {
+  "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf": {
+   "cargo": "Auditor Tributário Municipal",
+   "ano": null,
+   "orgao": "Concurso Público para a Prefeitura de São José dos Campos",
+   "banca": "FGV"
+  },
+  "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf": {
+   "cargo": "Guarda Civil Municipal - 2ª Classe",
+   "ano": 2023,
+   "orgao": "Concurso Público para a Guarda Civil Municipal do Município de São José dos Campos",
+   "banca": "FGV"
+  },
+  "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf": {
+   "cargo": "Curso de Formação",
+   "ano": 2023,
+   "orgao": "Concurso Público para a Controladoria Geral do Estado da Paraíba",
+   "banca": "FGV"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "ff24346c012f3dfd0c8fb57b9bc796320034f78d09ef0722f5360256de7e12e3",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "Tecnologia da Informação",
+   "enunciado": "A modelagem de dados é tradicionalmente utilizada em organizações públicas e privadas. As ferramentas de design são baseadas em diagramas ER que adotam, por exemplo, a notação Chen ou a notação pé de galinha. O símbolo gráfico utilizado para representar uma entidade associativa no diagrama ER, considerando a notação Chen, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "dfd541096c840272c3f65f26c22b7aa5df356a18bca72df194827dfab423f45c",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à linguagem SQL e seus operadores, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) O operador LIKE é usado em uma cláusula WHERE para procurar um padrão especificado em uma coluna. Existem dois curingas frequentemente usados em conjunto com este operador; o sinal de % representa zero, um ou vários caracteres, já o sinal de - representa um único caractere.\n( ) O operador IN permite especificar vários valores em uma cláusula WHERE. Ele é uma abreviação para múltiplas condições OR e AND sequenciais. Ao usar a palavra-chave NOT na frente do operador IN, haverá o retorno todos os registros que não são nenhum dos valores de uma lista.\n( ) A palavra-chave RIGHT JOIN retorna todos os registros da tabela à direita em uma junção e os registros correspondentes da tabela à esquerda em uma junção. O resultado é zero registro do lado esquerdo, se não houver correspondência. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "103d3cb63b3840bda4d4fdf38abc42a160c2e950828c429dfbdd8c766578a311",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Relacione as características de um data warehouse listadas a seguir com suas descrições, conforme estabelecido por William Inmon.\n1. Orientados a Assunto.\n2. Integração.\n3. Não Volátil.\n4. Variante no Tempo.\n( ) O foco de um data warehouse na mudança ao longo do tempo é essencial para descobrir tendências e identificar padrões e relacionamentos ocultos nos negócios, para isso os analistas precisam de grandes quantidades de dados. Isso contrasta muito com o processamento de transações on-line onde os requisitos de desempenho exigem que os dados históricos sejam movidos para arquivos.\n( ) Os data warehouses devem colocar dados de fontes diferentes em um formato consistente. Eles devem resolver problemas como nomear conflitos e inconsistências entre unidades de medida.\n( ) Significa que, uma vez inseridos no data warehouse, os dados não devem mudar. Essa característica é lógica porque o propósito de um data warehouse é permitir que um analista analise o que ocorreu no passado.\n( ) Os data warehouses são projetados para ajudar os profissonais a analisar grandes volumes de dados. Por exemplo, para saber mais sobre os dados de vendas de uma empresa, o analista pode construir um data warehouse que concentre a venda. Usando esse data warehouse, ele poderá responder perguntas como \"Quem foi nosso melhor cliente para este item no ano passado?\" ou \"Quem provavelmente será nosso melhor cliente no próximo ano?\" A relação correta, na ordem dada, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 – 2 – 3 – 4."
+    },
+    {
+     "letra": "B",
+     "texto": "2 – 1 – 4 – 3."
+    },
+    {
+     "letra": "C",
+     "texto": "4 – 2 – 3 – 1."
+    },
+    {
+     "letra": "D",
+     "texto": "3 – 4 – 1 – 2."
+    },
+    {
+     "letra": "E",
+     "texto": "2 – 3 – 1 – 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "0b502f2f539b12066563906d0f370d29280cdc917d9d647182546da83115d4a7",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao Sistema Nota Fiscal Eletrônica, observando o disposto no Manual de Orientação do Contribuinte – NFe – Versão 7.00, analise os itens a seguir: I. A Manifestação do Destinatário pode ser operacionalizada pelas seguintes formas: Web Services; Consulta no Portal Nacional; Programa Manifestador.\nII. A emissão do Evento Prévio de Emissão em Contingência (EPEC) poderá ser adotada exclusivamente pelo emissor que esteja impossibilitado de transmissão e/ou recepção das autorizações de uso de suas NF-e.\nIII. O modelo de distribuição de documentos é baseado na geração de um número sequencial único (NSU) para cada CNPJ ou CPF. Está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 64,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "3d764a4420bcf7a122738fee2de78ab18dd4aeb22f1fcdfbed7c2f0d0f587a37",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao Big Data e suas tecnologias, assinale V para a afirmativa verdadeira e F para a falsa.\n( ) Existem diversas tecnologias para processamento e análise de Big Data, mas a maioria possui algumas características comuns. Ou seja, adotam técnicas de escalonamento e processamento paralelo; utilizam dados não relacionais, e aplicam análises avançadas e visualização de dados.\n( ) Existem três tecnologias de Big Data que se destacam: MapReduce, Hadoop e NoSQL. O Hadoop é uma técnica popularizada pelo Google que distribui o processamento de dados em grandes arquivos de dados multiestruturados em um grande cluster que pode ser alcançado dividindo o processamento em pequenas unidades de trabalho que podem ser executadas em paralelo.\n( ) O MapReduce é um modelo de programação e uma implementação associada para processar e gerar grandes conjuntos de dados. Os programas escritos neste estilo funcional são automaticamente paralelizados e executados em um grande cluster de máquinas de alto desempenho. O modelo que programadores sem qualquer experiência com sistemas paralelos e distribuídos utilizem facilmente os recursos. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "D",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – V – F."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "0c1b34c1294e2465d564db14f694f1d2b9310107a25b7dd63c59f204b8e8c75e",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Consta a obrigatoriedade de escrituração fiscal, em arquivo digital, para os contribuintes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) e/ou do Imposto sobre Produtos Industrializados (IPI), em conformidade com o Guia Prático da Escrituração Fiscal Digital – EFD ICMS/IPI (versão 3.0.6). Assinale o formato correto de assinatura com certificado digital, do tipo A1 ou A3, aceito pelo sistema EFD-ICMS/IPI:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "e-PJ ou e-CNPJ que contenha, no mínimo, os 9 primeiros caracteres do estabelecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "e-PF ou e-CPF do microempreendedor Individual ou do representante legal da empresa no cadastro CNPJ."
+    },
+    {
+     "letra": "C",
+     "texto": "No caso de sucessão, a EFD-ICMS/IPI pode ser assinada com certificado digital da sucessora se o CNPJ da sucedida estiver extinto no cadastro CNPJ da RFB por um dos seguintes eventos: incorporação, fusão ou cisão total e se a EFDICMS/IPI referir-se a período de apuração anterior ao da data da sucessão"
+    },
+    {
+     "letra": "D",
+     "texto": "Pessoa física ou jurídica com procuração eletrônica cadastrada no site da RFB e da Fazenda Estadual, independente do estabelecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "Qualquer Inventariante, mesmo sem procuração eletrônica cadastrada no site da RFB."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 66,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "55e039da347c255b64db1ab654e268f68760fe02ef75c79e5f6fea698be1f6fe",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Relacione os termos empregados na Lei Geral de Proteção de Dados Pessoais (LGPD) com suas definições:\n1. dado pessoal\n2. dado pessoal sensível\n3. titular\n4. controlador\n( ) pessoa que pode ser de natureza jurídica ou natural, de direito privado ou público, a quem competem as decisões referentes ao tratamento de dados de pessoa natural, identificável ou identificada;\n( ) informação de pessoa natural identificável ou identificada.\n( ) dado de pessoa natural, identificada ou identificável, sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural;\n( ) pessoa natural, identificável ou identificada, a quem se referem os dados que são objeto de tratamento; Assinale a opção que indica a relação correta, na ordem apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4 – 2 – 3 – 1"
+    },
+    {
+     "letra": "B",
+     "texto": "3 – 1 – 2 – 4"
+    },
+    {
+     "letra": "C",
+     "texto": "3 – 4 – 2 – 1"
+    },
+    {
+     "letra": "D",
+     "texto": "4 – 3 – 1 – 2"
+    },
+    {
+     "letra": "E",
+     "texto": "4 – 1 – 2 – 3"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 67,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "12af1157b20877cccac4dbffa5e7d869245f409e23f6996ced57e515443157a1",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O COBIT 5 é um framework de governança e gestão corporativa de TI que foi desenvolvido e difundido pelo ISACA no final de 2012. Avalie se seus objetivos incluem: I. oferecer um framework abrangente que auxilia as organizações a maximizar o valor gerado pela TI.\nII. permitir que a TI seja governada e gerenciada de forma holística para toda a organização.\nIII. criar uma linguagem comum entre TI e negócios para a governança e gestão de TI corporativa. Está correto apenas o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "I."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "7d947dbc82b0304912de04a5c3a1ab634a2974aec5d4fc24f5e1a06adac5c54a",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à metodologia de desenvolvimento de software ágil, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) Os métodos ágeis são métodos de desenvolvimento incremental nos quais os incrementos são pequenos e, normalmente, novas versões do sistema são criadas e disponibilizadas aos clientes a cada duas ou três semanas.\n( ) Esta metodologia envolve aos clientes no processo de desenvolvimento para obter feedback rápido sobre as mudanças nos requisitos.\n( ) Maximizam a documentação utilizando comunicações formais em vez de reuniões informais com documentos escritos. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "E",
+     "texto": "V – V – F."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 69,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b201ceb06b550e83f0caeb5e8ed6d23752df1988a7cef23e48723811cc179a8c",
+   "cargos": [
+    "Auditor Tributário Municipal (prefsjc-auditor)"
+   ],
+   "textoApoio": "",
+   "enunciado": "Com relação à criptografia, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).\n( ) A criptografia é uma ciência que usa a matemática para criptografar e descriptografar dados.\n( ) A criptologia abrange apenas a criptografia.\n( ) A criptografia permite armazenar informações confidenciais ou transmiti-las através de redes inseguras para que não possam ser lidas por ninguém, exceto pelo destinatário pretendido. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-tributarions001-tipo-1.pdf",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor Tributário Municipal",
+     "certame": "prefsjc-auditor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "8a13d522fba5840f84ad0b72050c2ac13a926c8a6e1bb6d570e88844a57be418",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "• Verifique se este caderno de provas está completo e sem falhas de impressão. Caso contrário, notifique imediatamente o fiscal da sala, para que sejam tomadas as devidas providências. • Na folha para a marcação das respostas, confira seus dados pessoais, especialmente nome, número de inscrição e documento de identidade, e leia atentamente as instruções para preenchimento • Use somente caneta esferográfica, fabricada em material transparente, com tinta preta ou azul • Assine seu nome apenas no espaço reservado na folha para a marcação das respostas • O preenchimento das respostas é de sua inteira responsabilidade e em caso de erro não será permitida a substituição da folha de respostas das questões objetivas • Para fins de avaliação, serão levadas em consideração apenas as marcações realizadas na folha de respostas das questões objetivas • Poderá ser realizada a coleta digital de todos os candidatos, a critério da Comissão Especial Coordenadora do Concurso Público • Os candidatos serão submetidos ao sistema de detecção de metais quando do ingresso e da saída de sanitários durante a realização das provas • Os três últimos candidatos a terminarem a prova deverão permanecer juntos no recinto Boa sorte!\n\nFundamentos de Auditoria",
+   "enunciado": "O Código de Ética e Conduta Profissional dos Servidores e Empregados Públicos Civis do Poder Executivo do Estado da Paraíba atribui como conduta vedada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "retirar, modificar, substituir documento, sem prévia anuência da autoridade competente;"
+    },
+    {
+     "letra": "B",
+     "texto": "apoiar-se em documentos e evidências, agindo com objetividade e imparcialidade;"
+    },
+    {
+     "letra": "C",
+     "texto": "resistir a eventuais pressões de superiores hierárquicos que visem a obter favores, benesses ou vantagens indevidas;"
+    },
+    {
+     "letra": "D",
+     "texto": "desempenhar as atribuições do cargo de que seja titular com transparência;"
+    },
+    {
+     "letra": "E",
+     "texto": "guardar sigilo das informações relativas a ato ou fato relevante às quais tenham acesso privilegiado em razão do cargo ou posição que ocupam até sua efetiva divulgação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 1,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "4fab40e0d1ded8e08a4d9714f05751e2e4b0f064cb4272cdaea3eda73efce9ea",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a evolução do conceito de auditoria e sua abordagem mais aceita atualmente, a opção que melhor descreve a função da auditoria interna é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atividade de fiscalização externa das operações financeiras de uma empresa;"
+    },
+    {
+     "letra": "B",
+     "texto": "processo de verificação da conformidade com normas e regulamentos internos;"
+    },
+    {
+     "letra": "C",
+     "texto": "exame dos registros contábeis para garantir precisão das demonstrações financeiras;"
+    },
+    {
+     "letra": "D",
+     "texto": "processo de comparação de situações atuais com padrões preestabelecidos para emissão de opinião;"
+    },
+    {
+     "letra": "E",
+     "texto": "avaliação independente e objetiva para agregar valor e melhorar operações organizacionais, focando na eficácia de gerenciamento de riscos, controle e governança."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "7aecbf630e0e2b455602247fae5c8c8c9e264aead1c1c4db5479c42478cd6301",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as Normas Internacionais para a Prática Profissional de Auditoria Interna (IPPF 2017) do IIA, as informações que os auditores internos devem identificar para cumprir os objetivos do trabalho da auditoria devem ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "extensas, detalhadas e inovadoras;"
+    },
+    {
+     "letra": "B",
+     "texto": "breves, sumarizadas e confidenciais;"
+    },
+    {
+     "letra": "C",
+     "texto": "relevantes, suficientes, confiáveis e úteis;"
+    },
+    {
+     "letra": "D",
+     "texto": "parcialmente factuais e geralmente apropriadas;"
+    },
+    {
+     "letra": "E",
+     "texto": "inovadoras, confidenciais e ocasionalmente verificadas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 3,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "821785cc92a099bd2a0481b26b3e0dc08b48b9fadd73f80cd6250a16a363b53f",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "Curso de Formação para Auditor de Contas Públicas - Avaliação  Tipo 1 ̶ Branca – Página 3",
+   "enunciado": "Conforme estabelecido pelas Normas de Atributos do IPPF 2017 do IIA, a independência e a objetividade são princípios fundamentais para a atividade de auditoria interna. A alternativa que melhor descreve a importância desses princípios é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "promover o uso de tecnologias avançadas para automatizar os processos de auditoria;"
+    },
+    {
+     "letra": "B",
+     "texto": "facilitar a comunicação direta dos auditores internos com todos os funcionários da organização;"
+    },
+    {
+     "letra": "C",
+     "texto": "garantir que os auditores internos participem de treinamentos regulares sobre normas contábeis;"
+    },
+    {
+     "letra": "D",
+     "texto": "assegurar que os auditores internos possam realizar suas atividades sem influências indevidas e com julgamento imparcial;"
+    },
+    {
+     "letra": "E",
+     "texto": "permitir que os auditores internos sejam diretamente supervisionados pelos gestores das áreas auditadas e participem da execução dos controles relacionados ao objeto da auditoria."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 4,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "845b5a8e2a52e2ad7a13d5eab61bcbc85563a589ad5e39869323acc1bcdd06da",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "Curso de Formação para Auditor de Contas Públicas - Avaliação  Tipo 1 ̶ Branca – Página 3",
+   "enunciado": "De acordo com o Artigo 76 da Constituição do Estado da Paraíba, os Poderes Legislativo, Executivo e Judiciário devem manter, de forma integrada, um sistema de controle interno com a finalidade de:\nI - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado;\nII - comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração estadual, bem como da aplicação de recursos públicos por entidades de direito privado;\nIII - exercer o controle das operações de crédito, avais e garantias, bem como dos direitos e haveres do estado;\nIV - apoiar o controle externo no exercício de sua missão institucional. Com base no texto acima, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os sistemas de controle interno têm como finalidade comprovar a legalidade das operações financeiras;"
+    },
+    {
+     "letra": "B",
+     "texto": "a função principal dos sistemas de controle interno é gerenciar as operações de crédito do setor privado;"
+    },
+    {
+     "letra": "C",
+     "texto": "os responsáveis pelo controle interno não têm a obrigação de informar irregularidades ao Tribunal de Contas do Estado;"
+    },
+    {
+     "letra": "D",
+     "texto": "os sistemas de controle interno dos Poderes Legislativo, Executivo e Judiciário são independentes e não precisam atuar de forma integrada;"
+    },
+    {
+     "letra": "E",
+     "texto": "os sistemas de controle interno devem avaliar a eficácia e eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entidades da administração estadual."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 5,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "5688075966f675eb15e74bbf7fe74d39f515a928dd8f3f52fbfa53c790e9c6c5",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei nº 11.264, de 29 de dezembro de 2018, que estabelece o Sistema Integrado de Controle Interno do Estado da Paraíba, são atribuições do órgão central de controle:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementar políticas públicas em todos os municípios do estado;"
+    },
+    {
+     "letra": "B",
+     "texto": "gerenciar diretamente os recursos financeiros das unidades setoriais;"
+    },
+    {
+     "letra": "C",
+     "texto": "elaborar o planejamento estratégico das secretarias estaduais;"
+    },
+    {
+     "letra": "D",
+     "texto": "supervisionar a execução de contratos de serviços terceirizados;"
+    },
+    {
+     "letra": "E",
+     "texto": "coordenar, direcionar e regulamentar as atividades de controle e avaliar a eficiência e eficácia das unidades setoriais de controle interno."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 6,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "be3fd38d8845d91541fc5893aec6ed10eb308949d1539cb6e412df66191f1c29",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Modelo das Três Linhas desenvolvido e promovido pelo Instituto dos Auditores Internos (IIA), que descreve as responsabilidades distintas e complementares na gestão de riscos dentro de uma organização, o papel da auditoria interna inerente à terceira linha consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerenciar diretamente os riscos operacionais das unidades de negócio;"
+    },
+    {
+     "letra": "B",
+     "texto": "monitorar e revisar continuamente as políticas de recursos humanos;"
+    },
+    {
+     "letra": "C",
+     "texto": "desenvolver e implementar políticas de gerenciamento de riscos para a organização;"
+    },
+    {
+     "letra": "D",
+     "texto": "proporcionar avaliações independentes e objetivas sobre a eficácia dos processos de gerenciamento de riscos, controle e governança, dando apoio à primeira e à segunda linha;"
+    },
+    {
+     "letra": "E",
+     "texto": "supervisionar as atividades operacionais das unidades de negócio, compartilhando os riscos do negócio e participando ativamente da estratégia e definição do apetite ao risco a ser assumido pela organização."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e5f80cf138d10f925a1fc1c3301a2b234d250b2b21108abad4b0b25a4fd9e086",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da abordagem trazida pela ISO 31000, e levando em conta a metodologia de Auditoria da CGE sobre o processo de gestão de riscos, os dois principais fatores considerados para análise do riscos são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "complexidade e custo;"
+    },
+    {
+     "letra": "B",
+     "texto": "probabilidade e impacto;"
+    },
+    {
+     "letra": "C",
+     "texto": "duração e frequência;"
+    },
+    {
+     "letra": "D",
+     "texto": "severidade e localização;"
+    },
+    {
+     "letra": "E",
+     "texto": "origem e consequência."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 8,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "17d1645abdd6b40bbc3c7402a94fee8f47441a5a6e8a119deaffba109c01ddb4",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "Curso de Formação para Auditor de Contas Públicas - Avaliação  Tipo 1 ̶ Branca – Página 4",
+   "enunciado": "De acordo com o Manual de Auditoria da Controladoria Geral do Estado da Paraíba (CGE), a alternativa que melhor descreve o objetivo da auditoria de conformidade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "auxiliar no gerenciamento dos recursos financeiros das unidades auditadas;"
+    },
+    {
+     "letra": "B",
+     "texto": "avaliar o cumprimento dos planos de ação elaborados pelos órgãos auditados para atendimento das recomendações resultantes dos trabalhos de auditoria interna da CGE;"
+    },
+    {
+     "letra": "C",
+     "texto": "identificar oportunidades de melhoria para os objetos auditados, abrangendo todo o espectro das operações e dos processos de negócio, os controles de gestão relacionados e os resultados alcançados;"
+    },
+    {
+     "letra": "D",
+     "texto": "avaliar a aderência de uma área, processo, programa ou sistema específico a políticas, planos, procedimentos, leis, regulamentos, contratos ou outros requisitos que regem a condução do objeto sujeito à auditoria;"
+    },
+    {
+     "letra": "E",
+     "texto": "auxiliar os órgãos e entidades estaduais na estruturação e no fortalecimento da primeira e segunda linhas definidas no Modelo das Três Linhas do Instituto dos Auditores Internos (IIA)10, bem como promover capacitação e orientação às unidades em áreas com oportunidades de melhoria observadas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 9,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "63559882694c2492c218c34fae4336b3066256023f5eb87ce3a2cc4d4f05e606",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ISO 31000 é uma norma internacional que fornece diretrizes para a gestão de riscos em qualquer tipo de organização. Esse normativo, que foi utilizado como base para a elaboração do Manual de Auditoria da CGE, descreve um processo estruturado para gestão de riscos. Nesse processo, a etapa de avaliação de riscos é composta pelas seguintes subetapas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "identificação, análise e avaliação de riscos;"
+    },
+    {
+     "letra": "B",
+     "texto": "elaboração, execução, supervisão e auditoria;"
+    },
+    {
+     "letra": "C",
+     "texto": "planejamento, execução, controle e encerramento dos riscos;"
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolvimento, testes de controle, implementação, verificação e validação dos riscos;"
+    },
+    {
+     "letra": "E",
+     "texto": "identificação, mitigação, revisão, verificação, compartilhamento e comunicação dos riscos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "9d0ae1a124ded81ee586dd494d1adfb28adb070e7cfbbb498431fd4a0131bcfb",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Auditoria Baseada em Riscos é metodologia adotada pela Controladoria Geral do Estado da Paraíba para alguns tipos de trabalho que realiza. Considerando o tema e seus conceitos, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é possível realizar auditoria interna utilizando-se metodologia baseada em riscos;"
+    },
+    {
+     "letra": "B",
+     "texto": "risco é considerado um evento já materializado que afeta o alcance dos objetivos de uma organização;"
+    },
+    {
+     "letra": "C",
+     "texto": "auditoria baseada em riscos foca na identificação e avaliação dos riscos relevantes que podem afetar objetivos do objeto do trabalho;"
+    },
+    {
+     "letra": "D",
+     "texto": "os recursos da auditoria baseada em riscos são direcionados para todas as áreas do objeto do trabalho, mesmo aquelas com riscos pouco significativos;"
+    },
+    {
+     "letra": "E",
+     "texto": "o planejamento, a execução, a salvaguarda de ativos, a avaliação dos resultados, a comunicação dos resultados e o follow up são consideradas etapas da auditoria baseada em riscos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 11,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "2e3f611142b230a3be87b77fb9297f659e44ec2a665efdddde5f67da39d06780",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Comumente chamado de “PAINT” na Controladoria Geral do Estado da Paraíba, o Plano ou Planejamento Anual de Auditoria estabelece as áreas e processos em que seus esforços se concentrarão ao longo do ano. Considerando seus conceitos com base no Manual de Auditoria da CGE, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cabe ao Governador do Estado da Paraíba a função exclusiva de aprovar o PAINT referente a cada ano;"
+    },
+    {
+     "letra": "B",
+     "texto": "uma vez aprovado, o conteúdo do PAINT não pode ser revisado ou ajustado durante o ano de sua vigência;"
+    },
+    {
+     "letra": "C",
+     "texto": "a estimativa de recursos para sua execução configura-se uma das etapas a serem realizadas durante a elaboração do PAINT;"
+    },
+    {
+     "letra": "D",
+     "texto": "o PAINT é etapa do Planejamento dos Trabalhos Individuais de Auditoria, mas não considera em sua elaboração metodologia baseada em riscos;"
+    },
+    {
+     "letra": "E",
+     "texto": "na elaboração do PAINT não é permitido considerar a coordenação de atividades e o compartilhamento de informações com outros provedores de serviços de avaliação e consultoria internos e externos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ef79f909f42903ab12df217e9be26bf6e5483b77555a38bdd66d91a7e4917ace",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Planejamento dos Trabalhos Individuais de Auditoria é fase crítica para o alcance dos objetivos dos trabalhos de auditoria interna realizados pela Controladoria Geral do Estado da Paraíba. Com base no que estabelece o Manual de Auditoria da CGE, o conceito corretamente associado à etapa do Planejamento dos Trabalhos Individuais de Auditoria é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a fase de Conhecimento do Negócio é a etapa em que os auditores são escolhidos e alocados para realizar determinado trabalho de auditoria;"
+    },
+    {
+     "letra": "B",
+     "texto": "o mapeamento dos processos é a etapa em que toda a documentação da unidade auditada é solicitada e arquivada pela equipe de auditoria para auxiliar no planejamento dos trabalhos;"
+    },
+    {
+     "letra": "C",
+     "texto": "a segregação de funções é a etapa do Planejamento dos Trabalhos Individuais de Auditoria em que são definidos os objetivos e questões gerais do trabalho, o escopo inicial, o cronograma e os compromissos a serem acordados para a auditoria;"
+    },
+    {
+     "letra": "D",
+     "texto": "a elaboração da Matriz de Objetivos, Riscos e Controles é a etapa que tem por fim identificar, analisar e avaliar quais riscos podem afetar os objetivos e avaliar preliminarmente as atividades de controle associadas para subsidiar a elaboração do programa de trabalho;"
+    },
+    {
+     "letra": "E",
+     "texto": "a Comunicação dos Resultados é a etapa do Planejamento dos Trabalhos Individuais de Auditoria em que são apresentadas as contribuições finais da auditoria para o alcance dos objetivos, promovendo mudanças positivas e agregando valor ao órgão ou entidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 13,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e0964dc9c0339cd7d1695e4f3d51908188ebfde7c9b83718bf76e21a7d58840f",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "Curso de Formação para Auditor de Contas Públicas - Avaliação  Tipo 1 ̶ Branca – Página 5",
+   "enunciado": "A Análise Preliminar do Objeto é etapa do Planejamento dos Trabalhos Individuais de Auditoria, segundo metodologia adotada pela Controladoria Geral do Estado da Paraíba. Com base no que o Manual de Auditoria da CGE estabelece para essa fase, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Matriz de Objetivos, Riscos e Controles deve ser elaborada na etapa de Análise Preliminar do Objeto;"
+    },
+    {
+     "letra": "B",
+     "texto": "os objetivos gerais do trabalho não podem mais ser ajustados no decorrer da auditoria após sua definição na etapa de Análise Preliminar do Objeto;"
+    },
+    {
+     "letra": "C",
+     "texto": "cabe aos gestores da unidade auditada definirem a estimativa de cronograma e a abrangência (escopo) preliminares da auditoria, sem a participação dos auditores;"
+    },
+    {
+     "letra": "D",
+     "texto": "notificação judicial é um dos meios mais comuns adotados pela CGE para solicitar e obter das unidades auditadas as informações necessárias para a Análise Preliminar do Objeto;"
+    },
+    {
+     "letra": "E",
+     "texto": "dentre outras informações e documentos, é importante o levantamento do planejamento estratégico da unidade auditada e das normas internas e externas relacionadas ao objeto da auditoria para a Análise Preliminar do Objeto."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 14,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "1cc33dac847a2c6190587d217cf9d59f029ee3db8a06a28b53ea0c8e3454cfb2",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que identificar os riscos associados a um objeto de auditoria é atividade essencial para a elaboração de uma Matriz de Objetivos, Riscos e Controles, a opção que melhor expressa o conceito de “risco inerente” é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "risco que permanece após a implementação de atividades de controle pelo órgão ou entidade;"
+    },
+    {
+     "letra": "B",
+     "texto": "risco de que um erro ou classificação indevida de materiais que possam constar de uma afirmação não sejam evitados ou detectados tempestivamente pelos controles internos da entidade;"
+    },
+    {
+     "letra": "C",
+     "texto": "risco intrínseco à natureza do negócio objeto da auditoria antes da consideração de ações mitigadoras, ou seja, existe sem que nenhum mecanismo de controle esteja em operação como resposta a ele;"
+    },
+    {
+     "letra": "D",
+     "texto": "possibilidade de expressar opinião inadequada, incorreta ou incompleta sobre o objeto ou que não agregue valor ao auditado, por basear-se em evidências com erros ou irregularidades não detectadas;"
+    },
+    {
+     "letra": "E",
+     "texto": "risco de que procedimentos executados para reduzir o risco de auditoria a um nível aceitavelmente baixo não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "f1b03d3b96b752f93ae0f0d0a1971421e8989f567be753732e483e96f8bd9570",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao ser concluído, o Programa de Trabalho de uma auditoria traz o roteiro com os testes que serão realizados pela equipe de auditores responsável. Com respeito aos conceitos contidos no Manual de Auditoria da CGE referentes aos testes e procedimentos de auditoria, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os auditores, no procedimento de Circularização, recalculam valores contidos em documentos e registros, conferindo sua exatidão;"
+    },
+    {
+     "letra": "B",
+     "texto": "a metodologia adotada pela CGE desconsidera o nível ou magnitude do risco residual para determinar que tipo de teste de auditoria será realizado;"
+    },
+    {
+     "letra": "C",
+     "texto": "os procedimentos de auditoria realizados pelos auditores na fase de execução dos trabalhos são divididos em testes de riscos e procedimentos subjetivos;"
+    },
+    {
+     "letra": "D",
+     "texto": "a natureza é um dos atributos dos testes de auditoria e representa a definição do período apropriado e extensão geográfica dos procedimentos que serão realizados pelos auditores;"
+    },
+    {
+     "letra": "E",
+     "texto": "o procedimento de auditoria conhecido como Análise Documental corresponde ao exame de atos formalizados, de processos físicos e de documentos com o objetivo de comprovar a legitimidade da documentação e as transações nela evidenciadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 16,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "261543ebfde2f265b7b78c3e81f1407c0f71e219f7179ba1bcb4d0a1071c5213",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Obter evidências que possibilitem a elaboração fundamentada dos achados de auditoria, pontos de auditoria e recomendações relevantes é essencial para que o trabalho alcance os resultados esperados. Com base no que o Manual de Auditoria da CGE discorre sobre as evidências relacionadas a suas atividades, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "evidências testemunhais são mais convincentes e relevantes para a auditoria do que as evidências documentais;"
+    },
+    {
+     "letra": "B",
+     "texto": "natureza, escopo, extensão e época são os atributos que as evidências devem possuir para suportar os achados e as conclusões de uma auditoria;"
+    },
+    {
+     "letra": "C",
+     "texto": "inspeção, observação, circularização e indagação são exemplos de evidências relevantes para a formulação de achados de auditoria significativos;"
+    },
+    {
+     "letra": "D",
+     "texto": "a coleta de evidências de auditoria é atividade realizada primordialmente durante a etapa de identificação e avaliação dos riscos inerentes ao objeto auditado;"
+    },
+    {
+     "letra": "E",
+     "texto": "evidências documentais são obtidas quando da utilização da técnica de auditoria de análise documental e têm como exemplos relatórios, memorandos, atas, contratos, ofícios, notas fiscais."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 17,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "a2177a05b140854c65decac5577b46885091134daa41336c927568cb39830ea2",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Elementos indispensáveis para a elaboração do relatório de auditoria e a consequente comunicação dos resultados do trabalho, conforme o Manual de Auditoria da CGE, os achados de auditoria devem possuir os seguintes atributos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "critério, condição, causa e efeito;"
+    },
+    {
+     "letra": "B",
+     "texto": "natureza, extensão, época e escopo;"
+    },
+    {
+     "letra": "C",
+     "texto": "persuasão, suficiência, extensão e natureza;"
+    },
+    {
+     "letra": "D",
+     "texto": "relevância, natureza, fonte, vulnerabilidade;"
+    },
+    {
+     "letra": "E",
+     "texto": "suficiência, confiabilidade, relevância e utilidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "96cadaab8c6f88303302d5912c36d5a1182b363a8a867009841439ff426652c8",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": "Curso de Formação para Auditor de Contas Públicas - Avaliação  Tipo 1 ̶ Branca – Página 6",
+   "enunciado": "As recomendações elaboradas pela equipe de auditoria e entregues para a unidade auditada ao final do trabalho são fundamentais para agregar valor à organização e mitigar os riscos relevantes. Considerando o que dispõe o Manual de Auditoria da CGE sobre o tema, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as recomendações devem ser elaboradas após a apresentação e aprovação do Relatório de Auditoria;"
+    },
+    {
+     "letra": "B",
+     "texto": "as recomendações elaboradas devem ser objetivas, relevantes, possíveis e seus benefícios devem ser superiores aos custos de implementação;"
+    },
+    {
+     "letra": "C",
+     "texto": "circularização, análise documental e vouching são técnicas utilizadas para determinar a causa raiz de um achado de auditoria a fim de auxiliar na elaboração de recomendações;"
+    },
+    {
+     "letra": "D",
+     "texto": "as recomendações devem se concentrar e ser direcionadas para solucionar os problemas decorrentes dos efeitos, consequências e impactos gerados pela materialização dos riscos;"
+    },
+    {
+     "letra": "E",
+     "texto": "as recomendações são elaboradas pela equipe de auditoria com base nas atividades de controle identificadas na fase de Mapeamento do Processo e não podem ser apresentadas à unidade auditada até o encerramento completo dos trabalhos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 19,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5a84658ac5f38f50b37b81b88859e055de8ecc234390f624dd9f7ea4231fbaa0",
+   "cargos": [
+    "Curso de Formação (cgepb23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Comunicação dos Resultados, formalizada na CGE pelo Relatório de Auditoria, é momento crucial que concretiza e reforça o valor da atividade de auditoria interna perante as unidades auditadas. Com base no que estabelece o Manual de Auditoria da CGE, a alternativa que apresenta apenas elementos componentes do Relatório de Auditoria é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Boas práticas, Fluxogramas, Conclusão, Matriz de Riscos;"
+    },
+    {
+     "letra": "B",
+     "texto": "Matriz de Riscos, Limitações, Conhecimento do negócio, Anexos;"
+    },
+    {
+     "letra": "C",
+     "texto": "Fluxogramas, Ordem de Serviço, Constatações/Pontos de Auditoria e Conclusão;"
+    },
+    {
+     "letra": "D",
+     "texto": "Constatações/Pontos de Auditoria, Recomendações de Auditoria, Atas de Reunião e Planejamento do Trabalho;"
+    },
+    {
+     "letra": "E",
+     "texto": "Objetivo e Abrangência do trabalho, Constatações/Pontos de Auditoria, Ponto de discordância indicado pelo auditado, Recomendações de Auditoria."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/curso-de-formacao-para-auditor-de-contas-publicas-avaliacaocform-001-tipo-1.pdf",
+     "numero": 20,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Curso de Formação",
+     "certame": "cgepb23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "3c1dcd37de7b9436985457d3827b521de2b83b678df8fe730139d6c670598e05",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": "• Verifique se seu caderno de questões está completo, sem repetição de questões ou falhas. Caso contrário, notifique imediatamente o fiscal da sala, para que sejam tomadas as devidas providências; • Confira seus dados pessoais, especialmente nome, número de inscrição e documento de identidade e leia atentamente as instruções para preencher o cartão de respostas; • Para o preenchimento do cartão de respostas, use somente caneta esferográfica, fabricada em material transparente, com tinta preta ou azul; • Assine seu nome apenas no(s) espaço(s) reservado(s) no cartão de respostas; • Confira seu cargo, cor e tipo do caderno de questões. Caso tenha recebido caderno de cargo ou cor ou tipo diferente do impresso em seu cartão de respostas, o fiscal deve ser obrigatoriamente informado para o devido registro na ata da sala; • Reserve tempo suficiente para o preenchimento do seu cartão de respostas. O preenchimento é de sua responsabilidade e não será permitida a troca do cartão de respostas em caso de erro cometido pelo candidato; • Para fins de avaliação, serão levadas em consideração apenas as marcações realizadas no cartão de respostas; • A FGV coletará as impressões digitais dos candidatos na lista de presença; • Os candidatos serão submetidos ao sistema de detecção de metais quando do ingresso e da saída de sanitários durante a realização das provas. • Boa sorte!\n\nLíngua Portuguesa",
+   "enunciado": "Observe a seguinte frase do célebre ator e cineasta Woody Allen: Minha mãe tem 95 anos e continua achando que a minha carreira artística é instável e passageira. Ainda quer que eu seja farmacêutico. Assinale a afirmação correta sobre o significado da frase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A frase é uma homenagem do ator à sua mãe, pelas suas qualidades de educadora."
+    },
+    {
+     "letra": "B",
+     "texto": "A informação da idade da mãe serve para mostrar certa fragilidade de raciocínio."
+    },
+    {
+     "letra": "C",
+     "texto": "O desejo da mãe de que o autor seja farmacêutico mostra a valorização dessa profissão nos EUA."
+    },
+    {
+     "letra": "D",
+     "texto": "O emprego do verbo “continuar” mostra que a mãe do ator mudou de opinião."
+    },
+    {
+     "letra": "E",
+     "texto": "O fato de a carreira de ator ser considerada “instável” mostra que o filho não teve sucesso na profissão."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 1,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "5407729fe4a7fac1bd096cd219f86dd1ca0ddeaa82980906b21642e8b920f157",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em cada frase abaixo há uma palavra primitiva e outra palavra na forma abreviada correspondente. Assinale a opção em que a indicação da forma abreviada é inadequada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os portugueses trouxeram para a festa um garrafão de vinho verde, mas a garrafa quebrou antes do final do dia."
+    },
+    {
+     "letra": "B",
+     "texto": "Meus pais enviaram-me um cartão-postal da Europa, mas o postal já chegou bastante amarrotado."
+    },
+    {
+     "letra": "C",
+     "texto": "O japonês fabricava queijos na pequena cidade e todos já conheciam os produtos do japa."
+    },
+    {
+     "letra": "D",
+     "texto": "O português da padaria era personagem conhecida no bairro e todos viam no portuga um grande sujeito."
+    },
+    {
+     "letra": "E",
+     "texto": "Os comunistas apareceram como força política numa das eleições, mas os comunas saíram do cenário rapidamente."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 2,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "c21f7e6f76981155c7639a3eb4f21cd326bd341bdb6d79bf722324e9bac56162",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Alguns adjetivos que entram na formação de adjetivos pátrios compostos sofrem abreviação ou modificação quando colocados como primeiro termo. Assinale a opção em que a indicação da forma abreviada ou modificada não corresponde ao local indicado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Portugal: luso."
+    },
+    {
+     "letra": "B",
+     "texto": "Inglaterra: anglo."
+    },
+    {
+     "letra": "C",
+     "texto": "França: franco."
+    },
+    {
+     "letra": "D",
+     "texto": "Alemanha: alemo."
+    },
+    {
+     "letra": "E",
+     "texto": "Espanha: hispano."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 3,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c9096b2e3b95f3be16eafe3cdecb805a4369337e93d882adca42ef465afaa96f",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que o vocábulo sublinhado desempenha a função de advérbio e não de adjetivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O que você faz fala tão alto que não consigo escutar o que você diz."
+    },
+    {
+     "letra": "B",
+     "texto": "Ser novo-rico pode ser ridículo, mas deve ser ótimo."
+    },
+    {
+     "letra": "C",
+     "texto": "Bom é ter fama, melhor é ter dinheiro."
+    },
+    {
+     "letra": "D",
+     "texto": "Eu sou um preguiçoso que trabalha muito."
+    },
+    {
+     "letra": "E",
+     "texto": "Tornar-se pai não é difícil. Ser pai é, com toda certeza."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "bde99634adb34446404501880b0c87c599f2783300b3cd2ad848a4620dc213aa",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os adjetivos podem ser empregados com gradação, nos graus comparativo e superlativo. Assinale a frase que se mostra no grau comparativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O ministro é o mais simpático do grupo."
+    },
+    {
+     "letra": "B",
+     "texto": "O presidente do senado é mais falante que atuante."
+    },
+    {
+     "letra": "C",
+     "texto": "Os batedores de carteira são rapidíssimos."
+    },
+    {
+     "letra": "D",
+     "texto": "Todos os alunos são muito inteligentes."
+    },
+    {
+     "letra": "E",
+     "texto": "Nem todos os secretários são bastante cultos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ],
+   "figuras": [
+    "figuras/fgv/fgv-prefsjc23-guarda-civil-municipal-2-classe-uarda-civil-municipalcnm101-tipo-1-0-pdf-q05.png",
+    "figuras/fgv/fgv-prefsjc23-guarda-civil-municipal-2-classe-uarda-civil-municipalcnm101-tipo-1-0-pdf-q05-2.png"
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9ceac56ef4910349b3ee9ce0c67d32d493bb5b1b0267a183b59f25733456923f",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O pensamento abaixo que mostra vocábulos sublinhados que são antônimos, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pela palavra, o homem é superior ao animal; / pelo silêncio, é superior a ele mesmo."
+    },
+    {
+     "letra": "B",
+     "texto": "As boas notícias podem ser dadas a qualquer hora, / porém as más devem ser dadas pela manhã."
+    },
+    {
+     "letra": "C",
+     "texto": "As boas notícias chegam sempre tarde; / as más, rapidissimamente."
+    },
+    {
+     "letra": "D",
+     "texto": "Respeitemos os lugares-comuns. / Lembremo-nos sempre de que eles já foram ideias originais."
+    },
+    {
+     "letra": "E",
+     "texto": "A dificuldade não está nas notícias atuais, mas em identificar as notícias falsas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 6,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "f342b1ae775ad6bf3a82070f54f49005ea644c3f4d9f015b60a62a4549dea69b",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre senão e se não.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Crer somente no que é possível não é fé, senão simples filosofia."
+    },
+    {
+     "letra": "B",
+     "texto": "Ensina-me a vencer, se puderes; se não, ensina-me a perder bem."
+    },
+    {
+     "letra": "C",
+     "texto": "Só poderei jogar senão chover."
+    },
+    {
+     "letra": "D",
+     "texto": "Só houve um senão no show: o atraso do artista."
+    },
+    {
+     "letra": "E",
+     "texto": "O segredo de se manter jovem é viver honestamente, comer com parcimônia e não mentir senão sobre a idade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0c009933e2457fd504aae94a15649e7c90a1032c43b4302e36db6098eb08d194",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase abaixo em que a palavra “se” é uma partícula expletiva, ou seja, que pode ser retirado da frase sem prejuízo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não se ouve o que nunca foi dito."
+    },
+    {
+     "letra": "B",
+     "texto": "Na Bíblia diz-se a verdade."
+    },
+    {
+     "letra": "C",
+     "texto": "Finalmente comprou-se o carro com que toda a família sonhava."
+    },
+    {
+     "letra": "D",
+     "texto": "Vai-se a primeira pomba despertada logo que rompe a aurora."
+    },
+    {
+     "letra": "E",
+     "texto": "O governo se defende das acusações de fraude."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "50d67961a8c5ed97282cddd6af1a25dca28671e35946f0a02939b8ef3d2ed3e4",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que a repetição das palavras sublinhadas é condenável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nas crises políticas, para o homem honrado, o mais difícil não é o homem honrado cumprir o seu dever e sim saber qual é esse dever."
+    },
+    {
+     "letra": "B",
+     "texto": "Política é a arte de fazer hoje os erros do amanhã, sem esquecer dos erros de ontem."
+    },
+    {
+     "letra": "C",
+     "texto": "Sabes vencer, Aníbal; o que não sabes é aproveitar a vitória."
+    },
+    {
+     "letra": "D",
+     "texto": "A boa notícia é que a guerra do Vietnã acabou. A má notícia é que perdemos. – Repetição com determinantes diferentes"
+    },
+    {
+     "letra": "E",
+     "texto": "O começo de deter uma revolução é no começo, não no fim."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "0f7ece54e179f4cd879b5030b478d3b986a3bb24c57231c760aa03b1bae94759",
+   "cargos": [
+    "Guarda Civil Municipal - 2ª Classe (prefsjc23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que mostra uma visão positiva da vida humana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É difícil a adaptação à vida."
+    },
+    {
+     "letra": "B",
+     "texto": "Como é bom viver, ainda que com grandes dificuldades."
+    },
+    {
+     "letra": "C",
+     "texto": "A vida é um sonho: é o despertar que nos mata."
+    },
+    {
+     "letra": "D",
+     "texto": "Esta vida é uma viagem / pena eu estar / só de passagem."
+    },
+    {
+     "letra": "E",
+     "texto": "Não se pode ser normal e estar vivo ao mesmo tempo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/cnm101-guarda-civil-municipalcnm101-tipo-1_0.pdf",
+     "numero": 10,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Guarda Civil Municipal - 2ª Classe",
+     "certame": "prefsjc23"
+    }
+   ]
+  }
+ ]
+}

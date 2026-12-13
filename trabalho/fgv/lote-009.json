@@ -1,0 +1,1850 @@
+{
+ "lote": "lote-009",
+ "provas": {
+  "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf": {
+   "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+   "ano": 2025,
+   "orgao": "Concurso Público para a Prefeitura de São José dos Campos",
+   "banca": "FGV"
+  },
+  "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf": {
+   "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+   "ano": null,
+   "orgao": "Concurso Público para o Tribunal de Contas do Estado do Piauí",
+   "banca": "FGV"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "d7ff0048633653d8babce1c28d4d3566d7f06ad8958ce61e9fa3bf0c50ebf7d5",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas de gerenciamento de bancos de dados, o Controle de Concorrência Multiversão (MVCC) é uma técnica utilizada para gerenciar transações concorrentes de maneira eficiente. A respeito do funcionamento do MVCC, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elimina a necessidade de mecanismos de controle de concorrência e integridade."
+    },
+    {
+     "letra": "B",
+     "texto": "Garante que uma transação possa modificar dados somente se nenhuma outra transação tiver lido esses dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Requer que todas as transações sejam executadas sequencialmente para manter a consistência dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "Permite que existam múltiplas versões dos registros, possibilitando leituras consistentes sem bloquear escritas."
+    },
+    {
+     "letra": "E",
+     "texto": "Usa bloqueios de leitura em nível de registro, assegurando que apenas uma transação possa acessar um registro por vez."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 91,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "aae5afced9b7d2c0c7f148c96ae0839181ed2bf62faac679b13fcd62f5ddb2a7",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados SQL, suponha que existe uma tabela chamada Vendas com as colunas VendaID, VendedorID e ValorVenda. Para listar, sem duplicatas, os VendedorID de todos os vendedores que tenham realizado vendas superiores ao valor de 10.000, poderíamos usar a seguinte consulta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT VendedorID FROM Vendas WHERE ValorVenda > 10000;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT DISTINCT VendedorID FROM Vendas GROUP BY VendedorID HAVING ValorVenda > 10000;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT VendedorID FROM Vendas WHERE SUM(ValorVenda) > 10000;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT VendedorID FROM Vendas"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 92,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "e4ba7885a61e784d9c4f929b262bbf899fb21cbdec55807933fd3be579a37c9e",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": "WHERE MAX(ValorVenda) > 10000\n\nGROUP BY VendedorID;",
+   "enunciado": "Assinale a opção que indica os 3 elementos principais da virtualização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "VMM, kernel e máquina física."
+    },
+    {
+     "letra": "B",
+     "texto": "Container, hipervisor e bare-metal."
+    },
+    {
+     "letra": "C",
+     "texto": "Guest system, firmware e supervisor."
+    },
+    {
+     "letra": "D",
+     "texto": "Guest monitor, hipervisor e máquina virtual."
+    },
+    {
+     "letra": "E",
+     "texto": "Sistema hospedeiro, hipervisor e sistema virtualizado."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 93,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "f4d7b5beafb791669951963a26c96c8a85e902e54158b28dfedd263e18f856f2",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Tribunal de Contas do Estado do Piauí está planejando migrar o seu parque de servidores com o objetivo de reduzir custos, ter acesso a redes privadas de alto desempenho e ainda ter ganhos consideráveis de escalabilidade, flexibilidade e mobilidade. Assinale a opção que apresenta a tecnologia mais adequada para atender a essas necessidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Blockchain."
+    },
+    {
+     "letra": "B",
+     "texto": "Data Warehouse."
+    },
+    {
+     "letra": "C",
+     "texto": "Edge Computing."
+    },
+    {
+     "letra": "D",
+     "texto": "Computação em Nuvem."
+    },
+    {
+     "letra": "E",
+     "texto": "Virtualização de Servidores."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 94,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "e0db3927370f488e1bdac3e04c750046d101c879b7f07330edf5df53a4fb2cff",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": "WHERE MAX(ValorVenda) > 10000\n\nGROUP BY VendedorID;",
+   "enunciado": "Leia o trecho a seguir. Esta tecnologia é uma abordagem da automação da infraestrutura baseada em práticas do desenvolvimento de software. Ela enfatiza rotinas consistentes e repetíveis para provisionar e alterar sistemas e suas configurações. Com ela, as mudanças são feitas através do código, e em seguida, a automação é utilizada para testar e aplicar essas alterações nos sistemas. A descrição acima corresponde à",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CI/CD – Continuous Integration / Continuous Delivery."
+    },
+    {
+     "letra": "B",
+     "texto": "IaaS – Infrastructure as a Service."
+    },
+    {
+     "letra": "C",
+     "texto": "TDD – Test Driven Development."
+    },
+    {
+     "letra": "D",
+     "texto": "PaaS – Plataform as a Service."
+    },
+    {
+     "letra": "E",
+     "texto": "IaC – Infrastructure as Code."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 95,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "209cde97cdbe7328c033469ba3953a038537beefbf549b3747d9ad547bdac7f5",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica as ferramentas usadas para monitorar, simultaneamente, componentes da infraestrutura de TI, incluindo servidores, máquinas virtuais e serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Glances e SAR."
+    },
+    {
+     "letra": "B",
+     "texto": "Zabbix e Nagios."
+    },
+    {
+     "letra": "C",
+     "texto": "Pingdom e Nagios."
+    },
+    {
+     "letra": "D",
+     "texto": "Glances e Pingdom."
+    },
+    {
+     "letra": "E",
+     "texto": "SAR (System Activity Report) e Zabbix."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "777bf8e99b30c1f64ed7c11c0c6182762afb217cf3e6783a7e3b24875d5dba7d",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O TCE-PI precisa processar muitas requisições web de usuários simultaneamente, acelerando o processamento no lado do servidor e garantindo que seus serviços continuem funcionando bem, de modo que os computadores que o compõem pareçam um único site lógico para os clientes. Assinale a opção que indica a tecnologia que pode ser empregada para isso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IoT."
+    },
+    {
+     "letra": "B",
+     "texto": "Virtualização."
+    },
+    {
+     "letra": "C",
+     "texto": "Middleware."
+    },
+    {
+     "letra": "D",
+     "texto": "Server Farm."
+    },
+    {
+     "letra": "E",
+     "texto": "Arquitetura peer to peer."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 97,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "fb0cbed13e81dd3b1abd0a1d1a97b4db4a854e9c42e7c32123e6d6965c4ca368",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Hipervisores são gerenciadores de máquinas virtuais que criam e executam máquinas virtuais, permitindo que múltiplos sistemas operacionais sejam executados simultaneamente em uma única máquina física, cada um em sua própria máquina virtual. Alguns tipos de hipervisores são executados sobre um sistema operacional hospedeiro e se comportam como aplicações. Eles não se beneficiam do suporte direto ao hardware e, portanto, têm desempenho inferior aos outros. Assinale a opção que apresenta o hipervisor em questão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tipo 0."
+    },
+    {
+     "letra": "B",
+     "texto": "Tipo 1."
+    },
+    {
+     "letra": "C",
+     "texto": "Tipo 2."
+    },
+    {
+     "letra": "D",
+     "texto": "Firmware."
+    },
+    {
+     "letra": "E",
+     "texto": "Bare-metal."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 98,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "a826f4cda1b8d990f0af43a78f26092d553ce853f2dc858eefbc123142bc1f97",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das soluções mais interessantes utilizadas nos servidores é a construção de sistemas por intermédio de contêineres. Contêineres são unidades leves e portáteis que empacotam uma aplicação e suas dependências (bibliotecas, configurações etc.), permitindo que ela seja executada de forma consistente em qualquer ambiente. Nesse contexto, assinale a opção que apresenta uma característica específica de máquinas virtuais (VMs) em comparação aos contêineres.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Inicialização mais rápida das instâncias."
+    },
+    {
+     "letra": "B",
+     "texto": "Maior isolamento do sistema operacional."
+    },
+    {
+     "letra": "C",
+     "texto": "Uso mais eficiente dos recursos do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "Maior portabilidade entre diferentes ambientes."
+    },
+    {
+     "letra": "E",
+     "texto": "Compartilhamento do kernel do sistema operacional do host."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "a8df6084293690049a02e87774c3ce9af20c69d326205f9daa1f641f4fc211f5",
+   "cargos": [
+    "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã) (tcepi)"
+   ],
+   "textoApoio": null,
+   "enunciado": "DevOps é uma abordagem cultural e prática que integra as equipes de desenvolvimento (Dev) e operações (Ops) para melhorar a colaboração, automatizar processos e acelerar o ciclo de entrega de software. Baseado nessa definição, assinale a opção que indica o princípio que está associado ao DevOps.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Integração contínua e entrega contínua (CI/CD)."
+    },
+    {
+     "letra": "B",
+     "texto": "Separação estrita entre as equipes de desenvolvimento e operações."
+    },
+    {
+     "letra": "C",
+     "texto": "Utilização de infraestrutura física ao invés de ambientes em nuvem."
+    },
+    {
+     "letra": "D",
+     "texto": "Menor colaboração entre equipes para aumentar o foco individual."
+    },
+    {
+     "letra": "E",
+     "texto": "Ciclos de lançamento de software mais longos e controlados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/auditor-de-controle-externo-tec-informacao-infrestrutura-e-seguranca-manha-tipo-1.pdf",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor de Controle Externo - Controle Externo - Específica de Tecnologia da Informação - Infraestrutura e Segurança (Manhã)",
+     "certame": "tcepi"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7d1e4b92ae29d6700952b620dd1a7a9605d2db169bd9631c17bea67de893cfa8",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "• Verifique se seu caderno de questões está completo, sem repetição de questões ou falhas. Caso contrário, notifique imediatamente o fiscal da sala, para que sejam tomadas as devidas providências; • Confira seus dados pessoais, especialmente nome, número de inscrição e documento de identidade e leia atentamente as instruções para preencher o cartão de respostas; • Para o preenchimento do cartão de respostas, use somente caneta esferográfica, fabricada em material transparente, com tinta preta ou azul; • Assine seu nome apenas nos espaços reservados no cartão de respostas; • Confira seu cargo, cor e tipo do caderno de questões. Caso tenha recebido caderno de cargo ou cor ou tipo diferente do impresso em seu cartão de respostas, o fiscal de sala deve ser obrigatoriamente informado para o devido registro na ata da sala; • Reserve tempo suficiente para o preenchimento do seu cartão de respostas. O preenchimento é de sua responsabilidade e não será permitida a troca de cartão de respostas em caso de erro cometido pelo candidato; • Para fins de avaliação, serão levadas em consideração apenas as marcações realizadas no cartão de respostas; • A FGV coletará as impressões digitais dos candidatos na lista de presença; • Os candidatos serão submetidos ao sistema de detecção de metais quando do ingresso e da saída de sanitários durante a realização das provas. • Boa sorte!\n\nConhecimentos Gerais Língua Portuguesa",
+   "enunciado": "As frases abaixo se estruturam com base numa duplicidade de sentidos de um vocábulo ou expressão, com exceção de uma. Assinale-a.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aquele homem e o coração dele não batem bem."
+    },
+    {
+     "letra": "B",
+     "texto": "Estou na meia-idade, difícil vai ser a idade inteira."
+    },
+    {
+     "letra": "C",
+     "texto": "Já que a primeira impressão é a que fica, use uma impressora laser!"
+    },
+    {
+     "letra": "D",
+     "texto": "Não sei se Jesus tinha a Internet em mente quando disse a seus incrédulos discípulos que lançassem suas redes ao mar."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando tudo mais falhar, leia o manual de instruções."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "c15687b8b1e8ed1c5cdc875b11143ce99418bfe6580a5b07a2e23cabe270b0e7",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nas frases abaixo foram sublinhados elementos de coesão, relacionados a termos anteriores. Assinale a frase em que o elemento sublinhado se refere a um termo posterior.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dos patrões, devemos temer tanto sua ira como seu afeto."
+    },
+    {
+     "letra": "B",
+     "texto": "O coração de um homem de Estado deve estar na sua cabeça."
+    },
+    {
+     "letra": "C",
+     "texto": "Por maiores que sejam os reis, eles são o que nós somos."
+    },
+    {
+     "letra": "D",
+     "texto": "A caneta que nomeia é a mesma que demite."
+    },
+    {
+     "letra": "E",
+     "texto": "O plano de governo que não pode ser mudado não presta."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 2,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "351c73df721d14d75868683cc781c973312d2c835bc4d73b89eb907c8b5bbf19",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em todas as frases abaixo há comparações. Assinale a frase em que a comparação é empregada sem explicações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ópera é como uma ostra, que deve: ou ser engolida inteira, ou não engolida de jeito nenhum."
+    },
+    {
+     "letra": "B",
+     "texto": "A vida é como uma peça teatral, só que no teatro os diálogos são melhores."
+    },
+    {
+     "letra": "C",
+     "texto": "Para mim, solo de guitarra é como o latim, uma língua morta."
+    },
+    {
+     "letra": "D",
+     "texto": "Ler Proust é como arar um campo com agulha de crochê, demorado."
+    },
+    {
+     "letra": "E",
+     "texto": "Brasília é como uma colmeia de abelhas: metade fica voando, metade fazendo cera."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 3,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "7be655e651d8808db3a64bd26f6c5f1ede0c175da4b82098a27259ce6e8f98b0",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "• Verifique se seu caderno de questões está completo, sem repetição de questões ou falhas. Caso contrário, notifique imediatamente o fiscal da sala, para que sejam tomadas as devidas providências; • Confira seus dados pessoais, especialmente nome, número de inscrição e documento de identidade e leia atentamente as instruções para preencher o cartão de respostas; • Para o preenchimento do cartão de respostas, use somente caneta esferográfica, fabricada em material transparente, com tinta preta ou azul; • Assine seu nome apenas nos espaços reservados no cartão de respostas; • Confira seu cargo, cor e tipo do caderno de questões. Caso tenha recebido caderno de cargo ou cor ou tipo diferente do impresso em seu cartão de respostas, o fiscal de sala deve ser obrigatoriamente informado para o devido registro na ata da sala; • Reserve tempo suficiente para o preenchimento do seu cartão de respostas. O preenchimento é de sua responsabilidade e não será permitida a troca de cartão de respostas em caso de erro cometido pelo candidato; • Para fins de avaliação, serão levadas em consideração apenas as marcações realizadas no cartão de respostas; • A FGV coletará as impressões digitais dos candidatos na lista de presença; • Os candidatos serão submetidos ao sistema de detecção de metais quando do ingresso e da saída de sanitários durante a realização das provas. • Boa sorte!\n\nConhecimentos Gerais Língua Portuguesa",
+   "enunciado": "Leia com atenção o texto abaixo. Não há nada tão inverossímil como os acontecimentos da vida real. Leiam, no mesmo jornal, as notícias várias e, logo a seguir, um romance. Verão que o romance é sempre muito claro e muito explicável; tudo o que nele acontece tem uma razão de ser. Mas, das notícias várias, nove em dez são absolutamente incompreensíveis, enquanto um romancista não as retoma para as explicar. Assinale a afirmativa correta em relação à sua estruturação e significação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para que a vida real fosse explicada, seria necessário que seus fatos fossem publicados nos jornais."
+    },
+    {
+     "letra": "B",
+     "texto": "O texto critica a linguagem dos jornais, que não torna explicáveis os fatos da vida real."
+    },
+    {
+     "letra": "C",
+     "texto": "O romance é mais claro que o jornal por não ter compromissos com a verdade."
+    },
+    {
+     "letra": "D",
+     "texto": "O modo de fazer com que os fatos da vida real se tornem explicáveis, é inseri-los num romance."
+    },
+    {
+     "letra": "E",
+     "texto": "Jornal e romances mostram uma coisa em comum: a incapacidade de explicar a vida. Assistente Técnico em Saúde - Técnico de Enfermagem – MANHÃ"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 4,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "2991e86911e89c01c71fa66ab22a1f1495fde16fefb0373036e3ac27bf0fa16f",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "TIPO Branca – PÁGINA 3",
+   "enunciado": "As frases a seguir mostram pronomes relativos sublinhados. Assinale a frase em que o antecedente de um desses pronomes está corretamente indicado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quando se quer muito saber das coisas que se praticavam nos séculos passados, geralmente acaba-se por ignorar as que se praticam no atual. / coisas."
+    },
+    {
+     "letra": "B",
+     "texto": "Nem mesmo chega a ser útil saber o que acontecerá: é muito triste angustiar-se por aquilo que não se pode remediar. / aquilo."
+    },
+    {
+     "letra": "C",
+     "texto": "Nos séculos futuros virá um tempo em que o Oceano romperá as correntes do universo. / séculos futuros."
+    },
+    {
+     "letra": "D",
+     "texto": "É estranho que neste mundo existam poucas pessoas que se conformem com perdas pequenas. / mundo."
+    },
+    {
+     "letra": "E",
+     "texto": "Amo a humanidade – o que eu não consigo suportar são as pessoas. / as pessoas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ],
+   "figuras": [
+    "figuras/fgv/fgv-concursoprefsjc2025ed1-assistente-tecnico-em-saude-tecnico-de-enfermagem-e-tecnico-de-q05.png",
+    "figuras/fgv/fgv-concursoprefsjc2025ed1-assistente-tecnico-em-saude-tecnico-de-enfermagem-e-tecnico-de-q05-2.png"
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "6de0e5f77016d9f02b46c7e18f17ef594d565025917e243629e30fe3f094dc75",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase a seguir em que o uso de dois-pontos (:) está empregado por preceder um esclarecimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Existem duas classes de escritores geniais: os que pensam e os que fazem pensar."
+    },
+    {
+     "letra": "B",
+     "texto": "Há dois tipos de pedestres: os rápidos e os atropelados."
+    },
+    {
+     "letra": "C",
+     "texto": "Só há uma coisa pior do que ser objeto de falatórios: é não sêlo."
+    },
+    {
+     "letra": "D",
+     "texto": "Quando era jovem me diziam: “Você vai ver quando tiver 50 anos”. Tenho 50 anos e ainda não vi nada."
+    },
+    {
+     "letra": "E",
+     "texto": "A obra de arte: uma interrupção do tempo."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "10f48223b531acd247cf6adc2a90bc9c84d30c92bb4debcbc6fd87b81b398024",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe a seguinte frase: A pessoa a quem entregaram a medalha, foi a que a homenageou no discurso de encerramento. Nessa frase há cinco ocorrências do vocábulo “a”, que pertencem a quatro classes gramaticais. Assinale a única classe ausente dessa frase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pronome demonstrativo."
+    },
+    {
+     "letra": "B",
+     "texto": "Pronome pessoal."
+    },
+    {
+     "letra": "C",
+     "texto": "Preposição."
+    },
+    {
+     "letra": "D",
+     "texto": "Substantivo."
+    },
+    {
+     "letra": "E",
+     "texto": "Artigo definido."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "77aba3f05023d99de2432019f6bf0843e9e81c1c4febb78255c4d0c8d6c6886b",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que mostra a função de linguagem predominante nela indicada de forma correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "“Cocota” é um outro nome que se dá à maritaca. / informativa ou referencial."
+    },
+    {
+     "letra": "B",
+     "texto": "Bom dia! Como vai? / fática."
+    },
+    {
+     "letra": "C",
+     "texto": "Guimarães Rosa é originário de Minas Gerais. / conativa."
+    },
+    {
+     "letra": "D",
+     "texto": "Preste atenção ao que está lendo! / emotiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Estou com enorme dor de dente! / metalinguística."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 8,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "d6d3d0831e15257426046ac51f652c6b7c493bc2c98d226c97f8004d047e6ffe",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "TIPO Branca – PÁGINA 3",
+   "enunciado": "Observe o seguinte texto: Ontem à tarde, por 2 kms. na Ave. Copacabana, ocorreu uma passeata que parecia do séc. passado: pessoas de vários gên. desfilaram, durante 2h. com roupas de época durante 2h. Descobriu-se, depois, que se tratava de propaganda de uma loja de roupas que se havia inaugurado no centro do R. de Janeiro. O texto mostra uma série de abreviaturas. Abaixo estão várias normas para a abreviação. Entre elas, assinale a única que foi obedecida.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não se devem abreviar nomes geográficos."
+    },
+    {
+     "letra": "B",
+     "texto": "Símbolos científicos devem ser abreviados sem ponto."
+    },
+    {
+     "letra": "C",
+     "texto": "Formas abreviadas devem terminar em consoante."
+    },
+    {
+     "letra": "D",
+     "texto": "As formas abreviadas devem manter o acento gráfico."
+    },
+    {
+     "letra": "E",
+     "texto": "Formas de medidas não mostram plural na abreviatura."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 9,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "560218b4a80d67179bd20128eefa2116775c8c8a8dfce295da113fdd97d6ccda",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase que mostra a grafia correta da palavra sublinhada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A catedral tinha várias abóbodas esplêndidas."
+    },
+    {
+     "letra": "B",
+     "texto": "Os aborígines nem sempre sobreviveram à colonização."
+    },
+    {
+     "letra": "C",
+     "texto": "A guerra provocou o surgimento de alejados."
+    },
+    {
+     "letra": "D",
+     "texto": "A música era transmitida por auto-falantes nos postes."
+    },
+    {
+     "letra": "E",
+     "texto": "A polícia conseguiu aprender grande quantidade de drogas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 10,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "99373e4ad33dc59da199283ce5e456121e610bbf70ff027c7b8fff59fb4b65ed",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase a seguir em que o vocábulo “abaixo-assinado” deveria estar grafado sem hífen.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O abaixo-assinado foi encaminhado ao governador."
+    },
+    {
+     "letra": "B",
+     "texto": "Os abaixo-assinados eram acompanhados de documentos."
+    },
+    {
+     "letra": "C",
+     "texto": "Todos os abaixo-assinados pertencem à classe militar."
+    },
+    {
+     "letra": "D",
+     "texto": "Todos os abaixo-assinados estão redigidos em inglês."
+    },
+    {
+     "letra": "E",
+     "texto": "Todas as reivindicações estavam no abaixo-assinado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 11,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b7b174714503ea072e6a7004e20a1fe326519913bd06534332c863210b6cc61b",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a frase em que houve troca indevida entre A/À/HÁ.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Toda semana o senador vai à Brasília."
+    },
+    {
+     "letra": "B",
+     "texto": "Os turistas foram inicialmente a Portugal."
+    },
+    {
+     "letra": "C",
+     "texto": "A excursão ocorrerá daqui a duas semanas."
+    },
+    {
+     "letra": "D",
+     "texto": "O museu foi restaurado há pouco tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "Nunca mais voltaremos à Rússia."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 12,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "eff7cb1986646d81d40d962bb4f6ae5dd5d8481ef92d21930904b96472004d13",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a afirmativa que apresenta o uso de parônimos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O desgosto do suor traz o prazer da recompensa."
+    },
+    {
+     "letra": "B",
+     "texto": "O estudo precedente carrega o argumento procedente."
+    },
+    {
+     "letra": "C",
+     "texto": "O veículo mais sonhado, pelos clientes, é o carro."
+    },
+    {
+     "letra": "D",
+     "texto": "O conserto de minha máquina fotográfica será para registrar o concerto no Teatro Municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "Mudar as leis faz modificar, também, a sociedade. Assistente Técnico em Saúde - Técnico de Enfermagem – MANHÃ"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 13,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e086114a9172775e5420bef63f9bcde902b4e757d2c62d781f9eaef5ffa47180",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "TIPO Branca – PÁGINA 4",
+   "enunciado": "Assinale a afirmativa em que ocorre o discurso indireto livre.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O livro foi fechado, a luz foi apagada. O descanso é necessário. Amanhã, vou aproveitar o dia, eu sinto!"
+    },
+    {
+     "letra": "B",
+     "texto": "Platão afirmou: “Uma vida não examinada não merece ser vivida.”."
+    },
+    {
+     "letra": "C",
+     "texto": "O menino fala sobre felicidade como quem tem a experiência de uma longa caminhada."
+    },
+    {
+     "letra": "D",
+     "texto": "O adolescente pensou, pensou, mas decidiu seguir a carreira que lhe traria maior felicidade."
+    },
+    {
+     "letra": "E",
+     "texto": "“Só há um caminho para a felicidade. Não nos preocuparmos com coisas que ultrapassam o poder de nossa vontade.”, filosofou Epicuro."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "97a946e93a14ec248a77d5f3259d6da1130870b7182b14d2898dccbfe207cb9f",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do uso dos estrangeirismos em nossa língua, assinale a opção que estabelece a relação adequada entre o exemplo de estrangeirismo e sua origem correspondente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "buffet: anglicismo."
+    },
+    {
+     "letra": "B",
+     "texto": "a priori: galicismo."
+    },
+    {
+     "letra": "C",
+     "texto": "menu: latinismo."
+    },
+    {
+     "letra": "D",
+     "texto": "outdoor: anglicismo."
+    },
+    {
+     "letra": "E",
+     "texto": "show: galicismo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 15,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "f309ca14321a03029757332374a151ea92a20f5b90de747b3b7aed85d06609bd",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "Raciocínio Lógico Matemático",
+   "enunciado": "Um conjunto A possui 20 elementos e um conjunto B possui 15 elementos. O número de elementos da união dos conjuntos A e B é, no mínimo,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15."
+    },
+    {
+     "letra": "B",
+     "texto": "20."
+    },
+    {
+     "letra": "C",
+     "texto": "25."
+    },
+    {
+     "letra": "D",
+     "texto": "30."
+    },
+    {
+     "letra": "E",
+     "texto": "35."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "c243aac4cd6bb40686c99e91b9c7e90f911fa1ae957a41dfc390107bf8c661e7",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma pesquisa de satisfação feita com 80 pessoas sobre o atendimento em certo posto de saúde teve o seguinte resultado: Conceitos Número de pessoas\n1 - Ótimo 18\n2 - Bom 24\n3 - Regular 15\n4 - Ruim 12\n5 - Não respondeu 11 Para visualizar esse resultado foi construído um gráfico de setores de forma que o ângulo de cada setor seja proporcional à quantidade de pessoas que ele representa. O ângulo central correspondente ao setor 2 é de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "90°."
+    },
+    {
+     "letra": "B",
+     "texto": "96°."
+    },
+    {
+     "letra": "C",
+     "texto": "100°."
+    },
+    {
+     "letra": "D",
+     "texto": "108°."
+    },
+    {
+     "letra": "E",
+     "texto": "120°."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2a488f276003459a168db0f03d55de4d2f2a2a689cb2ec49bba87e81b14e39d0",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ana faz aniversário em janeiro e Bia faz aniversário em março. Em maio de 2025, Bia tinha 2 anos a mais que Ana e a soma das idades delas era de 22 anos. Considerando a idade de uma pessoa como o número de anos completos, em fevereiro de 2032 a soma das idades de Ana e Bia será de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "29 anos."
+    },
+    {
+     "letra": "B",
+     "texto": "34 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "35 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "36 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "37 anos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 18,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "7daa509f0d423865c3e98406007d1fdc989bd5bfcf5a6ac4387678e63fc6ff60",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comprimento de uma volta completa na pista do autódromo de Interlagos é de 4.310 metros. Um carro de corrida completou uma volta nessa pista em 1 minuto e 20 segundos. A velocidade média do carro nessa volta, em quilômetros por hora, foi de, aproximadamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "166 km/h."
+    },
+    {
+     "letra": "B",
+     "texto": "172 km/h."
+    },
+    {
+     "letra": "C",
+     "texto": "180 km/h."
+    },
+    {
+     "letra": "D",
+     "texto": "188 km/h."
+    },
+    {
+     "letra": "E",
+     "texto": "194 km/h. Assistente Técnico em Saúde - Técnico de Enfermagem – MANHÃ"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 19,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "eff1a34ea3d8bb5b133ee54d5ad645b5d8eb947f62e820eedc409079100dbcca",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "TIPO Branca – PÁGINA 5",
+   "enunciado": "Miguel é um garoto que sempre mente. Miguel tem várias camisetas e, certo dia, vestiu uma delas para sair e caminhar. Ao sair de casa, disse ao porteiro: “Eu tenho uma camiseta que não é branca”. Nesse caso, é correto concluir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas as camisetas de Miguel são brancas."
+    },
+    {
+     "letra": "B",
+     "texto": "Miguel tem apenas uma camiseta branca."
+    },
+    {
+     "letra": "C",
+     "texto": "Miguel tem apenas uma camiseta e ela não é branca."
+    },
+    {
+     "letra": "D",
+     "texto": "Miguel tem pelo menos duas camisetas que não são brancas."
+    },
+    {
+     "letra": "E",
+     "texto": "Miguel não tem nenhuma camiseta branca."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 20,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "95582f444cfb751c8224eee90061c7c5d423aee51eee6338399fcfa16a2c35c2",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um estacionamento rotativo cobra 15 reais pela primeira hora, 12 reais pela segunda hora e 8 reais por cada hora seguinte. O estacionamento esclarece que qualquer fração de hora é cobrada pela hora inteira. João entrou com seu carro nesse estacionamento às 10h20min de certo dia e saiu às 15h45min. Nesse caso, João pagou a seguinte quantia pelo período estacionado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "32 reais."
+    },
+    {
+     "letra": "B",
+     "texto": "48 reais."
+    },
+    {
+     "letra": "C",
+     "texto": "51 reais."
+    },
+    {
+     "letra": "D",
+     "texto": "55 reais."
+    },
+    {
+     "letra": "E",
+     "texto": "59 reais."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 21,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "1b80c3949d4ba4b8b4e3c1297394ac03da86103d8b20dfc887df823c2234e5f8",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em certo país imaginário e isolado do mundo, o autoritário rei vai abolir todos os domingos a partir do ano de 2026. Assim, cada semana desse país no próximo ano terá apenas seis dias. O ano de 2026 não será bissexto e o dia 1º de janeiro será uma quinta-feira. Nesse país, o último dia do ano de 2026 será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma segunda-feira."
+    },
+    {
+     "letra": "B",
+     "texto": "uma terça-feira."
+    },
+    {
+     "letra": "C",
+     "texto": "uma quarta-feira."
+    },
+    {
+     "letra": "D",
+     "texto": "uma sexta-feira."
+    },
+    {
+     "letra": "E",
+     "texto": "um sábado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 22,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "dc0a22457570efe083eecb2d132adcdb84b47629c5a7bb4e08e630132f799a42",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma fila de poltronas de um cinema há 6 poltronas vazias em sequência:\n\nOs irmãos André e Bruno e as amigas Maria, Nina e Paula vão ocupar 5 desses 6 lugares. Entretanto, as amigas querem se sentar juntas, ou seja, uma ao lado da outra. O número de maneiras diferentes em que as 5 pessoas podem se sentar é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "96."
+    },
+    {
+     "letra": "B",
+     "texto": "120."
+    },
+    {
+     "letra": "C",
+     "texto": "144."
+    },
+    {
+     "letra": "D",
+     "texto": "180."
+    },
+    {
+     "letra": "E",
+     "texto": "216."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c3c6305f3cfd77a117c47f2a13dd3452fca60cd70c9b02890936bd566a2b25e0",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma caixa há duas bolas brancas, duas bolas pretas e duas bolas vermelhas, todas do mesmo peso e tamanho. São retiradas, aleatoriamente, duas bolas. A probabilidade de que essas bolas sejam de cores diferentes é de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "60%."
+    },
+    {
+     "letra": "B",
+     "texto": "72%."
+    },
+    {
+     "letra": "C",
+     "texto": "75%."
+    },
+    {
+     "letra": "D",
+     "texto": "80%."
+    },
+    {
+     "letra": "E",
+     "texto": "90%."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "00aa896d1939085fcc4b928450a6ca1ed5fd8d037aa64956e9dfe6d0ac52a645",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Fernando, Gilberto e Hugo são funcionários da prefeitura. Um é médico, outro é contador e outro é diretor. São verdadeiras as afirmações: • Fernando é mais velho do que o contador. • Gilberto é médico. • Hugo não é o mais novo. Nesse caso, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fernando é o contador."
+    },
+    {
+     "letra": "B",
+     "texto": "o médico é mais velho do que Hugo."
+    },
+    {
+     "letra": "C",
+     "texto": "Hugo é mais velho do que o diretor."
+    },
+    {
+     "letra": "D",
+     "texto": "o médico não é Gilberto."
+    },
+    {
+     "letra": "E",
+     "texto": "o diretor é mais velho do que Gilberto."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "15d3755ba83a660f92cf8b555eeacc9d57d22b275afb1ed0631ab73720421070",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "Atualidades",
+   "enunciado": "Segundo o diretor do Instituto Butantan, as doenças tropicais negligenciadas são como uma grande síndrome. Elas são causadas por parasitas, vírus, bactérias e fungos, sendo mais comuns em regiões tropicais ou subtropicais, principalmente em países de baixa renda. Essas doenças têm consequências devastadoras, não só para a economia das comunidades afetadas, mas também para o país como um todo. Dentro dessas doenças tropicais, temos várias categorias, como hanseníase, tuberculose, malária, filariose linfática e esquistossomose, entre outras. Fonte: https://www.nexojornal.com.br/ A respeito dos impactos humanos e sociais das doenças tropicais negligenciadas, avalie as afirmativas a seguir. I. Elas agravam a situação de comunidades que já vivem na pobreza, pois impactam a produtividade dos indivíduos afetados.\nII. Elas geram estigma, isolamento social, além de uma perda de sensação de pertencimento, comprometendo a autoestima dos indivíduos afetados e dificultando seu acesso a direitos básicos como educação, trabalho e saúde.\nIII. Elas são objeto privilegiado do interesse das grandes indústrias, que buscam desenvolver métodos de prevenção e tratamento, uma vez que há um grande volume de pessoas afetadas. Está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. Assistente Técnico em Saúde - Técnico de Enfermagem – MANHÃ"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "51451e13e2d99bcb4b0647be10ee260a5efbff0a1207e0d3d9f40bd6e6b4f146",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": "TIPO Branca – PÁGINA 6",
+   "enunciado": "A possibilidade de conflitos no Oriente Médio, entre Israel e Irã, por exemplo, pode gerar um eventual bloqueio do Estreito de Ormuz. A respeito do impacto de um possível bloqueio nesse corredor marítimo, é correto afirmar que ele poderá",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diminuir a oferta mundial de petróleo e gás, levando ao aumento dos custos de energia, afetando toda a cadeia de produção, com insumos e logística mais caros."
+    },
+    {
+     "letra": "B",
+     "texto": "desviar a exportação de petróleo bruto e gás natural dos países do Golfo Pérsico para a Rússia e o Mar Negro, como rota alternativa."
+    },
+    {
+     "letra": "C",
+     "texto": "redirecionar a Quinta Frota americana, com sede no Havaí (Pacífico), para o Oriente Médio, para monitorar e proteger a navegação no Golfo Pérsico."
+    },
+    {
+     "letra": "D",
+     "texto": "gerar instabilidade regional, afetando o transporte marítimo de automóveis, maquinários e eletrônicos europeus que são escoados para Ásia pelo Estreito de Ormuz."
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar o tráfego de petróleo iraniano com destino à Europa pelo Canal de Suez, com elevação dos custos de transporte para o Irã, e fortalecer o Egito, que passa a obter mais receitas com o uso do canal."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0b562d3d6a3397e31a63fee426daa0b99a1296ccaa16b9c8f5ac29b1ff76a263",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em 2016, o Congresso promulgou a Emenda Constitucional nº 95, conhecida também como “Emenda do teto de gastos”. O teto de gastos foi articulado nos primeiros meses do governo de Michel Temer (2016 a 2018), quando o Brasil passava por uma recessão, marcada, entre outros fatores, pela crise fiscal. Quando foi criado, esse dispositivo objetivava",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a arrecadação do Estado, impondo uma maior tributação para quem atingisse um elevado teto de gastos."
+    },
+    {
+     "letra": "B",
+     "texto": "impor cortes diretamente no orçamento de educação e saúde, substituindo os repasses públicos por investimentos privados."
+    },
+    {
+     "letra": "C",
+     "texto": "restringir as despesas do Estado, para reequilibrar as contas públicas e impedir o crescimento exagerado da dívida pública."
+    },
+    {
+     "letra": "D",
+     "texto": "expandir investimentos públicos em áreas produtivas e congelar os salários do funcionalismo estatal."
+    },
+    {
+     "letra": "E",
+     "texto": "suspender o pagamento da dívida pública até a implementação de reformas fiscais que reduzissem os gastos obrigatórios da União."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "6f800a79259f715e93cc83fd17613723c85fd6712f011d724c3b7c822ce4bb7d",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os dispositivos eletrônicos para fumar (DEF) são conhecidos por vários nomes, cigarros eletrônicos, vapes, pods, entre outros. Nos últimos anos, o Brasil tem observado um crescimento acelerado de seu uso, especialmente entre adolescentes e jovens adultos. Com base nesse cenário, acerca dos impactos sociais e comportamentais do uso de DEF no Brasil, assinale a afirmativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os DEF estão muito difundidos entre adolescentes, pois carecem de regulamentação no país."
+    },
+    {
+     "letra": "B",
+     "texto": "Os DEF são preferidos pelos mais jovens, pois são mais seguros para saúde do que os cigarros comuns."
+    },
+    {
+     "letra": "C",
+     "texto": "Os DEF impactam menos o meio ambiente, pois o seu uso não exala vapor tóxico."
+    },
+    {
+     "letra": "D",
+     "texto": "Os DEF são inofensivos, pois não têm a fumaça que, quando inalada, afeta os pulmões."
+    },
+    {
+     "letra": "E",
+     "texto": "Os DEF utilizam vários sabores, o que facilita a iniciação ao tabagismo e atrai novos consumidores, em especial o público jovem."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 29,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b89b98a2d1d7ae47002dee6f70f3ac5e177d6e5e6d6ab30f532180fea702e268",
+   "cargos": [
+    "Assistente Técnico em Saúde - Técnico de Enfermagem (concursoprefsjc2025ed1)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em Bilbao, entre fevereiro e junho de 2025, o Museu Guggenheim apresentou a exposição “Tarsila do Amaral. Pintando o Brasil moderno”, reafirmando a relevância e a atualidade do modernismo brasileiro no cenário artístico internacional. Sobre o legado do modernismo brasileiro, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) Em meados do século XX, a Poesia Concreta, o Cinema Novo e a Tropicália desdobraram com originalidade as contribuições da geração modernista, ao pensar os desafios envolvidos na construção de uma arte moderna e ao mesmo tempo nacional/periférica.\n( ) No século XXI, a noção de antropofagia cultural da primeira geração de modernistas tem sido retomada criticamente, sobretudo por artistas indígenas que buscam colocar as populações originárias como sujeitos da experiência e da criação estética.\n( ) Na atualidade, muitas das motivações centrais do modernismo de 1922, como a crítica ao conservadorismo, a reinvenção das formas artísticas e a busca de uma identidade brasileira plural, seguem presentes no debate artístico e cultural. As afirmativas são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "F – V – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – V – V."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://conhecimento.fgv.br/sites/default/files/concursos/assistente-tecnico-em-saude-tecnico-de-enfermagemcnm101-tipo-1.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Técnico em Saúde - Técnico de Enfermagem",
+     "certame": "concursoprefsjc2025ed1"
+    }
+   ]
+  }
+ ]
+}
