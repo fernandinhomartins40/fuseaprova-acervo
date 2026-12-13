@@ -22,6 +22,8 @@ for q in lote['questoes']:
         else:
             apoios[a] = q['numero']
             print('APOIO:', a)
+    for f in q.get('figuras') or []:
+        print('FIGURA:', f)  # PNG recortado pelo coletor, relativo à raiz do acervo
     print(q['enunciado'])
     for alt in q['alternativas']:
         print(f"{alt['letra']}) {alt['texto']}")

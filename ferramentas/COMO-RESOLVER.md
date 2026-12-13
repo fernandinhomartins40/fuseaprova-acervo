@@ -7,7 +7,7 @@ gabarito **nunca** mudam; só questões novas entram; nada de PDF no repositóri
 ## Layout
 | Pasta | Conteúdo | Quem grava |
 |---|---|---|
-| `trabalho/B/lote-NNN.json` | até 40 questões **com** gabarito: `provas{url:{cargo,ano,orgao}}` e `questoes[]` (`numero, textoApoio, enunciado, alternativas[{letra,texto}], gabaritoOficial, anulada, conflito, avisos, ocorrencias[{url,numero,gabarito,anulada}]`) | script de extração (futuro `crawler extrair`) |
+| `trabalho/B/lote-NNN.json` | até 40 questões **com** gabarito: `provas{url:{cargo,ano,orgao}}` e `questoes[]` (`numero, textoApoio, enunciado, alternativas[{letra,texto}], gabaritoOficial, anulada, conflito, avisos, ocorrencias[{url,numero,gabarito,anulada}]`) | coletor Python (`coletor/coletor.py tudo`, ver `coletor/LEIA-ME.md`) |
 | `cego/B/lote-NNN.json` | o mesmo, sem gabarito | `ferramentas/cegar.py` |
 | `enriquecido/B/lote-NNN.json` | a resolução | você |
 | `lotes/B/lote-NNN.json` | pacote `fuse-aprova/conteudo@1`, o que o `conteudo:aplicar` lê | `ferramentas/pacote.py` |
@@ -17,6 +17,8 @@ gabarito **nunca** mudam; só questões novas entram; nada de PDF no repositóri
 1. Em `FILA.json`, pegue até 5 itens `extraido` da banca (o primeiro da lista). Se a semana já passou do teto no `CUSTO.md`, pare.
 2. Gere o lote cego (se ainda não existe): `python -I -X utf8 ferramentas/cegar.py RAIZ B lote-NNN`.
 3. **Resolva às cegas:** `python -I -X utf8 ferramentas/mostrar.py RAIZ B lote-NNN`. Não abra `trabalho/` antes de terminar.
+   Linha `FIGURA:` é o recorte em PNG da imagem da questão (em `figuras/B/`): abra e confira se está completo.
+   Sem recorte legível e a questão depende da imagem: `img:true`.
 4. Escreva `enriquecido/B/lote-NNN.json`: `{"assuntosNovos":[{disciplina,slug,nome}], "questoes":[...]}`, uma entrada por questão, com:
    `n` posição, `r` resposta própria, `d` disciplina, `a` assunto (slug existente), `ar` áreas (só em `especificos`),
    `f` dificuldade 1 a 3, `di` dica, `ex` explicação, `db` dica de bolso, e quando couber `img` (depende de imagem),
