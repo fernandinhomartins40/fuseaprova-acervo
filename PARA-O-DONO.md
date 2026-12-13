@@ -21,3 +21,9 @@ O `bancas.json` diz que a FAU é a "Fundação de Apoio Universitário", em www.
 
 ## 2026-12-13 — fontes.json com páginas não conferidas
 As 13 páginas de inscrições abertas (PCI e as 6 bancas de prioridade 1) vieram de busca na web, porque o proxy desta sessão não abre esses sites. Todas estão com `verificado: false`. Elas precisam ser lidas uma vez (no Actions ou por você) antes de o radar usá-las.
+
+## 2026-12-13 — Push na main do fuseaprova faz deploy
+O `deploy.yml` roda o deploy completo em todo push na main, até quando só muda um `.md`. Por isso, a partir de agora o código do fuseaprova vai só por PR, e você decide quando entra (o merge é o deploy). As marcações da fila também vão no PR. Se quiser que um push só de docs não faça deploy, dá para pôr `paths-ignore: ['docs/**', '**/*.md']` no `push` do `deploy.yml` (não mexi: workflows são seus). Também vi o deploy de f932177 falhar no passo "Preparar SSH", antes de chegar na VPS; a produção não foi tocada.
+
+## 2026-12-13 — Um PR por etapa
+O `PROMPT-DUET-PUBLICACAO.md` pede um PR por etapa. A etapa 1 é o PR #2 (branch `claude/project-thread-vjc8kw`). A etapa 2 vai num PR empilhado (branch `claude/project-thread-vjc8kw-etapa2`, com base no da etapa 1). Faça o merge na ordem: primeiro o #2, depois o da etapa 2.
