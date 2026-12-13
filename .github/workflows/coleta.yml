@@ -90,11 +90,11 @@ jobs:
           git config user.name "coleta-acervo[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # git add aborta inteiro se um dos caminhos ainda não existe: só adiciona os que existem.
-          for p in catalogo FILA.json trabalho figuras CUSTO.md bancas.json; do
+          for p in catalogo FILA.json trabalho figuras CUSTO.md bancas.json PARA-O-DONO.md; do
             if [ -e "$p" ]; then git add -A "$p"; fi
           done
           git reset -q -- '*.pdf' || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -q -m "chore(coleta): coleta automática de $(date -u +%Y-%m-%d)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin main && exit 0; sleep 10; done
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin main && exit 0; sleep 10; done
           exit 1
