@@ -93,3 +93,9 @@ def test_texto_sobreposto(tmp_path):
 
     assert pdf.sobreposto(gerar('ruim.pdf', True))
     assert not pdf.sobreposto(gerar('bom.pdf', False))
+
+
+def test_ligadura_fi_fl_partida():
+    assert pdf.ligaduras('a fi nalidade, identifi cação e refl exão') == 'a finalidade, identificação e reflexão'
+    assert pdf.ligaduras('o wi-fi está') == 'o wi-fi está'
+    assert pdf.ligaduras('signi\ufb01 cativa') == 'significativa'

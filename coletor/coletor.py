@@ -209,17 +209,25 @@ class Coleta:
             acervo.mudar_estado(item, 'revisao', 'prova de certo/errado (estilo Cebraspe): tratada à parte')
             return None
         cad = extrair.parse_caderno(texto_c)
-        texto_g = pdf.texto(cam_g, layout=True)[0]
-        gab = gabarito.parse_gabarito(texto_g)
-        if gab['preliminar'] and not gab['definitivo']:
-            acervo.mudar_estado(item, 'descoberto', 'sem definitivo', urlGabarito='')
-            self.r['sem_definitivo'] += 1
-            return None
-        try:
-            resp = respostas(texto_g, gab, texto_c, cad, item.get('cargo'))
-        except gabarito.ErroGabarito as e:
-            acervo.mudar_estado(item, 'revisao', f'pareamento: {e}'[:300])
-            return None
+        if item['urlGabarito'] == item['urlCaderno']:
+            # A banca publica a prova definitiva com a correta marcada (NC-UFPR): as marcas são o gabarito.
+            marcas = cad.get('marcas') or {}
+            if len(marcas) < 0.9 * max(1, len(cad['questoes'])):
+                acervo.mudar_estado(item, 'revisao', f'gabarito marcado na prova: só {len(marcas)} marcas em {len(cad["questoes"])} questões')
+                return None
+            resp = {n: {'letra': l, 'anulada': False, 'alterada': False, 'bruto': l} for n, l in marcas.items()}
+        else:
+            texto_g = pdf.texto(cam_g, layout=True)[0]
+            gab = gabarito.parse_gabarito(texto_g)
+            if gab['preliminar'] and not gab['definitivo']:
+                acervo.mudar_estado(item, 'descoberto', 'sem definitivo', urlGabarito='')
+                self.r['sem_definitivo'] += 1
+                return None
+            try:
+                resp = respostas(texto_g, gab, texto_c, cad, item.get('cargo'))
+            except gabarito.ErroGabarito as e:
+                acervo.mudar_estado(item, 'revisao', f'pareamento: {e}'[:300])
+                return None
         boas, ruins, erro = extrair.aproveitar(cad['questoes'], resp)
         if erro:
             acervo.mudar_estado(item, 'revisao', f'extração: {erro}'[:300])

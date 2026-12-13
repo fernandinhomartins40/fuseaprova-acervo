@@ -75,6 +75,8 @@ def detectar_bloqueio_html(html: str):
         return ('captcha', 'reCAPTCHA')
     if re.search(r'class=["\'][^"\']*h-captcha|hcaptcha\.com/1/api\.js', h):
         return ('captcha', 'hCaptcha')
+    if re.search(r'awsWafCookieDomainList|AwsWafIntegration|awswaf\.com', h):
+        return ('desafio', 'desafio do AWS WAF')
     titulo = re.search(r'<title[^>]*>(.*?)</title>', h, re.I | re.S)
     if (titulo and re.match(r'\s*(Just a moment|Attention Required|Um momento)', titulo.group(1), re.I)) \
             or re.search(r'cf-chl-|cf_chl_opt|__cf_chl_', h):

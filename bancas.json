@@ -56,11 +56,11 @@
       "robots_permite": true,
       "verificado": true,
       "prioridade": 1,
-      "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos/fase/encerrado (448 eventos, 2014-2026) e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Prova de certo/errado vai para revisão no extrator atual.",
+      "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos (todas as fases: Novos, Inscrições Abertas, Em Andamento e Encerrados; PF 2025 e TCU 2025 ainda estão em 'Em Andamento') e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Cobre 2021-2026 (INSS, PF, PRF, TCU, Bacen, Serpro, CNU-judiciário, Petrobras, Banrisul...). Prova de certo/errado: o app aceita como A) Certo / B) Errado; a extração é feita à parte.",
       "onda": 3,
       "coleta": {
-        "max_certames": 40,
-        "ano_minimo": 2014
+        "max_certames": 400,
+        "ano_minimo": 2021
       },
       "verificado_em": "2026-12-13"
     },
@@ -111,14 +111,20 @@
         "nacional"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 3,
-      "observacoes": "Bancos e estatais; risco jurídico semelhante à FGV.",
-      "onda": 3
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 1,
+      "observacoes": "Portal novo: API JSON pública concursos.cesgranrio.org.br/api/PortalEventos e /PortalEventoConteudos/publico/<id> (2023-2026: Caixa, BNDES, BNB, BASA, BANESE, Transpetro, IPEA, CMB, UNEMAT, PC-AP...); concursos anteriores (BB 2021/2022, Banrisul 2022, Caixa 2021, CFC, AgeRio...) pelas páginas www.cesgranrio.org.br/concurso/<slug>/ que linkam PDFs em inscricao.cesgranrio.com.br/storage.ashx?file=pdf/... (só o PDF; a home do host pede reCAPTCHA e não é tocada). Adaptador coletor/bancas/cesgranrio.py. CPNU 2024 (CNU) fica em cpnu.cesgranrio.org.br, que exige login: fora. Gabarito 'definitivo' = título com final/definitivo/após recurso/alterado.",
+      "onda": 3,
+      "coleta": {
+        "ano_minimo": 2021,
+        "max_certames": 200,
+        "max_paginas": 8
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "ibfc",
@@ -137,7 +143,8 @@
       "observacoes": "Muitas prefeituras e autarquias; costuma publicar provas e gabaritos em PDF.",
       "onda": 3,
       "bloqueada": true,
-      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.ibfc.org.br/."
+      "motivo_bloqueio": "Sonda de 13/12: www.ibfc.org.br e ibfc.org.br respondem HTTP 403 (inclusive o robots.txt). O portal concursos.ibfc.org.br abre e o robots libera (/admin, /painel, /uploads), mas só lista editais e comunicados: os cadernos e gabaritos (Correios 2024, IBGE 2026, EBSERH 2023, TRF5) ficam em anexos.cdn.selecao.net.br (robots 'Disallow: /'), area-candidato-*.ibfc.org.br e sistema-consulta-folha.ibfc.org.br (login) e servidor-arquivos.ibfc.org.br (403). Nada foi baixado. Correios/EBSERH: as páginas do órgão (gov.br/hubrasil, ex-EBSERH) só têm editais, comunicados e resultados, sem caderno.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "idecan",
@@ -211,10 +218,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 1,
       "observacoes": "Muitas prefeituras de MG, RJ, ES e outras.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: abre e o robots libera, mas as ~45 páginas de concurso lidas (2026) publicam só gabaritos preliminares e pós-recursos, nenhum caderno. A lista só mostra os concursos atuais. Reprovada por falta de caderno, não por bloqueio.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "fundatec",
@@ -230,10 +240,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Prefeituras do Sul. Em 12/12/2026 respondeu 202 sem conteúdo (provável desafio anti-robô; testado pelo dono): fora por enquanto.",
-      "onda": 1
+      "onda": 1,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: fundatec.org.br responde HTTP 202 com desafio do AWS WAF (awsWafCookieDomainList); o coletor não contorna.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "ibam",
@@ -295,10 +308,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Norte e Centro-Oeste.",
-      "onda": 3
+      "onda": 3,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: portal.ibade.selecao.site/edital/ver/N abre e o robots libera, mas 13 páginas amostradas (2022-2026) publicam gabarito e \"espelho da prova\" (resposta do candidato), nenhum caderno. Reprovada por falta de caderno, não por bloqueio.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "cetro",
@@ -437,14 +453,18 @@
         "nacional"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
-      "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false,
+      "robots_permite": true,
+      "verificado": true,
       "prioridade": 3,
-      "observacoes": "Conferir atividade atual.",
-      "onda": 3
+      "observacoes": "Adaptador coletor/bancas/selecon.py (plataforma selecao.net.br, bancas/selecao_net.py): subdomínios selecon e selecon-mt, /index/1|2|3 e /informacoes/N. 124 certames com caderno (2023-2026), 345 cadernos, 175 gabaritos definitivos. Testado em 13/12/2026.",
+      "coleta": {
+        "max_certames": 40,
+        "ano_minimo": 2021
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "iades",
@@ -455,14 +475,18 @@
         "GO"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
-      "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false,
+      "robots_permite": true,
+      "verificado": true,
       "prioridade": 2,
-      "observacoes": "Distrito Federal e Centro-Oeste.",
-      "onda": 3
+      "observacoes": "Adaptador coletor/bancas/iades.py. /inscricao/?v=encerrado|andamento lista ~330 processos; só ~1 em 8 publica o caderno (\"Prova objetiva aplicada em...\"). 24 certames com caderno (2021-2025), 87 cadernos, 28 gabaritos definitivos. Residência e cursos de formação ficam de fora. Testado em 13/12/2026.",
+      "coleta": {
+        "max_certames": 20,
+        "ano_minimo": 2021
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "ibgp",
@@ -476,10 +500,13 @@
       "publica_gabarito_definitivo": null,
       "captcha_ou_login": null,
       "robots_permite": null,
-      "verificado": false,
+      "verificado": true,
       "prioridade": 2,
       "observacoes": "Prefeituras mineiras.",
-      "onda": 2
+      "onda": 2,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: a lista vem de rest/concurso/encerradas (JSON do próprio site); rest/concurso/prova/<id> veio vazio em 12 de 13 certames amostrados (só uma residência médica de 2026 tem prova); só gabaritos. Reprovada por falta de caderno, não por bloqueio.",
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "legalle",
@@ -576,14 +603,18 @@
         "PR"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
-      "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false,
+      "robots_permite": true,
+      "verificado": true,
       "prioridade": 2,
-      "onda": 1,
-      "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar."
+      "observacoes": "Adaptador coletor/bancas/ncufpr.py. /ConcursosAndamento?ano=AAAA -> Concurso?concurso=ID -> provas/definitivo/*.html (cargo -> PDF; o gabarito vem marcado na própria prova, então o PDF entra como caderno e gabarito definitivo). 10 certames 2021-2026, 394 cadernos. Vestibular e processos seletivos da UFPR ficam de fora. Testado em 13/12/2026.",
+      "coleta": {
+        "max_certames": 40,
+        "ano_minimo": 2021
+      },
+      "verificado_em": "2026-12-13"
     },
     {
       "slug": "fauel",
@@ -845,6 +876,72 @@
       "robots_permite": true,
       "publica_caderno": true,
       "publica_gabarito_definitivo": false
+    },
+    {
+      "slug": "igeduc",
+      "nome": "Igeduc",
+      "site": "https://www.igeduc.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "prioridade": 3,
+      "coleta": {
+        "max_certames": 40,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026.",
+      "verificado": true,
+      "verificado_em": "2026-12-13",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false
+    },
+    {
+      "slug": "indepac",
+      "nome": "INDEPAC",
+      "site": "https://www.indepac.org.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "prioridade": 3,
+      "coleta": {
+        "max_certames": 40,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026.",
+      "verificado": true,
+      "verificado_em": "2026-12-13",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false
+    },
+    {
+      "slug": "unioeste",
+      "nome": "Unioeste",
+      "site": "https://www.unioeste.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "prioridade": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: www.unioeste.br/portal/ pede login (formulário com senha, ErroBloqueio).",
+      "verificado": true,
+      "verificado_em": "2026-12-13"
+    },
+    {
+      "slug": "comvest",
+      "nome": "Comvest (Unicamp)",
+      "site": "https://www.comvest.unicamp.br",
+      "uf_atuacao": [
+        "nacional"
+      ],
+      "prioridade": 4,
+      "bloqueada": true,
+      "motivo_bloqueio": "Sonda de 13/12: o robots.txt de www.comvest.unicamp.br proíbe a coleta (Disallow). Além disso é vestibular, não concurso para cargo.",
+      "verificado": true,
+      "verificado_em": "2026-12-13"
     }
   ]
 }
