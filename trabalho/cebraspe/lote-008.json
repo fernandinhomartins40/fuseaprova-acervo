@@ -1,0 +1,1605 @@
+{
+ "lote": "lote-008",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+   "ano": 2026,
+   "orgao": "AGEPAR PR 26",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf": {
+   "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+   "ano": 2026,
+   "orgao": "ALPREV 26",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "44b9064f998b385f9de26a4b28cf1a375b652ab32f2f994871dd19c4fb2c7985",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere às práticas de DevOps, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A integração contínua visa integrar frequentemente as alterações ao código principal, com a execução automatizada de processos de construção e testes para identificar problemas precocemente."
+    },
+    {
+     "letra": "B",
+     "texto": "A implantação de código contínua exige que as equipes realizem implantações em produção em períodos agendados sem intervenção humana."
+    },
+    {
+     "letra": "C",
+     "texto": "DevOps se resume à adoção de ferramentas de automação para desenvolvimento, testes e implantação de software."
+    },
+    {
+     "letra": "D",
+     "texto": "A integração contínua elimina a necessidade de testes automatizados, pois as alterações são integradas frequentemente ao repositório compartilhado."
+    },
+    {
+     "letra": "E",
+     "texto": "A entrega contínua pressupõe que toda alteração aprovada no repositório seja automaticamente implantada em produção, sem possibilidade de intervenção humana."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "73b4677a4f553bc610790b5d690b444d8d9f76d281db208a99002b4a7d26186d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta em relação ao GitLab como ferramenta para versionamento de software e à utilização de tags.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma tag Git só pode ser utilizada pelo usuário que a criou."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma tag Git é necessariamente criada em um branch específico e acompanha automaticamente seus novos commits."
+    },
+    {
+     "letra": "C",
+     "texto": "A criação de uma tag Git altera automaticamente o conteúdo dos arquivos presentes no repositório."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma tag Git substitui a necessidade de utilização de branches para o desenvolvimento paralelo de funcionalidades."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma tag Git pode ser utilizada para marcar um commit específico, o que permite associar esse estado do código a uma versão."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "ad5e7bd6d6a86bdb91bf35ad79bcf550274e5f766282ba9c6463cd910930432e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente expresso o conceito de imagem de contêiner, no contexto do Docker e do Kubernetes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recurso do Kubernetes responsável por expor contêineres para redes externas"
+    },
+    {
+     "letra": "B",
+     "texto": "instância em execução de um contêiner"
+    },
+    {
+     "letra": "C",
+     "texto": "arquivo que armazena exclusivamente os dados gerados por um pod"
+    },
+    {
+     "letra": "D",
+     "texto": "mecanismo responsável por distribuir automaticamente contêineres entre diferentes nós de um cluster"
+    },
+    {
+     "letra": "E",
+     "texto": "pacote imutável que contém arquivos, bibliotecas e configurações necessários para criar um contêiner"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 41,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4784425f50be597e7c98fa463ea77b8cfb02603978a097438552414a4ed76adc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Docker, uma rede bridge",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é uma técnica utilizada pela interface física para conectar contêineres executados em diferentes hosts."
+    },
+    {
+     "letra": "B",
+     "texto": "expõe automaticamente todos os contêineres para a rede externa."
+    },
+    {
+     "letra": "C",
+     "texto": "permite executar contêineres sem utilizar a pilha de rede do host."
+    },
+    {
+     "letra": "D",
+     "texto": "permite a comunicação entre contêineres conectados à mesma rede virtual."
+    },
+    {
+     "letra": "E",
+     "texto": "conecta contêineres diretamente à rede física do host."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "44d904adb55254d2a7b5197b10bf68ca64149c9e97fdf639fafeddfec77131f5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a adoção de mecanismos de segurança em Docker contribui para a redução dos riscos associados à execução de contêineres, julgue os itens a seguir.\n\nI O isolamento proporcionado por contêineres elimina a necessidade da aplicação de atualizações de segurança às imagens utilizadas.\nII O modo --privileged restringe as capacidades do contêiner, por isso deve ser utilizado como mecanismo de segurança.\nIII As capabilities do Linux permitem conceder ao contêiner apenas determinados privilégios, em vez de conceder todos os privilégios administrativos.\nIV O uso de usuários não privilegiados no contêiner pode reduzir o impacto de uma eventual exploração da aplicação.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I e IV estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "47af06653edbc32be78deee968253c255f39599d88e1d74a2cbd0b4de5ccd8d6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização utiliza o ActiveMQ Classic 5 em serviços executados em JVMs distintas. Durante a indisponibilidade total da rede de acesso aos brokers remotos, cada serviço deve continuar recebendo localmente as mensagens produzidas, para posterior encaminhamento quando a comunicação for restabelecida.\n\nNessa situação hipotética, a solução adequada ao requisito consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "empregar o protocolo vm://localhost/foo entre JVMs distintas, de modo a formar um segmento lógico comum para preservar a comunicação durante a interrupção."
+    },
+    {
+     "letra": "B",
+     "texto": "organizar uma topologia peer-to-peer sobre multicast e utilizar esse transporte para conservar o fluxo entre os serviços durante a falha da rede."
+    },
+    {
+     "letra": "C",
+     "texto": "distribuir os clientes entre brokers externos por TCP ou SSL, para eliminar o salto intermediário entre produtores e consumidores durante a indisponibilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "configurar o transporte failover nos clientes e manter localmente as mensagens até que qualquer broker remoto volte a ficar disponível."
+    },
+    {
+     "letra": "E",
+     "texto": "incorporar um broker a cada serviço e utilizá-lo para isolamento por armazenamento e encaminhamento em relação aos brokers remotos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "9cfb1b243893bf38d467c6ac9e899559b094bdb7f5e133620df90da7e194e9b5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma plataforma de comércio eletrônico decomposta nos microsserviços de pedidos, estoque e pagamentos, cada qual com seu próprio repositório de dados, as aplicações clientes devem acessar um único ponto de entrada, sem conhecer a localização dos serviços. O processamento do pedido envolve múltiplas etapas e exige controle centralizado do fluxo, inclusive para determinar as operações de compensação quando uma transação local falhar. A arquitetura não admite o protocolo de confirmação em duas fases.\n\nNessa situação hipotética, a combinação de padrões adequada aos requisitos consiste em empregar API gateway como fachada externa e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gateway Aggregation, compondo-se as respostas dos serviços para o restabelecimento da atomicidade da operação."
+    },
+    {
+     "letra": "B",
+     "texto": "o protocolo 2PC, mantendo-se os participantes preparados até a decisão global emitida pelo coordenador."
+    },
+    {
+     "letra": "C",
+     "texto": "Circuit Breaker, considerando-se a abertura do circuito equivalente à reversão das transações já confirmadas."
+    },
+    {
+     "letra": "D",
+     "texto": "uma Saga orquestrada, cujo coordenador acione transações locais e compensações conforme o estado do fluxo."
+    },
+    {
+     "letra": "E",
+     "texto": "uma Saga coreografada, na qual os participantes reajam a eventos sem controle central do fluxo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "41cc6d8667c439d458288cc2b8ef39c5c9b5add23a10d39a8dd2906c486ca027",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização pretende integrar aplicações desenvolvidas em plataformas heterogêneas segundo uma arquitetura orientada a serviços. Uma integração corporativa deve utilizar mensagens estruturadas com envelope XML padronizado, cabeçalhos extensíveis e possibilidade de vinculação a diferentes protocolos subjacentes. Outra integração deve expor recursos identificáveis, manipulados por meio de representações, mediante interface uniforme e interações sem estado entre cliente e servidor.\n\nNessa situação hipotética, a decisão arquitetural adequada consiste em adotar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SOAP nas duas integrações, pois a orientação a serviços exige envelopes XML e contratos de interface vinculados ao protocolo SOAP."
+    },
+    {
+     "letra": "B",
+     "texto": "REST nas duas integrações, atribuindo-se à interface uniforme a padronização do envelope e o processamento de cabeçalhos por intermediários."
+    },
+    {
+     "letra": "C",
+     "texto": "SOAP na integração corporativa e REST na integração de recursos, considerando-se ambos como possíveis mecanismos de realização dos serviços definidos pela SOA."
+    },
+    {
+     "letra": "D",
+     "texto": "SOAP na integração corporativa e REST na integração de recursos, classificando-se somente a primeira como compatível com uma arquitetura SOA."
+    },
+    {
+     "letra": "E",
+     "texto": "REST na integração corporativa e SOAP na integração de recursos, pois o transporte empregado determina o estilo arquitetural da interface."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "6c3c796cb420c5d5491db9a2249a618c9587eef51b357429f04053aa8abb0797",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização determinou a separação funcional de sua aplicação em dois componentes. O componente X, localizado na camada de borda, recebe requisições HTTP/HTTPS, encerra conexões TLS, entrega arquivos HTML, CSS, JavaScript e imagens, e encaminha as requisições destinadas à API. O componente Y executa componentes de negócio que dependem de gerenciamento declarativo de transações, controles de segurança, pool de recursos e gerenciamento de estado. Para fins do projeto, cada componente deve ser classificado conforme sua responsabilidade predominante.\n\nNessa situação hipotética,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "X deve ser classificado como servidor web e Y deve ser dispensado, transferindo-se transações, segurança e pool de recursos para o mecanismo de proxy reverso."
+    },
+    {
+     "letra": "B",
+     "texto": "ambos os componentes devem ser classificados como servidores web, pois a utilização de HTTP permanece determinante mesmo quando um deles fornece serviços de contêiner."
+    },
+    {
+     "letra": "C",
+     "texto": "X deve ser classificado como servidor de aplicações, por receber requisições externas, e Y, como servidor web, por produzir as respostas encaminhadas aos clientes."
+    },
+    {
+     "letra": "D",
+     "texto": "X deve ser classificado como servidor web, também utilizado como proxy reverso, e Y, como servidor de aplicações, responsável pelos contêineres gerenciados."
+    },
+    {
+     "letra": "E",
+     "texto": "ambos os componentes devem ser classificados como servidores de aplicações, pois terminação TLS e encaminhamento de URLs equivalem à execução gerenciada de componentes de negócio."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ade88b466229486252a12165b8482f09fd55c45af823144d1accdc6307b6f028",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No âmbito da governança da informação e da publicação de dados abertos na administração pública, a escolha do formato de arquivo deve alinhar a estrutura técnica do dado à sua finalidade analítica e operacional. Assinale a opção que apresenta a associação correta entre a classificação estrutural do dado, o formato adotado e sua aplicação técnica primária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As planilhas em formato ODS representam dados não estruturados, caracterizados pela flexibilidade de esquema e pela possibilidade de armazenamento de informações complexas."
+    },
+    {
+     "letra": "B",
+     "texto": "Os arquivos em formato XML constituem dados estruturados, caracterizados pela organização nativa em tabelas de esquema rígido para bancos relacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "Os arquivos multimídia nos formatos MP3 e MP4 representam dados semiestruturados, visto que a presença de metadados em seus cabeçalhos garante sua integração relacional automática."
+    },
+    {
+     "letra": "D",
+     "texto": "Os arquivos em formato Parquet constituem dados não estruturados, caracterizados pela organização em colunas voltada a consultas analíticas em larga escala."
+    },
+    {
+     "letra": "E",
+     "texto": "Os arquivos em formato JSON enquadram-se como dados semiestruturados, caracterizados pela organização hierárquica autodescritiva adequada ao intercâmbio de dados em API web."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "fcfa96467d298e7e8edeb01cfcd2af14d5d31a2b7ba1240a0e3f42f0bdbfcd79",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A aplicação prática da mineração de dados envolve restrições ligadas à qualidade dos conjuntos de dados, à complexidade algorítmica e à interpretabilidade dos modelos gerados. A respeito das limitações técnicas e operacionais associadas a esse processo, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O algoritmo FP-Growth realiza leituras repetidas na base de dados a cada alteração no suporte mínimo por não utilizar estruturas em árvores."
+    },
+    {
+     "letra": "B",
+     "texto": "O algoritmo Apriori garante o processamento em tempo de execução linear ao evitar a geração de candidatos intermediários no banco de dados"
+    },
+    {
+     "letra": "C",
+     "texto": "O modelo Bag-of-Words descarta a ordem do texto e produz vetores cujo tamanho equivale ao total de palavras únicas do vocabulário, gerando alta esparsidade."
+    },
+    {
+     "letra": "D",
+     "texto": "O algoritmo k-means utiliza a mediana dos dados para calcular os centroides, reduzindo o impacto de outliers."
+    },
+    {
+     "letra": "E",
+     "texto": "O algoritmo DBSCAN exige a definição do número de grupos k e pressupõe a formação de clusters esféricos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "735d1b0c78e1b89623281aa4e9348efb06da782304e7bf25c36d78a2da10ffbf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A gestão de big data envolve o fluxo contínuo de dados por meio de pipelines estruturados, desde a ingestão até a disponibilização para análise e consumo, com a utilização de diferentes técnicas de armazenamento e processamento. Considerando os conceitos de ingestão de dados, data lake, ETL (extract, transform, load) e ELT (extract, load, transform), assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ingestão de dados em pipelines pode ocorrer tanto por meio de processamento em lotes (batch) quanto por meio de fluxos contínuos (streaming)."
+    },
+    {
+     "letra": "B",
+     "texto": "No modelo ELT, os dados são transformados antes de serem carregados no ambiente de destino."
+    },
+    {
+     "letra": "C",
+     "texto": "Dados armazenados em sua forma bruta em um data lake prescindem de mecanismos de governança, controle de acesso ou gerenciamento de qualidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Um data lake requer que os dados sejam previamente estruturados e validados segundo um esquema, antes de serem armazenados."
+    },
+    {
+     "letra": "E",
+     "texto": "No modelo ETL, os dados são carregados no ambiente de destino antes da execução das transformações."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "c28bcb996aa4c0cc02c8b40b42f4c4c08c28f34cfa5eead671b34d7e6e075e9b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que, em auditoria regulatória do consumo diário de água (L/hab/dia) de 100 municípios, sejam observados desvio-padrão elevado e valores de média e mediana relativamente próximos, suspeitando-se de que a distribuição seja bimodal, possivelmente refletindo a presença de dois grupos de municípios com padrões distintos de consumo. Nessa situação hipotética, para investigar visualmente a forma global da distribuição e verificar a possível presença de dois ou mais picos de concentração, a representação gráfica apropriada é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gráfico de linhas, pois a conexão sequencial das observações ordenadas permite a distinção de oscilações locais da distribuição e a identificação dos diferentes modos de consumo."
+    },
+    {
+     "letra": "B",
+     "texto": "gráfico de dispersão (scatterplot), pois a distribuição dos pontos ao longo do eixo vertical permite a identificação de agrupamentos e a avaliação simultânea da assimetria da variável."
+    },
+    {
+     "letra": "C",
+     "texto": "gráfico de barras, pois a frequência acumulada dos intervalos de consumo permite a distinção de grupos populacionais e a comparação direta de suas respectivas médias."
+    },
+    {
+     "letra": "D",
+     "texto": "diagrama de caixa (boxplot), pois a mediana, os quartis e os valores extremos permitem a identificação direta da existência de dois grupos distintos na distribuição."
+    },
+    {
+     "letra": "E",
+     "texto": "histograma de frequências, pois a distribuição dos valores em classes permite a visualização da forma empírica dos dados e a identificação de possíveis picos de concentração, sendo necessário considerar que a visualização da multimodalidade pode ser influenciada pela largura das classes."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "e5896481cc568c837a64984182a426ff7197ca1799c12f042bedd67e6364631c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta no que se refere à explicabilidade, responsabilidade (accountability) e mitigação de vieses em sistemas de inteligência artificial aplicados ao processo decisório regulatório.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A responsabilidade jurídica recai sobre o desenvolvedor do software, e o viés estatístico decorre do aumento no tempo de processamento."
+    },
+    {
+     "letra": "B",
+     "texto": "A explicabilidade exige a abertura do código-fonte, ao passo que a responsabilidade administrativa é transferida ao fornecedor privado do modelo preditivo."
+    },
+    {
+     "letra": "C",
+     "texto": "A explicabilidade viabiliza o controle das decisões, a responsabilidade permanece com a autoridade competente e o viés exige atenção à qualidade dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "A responsabilidade institucional exime-se com a automação, ao passo que o viés do algoritmo é neutralizado pela ampliação da complexidade da arquitetura."
+    },
+    {
+     "letra": "E",
+     "texto": "A mitigação de vieses depende da segurança cibernética, ao passo que a explicabilidade é assegurada pela garantia de resultados estritamente determinísticos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "d13b67874c8197001a3bac43322d81498686bb946f274dbf0f2467dbe23c0527",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se os fundamentos, as características, as técnicas e os métodos de business intelligence (BI), é correto afirmar que um sistema de BI em uma organização tem como principal objetivo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permitir o acesso interativo aos dados, bem como a sua manipulação e análise, para a produção de informações aos tomadores de decisão."
+    },
+    {
+     "letra": "B",
+     "texto": "integrar os sistemas legados por meio de interfaces padronizadas de troca de mensagens, de modo a reduzir o custo de manutenção do parque tecnológico."
+    },
+    {
+     "letra": "C",
+     "texto": "assegurar a conformidade regulatória dos dados corporativos por meio de trilhas de auditoria e de controle de acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "automatizar o registro das transações operacionais cotidianas, de modo a assegurar a atomicidade e a integridade de cada operação."
+    },
+    {
+     "letra": "E",
+     "texto": "consolidar os dados transacionais em um único repositório, de modo a eliminar a redundância de dados entre departamentos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "a4e6161d90f045a41703cc2881abe648f41237102c4eb4c3370199a878243031",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura e às aplicações de data warehouse com ETL e OLAP, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A etapa de refresh do data warehouse consiste na propagação, para as fontes operacionais, das alterações efetuadas no repositório analítico."
+    },
+    {
+     "letra": "B",
+     "texto": "No esquema floco de neve (snowflake), as tabelas de dimensão são normalizadas de modo que a hierarquia dimensional passa a ser representada de forma explícita."
+    },
+    {
+     "letra": "C",
+     "texto": "A operação de pivot consiste na seleção de um subconjunto do cubo, ao passo que a operação de slice and dice reorienta a visualização multidimensional dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "Os servidores ROLAP armazenam os dados diretamente em estruturas multidimensionais especializadas, ao passo que os servidores MOLAP se apoiam em sistemas gerenciadores de bancos de dados relacionais."
+    },
+    {
+     "letra": "E",
+     "texto": "A operação de roll-up reduz o nível de agregação dos dados ao longo de uma hierarquia dimensional, ampliando o detalhamento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "ecbafab1299592c25941cf3020bf6e2f3a047e53cbc6dca3c82e73a46da8cbb2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do teorema CAP e do modelo BASE no contexto de banco de dados NoSQL, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A disponibilidade, no teorema CAP, exige que diferentes nós retornem o mesmo valor para uma mesma consulta durante uma partição de rede."
+    },
+    {
+     "letra": "B",
+     "texto": "A tolerância a partições consiste na distribuição horizontal dos registros entre servidores segundo uma chave, técnica denominada sharding."
+    },
+    {
+     "letra": "C",
+     "texto": "Os sistemas que adotam o modelo BASE não podem oferecer atomicidade nem mesmo em operações realizadas sobre um único registro."
+    },
+    {
+     "letra": "D",
+     "texto": "O modelo BASE exige consistência imediata dos dados após cada operação de escrita."
+    },
+    {
+     "letra": "E",
+     "texto": "A consistência eventual admite que diferentes réplicas apresentem temporariamente valores distintos após uma atualização, desde que, na ausência de novas atualizações, elas possam convergir para um estado consistente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c43780795f35a612ab64689c23aa505cf6d9181b5ade847b7f7d26a41be1431a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das tarefas e do processo de mineração de dados (data mining), assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O agrupamento (clustering) consiste em tarefa de natureza descritiva na qual se busca identificar grupos que descrevam os dados, sem que esses grupos sejam previamente conhecidos."
+    },
+    {
+     "letra": "B",
+     "texto": "A sumarização consiste em construir um modelo que estime o valor de uma variável contínua a partir dos demais atributos do conjunto de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "A classificação constitui tarefa descritiva destinada a associar registros a classes previamente definidas, com base nos atributos observados."
+    },
+    {
+     "letra": "D",
+     "texto": "Mineração de dados e descoberta de conhecimento em bases de dados (KDD) são expressões equivalentes, pois ambas designam todo o processo de seleção, pré-processamento, transformação, mineração e interpretação dos dados."
+    },
+    {
+     "letra": "E",
+     "texto": "A detecção de mudanças e desvios consiste em tarefa destinada a estimar valores futuros de uma variável com base em seus valores anteriores."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "9357f74df6f0e64208c98107f4838054cb5225d17298905708a04eeb5e58ae7e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta com base no disposto na Lei Geral de Proteção de Dados Pessoais (LGPD).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O relatório de impacto à proteção de dados pessoais é a documentação do controlador na qual devem constar a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco."
+    },
+    {
+     "letra": "B",
+     "texto": "Considera-se dado pessoal sensível toda informação relacionada a pessoa natural identificada ou identificável."
+    },
+    {
+     "letra": "C",
+     "texto": "Considera-se anonimização toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração."
+    },
+    {
+     "letra": "D",
+     "texto": "Considera-se controlador pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do titular."
+    },
+    {
+     "letra": "E",
+     "texto": "Considera-se autoridade nacional o órgão ou a entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fe09254206ed66521eab6f2858ff21c722e82918ce0dfefbc25b21123abc791e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o previsto na LGPD, constitui fundamento da proteção de dados pessoais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a proteção dos dados para fins acadêmicos."
+    },
+    {
+     "letra": "B",
+     "texto": "a liberdade de expressão, de informação, de comunicação e de opinião."
+    },
+    {
+     "letra": "C",
+     "texto": "a prevalência do interesse público sobre o privado."
+    },
+    {
+     "letra": "D",
+     "texto": "a soberania nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "a solidariedade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "aa6ffb88cbd67a25ee45be72988198c10570097d04e47d672a0e943a322722ae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Consoante o disposto no Decreto estadual n.º 6.474/2020, a competência para orientar os encarregados dos órgãos e entidades quanto à implementação da LGPD é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do encarregado de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "da Procuradoria-Geral do estado."
+    },
+    {
+     "letra": "C",
+     "texto": "do controlador de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "da Controladoria-Geral do estado."
+    },
+    {
+     "letra": "E",
+     "texto": "do Conselho Estadual de Tecnologia da Informação e Comunicação do Paraná (CETIC/PR)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "d2986b537cf6866916d2720b8721f0354a7fccb64ec37640db754c6140f2dafd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 8 (agepar_pr_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que são respectivamente indicados, de acordo com o previsto na Lei n.º 12.527/2011 (Lei de Acesso à Informação), o prazo máximo de restrição de acesso a informação ultrassecreta e uma autoridade competente, no âmbito da administração pública, para a classificação da informação nesse grau de sigilo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "100 anos; presidente da República"
+    },
+    {
+     "letra": "B",
+     "texto": "75 anos; ministro de Estado"
+    },
+    {
+     "letra": "C",
+     "texto": "25 anos; presidente de autarquia"
+    },
+    {
+     "letra": "D",
+     "texto": "15 anos; comandante do Exército"
+    },
+    {
+     "letra": "E",
+     "texto": "25 anos; chefe de missão diplomática permanente no exterior"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/AGEPAR_PR_26/arquivos/C8DDC7043B23429DCEE682A8CF43DCF8AB1662021787C37C2BB1B7B587A4E45A.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 8",
+     "certame": "agepar_pr_26"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "90acff0c2578980c1d52d15f3a66e5b42b12ac5e8826b0ea46f79c4dfc5123f9",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os seguintes itens, relativos às ideias do texto CB1A1 e à sua tipologia.\n\nPredomina no texto a tipologia dissertativa, uma vez que os argumentos e dados estatísticos nele apresentados sustentam a tese proposta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 1,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "da2651600a1179df8ea57a4b8d16d22389729fb87a839ba87ca7bd7caeeea305",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os seguintes itens, relativos às ideias do texto CB1A1 e à sua tipologia.\n\nConclui-se do texto que, na realidade atual do serviço público brasileiro, as desigualdades raciais diminuíram consideravelmente em razão das ações afirmativas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 2,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "af3244fa9aef5f73b319400bd22de10a9407731052b267980c449797ce575d98",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os seguintes itens, relativos às ideias do texto CB1A1 e à sua tipologia.\n\nDe acordo com as informações do texto, a maior participação da população negra na composição demográfica brasileira reflete-se proporcionalmente na ocupação de cargos públicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 3,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "64ebe181be145828651b673482626fa817323dd8735acef5af5e2a57a4ff4e03",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os seguintes itens, relativos às ideias do texto CB1A1 e à sua tipologia.\n\nNo texto, a apresentação dos dados estatísticos tem a função de relativizar a importância das políticas de ações afirmativas voltadas à população negra.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 4,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "e2cf455a8ddaa1ef79760d1c9728068f6f68e3ce97cb9f693bd971a986471760",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os seguintes itens, relativos às ideias do texto CB1A1 e à sua tipologia.\n\nNo primeiro parágrafo, o emprego das aspas em ‘abolição’ sugere que os efeitos do acontecimento histórico a que o vocábulo remete foram limitados, o que se confirma nas informações apresentadas ao longo do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "f5087996585200f3476e91643f4c4b60bd947afec43ecd19de329b8f1561b284",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nSem prejuízo das relações de coesão e coerência textuais, a expressão “Além disso” (último parágrafo) poderia ser substituída pelo vocábulo Ademais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 6,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "ae2f019f15732d6e49da2bae10a45ddb0134af41ce830a612a2abb22702348b4",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nEstariam mantidos a correção gramatical e os sentidos originais do texto caso o primeiro período do primeiro parágrafo fosse reescrito da seguinte forma: Na sociedade brasileira, a completa ausência de políticas de reparação social e econômica para a população negra ocorreram concomitantemente com a “abolição” da escravização dos corpos negros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 7,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "f1b3dd82318162763f1c6ad90110737daf22cab09b38e1c42ab4e72a69750d19",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nA supressão da vírgula empregada após o segmento “profundas desigualdades raciais” (primeiro parágrafo) preservaria tanto a correção gramatical do texto como os seus sentidos originais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 8,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "7d63ce3c4bd9b6f0ab6b8794aa7e6ab4e723a64f5d62b67ea07a65c62d6a5bf4",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nEstariam preservadas a correção gramatical do texto e a coerência de suas ideias caso se substituísse, no último parágrafo do texto, o sinal de dois-pontos, empregado após o termo “sociedade”, por ponto final, feitos os devidos ajustes de letra inicial minúscula e maiúscula no novo período.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "d0e4b8d9789bcea56414b8d479772a2f5910380957c9a02cc0e3318817656e09",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nNo trecho “dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros” (último parágrafo), o conector “embora” expressa ideia de condição e seu emprego justifica a flexão da forma verbal “somassem” no subjuntivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 10,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "1c73c009914d438f09d34a137229ac502a34228a144cfc59780ecf365e816eb5",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nOs segmentos “fruto de muitas lutas e reivindicações dos movimentos negros” (segundo parágrafo) e “os mais elevados na hierarquia do Poder Executivo federal” (último parágrafo) exercem, nas orações em que se inserem, a mesma função sintática.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "fca7af532834badd259d5d492924239c41083a3895419116e804d74ddda9dbf0",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nEstariam mantidas a correção gramatical do texto e a coerência de suas ideias caso o primeiro período do segundo parágrafo fosse reescrito da seguinte forma: As ações afirmativas voltadas para o contexto do serviço público estão entre as recentes políticas destinadas à população negra, que resultam de muitas lutas e reivindicações dos movimentos negros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 12,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "c2926616d3f741b94c9ed41d2938adc5d93eeaf5216cfe4d0b0866699e12821f",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nDada a referência a diferentes normativos legais no último período do segundo parágrafo, a forma verbal “Destacamos” poderia ser corretamente substituída pelo segmento Cabem destacar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 13,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "275ae667bf1725e964e2ad31037b4231309ef3ef0799b2ccc89204c3bcbe059c",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": "Texto CB1A1\n\nA “abolição” da escravização dos corpos negros na sociedade brasileira ocorreu seguida de uma completa ausência de políticas de reparação social e econômica para a população negra. As análises relacionadas às dimensões sociais, políticas e econômicas do cenário brasileiro apontam para profundas desigualdades raciais, decorrentes dessa violação de direitos que as pessoas negras sofreram, sofrem e continuam a sofrer. Entre as recentes políticas de ações afirmativas voltadas para a população negra, fruto de muitas lutas e reivindicações dos movimentos negros, há as voltadas para o contexto do serviço público. Destacamos, nesse âmbito, a Lei n.º 12.711/2012, que reserva vagas para o ingresso no ensino superior federal a estudantes oriundos da rede pública, com recorte para pessoas negras; a Lei n.º 12.990/2014, que determina que 20% das vagas oferecidas nos concursos públicos sejam destinadas a pessoas negras; e, mais recentemente, o Decreto n.º 11.443/2023, que indica a necessidade de reservar 30% de vagas às pessoas negras em cargos e funções de confiança. Mesmo com esses avanços, o cenário do serviço público brasileiro continua a reproduzir, de forma geral, as desigualdades existentes na sociedade: dados de 2018 revelam que, embora as pessoas autodeclaradas negras somassem mais de 56% da população brasileira, somente 36% dos servidores públicos se declaravam negros. Além disso, há uma concentração de servidores negros e indígenas nos cargos de nível mais baixo de escolaridade. A análise dos cargos de direção e assessoramento, os mais elevados na hierarquia do Poder Executivo federal, indica que as mulheres negras ocupam somente 1,25% desses cargos.\n\nENAP. Datathon: desigualdades de gênero no serviço público. Brasília: Enap, 2025, p.12 (com adaptações).",
+   "enunciado": "Julgue os itens subsequentes, acerca de aspectos linguísticos do texto CB1A1.\n\nNo último parágrafo, o segmento “Mesmo com esses avanços” expressa circunstância de concessão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "02672a00226edfbea95c73510b6d0f2f475bb1b7d8d285501017e47be482fdfe",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de raciocínio lógico e analítico, julgue os itens a seguir.\n\nConsidere que os tempos, em dias, de análise de cinco pedidos de aposentadoria tenham sido, respectivamente, 18, 22, 21, 29 e 35. Nessa situação, considerando-se que esses cinco pedidos constituem a população sob análise, o desvio-padrão dos tempos de análise é superior a 7 dias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 15,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "1daa6fd85f4a644a58ae1eaf13f2dac34239742c10ab245602fdc8a4f40de128",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de raciocínio lógico e analítico, julgue os itens a seguir.\n\nConsidere que o fluxo de análise dos pedidos de aposentadoria siga a proposição composta R ↔(P ∧Q), em que P, Q e R são dadas pelas proposições subsequentes. Nesse caso, se a proposição R tiver valor lógico falso, então existem três combinações dos valores lógicos de P e Q que tornam o valor lógico de R ↔(P ∧Q) verdadeiro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 16,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "e5f1090caf636685bbdbd52f62babdb6763e3a323ee523716ad0f6fd1b85f157",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "P: “A documentação apresentada pelo segurado está completa.” Q: “Os dados do segurado no cadastro previdenciário estão regulares.” R: “O pedido de aposentadoria está autorizado para análise.”\n\nConsidere que um mutirão seja formado para analisar pedidos de aposentadoria e eliminar a fila de espera e que, para isso, sejam formados 3 grupos não ordenados e não identificados, cada um com 5 servidores, sendo 2 analistas e 3 técnicos. Considere ainda que, para formar os 3 grupos, há 8 analistas e 10 técnicos disponíveis. Nesse contexto, é correto afirmar que há mais de 50.000 maneiras de formar os 3 grupos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 17,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "bceb28c1630fc0e78298d85e0f907a01845f83ffc9eda8b612adb9606bc68064",
+   "cargos": [
+    "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6 (alprev_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "P: “A documentação apresentada pelo segurado está completa.” Q: “Os dados do segurado no cadastro previdenciário estão regulares.” R: “O pedido de aposentadoria está autorizado para análise.”\n\nNo contexto da lógica proposicional, é correto concluir que o argumento a seguir, apresentado por um segurado enquanto conversava com um técnico previdenciário, é logicamente válido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ALPREV_26/arquivos/3E6570424D99A5B79C8D21E59BF8E0E5C0586B83AA49EB89EE1FD9C5EB866006.pdf",
+     "numero": 18,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS BÁSICOS PARA OS CARGOS 1, 2, 3, 5 E 6",
+     "certame": "alprev_26"
+    }
+   ]
+  }
+ ]
+}

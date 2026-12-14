@@ -1,0 +1,1404 @@
+{
+ "lote": "lote-2072",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 5",
+   "ano": 2022,
+   "orgao": "ANP 22 PSS",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+   "ano": 2022,
+   "orgao": "ANP 22 PSS",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+   "ano": 2022,
+   "orgao": "ANP 22 PSS",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "595216a434c50613a1def345924b872cad1ea1554de23ba310d532ef992405d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Para criar essa tabela, deve-se utilizar a seguinte expressão DDL.\n\nCREATE TABLE colaborador ( id integer primary key, nome varchar(50), chefia integer, constraint fk_colaborador foreign key (id) references colaborador );",
+   "enunciado": "Considerando os conceitos de data warehouse, julgue os itens que se seguem.\n\nEm uma arquitetura controlada pela fonte para a coleta de dados, o depósito de dados envia periodicamente solicitações para novos dados às fontes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "858b3e40c2140821d9554c8b060da530611994e74c2155a5d0362aa45e5df5e1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Para criar essa tabela, deve-se utilizar a seguinte expressão DDL.\n\nCREATE TABLE colaborador ( id integer primary key, nome varchar(50), chefia integer, constraint fk_colaborador foreign key (id) references colaborador );",
+   "enunciado": "Considerando os conceitos de data warehouse, julgue os itens que se seguem.\n\nUm depósito de dados (data warehouse) é um repositório de informações que oferece ao usuário uma única interface consolidada para os dados, o que facilita a escrita e a atualização de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "419400f7b429a8c0bea73ed1c557f17bd1b3bbd60e914ba801e5a86a5e2c60d5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito dos conceitos de normalização, julgue o item subsequente.\n\nCaso um esquema relacional esteja na 4FN, toda a redundância baseada em dependência funcional foi removida, embora outros tipos de redundância ainda possam existir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "bf0020057af75b80a84f825f04efca2a5c6089a94787ce47a373cc2cb35c8a2e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos conceitos de bancos NoSQL e armazenamento orientado a objeto (object store), julgue os itens a seguir.\n\nO armazenamento orientado a objeto se caracteriza por guardar as informações em estrutura de dados na memória de código aberto usando cache e agentes de mensagens com o mecanismo de streaming.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8147b1d297593de440dc198ee8e69c81561ad5b1ce443b046ff9d11ba29dedcd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos conceitos de bancos NoSQL e armazenamento orientado a objeto (object store), julgue os itens a seguir.\n\nA cláusula MATCH permite especificar os padrões que o Neo4j irá procurar no banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 89,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "a705ba752c6146d896096df509f323939be1a0eb701e33f2fe07bedc55336df7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos conceitos de bancos NoSQL e armazenamento orientado a objeto (object store), julgue os itens a seguir.\n\nNos sistemas orientados a documentos NoSQL, como o MongoDB, os novos documentos devem ter elementos de dados que já existem em documentos atuais da coleção.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 90,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "de59633162f2cd45a54cd27b95636a36be8690dbc4df8019f1cf25387de985f6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Considere um modelo de regressão linear múltipla na forma\n\n\u0006 \u0007 \b ,\n\nem que \u0006 representa o vetor de respostas, \b denota a matriz de dados,\n\n\u0002 \u0007 \u0003 \u000e \u0004\n\né o vetor de coeficientes e é o vetor de erros aleatórios independentes e identicamente distribuídos. Admita, ainda, que cada elemento do vetor possui média zero e variância 4. Além disso, considere que \b\u0005 represente a matriz transposta de \b e que a matriz inversa de \b\u0005\b seja\n\n0,2 \u00140,1 0 \u000f\b\u0005\b\u0010\u0006\u0003 \u0007 \u00140,1 0,1 0 \u000e, 0 0 0,1 5 que \b\u0005\u0006 \u0007 5 \u000e e que 1 \u0019\u0002 \u0017 \u0007 \u0018 \u0019\u0003 \u001a \u0019\u0004\n\ndenota o estimador de mínimos quadrados ordinários de .",
+   "enunciado": "Acerca do modelo apresentado, julgue os próximos itens.\n\nA estimativa de mínimos quadrados ordinários para o coeficiente \u0003 é igual a 0.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "457ba2f0f65723b77691dae22fd422345abc0859cb8569bd4a68d02f4f680b54",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Considere um modelo de regressão linear múltipla na forma\n\n\u0006 \u0007 \b ,\n\nem que \u0006 representa o vetor de respostas, \b denota a matriz de dados,\n\n\u0002 \u0007 \u0003 \u000e \u0004\n\né o vetor de coeficientes e é o vetor de erros aleatórios independentes e identicamente distribuídos. Admita, ainda, que cada elemento do vetor possui média zero e variância 4. Além disso, considere que \b\u0005 represente a matriz transposta de \b e que a matriz inversa de \b\u0005\b seja\n\n0,2 \u00140,1 0 \u000f\b\u0005\b\u0010\u0006\u0003 \u0007 \u00140,1 0,1 0 \u000e, 0 0 0,1 5 que \b\u0005\u0006 \u0007 5 \u000e e que 1 \u0019\u0002 \u0017 \u0007 \u0018 \u0019\u0003 \u001a \u0019\u0004\n\ndenota o estimador de mínimos quadrados ordinários de .",
+   "enunciado": "Acerca do modelo apresentado, julgue os próximos itens.\n\nVar \u0019\u0002 \u0007 0,2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "cee4fe724d0cf8a5ae9611ea67066a64e9ab3cbe06f22f4c8909a3d27395b9c7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Considere um modelo de regressão linear múltipla na forma\n\n\u0006 \u0007 \b ,\n\nem que \u0006 representa o vetor de respostas, \b denota a matriz de dados,\n\n\u0002 \u0007 \u0003 \u000e \u0004\n\né o vetor de coeficientes e é o vetor de erros aleatórios independentes e identicamente distribuídos. Admita, ainda, que cada elemento do vetor possui média zero e variância 4. Além disso, considere que \b\u0005 represente a matriz transposta de \b e que a matriz inversa de \b\u0005\b seja\n\n0,2 \u00140,1 0 \u000f\b\u0005\b\u0010\u0006\u0003 \u0007 \u00140,1 0,1 0 \u000e, 0 0 0,1 5 que \b\u0005\u0006 \u0007 5 \u000e e que 1 \u0019\u0002 \u0017 \u0007 \u0018 \u0019\u0003 \u001a \u0019\u0004\n\ndenota o estimador de mínimos quadrados ordinários de .",
+   "enunciado": "Acerca do modelo apresentado, julgue os próximos itens.\n\nA covariância entre \u0019\u0002 e \u0019\u0004 é igual a zero.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ea8fc7db6871a683baf6549cc56a3299b911b9cde89bed87559cb8c98c9268b8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Considere um modelo de regressão linear múltipla na forma\n\n\u0006 \u0007 \b ,\n\nem que \u0006 representa o vetor de respostas, \b denota a matriz de dados,\n\n\u0002 \u0007 \u0003 \u000e \u0004\n\né o vetor de coeficientes e é o vetor de erros aleatórios independentes e identicamente distribuídos. Admita, ainda, que cada elemento do vetor possui média zero e variância 4. Além disso, considere que \b\u0005 represente a matriz transposta de \b e que a matriz inversa de \b\u0005\b seja\n\n0,2 \u00140,1 0 \u000f\b\u0005\b\u0010\u0006\u0003 \u0007 \u00140,1 0,1 0 \u000e, 0 0 0,1 5 que \b\u0005\u0006 \u0007 5 \u000e e que 1 \u0019\u0002 \u0017 \u0007 \u0018 \u0019\u0003 \u001a \u0019\u0004\n\ndenota o estimador de mínimos quadrados ordinários de .",
+   "enunciado": "Acerca do modelo apresentado, julgue os próximos itens.\n\nSe o vetor for constituído por n elementos independentes que seguem uma distribuição normal com média zero e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "bb42fb7efa857cdafdb6c14a7a3600d4292429c4c5f29068ce56f2d4868017ed",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "\u0003 variância 4, então \u0007 ′ se distribui conforme uma distribuição qui-quadrado com n graus de liberdade.\n\nCada elemento do vetor \u0006 possui desvio padrão igual a 2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "ba584632e4ca9ee3dce0ecf59549f592650df18daf73e446cfd8e6969511c738",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que o conjunto de dados {0 , 10 , 4 , 2} represente uma amostra aleatória simples retirada de uma distribuição binomial com parâmetros \u0002 e \u0003 desconhecidos, em que \u0002 é um valor inteiro e 0 < \u0003 < 1, julgue os itens a seguir.\n\nA mediana do conjunto de dados é igual a 5.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "ce5b05ab63a381e870d4058652b435db06f93a2171b2d1a611190f796a6314df",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que o conjunto de dados {0 , 10 , 4 , 2} represente uma amostra aleatória simples retirada de uma distribuição binomial com parâmetros \u0002 e \u0003 desconhecidos, em que \u0002 é um valor inteiro e 0 < \u0003 < 1, julgue os itens a seguir.\n\nA estimativa de máxima verossimilhança para o parâmetro \u0002 é igual a 4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "06cf332ef215a5154b2af386300b3bdaeb24ce9f6685607d5236265f291d9a0d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que o conjunto de dados {0 , 10 , 4 , 2} represente uma amostra aleatória simples retirada de uma distribuição binomial com parâmetros \u0002 e \u0003 desconhecidos, em que \u0002 é um valor inteiro e 0 < \u0003 < 1, julgue os itens a seguir.\n\nO valor 4 representa uma estimativa do produto \u0002 × \u0003.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4be0c569cdc34149b6325a5e0219bdc23071c791878f2e833eebb0a9c0a809b0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que o conjunto de dados {0 , 10 , 4 , 2} represente uma amostra aleatória simples retirada de uma distribuição binomial com parâmetros \u0002 e \u0003 desconhecidos, em que \u0002 é um valor inteiro e 0 < \u0003 < 1, julgue os itens a seguir.\n\nA variância amostral do conjunto de dados é inferior a 14.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "4791ed8d9d14bbdd6248fe4807482131141a2ffe9d7f76cb33207f9dc8da0c6f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que o conjunto de dados {0 , 10 , 4 , 2} represente uma amostra aleatória simples retirada de uma distribuição binomial com parâmetros \u0002 e \u0003 desconhecidos, em que \u0002 é um valor inteiro e 0 < \u0003 < 1, julgue os itens a seguir.\n\nSe um quinto elemento for incluído ao conjunto de dados, a probabilidade de esse elemento assumir valor 1 é igual a \u0003.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "7dcb25335848a3de90e78687e5940afd3e45a09bb4a69c3c08b2a01136975c18",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, considerando conceitos de Python.\n\nConsidere-se o código em Python a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e6500b711c15207d06427891d8d444faf41f0745c7dd571c6d7ea71d954cad00",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "a = [4,5,6] b = a b[2]=9 a.append(7) print(a) print(b)\n\nO resultado da execução desse código é o que se segue.",
+   "enunciado": "[4, 5, 6, 7] [4, 5, 9]\n\nO resultado da execução do código em Python a seguir é 4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "6e850250e0ebc253f27104e034b9fb1ebd082cd521672d2e7139beacfcc5a356",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "teste=[1,2,3,4,2,3,2,1,4,4,5,4] print(max(set(teste),key=teste.count))\n\nO resultado da execução do código em Python a seguir é ANPANPANP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 103,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "aa2c6492d81400acd8dacdebcd0a7e3f29275ef98cfcfa29490b73c4c1680f96",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "a = 3 b = “ANP” print(a * b)",
+   "enunciado": "Julgue os itens a seguir, relativos a conceitos de R.\n\nA execução do seguinte código R retorna 10100 como resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "9ae8d27de9c9d887a2263e385c9743c5d3eceb15326ada214e8ac0cd414b42a1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "funcaoXX <- function(n) { if(n > 1) { funcaoXX(as.integer(n/2)) } cat(n %% 2) } funcaoXX(20)\n\nA execução do seguinte código R resulta em 1000.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "def68e76410cd3ca4678abc7bd37e52dc33549efb33fae19333198a08dd41adc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "sum(rep(5,20))+sum(seq(0,200,25))\n\nConsidere-se o script R que se segue.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "fe0cf7662f513a532ee472a30fc02bf0f854e6aadc121c305d7d8b530efe4167",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "X <- c(0, 19, 205, 34, 506) Y <- X X[2] <- 91 Y[6] <- 71 print(X) print(Y)",
+   "enunciado": "O resultado da execução desse script é o apresentado a seguir. 0 91 205 34 506 0 19 205 34 506 71 A partir de conceitos de VBA (Visual Basic), julgue os itens a seguir.\n\nA tentativa de execução do código VBA a seguir resulta em um erro de compilação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "7c88621507989c54cf38219d399b169174d25e6c7bfb60001d387baef844fcbd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Imports System",
+   "enunciado": "Module Module1 Sub Main() Dim S as Integer Dim T as String S = 6 T = “8” Console.WriteLine(S*T) End Sub End Module\n\nA execução do código VBA apresentado adiante retorna como resultado 5,73.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 108,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "073ecb469a00300d09dd75a18039bb66ee5feb73f61ecd1eb758df40e79a88ef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Imports System\n\nModule Module1 Sub Main() Dim X as Integer Dim Y as Integer Y=100 X = (18/ 3.14) * Y Console.WriteLine(X)",
+   "enunciado": "End Sub End Module Julgue os itens subsequentes, a respeito do Microsoft Power BI.\n\nDirectQuery é a linguagem de consulta de dados do Power BI que faz a conversão de SQL para linguagem de consulta do Power BI.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "eb0fbad661f3b78eae509f4e1b923e6cdea6665b6eb230247d936a182400db91",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Imports System\n\nModule Module1 Sub Main() Dim X as Integer Dim Y as Integer Y=100 X = (18/ 3.14) * Y Console.WriteLine(X)",
+   "enunciado": "End Sub End Module Julgue os itens subsequentes, a respeito do Microsoft Power BI.\n\nA linguagem N do Power BI permite acesso nativo aos bancos de dados que podem ser carregados nos painéis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a0efd43a6bc11b2d3632ea43e2b7f394538cb48f407b0f9e3253ab1159541025",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 5 (anp_22_pss)",
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Russia is making heaps of money from oil, but there is a way to stop that\n\nThe United States and its allies are leaning heavily on economic sanctions to punish Russia for its invasion of Ukraine. But a key element in that strategy, restrictions on Russian oil exports, mostly appears to be causing pain for ordinary people in other countries. European nations, in particular, are causing considerable damage to their own economies without reducing Russia’s oil revenue. Nations seeking to help Ukraine have focused on reducing Russia’s energy exports instead of reducing Russia’s earnings from energy exports. Russia is exporting less oil but, in a perverse twist, it is earning more money. The sanctions have raised prices, more than offsetting the decline in exports. In May 2022, Russia earned 883 million euros per day from oil exports, up from 633 million euros per day in May 2021. New sanctions that the European Union and Britain have agreed to impose on Russia by year’s end are likely to drive oil prices even higher. Some analysts warn that the price for a barrel of oil could exceed $ 200, well above the spike in the early weeks of the war, when oil prices topped out around $ 124.\n\nInternet: <www.nytimes.com> (adapted).",
+   "enunciado": "Based on the text above, judge the following items.\n\nEven though oil prices have soared as a result of the sanctions imposed on Russia, they were not high enought to compensate for Russia’s loss in oil exports.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 114,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_005_01.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 5",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "302b204935ff4c58db9bfb0cd1d0a85b4dc4df4819ad00319abc6676e7316283",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Environmental and economic impacts of crude oil and natural gas production in developing countries\n\nEnvironmental impacts that occur during the production of crude oil would mostly occur from long-term habitat change within the oil and gas field, production activities (including facility component maintenance or replacement), waste management (e.g. produced water), noise (e.g. from well operations, compressor or pump stations, flare stack, vehicle and equipment), the presence of workers and potential spills. The adverse environmental impacts which could happen during production of crude oil and natural gas include: disturbance of wildlife due to noise and human activity; exposure of biota to contaminants; and mortality of biota resulting from collisions against aboveground facilities or with vehicles. The presence of production wells, ancillary facilities and access road reduces habitat quality, disturbs the biota and thus affects ecological resources. Discharge of produced water inappropriately onto soil or into surface water bodies can result in salinity levels becoming too high to sustain plant growth. Wildlife is always prone to have contact with petroleum-based products and other contaminants in reserve pits and water management facilities. Animals could become entrapped in the oil and drown, or they could ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "enunciado": "Internet: <www.core.ac.uk> (adapted). Based on the text, judge the following items.\n\nThe environmental damages potentially caused by the oil and gas industry are many and varied, as there are different possible sources of problems.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "846b42a5cef9e026f49ef2dfbb98695d424a0ba91148ce66b6167f3659149849",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Environmental and economic impacts of crude oil and natural gas production in developing countries\n\nEnvironmental impacts that occur during the production of crude oil would mostly occur from long-term habitat change within the oil and gas field, production activities (including facility component maintenance or replacement), waste management (e.g. produced water), noise (e.g. from well operations, compressor or pump stations, flare stack, vehicle and equipment), the presence of workers and potential spills. The adverse environmental impacts which could happen during production of crude oil and natural gas include: disturbance of wildlife due to noise and human activity; exposure of biota to contaminants; and mortality of biota resulting from collisions against aboveground facilities or with vehicles. The presence of production wells, ancillary facilities and access road reduces habitat quality, disturbs the biota and thus affects ecological resources. Discharge of produced water inappropriately onto soil or into surface water bodies can result in salinity levels becoming too high to sustain plant growth. Wildlife is always prone to have contact with petroleum-based products and other contaminants in reserve pits and water management facilities. Animals could become entrapped in the oil and drown, or they could ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "enunciado": "Internet: <www.core.ac.uk> (adapted). Based on the text, judge the following items.\n\nThe second period of the third paragraph could be correctly rewritten, without change in meaning, as: Disposal of produced water inappropriately onto soil or into surface water bodes can cause salinity levels to become so high that plant growth is no longer sustainable.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 117,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "050f6b82a9f37b65a8634b18d602608c3ae34109df5a9d331550752cb978a74a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Environmental and economic impacts of crude oil and natural gas production in developing countries\n\nEnvironmental impacts that occur during the production of crude oil would mostly occur from long-term habitat change within the oil and gas field, production activities (including facility component maintenance or replacement), waste management (e.g. produced water), noise (e.g. from well operations, compressor or pump stations, flare stack, vehicle and equipment), the presence of workers and potential spills. The adverse environmental impacts which could happen during production of crude oil and natural gas include: disturbance of wildlife due to noise and human activity; exposure of biota to contaminants; and mortality of biota resulting from collisions against aboveground facilities or with vehicles. The presence of production wells, ancillary facilities and access road reduces habitat quality, disturbs the biota and thus affects ecological resources. Discharge of produced water inappropriately onto soil or into surface water bodies can result in salinity levels becoming too high to sustain plant growth. Wildlife is always prone to have contact with petroleum-based products and other contaminants in reserve pits and water management facilities. Animals could become entrapped in the oil and drown, or they could ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "enunciado": "Internet: <www.core.ac.uk> (adapted). Based on the text, judge the following items.\n\nThe last period of the text could be correctly rewritten, without this changing its meaning, as Animals would, then, become entrapped in the oil and drown, or ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 118,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "73e5f885b93760df2d78b9ce28a4aeabf68ede4dd8bbc38606b29314fd40689f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Environmental and economic impacts of crude oil and natural gas production in developing countries\n\nEnvironmental impacts that occur during the production of crude oil would mostly occur from long-term habitat change within the oil and gas field, production activities (including facility component maintenance or replacement), waste management (e.g. produced water), noise (e.g. from well operations, compressor or pump stations, flare stack, vehicle and equipment), the presence of workers and potential spills. The adverse environmental impacts which could happen during production of crude oil and natural gas include: disturbance of wildlife due to noise and human activity; exposure of biota to contaminants; and mortality of biota resulting from collisions against aboveground facilities or with vehicles. The presence of production wells, ancillary facilities and access road reduces habitat quality, disturbs the biota and thus affects ecological resources. Discharge of produced water inappropriately onto soil or into surface water bodies can result in salinity levels becoming too high to sustain plant growth. Wildlife is always prone to have contact with petroleum-based products and other contaminants in reserve pits and water management facilities. Animals could become entrapped in the oil and drown, or they could ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "enunciado": "Internet: <www.core.ac.uk> (adapted). Based on the text, judge the following items.\n\nIn the first period of the third paragraph, the expression “ancillary facilities” implies the idea of a place, a building or a piece of equipment that houses or is used for activities that support the production of oil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 119,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "92fdb44aefcdd8005e0ddff18de8f3d137415813f4eb1e7731b0121255bd5763",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7 (anp_22_pss)"
+   ],
+   "textoApoio": "Environmental and economic impacts of crude oil and natural gas production in developing countries\n\nEnvironmental impacts that occur during the production of crude oil would mostly occur from long-term habitat change within the oil and gas field, production activities (including facility component maintenance or replacement), waste management (e.g. produced water), noise (e.g. from well operations, compressor or pump stations, flare stack, vehicle and equipment), the presence of workers and potential spills. The adverse environmental impacts which could happen during production of crude oil and natural gas include: disturbance of wildlife due to noise and human activity; exposure of biota to contaminants; and mortality of biota resulting from collisions against aboveground facilities or with vehicles. The presence of production wells, ancillary facilities and access road reduces habitat quality, disturbs the biota and thus affects ecological resources. Discharge of produced water inappropriately onto soil or into surface water bodies can result in salinity levels becoming too high to sustain plant growth. Wildlife is always prone to have contact with petroleum-based products and other contaminants in reserve pits and water management facilities. Animals could become entrapped in the oil and drown, or they could ingest toxic quantities of oil, or succumb to cold stress if the oil damages the insulation provided by their feathers or fur.",
+   "enunciado": "Internet: <www.core.ac.uk> (adapted). Based on the text, judge the following items.\n\nIt is correct to conclude that the text emphasizes how agricultural production may be badly affected by higher salinity levels.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_007_01.PDF",
+     "numero": 120,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 7",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "1d80604376d0702c3dc48032c135299f5983e0b209fbc4102390f651317fd8d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na lei do petróleo, julgue os itens a seguir.\n\nOs royalties, que são participações governamentais obrigatórias, são devidos em patamar mínimo de 10% e máximo de 15%, a depender de riscos geológicos, expectativas de produção e outros fatores pertinentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "79a5ffa91957fdf6aa7588ba0579582ff66fabf76d88d82dcd4e7a294fee6e81",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na lei do petróleo, julgue os itens a seguir.\n\nOs parâmetros técnicos e econômicos da bonificação pela outorga da concessão de geração, transmissão e distribuição de energia elétrica serão definidos pelo MME.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "d5df7bf90cd8bd904c8f9ca8ec0972301d70092e01a575fc9198d8d027cad904",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na lei do petróleo, julgue os itens a seguir.\n\nDesde que haja prévio convênio com a ANP, estados e municípios podem fiscalizar as atividades integrantes da indústria do petróleo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "709aacd1ccbb51991d3b63cb8a145ca493b908e6b6455c6cdd8db10865657bb0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a lei do gás natural e respectiva regulamentação, julgue os itens que se seguem.\n\nAs tarifas de transporte de gás natural serão definidas pelo transportador, que deverá considerar as condições concorrenciais de mercado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "c8df4307b778a1e3e297145921c3b1ba4e53f11733a363055efb01d2bbdae2ca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a lei do gás natural e respectiva regulamentação, julgue os itens que se seguem.\n\nÉ de interesse da política energética nacional que o agente que ocupe posição dominante no setor de gás natural aliene as ações que detém nas empresas de transporte.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4ca1b2bdb228e647d65c59eeda0e4c279f214c4a7df84f0bee0d0a0e50c267dd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a lei do gás natural e respectiva regulamentação, julgue os itens que se seguem.\n\nA oferta e a utilização do serviço de transporte firme têm prioridade sobre a oferta e a utilização dos serviços de transporte não firmes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "605d1130dbdbc8a908e2b7a94f08e431c02f859971439c1fc1ac96cf33e1291e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a lei do gás natural e respectiva regulamentação, julgue os itens que se seguem.\n\nA sociedade direta ou indiretamente controlada por outras sociedades que estejam efetuando a produção de gás natural poderá solicitar registro de autoprodutor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b6b73b51da28085e7d43904e85c7a774f25a234fca4aba958ba323aee5aac6ab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6 (anp_22_pss)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a lei do gás natural e respectiva regulamentação, julgue os itens que se seguem.\n\nA autorização de importação de gás natural poderá ser prorrogada pelo MME, desde que o interessado apresente pedido em até trinta dias antes de expirar o prazo de validade fixado na respectiva autorização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ANP_22_PSS/arquivos/725_ANP_006_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ATIVIDADE 6",
+     "certame": "anp_22_pss"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1373 @@
+{
+ "lote": "lote-1276",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+   "ano": 2024,
+   "orgao": "MPTO SERVIDOR",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+   "ano": 2024,
+   "orgao": "MPTO SERVIDOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e9cd0c8a0ccc66b4202dc97089b565f553d5027433e80c532b72db0a27cdfca5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "public class Main { public static void main(String[] args) { int numero = 10; int divisor = 0; try { int resultado = numero / divisor;",
+   "enunciado": "System.out.println(“Resultado: “ + resultado); } catch (ArithmeticException e) { e.printStackTrace(); } } } Com relação ao padrão MVC (Model View Controller), a padrões de projeto e a orientação a objetos, julgue os itens subsequentes.\n\nNo padrão MVC, o model encapsula a lógica da aplicação, sendo responsável por processar e gerenciar os dados de forma independente da interface do usuário e da camada de apresentação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "8aab78b717653aa428aa963dbc307bd3fdedd781a31d262b633367827b024425",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "public class Main { public static void main(String[] args) { int numero = 10; int divisor = 0; try { int resultado = numero / divisor;",
+   "enunciado": "System.out.println(“Resultado: “ + resultado); } catch (ArithmeticException e) { e.printStackTrace(); } } } Com relação ao padrão MVC (Model View Controller), a padrões de projeto e a orientação a objetos, julgue os itens subsequentes.\n\nO padrão Singleton facilita o teste unitário, pois garante que sempre haverá uma única instância da classe para testar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "68b052551c83fb69974d8aebb3b459716041623d4e1fd13f58ad52e683e71fa6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "public class Main { public static void main(String[] args) { int numero = 10; int divisor = 0; try { int resultado = numero / divisor;",
+   "enunciado": "System.out.println(“Resultado: “ + resultado); } catch (ArithmeticException e) { e.printStackTrace(); } } } Com relação ao padrão MVC (Model View Controller), a padrões de projeto e a orientação a objetos, julgue os itens subsequentes.\n\nO trecho de código a seguir exemplifica um polimorfismo em Java, pois a classe Gerente implementa de maneira específica o método recebeSalario, ao mesmo tempo em que compartilha parte da funcionalidade da classe Empregado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "69e51e9da21ac994604f9e3a43519a6693b438109d51bc081828a116873cf0e7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "class Empregado { private String nome; private double salario; public Empregado(String nome, double salario) { this.nome = nome; this.salario = salario; } public double recebeSalario() { return salario; } } class Gerente extends Empregado{ private double bonus;\n\npublic Gerente(String nome, double salario, double bonus) { super(nome, salario); this.bonus = bonus; } @Override public double recebeSalario() { return super.recebeSalario() + bonus; } } class FolhaPagamento { public static void main(String[] args) { Gerente gerente = new Gerente(“Luiza”, 5000, 1000);",
+   "enunciado": "System.out.println(gerente.recebeSalario()); } } Julgue os itens a seguir, em relação ao desenvolvimento de software.\n\nO custo de qualidade inclui os gastos financeiros relacionados às atividades de qualidade, os quais somente podem ser custos de prevenção e custos de avaliação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "d00a931dafe6a7887c46750c73c72a923771096d751d3ab9ca6335d48c982afc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "class Empregado { private String nome; private double salario; public Empregado(String nome, double salario) { this.nome = nome; this.salario = salario; } public double recebeSalario() { return salario; } } class Gerente extends Empregado{ private double bonus;\n\npublic Gerente(String nome, double salario, double bonus) { super(nome, salario); this.bonus = bonus; } @Override public double recebeSalario() { return super.recebeSalario() + bonus; } } class FolhaPagamento { public static void main(String[] args) { Gerente gerente = new Gerente(“Luiza”, 5000, 1000);",
+   "enunciado": "System.out.println(gerente.recebeSalario()); } } Julgue os itens a seguir, em relação ao desenvolvimento de software.\n\nDifundido no cenário das startups, o método Lean, que é indicado para projetos reduzidos e mais objetivos, tem como foco principal identificar e eliminar de forma eficiente os desperdícios dentro de uma organização ou na realização de algum projeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "ef68a08d78b1ac0bb3daf6b41d0355ada3ddb26c90a94e629871af27249d4997",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "class Empregado { private String nome; private double salario; public Empregado(String nome, double salario) { this.nome = nome; this.salario = salario; } public double recebeSalario() { return salario; } } class Gerente extends Empregado{ private double bonus;\n\npublic Gerente(String nome, double salario, double bonus) { super(nome, salario); this.bonus = bonus; } @Override public double recebeSalario() { return super.recebeSalario() + bonus; } } class FolhaPagamento { public static void main(String[] args) { Gerente gerente = new Gerente(“Luiza”, 5000, 1000);",
+   "enunciado": "System.out.println(gerente.recebeSalario()); } } Julgue os itens a seguir, em relação ao desenvolvimento de software.\n\nSOA (service oriented architecture) é uma arquitetura empregada para reutilizar serviços em sistemas diferentes ou combinar vários serviços independentes para realizar tarefas complexas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "5d4b9910112833da219a058e63e20e81fcdb7c35148e49d9b768b3d7ab5894f6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": "class Empregado { private String nome; private double salario; public Empregado(String nome, double salario) { this.nome = nome; this.salario = salario; } public double recebeSalario() { return salario; } } class Gerente extends Empregado{ private double bonus;\n\npublic Gerente(String nome, double salario, double bonus) { super(nome, salario); this.bonus = bonus; } @Override public double recebeSalario() { return super.recebeSalario() + bonus; } } class FolhaPagamento { public static void main(String[] args) { Gerente gerente = new Gerente(“Luiza”, 5000, 1000);",
+   "enunciado": "System.out.println(gerente.recebeSalario()); } } Julgue os itens a seguir, em relação ao desenvolvimento de software.\n\nDowntime corresponde ao tempo de atividade de um sistema e é usado para se referir a períodos em que o sistema está disponível.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "5dae4c2d50fc835157bf99a73436770462ae1bafdb0bf98f3f2b6b7ba12b0626",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nO objetivo do Lean UX é obter feedbacks dos usuários o mais tarde possível, o que permite tomar decisões e melhorar o produto com tranquilidade e precisão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "d1d3d5ffded2c90c2b6ab7dfcf251e5744760252423af5ebeb1b84511c7386d6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nTanto uma lista de emojis do teclado que inclui diferentes tons de pele quanto opções de avatar de gênero neutro constituem exemplos de um design mais utilizável (usable).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "1e9dc2fcddd70e2f6f5a12fb5591eb5418fdd7c65adc78ae7a5b478f16e0c94a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nEm uma página de um sítio de rastreio, a alteração do botão de confirmação de busca de encomendas de clique aqui para rastreie seu pedido é um exemplo de UX writing, pois deixa claro para onde o usuário será redirecionado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "b2c7ea52c53841836a3ab6bd8566fb3d42a23de8e13aaa42ec59e18d016cf3d5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nStorytelling é um método de construção de narrativas com o objetivo de gerar conexões emocionais com o público-alvo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1652e6a80e8f17d18b90175f7a0f0a4da841f250e98fd4183d225bcd687993dd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nEntre os principais métodos ágeis, o Lean é indicado para projetos reduzidos e mais objetivos, o Scrum é indicado para projetos de diferentes áreas que tenham prazos apertados e requisitos mutáveis, e o XP passou a ser indicado para startups e empresas em processo de consolidação, pois tem como principal objetivo fortalecer a relação entre colaboradores e clientes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "de5997d882f5e021b33b2a94089dbddb23b9afbe0ce74be13977a18959f7172d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nBrainstorming é uma estratégia muito utilizada e recomendada na etapa de prototipação do design thinking.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "f7c9fc0a560279b3893b46ba452f5b17ca4f4de44ecdee385c0a7bda9065671c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de experiência do usuário (UX) e de metodologias ágeis, julgue os próximos itens.\n\nLean UX e Agile UX são técnicas mutuamente exclusivas, pois o Agile UX está focado em cortar processos desnecessários e etapas secundárias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "b636bd503c6cfec73125dec6b77d15bdd2b55402e701612104d6f79f4375423b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos sistemas de gestão de conteúdo, julgue os itens que se seguem.\n\nEntre as vantagens de portais corporativos estão o acesso a informações particulares, a padronização de um canal interativo e dinâmico de comunicação entre os diversos setores da empresa, a transparência nos assuntos de interesses dos funcionários e a melhoria do clima organizacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "12a1f732ea5079611fa91011f9e49733657d66c5c55fdf4803f9ce652a315ccf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos sistemas de gestão de conteúdo, julgue os itens que se seguem.\n\nEntre os padrões da W3C estão o CSS (cascading style sheets), o SVG (scalable vector graphics), o DOM (document object model), a XHTML (extensible hypertext mark-up language) e a XML (extensible mark-up language).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "d855a7e5c27f7dbc2e7e936abe7b1ffba51591e5f07aedabe99d68568691b310",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos sistemas de gestão de conteúdo, julgue os itens que se seguem.\n\nSistemas de gestão de conteúdo permitem criação, armazenamento e administração de conteúdos que podem incluir apenas textos e documentos, de forma estática, por meio de uma interface de acesso via Internet.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_004_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "4963caca43020215dfa06078c6ab58966102942a533164a61dc4429637e742fb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito dos comandos disponibilizados pelo AutoCAD.\n\nO comando BLOCK é utilizado para bloquear o uso de comandos especificados pelo usuário, de modo que, por meio desse comando, é possível manter o controle externo sobre o processo de edição de um desenho técnico ou projeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "75177dde32cc4325e455ac246d4c904d1afe19cdbd3cf3c166b758abe3cb1796",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito dos comandos disponibilizados pelo AutoCAD.\n\nUma forma de se selecionar objetos a serem editados é por meio do comando WINDOW, no qual a indicação de dois pontos define uma janela, e todos os objetos totalmente contidos no exterior dessa janela são selecionados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "df780adfa6d1c0623844dc83b4b60e814721ed96579373d18f1e3893fc7484c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a aspectos da geometria construtiva em edificações, julgue os itens que se seguem.\n\nPara a compreensão construtiva de uma edificação assimétrica a partir da leitura de projeções ortogonais no primeiro diedro, são suficientes as duas vistas laterais (esquerda e direita), além da tradicional fachada frontal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "2a1536c58408c62162d994a8d7a8f7b2182219cf9d573e89393c20cde0cbccef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a aspectos da geometria construtiva em edificações, julgue os itens que se seguem.\n\nO corte é um plano secante vertical que divide a edificação em duas partes, seja no sentido longitudinal, seja no transversal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "49cfae94805053e012172cabf3e6fd310b5c80ef4c015d3aa214978854d4ac55",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na Lei n.º 10.257/2001 (Estatuto da Cidade), julgue os itens seguintes.\n\nEntre as diretrizes gerais da política urbana está a promoção de conforto, abrigo, descanso, bem-estar e acessibilidade na fruição dos espaços livres de uso público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "a03d0d35d4fc8b97699ad5bcd4ac3bdc6ee14d3037f381c72342c54509b11fe2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na Lei n.º 10.257/2001 (Estatuto da Cidade), julgue os itens seguintes.\n\nO plano diretor é o instrumento básico da política de desenvolvimento e expansão urbana, que deve ser instituído e aprovado por meio de lei municipal que será revista, pelo menos, a cada dez anos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e4fe32442834a94f269d7a81fae3f67ec52d2d73e089d7651111d57a0b67727b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nEm arquitetura, os termos proporção e escala são utilizados para descrever características e relações entre elementos em um projeto: proporção alude ao tamanho de algo comparado a um padrão de referência, enquanto escala refere-se à relação ou medida comparativa harmoniosa entre as partes de um elemento arquitetônico em relação ao todo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "367c0b9204e859606c436ecbed1d17b88502a77e82df6b553a37c242f74c46e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nEm linguagem arquitetônica, é conveniente diferenciar os conceitos de formato e forma: formato frequentemente inclui um sentido de massa e volume tridimensional, e forma refere-se mais especificamente ao aspecto essencial do objeto que governa sua aparência, tal como a configuração geométrica do seu contorno.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "fb99644235e8d35c9ed8dd5dd2f704ba8234121112a7714d1f0f1699bee9c22b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nO espaço interior está presente de forma grandiosa na arquitetura da civilização grega; o desenvolvimento de novas técnicas construtivas pelos seus construtores-arquitetos permitiu a concepção dos arcos e das abóbodas, além dos aquedutos que forneciam água às suas grandes cidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9dfa0703ed27f88e4e688363d5d760745d6733c00c23b93cc5cd558f392e9050",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nO templo romano era concebido como a morada impenetrável dos deuses e não como a casa dos fiéis. Os ritos eram realizados no lado de fora e toda a atenção dos escultores-arquitetos era no sentido de transformar as colunas do peristilo em obras primas para serem contempladas pelo povo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "742ef2d70dd50808de997bef10ac39cc566122531c2545e429c3edccef28b578",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nLe Corbusier, um dos principais precursores do movimento modernista, repudiava o traçado das cidades antigas; para ele, a densidade horizontal prejudicava a segurança dos habitantes e, por isso, pensava em cidades nas quais edificações verticais alinhadas em grandes avenidas e locadas a longas distâncias umas das outras deixariam amplos espaços verdes que se estenderiam por toda a cidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "f5edcb1ce9dbcf4ae168e0f3d940a2698c3ba2ba9ec73a01996626a3a8abe614",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de temas de arquitetura e urbanismo, julgue os itens seguintes.\n\nSegundo Jane Jacobs, crítica do urbanismo moderno, algumas condições são indispensáveis para garantir a vida saudável das cidades, entre as quais se destaca a importância de uma densidade suficientemente alta de pessoas em quadras relativamente curtas e com edificações de diferentes idades e usos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "0bdb4fc3b0375d12334972e78a6507ec3906e4806c4ae84c96b49619aec8302f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a projeto e gestão de cidades, julgue os itens a seguir.\n\nParcelamento e desmembramento em lotes têm dimensões definidas por gestores imobiliários e empreendedores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "7cc11464055559d14f314cffc4b0bc3cce293a0cf6b5454caa48fdcef5071e5b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a projeto e gestão de cidades, julgue os itens a seguir.\n\nCabe aos governos estaduais a gestão direta de ações relacionadas ao planejamento das cidades, os quais podem, a seu critério, solicitar apoio aos municípios.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "75e88209010cc5f0253092edee7239f3416807eaec9a262ba4682cc711f1e457",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a projeto e gestão de cidades, julgue os itens a seguir.\n\nPlanejadores urbanos trabalham tradicionalmente em conjunto com as autoridades locais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f40677b7d22b2842abf9effcf8d35f295099f176e97cd652374fd046079f76c4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a projeto e gestão de cidades, julgue os itens a seguir.\n\nPlanejamento urbano relaciona-se primordialmente ao aspecto físico de embelezamento das cidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e5b52fd8111216e3b9415dd2dbd477e9678f393f08b994a6a52b6b170e0c6959",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a projeto e gestão de cidades, julgue os itens a seguir.\n\nO funcionamento das relações sociais, ambientais e econômicas das cidades depende de diretrizes e regras de como ocupar o solo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "97ae47758848465695d23c61d3c537ea9c69643a8db911a4fbac2f8db2ae4861",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, quanto a normas e conceitos que regulam o desenho urbano.\n\nO desenho padronizado facilita a implantação do mobiliário urbano em qualquer cidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "c1a7bfbb8dc87af8f76d497ab20c720eca69babfa74efbd6c55fac5052b6a895",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, quanto a normas e conceitos que regulam o desenho urbano.\n\nA implantação de qualquer obra com potencialidade de danos ao meio ambiente deve se submeter a análise e controle prévios do poder público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "f14fa2f9a4669ee6eddb90a1b8f68dc4dd78ec06b7589f89fae2ea37e3addaae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, quanto a normas e conceitos que regulam o desenho urbano.\n\nO dimensionamento da quantidade de equipamentos urbanos, como escolas, postos de saúde e postos policiais, é realizado de acordo com a dimensão do território urbano.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "e0e94c439657ab0ea71662f16f3de0c0008df73191e741f893d18cacc0cd944c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, quanto a normas e conceitos que regulam o desenho urbano.\n\nO Estatuto da Cidade estabelece normas que regulam a utilização da propriedade urbana unicamente em prol dos interesses individuais dos cidadãos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "2ebbcbaf5bf3daa54d58ef3e01152db3bfc0400969d7d37fee2becac8ae572ad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de encargos profissionais na arquitetura e no urbanismo, julgue os itens que se seguem.\n\nO caderno de encargos, que se encontra na Resolução CAU n.º 21/2012, orienta sobre materiais de acabamento e locais de sua aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "a64243053a40bc8b4697ba99d7f8521c315428968b53af1c55622f9fa8457efb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (mp_to_24_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de encargos profissionais na arquitetura e no urbanismo, julgue os itens que se seguem.\n\nDe acordo com a Lei n.º 12.378/2010, o uso dos termos arquitetura e urbanismo é permitido somente em razões sociais com profissionais arquitetos e urbanistas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_TO_24_SERVIDOR/arquivos/952_MP_TO_005_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "mp_to_24_servidor"
+    }
+   ]
+  }
+ ]
+}

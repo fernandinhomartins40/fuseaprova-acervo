@@ -1,0 +1,1927 @@
+{
+ "lote": "lote-1778",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "21d0f92e26973a8a4dd2ee34c0242c16d75d30d0c2916aaddc28bfcc9e083597",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Algoritmo ITAIPU Var v1, v2, v3, limite, cont, res: inteiro Inicio Funcao fct (inteiro n) limite <- n - 1 v1 <- 0 v2 <- 1 v3 <- 1 cont <- 0 enquanto cont <= limite faca v3 <- v1 + v2 v1 <- v2 v2 <- v3 cont <- cont + 1 res <- v3 + v1 escreva (“-”) escreva (res) fim-enquanto fim-funcao fct(4) Fim-algoritmo\n\nConsiderando que o algoritmo acima está expresso na forma de um pseudocódigo, assinale a opção que apresenta o resultado desse algoritmo quando ele for executado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "-0-1-2-3-5"
+    },
+    {
+     "letra": "B",
+     "texto": "-2-3-5-8"
+    },
+    {
+     "letra": "C",
+     "texto": "-5"
+    },
+    {
+     "letra": "D",
+     "texto": "-8"
+    },
+    {
+     "letra": "E",
+     "texto": "-1-2-6-24-120"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "9dcd4fdb79868023bc49ab045fa82e850274a02c026a2a010e939e387eda5e52",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O padrão de projeto que permite definir uma interface para criar objetos, mas deixa as subclasses decidirem a classe a ser instanciada, adiando a instanciação para cada subclasse, é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Factory Method."
+    },
+    {
+     "letra": "B",
+     "texto": "Template Method."
+    },
+    {
+     "letra": "C",
+     "texto": "Abstract Factory."
+    },
+    {
+     "letra": "D",
+     "texto": "Chain of Responsibility."
+    },
+    {
+     "letra": "E",
+     "texto": "Facade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "198ca8ea81979750b9f960f63620d0752dcac525b7e0cb66228fd819ad79f33f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao caso de uso acima, que está descrito em UML, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os atores Doutor e Secretária podem acionar Procurar registro do paciente."
+    },
+    {
+     "letra": "B",
+     "texto": "O acionamento de Procurar registro do paciente aciona, obrigatoriamente, Marcar consulta."
+    },
+    {
+     "letra": "C",
+     "texto": "É necessário primeiro acionar-se Marcar consulta para, na sequência, acionar Cancelar consulta."
+    },
+    {
+     "letra": "D",
+     "texto": "O acionamento de Adiar pagamento permitirá ao seu ator acionar opcionalmente Pagar conta Extension points - Mais tratamento."
+    },
+    {
+     "letra": "E",
+     "texto": "O caso de uso Adiar pagamento é inacessível ao ator Balconista."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q23.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q23-2.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q23-3.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q23-4.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q23-5.png"
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e8cb3d00532e150134e37ad924997ffd2637253765d4d4f6114b577904e9a0a2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o PMBOK 7.ª edição, no escopo do domínio de desempenho da medição, a versão aprovada de um produto do trabalho, usada como base para comparação com os resultados reais, é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "plano de iteração."
+    },
+    {
+     "letra": "B",
+     "texto": "linha de base."
+    },
+    {
+     "letra": "C",
+     "texto": "plano de gerenciamento dos requisitos."
+    },
+    {
+     "letra": "D",
+     "texto": "plano de gerenciamento do escopo."
+    },
+    {
+     "letra": "E",
+     "texto": "estrutura analítica do projeto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "79956c0a98af451034319ec41a797281f946c855662e828ed5a58f91bf872a78",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência a figura acima, que descreve a modelagem de processo de acordo com a Notação de Modelagem de Processos de Negócio (BPMN), assinale a opção correta com relação aos fluxos #1 e #2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ambos os fluxos — #1 e #2 — serão executados em paralelo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas um dos fluxos — #1 ou #2 — será executado ou ambos os fluxos serão executados, a depender da regra."
+    },
+    {
+     "letra": "C",
+     "texto": "Exclusivamente, apenas um dos fluxos — #1 ou #2 — será executado."
+    },
+    {
+     "letra": "D",
+     "texto": "Caso seja executado o fluxo #2, as tarefas Preparar pizza e Entregar pizza serão executadas em paralelo."
+    },
+    {
+     "letra": "E",
+     "texto": "O fluxo #1 pode ser executado por Atendente ou por Pizzaiolo, a depender da regra da decisão gateway utilizada na modelagem."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q25.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q25-2.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-3-924-itaipu-003-01-pdf-q25-3.png"
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "a9e4c8170fd887c4c86b278741554b84008666f9684aa59b0c0a081d12cdc28d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No RUP, formular o escopo do projeto e planejar e preparar um caso de negócios são atividades essenciais da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "disciplina implantação."
+    },
+    {
+     "letra": "B",
+     "texto": "fase iniciação."
+    },
+    {
+     "letra": "C",
+     "texto": "fase elaboração."
+    },
+    {
+     "letra": "D",
+     "texto": "fase construção."
+    },
+    {
+     "letra": "E",
+     "texto": "fase transição."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "3318eb6024f522b7c6ca2ba44c31e3de16c6dbbf47e4df11731ee46b1895823f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Guia Geral MPS de Software de 2021 do MPS.BR (Melhoria de Processo do Software Brasileiro) e considerando a evolução nos níveis de maturidade de G a A, o processo Gerência de configuração é executado, inicialmente, no nível",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "C."
+    },
+    {
+     "letra": "B",
+     "texto": "D."
+    },
+    {
+     "letra": "C",
+     "texto": "E."
+    },
+    {
+     "letra": "D",
+     "texto": "F."
+    },
+    {
+     "letra": "E",
+     "texto": "G."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "b086115ac216de21b417b4df476596ca64eace8280f0af65155f14b940565cf0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o PMBOK 7.ª edição, a sequência de atividades que representa o caminho mais longo de um projeto e que determina a menor duração possível desse projeto é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o caminho crítico."
+    },
+    {
+     "letra": "B",
+     "texto": "o business case."
+    },
+    {
+     "letra": "C",
+     "texto": "o ciclo de vida adaptativo."
+    },
+    {
+     "letra": "D",
+     "texto": "a estrutura analítica do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "o cronograma comprimido."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "5c5a82e3422c649925cd805af3567eac9588727516f49b92cb8021ac722e1b2a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o IFPUG (International Function Point Users Group), assinale a opção que apresenta a sequência em que ocorrem as etapas do método de medição de tamanho funcional (FSM).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "determinar escopo, obter documentação disponível, medir funções, calcular tamanho funcional e documentar"
+    },
+    {
+     "letra": "B",
+     "texto": "obter documentação disponível, determinar escopo, medir funções, calcular tamanho funcional e documentar"
+    },
+    {
+     "letra": "C",
+     "texto": "calcular tamanho funcional, obter documentação disponível, determinar escopo, medir funções e documentar"
+    },
+    {
+     "letra": "D",
+     "texto": "medir funções, calcular tamanho funcional, obter documentação disponível, determinar escopo e documentar"
+    },
+    {
+     "letra": "E",
+     "texto": "determinar escopo, medir funções, calcular tamanho funcional, obter documentação disponível e documentar"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b82839dbba16936a0c8f79e2a1ee77a72a2c5286086bc3f450a093190021a2a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na investigação de requisitos para a construção de um software, os cenários dos usuários são criados e refinados na fase de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concepção."
+    },
+    {
+     "letra": "B",
+     "texto": "levantamento."
+    },
+    {
+     "letra": "C",
+     "texto": "elaboração."
+    },
+    {
+     "letra": "D",
+     "texto": "especificação."
+    },
+    {
+     "letra": "E",
+     "texto": "negociação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "cc9668811e1e4e8c156eb56eee9410b2b4bb0673d47f2fb8a8299d3ae4a5921c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A meta da usabilidade que está associada à rapidez com que um objetivo é alcançado é a meta de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "B",
+     "texto": "segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "utilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "eficácia."
+    },
+    {
+     "letra": "E",
+     "texto": "aprendizagem."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "62e32bf029a8b81bd4475311af93047125d127937ce41ba253b1d095cf1a9f92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na elaboração de histórias de usuários, são utilizadas as premissas definidas pela técnica",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PDCA (Plan, Do, Check, Act)."
+    },
+    {
+     "letra": "B",
+     "texto": "INVEST (Independent, Negotiable, Valuable, Estimable, Small, Testable)."
+    },
+    {
+     "letra": "C",
+     "texto": "SMART (Specific, Measurable, Achievable, Realistic, Timebound)."
+    },
+    {
+     "letra": "D",
+     "texto": "ERP (Enterprise Resource Planning)."
+    },
+    {
+     "letra": "E",
+     "texto": "ITIL (Information Technology Infrastructure Library)."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "c2c5013b7f119c3a348e99abc99b7356056b7df7635fd07e3f3b377e6ca67de6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a sintaxe correta de representação de um array de nomes e sobrenomes de duas pessoas na linguagem JSON.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "{ { \"nome\": \"JOAO\", \"sobrenome\": \"SILVA\" } , { \"nome\": \"MARIA\", \"sobrenome\": \"SOARES\" } }"
+    },
+    {
+     "letra": "B",
+     "texto": "[ { \"nome\": \"JOAO\", \"sobrenome\": \"SILVA\" } { \"nome\": \"MARIA\", \"sobrenome\": \"SOARES\" } ]"
+    },
+    {
+     "letra": "C",
+     "texto": "{ \"nome\": \"JOAO\", \"sobrenome\": \"SILVA\", \"nome\": \"MARIA\", \"sobrenome\": \"SOARES\" }"
+    },
+    {
+     "letra": "D",
+     "texto": "[ { \"nome\": \"JOAO\", \"sobrenome\": \"SILVA\" } , { \"nome\": \"MARIA\", \"sobrenome\": \"SOARES\" } ]"
+    },
+    {
+     "letra": "E",
+     "texto": "{ ( \"nome\": \"JOAO\", \"sobrenome\": \"SILVA\" ) , ( \"nome\": \"MARIA\", \"sobrenome\": \"SOARES\" ) }"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "b7aefa56f81375a45b2c3ad378b85f139433ca00883186492eeff350484b37fd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "XML é considerado(a)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma linguagem de programação."
+    },
+    {
+     "letra": "B",
+     "texto": "uma IDE para desenvolvimento."
+    },
+    {
+     "letra": "C",
+     "texto": "uma linguagem de marcação."
+    },
+    {
+     "letra": "D",
+     "texto": "um protocolo para comunicação mobile."
+    },
+    {
+     "letra": "E",
+     "texto": "um padrão para interface web."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "9632c7510ec2f54aade728c6ffa181d61fe83600d6a0f8c4c4ed510d25585681",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta o comando utilizado no Git para versionar o projeto com um pacote de alterações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "add"
+    },
+    {
+     "letra": "B",
+     "texto": "checkout"
+    },
+    {
+     "letra": "C",
+     "texto": "commit"
+    },
+    {
+     "letra": "D",
+     "texto": "clone"
+    },
+    {
+     "letra": "E",
+     "texto": "branch"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "29496f3ee7a8545a8c27e0c013293a8c24ddc0821d970f7bf4a12826ff58fde7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em qualidade de software, a dimensão responsável por garantir que o produto gere valor para o usuário final é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualidade do desempenho."
+    },
+    {
+     "letra": "B",
+     "texto": "conformidade."
+    },
+    {
+     "letra": "C",
+     "texto": "confiabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "qualidade dos recursos."
+    },
+    {
+     "letra": "E",
+     "texto": "durabilidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "4134a46edf0e4ffe59cad4ff95ef245e0105c65360f10144809862a46d63256e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o PostgreSQL como gerenciador de banco de dados, assinale a opção que apresenta os tipos de índices com melhor desempenho na aceleração de pesquisas de texto completo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GiST e HASH"
+    },
+    {
+     "letra": "B",
+     "texto": "B-Tree e GIN"
+    },
+    {
+     "letra": "C",
+     "texto": "GIN e GiST"
+    },
+    {
+     "letra": "D",
+     "texto": "GiST e B-Tree"
+    },
+    {
+     "letra": "E",
+     "texto": "BRIN e GIN"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "62efa3e2a423b8c4200a32e3a18dde00a7f7f844828bb085d5fdfc4502649a97",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao uso de algoritmo de assinatura digital, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma chave pública é usada para encapsular a assinatura já que qualquer usuário que tenha conhecimento do algoritmo assimétrico é capaz de verificá-la."
+    },
+    {
+     "letra": "B",
+     "texto": "A verificação da assinatura digital só pode ser feita com o algoritmo simétrico correspondente."
+    },
+    {
+     "letra": "C",
+     "texto": "A assinatura pode ser validada por uma parte que não tenha conhecimento da chave de assinatura."
+    },
+    {
+     "letra": "D",
+     "texto": "O algoritmo de HASH usado para realizar uma operação de verificação deve ser o MD5 por ser ele considerado seguro e ainda não haver registro de sua quebra."
+    },
+    {
+     "letra": "E",
+     "texto": "A validação da assinatura requer que as duas partes tenham conhecimento da chave da assinatura."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "2a155131eb187fd59a403317c0b0058589fcda1edf12f02360ac537f4de2363f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir a respeito do ITIL v4.\n\nI O ITIL não prevê alinhamento com outros métodos existentes, tais como Agile e DevOps.\nII O ITIL permite que empresas criem valor a partir de serviços e produtos suportados por TI.\nIII O ITIL lida com conceitos de custos, resultados, riscos e valor relacionados com TI.\nIV Um dos princípios do ITIL é manter a simplicidade e a praticidade.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I e IV estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 39,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "e18b424d9ac19c2b77f779d4e628f3986adabaa6470583c3f622805118428951",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que determinada empresa tenha imposto a implementação de uma política na qual os usuários não pudessem agir fora das permissões pretendidas. Nesse caso, se essa política for violada, a vulnerabilidade associada a essa violação será denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quebra de controle de acesso."
+    },
+    {
+     "letra": "B",
+     "texto": "falsificação de solicitação no servidor."
+    },
+    {
+     "letra": "C",
+     "texto": "projeto/desenho inseguro."
+    },
+    {
+     "letra": "D",
+     "texto": "componentes vulneráveis e desatualizados."
+    },
+    {
+     "letra": "E",
+     "texto": "falhas de identificação e autenticação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "17b2c7c3a69e09240eb134fb45ba9fa4fcac349f2b58398becd289b60c4d5490",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": "Text 3A4\n\nDuring the last century water infrastructure projects involving large dams played a major role in the socio-economic transformation of many countries. At the same time, in a significant number of cases the benefits were not shared equitably, and the negative impacts on the environmental and sociocultural structures were excessive. In some cases their economic performance was questionable. Diverging views have arisen on the merits and demerits of dams, the roles they play, and their alternatives in providing water and energy services. However, recognition that such roles are complementary rather than mutually exclusive has been growing as the dam debate has moved forward. It is envisaged that, as part of the global effort to improve water and energy supplies, more dams will be constructed, especially in developing countries, alongside other diverse alternatives. There will, consequently, be a need to enhance the benefits of dams and avoid many of their drawbacks by applying better decision-making processes within the overall framework of sustainability. There are complex issues around the planning and management of dams in the context of sustainable development which will need to be adequately considered and addressed to achieve sustainable outcomes. Dealing with the environmental and social challenges within the context of meeting water and energy needs is at the heart of the sustainability of projects involving dams. Dams are one of the options, structural or non-structural, available to meet specific water or energy needs. In many cases water and energy services are best provided through a mix of options. Each case is different. A decision to build a dam should emerge after a comprehensive assessment of the full range of available options, giving appropriate consideration to all aspects of sustainability.\n\nUnited Nations Environmental Programme. Dams and Development: Relevant Practices for Improved Decision-making. Nairobi: The Secretariat of the Dams and Development Project, 2007. p. 10-1 (adapted).",
+   "enunciado": "Maintaining the meaning and correction of text 3A4, the excerpt “It is envisaged that” could be replaced with",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "It is projected that."
+    },
+    {
+     "letra": "B",
+     "texto": "I have been seen that."
+    },
+    {
+     "letra": "C",
+     "texto": "It must be envisaged that."
+    },
+    {
+     "letra": "D",
+     "texto": "They should indicate that."
+    },
+    {
+     "letra": "E",
+     "texto": "They knew for a fact that."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "f7e58462e4b9608e2cdb2f8894e65adb266ddca302588b17d59865f195c17fe7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Choose the correct option according to text 3A4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dams should not be constructed in the 21st century."
+    },
+    {
+     "letra": "B",
+     "texto": "There is a consensus about the role, impacts and advantages of dams among decision-makers."
+    },
+    {
+     "letra": "C",
+     "texto": "Dams brought humans more problems than advantages in the 20th century."
+    },
+    {
+     "letra": "D",
+     "texto": "Some major social aspects need to be considered in the decision-making process to construct a dam."
+    },
+    {
+     "letra": "E",
+     "texto": "Projects to construct dams have to be replaced with projects dealing with alternative ways to get water and energy."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "f7e6e5b8e48dd7ec4451e70e87f35c178e293e812448aa4ef14716e98aa16fd7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "In the end of the second paragraph of text 3A4, the term “which” refers to",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "complex issues around the planning and management of dams in the context of sustainable development."
+    },
+    {
+     "letra": "B",
+     "texto": "the context of sustainable development."
+    },
+    {
+     "letra": "C",
+     "texto": "the planning and management of dams."
+    },
+    {
+     "letra": "D",
+     "texto": "decision-making processes within the overall framework of sustainability."
+    },
+    {
+     "letra": "E",
+     "texto": "the planning and management of dams in the context of sustainable development."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "244c069213a3e90a8c0a6fe1360ccd4b0999c1ab5930ed927b4cf9d6a409e523",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "In the last sentence of the first paragraph of text 3A4, the word “However”",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "is a synonym of the word then."
+    },
+    {
+     "letra": "B",
+     "texto": "introduces a contrast to what has been stated before."
+    },
+    {
+     "letra": "C",
+     "texto": "could be replaced by Although."
+    },
+    {
+     "letra": "D",
+     "texto": "means the same as “Consequently”."
+    },
+    {
+     "letra": "E",
+     "texto": "indicates a condition for something to happen."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "e2627cca71b081103f3e3c6f56abb1da4cc56f14355dc523ba7d530766e72fad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "In the second sentence of the second paragraph of text 3A4, the word “drawbacks” has a similar meaning to and can be correctly replaced with",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tricks."
+    },
+    {
+     "letra": "B",
+     "texto": "accomplishments."
+    },
+    {
+     "letra": "C",
+     "texto": "weaknesses."
+    },
+    {
+     "letra": "D",
+     "texto": "blessings."
+    },
+    {
+     "letra": "E",
+     "texto": "benefits."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "3d586e31bba176e0acec459311d43861bb922798720b9ad5fd0f5b23a0706c12",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5 El cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "De acuerdo con el texto 3A5, la codificación de datos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ofrece beneficios que pueden apreciarse en la vida cotidiana de las personas."
+    },
+    {
+     "letra": "B",
+     "texto": "debe evitarse siempre que se use Internet pública, por su escasa seguridad."
+    },
+    {
+     "letra": "C",
+     "texto": "dificulta las actividades cotidianas y, con ello, aumenta la sensación de pérdida de tiempo."
+    },
+    {
+     "letra": "D",
+     "texto": "aumenta el número de molestias e inconvenientes, especialmente en lo referente a los transportes."
+    },
+    {
+     "letra": "E",
+     "texto": "estimula el consumismo descontrolado y dificulta la compra consciente."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "55021bec9ecde22bf09bb5cfa709a71109273ed667abc7fa47add25ee2a6a3e9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5 El cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "Según el texto 3A5, el café que el pasajero se toma durante el trayecto a su trabajo se lo ha comprado en un local ubicado en",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "el propio vagón del tren."
+    },
+    {
+     "letra": "B",
+     "texto": "una cafetería cerca de la estación."
+    },
+    {
+     "letra": "C",
+     "texto": "una gasolinera al lado de la estación de tren."
+    },
+    {
+     "letra": "D",
+     "texto": "una máquina lejos de la estación de ferrocarril."
+    },
+    {
+     "letra": "E",
+     "texto": "un sitio de la estación de tren."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "3a97f684433e3a4aa8adb595ba9a2d4d4f8166e8a4953b108a650eda0f97ec92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5 El cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "De acuerdo con el texto 3A5, después del trabajo, el pasajero compra algo de comer y lo paga con",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dinero, porque se olvidó la tarjeta."
+    },
+    {
+     "letra": "B",
+     "texto": "tarjeta de crédito, porque no lleva dinero."
+    },
+    {
+     "letra": "C",
+     "texto": "una aplicación del teléfono, porque no lleva dinero."
+    },
+    {
+     "letra": "D",
+     "texto": "la tarjeta, porque no tiene cambio."
+    },
+    {
+     "letra": "E",
+     "texto": "una llamada telefónica, porque está sin tarjetas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "c6daa3367c0a1a10835c7505cde0297e53814fc27a3cbf869c3fac4bcd04833e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5 El cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "De acuerdo con las ideas del texto 3A5, gracias a que los datos están cifrados, a la hora de ver programas de televisión",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "los vecinos logran saber qué programas ves."
+    },
+    {
+     "letra": "B",
+     "texto": "el número de cinéfilos ha aumentado entre el vecindario."
+    },
+    {
+     "letra": "C",
+     "texto": "la gente que vive cerca de ti carece de acceso al contenido que consumes en televisión."
+    },
+    {
+     "letra": "D",
+     "texto": "tus gustos están al alcance de todos los usuarios de las plataformas digitales."
+    },
+    {
+     "letra": "E",
+     "texto": "las personas suelen presumir de su elevado conocimiento sobre el mundo del cine."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "2b289d4f27a0774faaeb4cf0ca52db966f6cf6f505bf558470131f3ff98cce64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5 El cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "En el segmento «Tan pronto como llegues a casa» (inicio del último párrafo), es posible sustituir la parte subrayada, sin que eso suponga ningún perjuicio semántico, ni gramatical en el texto 3A5 por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Al."
+    },
+    {
+     "letra": "B",
+     "texto": "Así que."
+    },
+    {
+     "letra": "C",
+     "texto": "Aunque."
+    },
+    {
+     "letra": "D",
+     "texto": "Antes de."
+    },
+    {
+     "letra": "E",
+     "texto": "Después de."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_003_01.PDF",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "281547f8d1ccc100a22262c737a41c1ed1c7e94fd2506ac99149ea09f3a25cbe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquitetura de computadores e seus principais componentes, julgue os itens a seguir.\n\nI Os sistemas de computação utilizam apenas um tipo de memória em suas arquiteturas.\nII O processador comanda as ações efetuadas internamente, bem como emite os sinais de controle para os demais componentes do computador agirem e realizarem alguma tarefa.\nIII Dispositivos de entrada ou saída fazem, além da interligação, a conversão das linguagens do sistema para o meio exterior e vice-versa.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b34aa4705104f65cf76e8152abbe631acc2bcd0130c8079ce70dc73f28102449",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre os diversos modos de endereçamentos desenvolvidos para os processadores, há um que requer apenas uma referência à memória principal (MP) para buscar o dado, mas, embora se assemelhe ao modo imediato, é mais lento que este, devido à própria referência à memória.\n\nO texto acima se refere ao modo de endereçamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direto."
+    },
+    {
+     "letra": "B",
+     "texto": "indireto."
+    },
+    {
+     "letra": "C",
+     "texto": "base mais deslocamento."
+    },
+    {
+     "letra": "D",
+     "texto": "indexado."
+    },
+    {
+     "letra": "E",
+     "texto": "por registrador."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "88a49f67bb003c2d51d20e62cad5778037aeae80732b79f63ba64166ca824549",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinado processo é formado por três partes distintas, responsáveis por manter todas as informações necessárias à execução de um programa. Uma dessas partes é o contexto de hardware, em que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "será armazenada a prioridade de execução."
+    },
+    {
+     "letra": "B",
+     "texto": "será armazenado o número máximo de arquivos abertos simultaneamente."
+    },
+    {
+     "letra": "C",
+     "texto": "serão armazenados os registradores de uso específico."
+    },
+    {
+     "letra": "D",
+     "texto": "será armazenado o tamanho do buffer para operações de E/S."
+    },
+    {
+     "letra": "E",
+     "texto": "serão armazenadas as instruções e dados do programa para execução."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "3f95ab99b8187b6f236f84ee557d799af6026678f2c1afe8a2c2ed7402e6ec94",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere às políticas de escalonamento de sistemas operacionais, assinale a opção que corresponde ao tempo decorrido entre a criação e o término de um processo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "throughput"
+    },
+    {
+     "letra": "B",
+     "texto": "tempo de espera"
+    },
+    {
+     "letra": "C",
+     "texto": "tempo de turnaround"
+    },
+    {
+     "letra": "D",
+     "texto": "tempo de resposta"
+    },
+    {
+     "letra": "E",
+     "texto": "tempo de processador"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "de1d0717851eeac59633a6f31cad0efc7e8e412606047a36107c1b50953ef75c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Mesmo a gerência de memória garantindo a proteção de áreas da memória, mecanismos de compartilhamento são oferecidos para que diferentes processos possam trocar dados de forma protegida. Um destes mecanismos é conhecido por eliminar o conceito de partições de tamanho fixo, evitando que o problema da fragmentação interna da memória. No entanto, neste mecanismo acontece um outro problema, conhecido como fragmentação externa.\n\nNo texto acima, o mecanismo de compartilhamento descrito é conhecido como alocação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "contígua."
+    },
+    {
+     "letra": "B",
+     "texto": "contígua simples."
+    },
+    {
+     "letra": "C",
+     "texto": "contígua simples com overlay."
+    },
+    {
+     "letra": "D",
+     "texto": "particionada dinâmica."
+    },
+    {
+     "letra": "E",
+     "texto": "particionada estática."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 25,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "ec6928535c84dd94cc9693f5ebcf703d2140bcd70bd634fdc8d97c221a6596f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "^([\\w]\\.?)+@([\\w]+\\.a)+([a-z]{2,4})+$\n\nConsiderando a expressão regular (regex) precedente, utilizada para validação de email, julgue os itens a seguir.\n\nI Na expressão, as âncoras ^ e $ definem, respectivamente, que nada deve vir antes e nada deve vir depois.\nII Há três classes de caracteres presentes na expressão.\nIII O trecho da expressão que contêm .? define que o caractere literal ponto pode aparecer 0 ou 1 vez.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nenhum item está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "5caeecfaf156348085547732ba19986d079392779540de9641e7ac87bb37c5d3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo de referência OSI, há uma camada que é responsável por prover a delimitação e sincronização da troca de dados, incluindo os meios de construir um esquema de pontos de verificação e de recuperação. Essa camada é denominada camada de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "enlace."
+    },
+    {
+     "letra": "B",
+     "texto": "apresentação."
+    },
+    {
+     "letra": "C",
+     "texto": "sessão."
+    },
+    {
+     "letra": "D",
+     "texto": "aplicação."
+    },
+    {
+     "letra": "E",
+     "texto": "transporte."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "2c0d7467021fff736f5dbb2e3a3f27304ebd8e600c7f761b1da75898bec6f9cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa cuja rede é identificada pelo endereço 192.168.200.0/24 necessita criar sub-redes distintas para cada um de seus cinco setores, e cada setor precisa ter, no mínimo, de 15 a 28 hosts.\n\nNa situação apresentada, a máscara de rede das novas sub-redes, para que atenda às especificações descritas, deverá ser igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "255.255.255.0."
+    },
+    {
+     "letra": "B",
+     "texto": "255.255.255.128."
+    },
+    {
+     "letra": "C",
+     "texto": "255.255.255.192."
+    },
+    {
+     "letra": "D",
+     "texto": "255.255.255.224."
+    },
+    {
+     "letra": "E",
+     "texto": "255.255.255.240."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "fab873d69ecdef8a08c3b58577616c8efeb05f2f9ef37e9eb13f731815d3cabb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nos conceitos pertinentes a sistemas operacionais distribuídos (SODs), julgue os itens a seguir.\n\nI Em um SOD, o usuário não se preocupa com o local onde seus programas são executados ou com a localização de quaisquer recursos. Há uma imagem única do sistema para todos os recursos de um sistema distribuído.\nII A característica marcante de um SOD é que os nós que estão sendo executados nele mantêm a autonomia no gerenciamento de seus próprios recursos de processamento.\nIII Não existem SODs para uso geral; existem apenas sistemas operacionais de rede como UNIX, Mac OS e Windows.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "bd42453fd714d45a9d44c380d7bffc1867b4d6e261782e6f14d375173f64f1a8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde à descrição de um modelo de serviço do tipo IaaS (infrastructure as a service).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O usuário utiliza um software fornecido pelo provedor, e esse software é executado em uma infraestrutura de computação em nuvem."
+    },
+    {
+     "letra": "B",
+     "texto": "O serviço oferecido ao usuário é um conjunto de recursos computacionais básicos, como capacidade de processamento, armazenamento e redes, sobre os quais pode ser instalado e executado qualquer tipo de software, incluindo sistemas operacionais e aplicações."
+    },
+    {
+     "letra": "C",
+     "texto": "A infraestrutura é invisível para o usuário, mas o usuário pode configurar as aplicações e, eventualmente, aspectos referentes ao ambiente utilizado por elas."
+    },
+    {
+     "letra": "D",
+     "texto": "O usuário pode instalar e gerenciar suas próprias aplicações, desenvolvidas por ele ou adquiridas de terceiros, utilizando as ferramentas e bibliotecas oferecidas pelo provedor."
+    },
+    {
+     "letra": "E",
+     "texto": "A infraestrutura é invisível para o usuário, uma vez que o gerenciamento de recursos como espaço em disco, capacidade de rede, sistema operacional ou servidores fica a cargo do provedor de serviços."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  }
+ ]
+}

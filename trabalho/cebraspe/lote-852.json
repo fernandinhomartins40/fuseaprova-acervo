@@ -1,0 +1,1939 @@
+{
+ "lote": "lote-852",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+   "ano": 2024,
+   "orgao": "CAGEPA 24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+   "ano": 2024,
+   "orgao": "CAGEPA 24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_014_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 14",
+   "ano": 2024,
+   "orgao": "CAGEPA 24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a402592cdf7f9ee19a218a571945b72e46fa573f0ab0f5cf987533004fb32850",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O circuito acima ilustra um amplificador a transistor, utilizando a configuração denominada “coletor comum”. Os capacitores contidos nesse circuito funcionam como curto-circuito nas frequências relevantes dos sinais a serem amplificados, e os componentes são escolhidos, dimensionados e conectados de forma que fazem que o transistor opere de forma correta, na região ativa, e de forma que o amplificador funcione de forma efetiva como um amplificador em “coletor comum”.\n\nEm relação a esse circuito hipotético, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O ganho de tensão do circuito, para pequenos sinais, não é maior que 1."
+    },
+    {
+     "letra": "B",
+     "texto": "O ganho de corrente do amplificador é unitário."
+    },
+    {
+     "letra": "C",
+     "texto": "A impedância de entrada, para pequenos sinais, do amplificador é igual à soma das resistências dos resistores R1 e R2."
+    },
+    {
+     "letra": "D",
+     "texto": "A tensão total média, somando-se a componente DC e a componente AC, no nó que conecta o capacitor C1 à base do transistor, é igual a 0 V."
+    },
+    {
+     "letra": "E",
+     "texto": "A impedância de saída do amplificador, para pequenos sinais, é igual à resistência do resistor RE."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q34.png"
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d095888ad7c3ccf23dc08567e68c7febf94d7272772d5702afe6e8cd14fac483",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No circuito hipotético esquematizado acima, considerando que todos os componentes sejam ideais, a expressão para a tensão de saída, v3(t), será dada por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "–6v1 + 5v2."
+    },
+    {
+     "letra": "B",
+     "texto": "5v1 – 6v2."
+    },
+    {
+     "letra": "C",
+     "texto": "–6v1 + 4v2."
+    },
+    {
+     "letra": "D",
+     "texto": "–6v1 – 6v2."
+    },
+    {
+     "letra": "E",
+     "texto": "6v1 + 6v2."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q35.png"
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "479f77fda48c117cc4ab2725241518ac5ab28a788119c7579a620502798ef7d8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No circuito retificador hipotético acima, usado para transformar a tensão de rede elétrica de 220 VRMS e 60 Hz em uma tensão aproximadamente constante, o transformador faz a redução da tensão da rede por uma razão 18:1; o capacitor tem uma capacitância de 500 F e a carga RL tem a resistência de 120 \n\nCom referência ao circuito hipotético em apreço, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nesse circuito, a tensão média de saída na carga independe do valor da tensão RMS na entrada do transformador."
+    },
+    {
+     "letra": "B",
+     "texto": "A tensão de pico no secundário do transformador é menor que 10 VRMS."
+    },
+    {
+     "letra": "C",
+     "texto": "Nesse circuito, a tensão média de saída na carga depende do valor da resistência da carga."
+    },
+    {
+     "letra": "D",
+     "texto": "Quanto menor for o valor do capacitor, menor será a tensão de ondulação (ripple) na saída da fonte."
+    },
+    {
+     "letra": "E",
+     "texto": "A tensão máxima reversa que o diodo D1 deve suportar, para que o circuito funcione sem risco de apresentar defeito, deverá ser igual à tensão de pico no secundário do transformador."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q36.png"
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "1053cdcf9a640691c28a31b5b2fa5735bc81dc921f033c921cc17dd21fd4aa4f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O projeto de um circuito digital realiza a seguinte função booleana. S \u0003 A\u0011BD \u0014 A\u0011B\u0011C\u0016D\u0011 \u0014 ABD \u0014 A\u0011B\u0011CD\u0011 \u0014 AB\u0011D\u0011 Nessa situação hipotética, a função lógica mínima para a referida função é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "S \u0003 A\u0011BC\u0016D \u0014 A\u0011B\u0011C\u0016D\u0011 \u0014 A\u0011BC\u0016D\u0011 \u0014 AD \u0014 \u0017̅\u0019\u0016\u0007\u001a\u0011 \u0014 AB\u0011D\u0011."
+    },
+    {
+     "letra": "B",
+     "texto": "S \u0003 A\u0011BC\u0016D \u0014 A\u0011B\u0011D\u0011 \u0014 A\u0011BC\u0016D\u0011 \u0014 ABD \u0014 \u0017̅\u0019\u0016\u001a\u0011 \u0014 AB\u0011."
+    },
+    {
+     "letra": "C",
+     "texto": "S \u0003 A\u0011B\u0011D\u0011 \u0014 ABD \u0014 \u0017̅\u0019\u0016\u001a\u0011 \u0014 AB\u0011."
+    },
+    {
+     "letra": "D",
+     "texto": "S \u0003 BD \u0014 B\u0011D\u0011."
+    },
+    {
+     "letra": "E",
+     "texto": "S \u0003 B \u0014 C\u0016D\u0011."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "d909d804444ca3063ee39a33b6a62803314d93444953e33afa5c13459e2ba15e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com referência às características de diferentes tecnologias para a fabricação de componentes digitais, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As portas lógicas CMOS têm, tipicamente, alta imunidade a ruídos e consomem menos energia estática em comparação com as portas TTL."
+    },
+    {
+     "letra": "B",
+     "texto": "Os circuitos NMOS têm, tipicamente, uma menor velocidade de operação quando comparados aos circuitos PMOS."
+    },
+    {
+     "letra": "C",
+     "texto": "As portas lógicas TTL do tipo LS apresentam, tipicamente, maior consumo de energia em comparação com as portas TTL do tipo H."
+    },
+    {
+     "letra": "D",
+     "texto": "Nas portas lógicas do tipo PMOS, as regiões do dreno e da fonte são, tipicamente, formadas por material do tipo P."
+    },
+    {
+     "letra": "E",
+     "texto": "A família RTL utiliza resistores e diodos para realizar funções lógicas básicas."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 38,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "dd3505aede8e39a674a2dcf12418f64904f79e74c72f8d6bce1c2313c3d445a7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta acerca dos conversores CC-CC.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conversores CC-CC são usados exclusivamente em aplicações de alta potência."
+    },
+    {
+     "letra": "B",
+     "texto": "Um conversor buck é usado para aumentar a tensão de entrada para um nível de tensão de saída mais alto."
+    },
+    {
+     "letra": "C",
+     "texto": "Um conversor CC-CC sempre converte corrente contínua para corrente contínua, porém sempre com uma tensão de saída maior que a de entrada."
+    },
+    {
+     "letra": "D",
+     "texto": "Um conversor boost é usado para diminuir a tensão de entrada para um nível de tensão de saída mais baixo."
+    },
+    {
+     "letra": "E",
+     "texto": "Um conversor buck-boost pode tanto aumentar quanto diminuir a tensão de entrada, dependendo das necessidades do circuito."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "31cbaff6077f4bffe0f62b77fa013cf39c7ac5eebba56bb2205aa318ea3067a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um conversor analógico-digital (ADC) com 12 bits de resolução, a tensão mínima de entrada para conversão é 0 V, correspondendo ao valor 000 em hexadecimal; a tensão máxima de entrada é 10 V, correspondendo ao valor FFF em hexadecimal. Esse conversor, em que qualquer valor fracionário é arredondado para o valor inteiro mais próximo, é usado para amostrar um sinal a uma frequência de amostragem de 1.000 Hz.\n\nNessa situação hipotética,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se o ADC usado for do tipo flash, ele terá um tempo de conversão maior que o de um ADC do tipo “rampa dupla” com igual resolução."
+    },
+    {
+     "letra": "B",
+     "texto": "a resolução do ADC é de 12 bites, resultando em uma precisão de aproximadamente 10 mV por nível."
+    },
+    {
+     "letra": "C",
+     "texto": "a tensão de entrada de 5 V corresponde à saída digital, convertida, de 5FF em hexadecimal."
+    },
+    {
+     "letra": "D",
+     "texto": "a saída do referido conversor apresenta a saída usando o formato “complemento de 2”, que é sempre usado para representar apenas números positivos."
+    },
+    {
+     "letra": "E",
+     "texto": "para evitar o efeito conhecido como aliasing, é importante que o espectro de frequência do sinal analógico de entrada no ADC tenha todos os seus componentes de frequência necessariamente abaixo de 500 Hz."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "6012c5f9826112a709c17271288815d0315cc27c7d4444649105029d0ffa8458",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da modulação em amplitude, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A frequência do sinal modulante deve ser muito mais alta que a frequência da onda portadora."
+    },
+    {
+     "letra": "B",
+     "texto": "O sinal modulante possui normalmente uma frequência similar à frequência da onda portadora do sinal."
+    },
+    {
+     "letra": "C",
+     "texto": "A frequência da onda portadora deve ser muito mais alta que a frequência do sinal modulante."
+    },
+    {
+     "letra": "D",
+     "texto": "A amplitude da envoltória do sinal modulado varia de forma senoidal, independentemente da forma de onda do sinal modulante."
+    },
+    {
+     "letra": "E",
+     "texto": "A forma de onda do sinal modulante é inserida após a amplificação da onda portadora."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9da0888d043ec915e8381e12fdc9643a54a3c84ccd4aad9ede24677d29d43bd7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos sistemas de comunicação AM/DSB convencionais, o índice de modulação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resulta em distorção de sinal quando ultrapassa 100%."
+    },
+    {
+     "letra": "B",
+     "texto": "deve ser sempre inferior a 50% para não haver distorção de sinal."
+    },
+    {
+     "letra": "C",
+     "texto": "resulta em distorção de sinal quando ultrapassa 10%."
+    },
+    {
+     "letra": "D",
+     "texto": "resulta em distorção de sinal quando ultrapassa 50%."
+    },
+    {
+     "letra": "E",
+     "texto": "deve ser sempre inferior a 10% para não haver distorção de sinal."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b79b2e5164b6de729c687f5c6f7810bb190fc0890bcd755264c7bf0fddcffa2b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto dos microcomputadores, a ULA é responsável",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pela alimentação elétrica do microcomputador."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo registro e armazenamento de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "pelas operações aritméticas e pelo armazenamento de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "pelas operações lógicas e pelo armazenamento de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "pelas operações aritméticas e lógicas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "a2f892f007abe2729eeb4189464a972c7662e61935f272c0b603595e237a1e20",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para um sistema realimentado cuja representação gráfica no domínio complexo apresente dois polos complexos conjugados, se os polos estiverem localizados no semiplano",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direito, o sistema será instável."
+    },
+    {
+     "letra": "B",
+     "texto": "esquerdo, o sistema oscilará com amplitude constante."
+    },
+    {
+     "letra": "C",
+     "texto": "direito, o sistema será estável."
+    },
+    {
+     "letra": "D",
+     "texto": "esquerdo, o sistema será instável."
+    },
+    {
+     "letra": "E",
+     "texto": "direito, o sistema oscilará com amplitude constante."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 44,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "da22c4e2dc311b2958c001d067b3f8fb3501a2bc432b3ff277f054353b0391e9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para um sistema realimentado que oscile com amplitude e frequência constantes em regime permanente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se o ganho de malha for igual a 1, o sistema será incondicionalmente instável com saída crescente no tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "o ganho de malha é unitário e a fase é igual a zero."
+    },
+    {
+     "letra": "C",
+     "texto": "o ganho de malha é −1 e a fase é igual a 180 graus."
+    },
+    {
+     "letra": "D",
+     "texto": "o ganho de malha é −1 e a fase é igual a zero."
+    },
+    {
+     "letra": "E",
+     "texto": "o ganho de malha é unitário e a fase é igual a 180 graus."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-2.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-3.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-4.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-5.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-6.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-12-992-cagepa-012-01-pdf-q45-7.png"
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "3c5011b47c8787400324681b8e2e24bc56b9b906f006183629b815d894e78239",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que são apresentadas ações que permitem, respectivamente, aumentar ou diminuir a capacitância de um capacitor constituído por uma película de dielétrico inserida entre duas placas metálicas paralelas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a permissividade elétrica do dielétrico; aumentar a espessura do dielétrico"
+    },
+    {
+     "letra": "B",
+     "texto": "diminuir a permissividade elétrica do dielétrico; aumentar a área das placas metálicas"
+    },
+    {
+     "letra": "C",
+     "texto": "diminuir a espessura do dielétrico; aumentar a permissividade elétrica do dielétrico"
+    },
+    {
+     "letra": "D",
+     "texto": "aumentar a permissividade elétrica do dielétrico; aumentar a área das placas metálicas"
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar a área das placas metálicas; aumentar a permissividade elétrica do dielétrico"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "1c0c78df625bee78c58f525c84489fcebba38bdb5ec4983355a37803405d44e5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um circuito magnético, um entreferro (air gap) tem o efeito de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentar a relutância, sem modificar a indutância do circuito."
+    },
+    {
+     "letra": "B",
+     "texto": "aumentar a relutância e diminuir a indutância do circuito."
+    },
+    {
+     "letra": "C",
+     "texto": "aumentar a indutância e diminuir a corrente de saturação do circuito."
+    },
+    {
+     "letra": "D",
+     "texto": "diminuir a relutância e aumentar a corrente de saturação do circuito."
+    },
+    {
+     "letra": "E",
+     "texto": "diminuir a corrente de saturação e diminuir a indutância do circuito."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4102d71c91ece70af2ded185f8287c1d172597e932f2c6a5097dcb6cda1d4192",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a motores elétricos síncronos e assíncronos (indução), é correto afirmar que aqueles",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresentam menor escorregamento e são menos eficientes que os de indução."
+    },
+    {
+     "letra": "B",
+     "texto": "apresentam maior escorregamento e são menos eficientes que os de indução."
+    },
+    {
+     "letra": "C",
+     "texto": "apresentam maior escorregamento e são mais eficientes que os de indução."
+    },
+    {
+     "letra": "D",
+     "texto": "possuem menor custo de aquisição e apresentam menor escorregamento que os de indução."
+    },
+    {
+     "letra": "E",
+     "texto": "são mais eficientes e possuem custo mais elevado que os de indução."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "170d00e33ade7d0d8e5f473724ecdcd393382b0b0a6dc4a2fa86d2efdf5a7376",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um transformador ideal, conectado no seu primário a uma fonte de tensão alternada ideal, alimenta, através do seu secundário, uma carga resistiva que consome 1 kW. A relação de espiras entre o secundário e o primário do transformador é igual a 10.\n\nNessa situação hipotética,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a tensão de secundário é 10 vezes maior que a tensão da fonte e a corrente na carga é 10 vezes menor que a corrente da fonte."
+    },
+    {
+     "letra": "B",
+     "texto": "a potência dissipada no transformador é nula e a corrente na carga é 10 vezes maior que a potência na fonte."
+    },
+    {
+     "letra": "C",
+     "texto": "a tensão de secundário é igual a 10 vezes a tensão da fonte e a potência dissipada no transformador é de 100 W."
+    },
+    {
+     "letra": "D",
+     "texto": "a corrente na carga é igual a 10 vezes a corrente da fonte e a potência dissipada no transformador é de 1 kW."
+    },
+    {
+     "letra": "E",
+     "texto": "a potência fornecida pela fonte é 1 kW e a corrente da fonte é igual a 10% da corrente da carga."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "7c86681519169894f9aa41ba2832b4853dac6e7f97cb14ca529968b0330f95e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": "Figura 12A3-I",
+   "enunciado": "Considerando as características do arranjo de subestação ilustrado pela figura 12A3-I, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma das desvantagens desse arranjo de subestação é o custo elevado para sua execução."
+    },
+    {
+     "letra": "B",
+     "texto": "Esse arranjo impede a retirada de equipamentos da primeira barra."
+    },
+    {
+     "letra": "C",
+     "texto": "Caso haja uma falha no barramento, a subestação continuará operando normalmente."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma das vantagens desse arranjo é requerer um disjuntor a menos para a conexão entre as barras."
+    },
+    {
+     "letra": "E",
+     "texto": "A falha em um disjuntor resultará no desligamento da subestação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "a541ef3a1f594f71f99649e209b02bd19d58fcfdd4f08289101f7b0d6b280677",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A subestação esquematizada na figura 12A3-I é do tipo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "duplo barramento simples."
+    },
+    {
+     "letra": "B",
+     "texto": "barra principal e de transferência."
+    },
+    {
+     "letra": "C",
+     "texto": "barramento duplo com disjuntor e meio."
+    },
+    {
+     "letra": "D",
+     "texto": "barramento em anel."
+    },
+    {
+     "letra": "E",
+     "texto": "barramento duplo, um disjuntor."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "031d9caaa1237cd30e56ba7c7c81da679c5ff23d8e7298c3347f2480e5d58ff1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos disjuntores utilizados em subestações, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os disjuntores a vácuo são os mais utilizados para os níveis mais elevados de tensão em subestações."
+    },
+    {
+     "letra": "B",
+     "texto": "Em disjuntores a óleo de grande volume e grande capacidade, as fases ficam normalmente imersas em um único recipiente contendo óleo."
+    },
+    {
+     "letra": "C",
+     "texto": "Os disjuntores a SF6 utilizam um gás que possui uma rigidez dielétrica menor que a do ar e, por isso, utilizam um volume maior de armazenamento de gás que os disjuntores de ar comprimido."
+    },
+    {
+     "letra": "D",
+     "texto": "Os disjuntores de ar comprimido são extremamente silenciosos, não necessitando de equipamentos adicionais para reduzir seu ruído quando da sua atuação."
+    },
+    {
+     "letra": "E",
+     "texto": "Nos disjuntores de pequeno volume de óleo, pode ser utilizada uma câmara de extinção com fluxo forçado para auxiliar o processo de interrupção de corrente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "f7090615da7fe3e4dab31f705693ab56a3b8e70c54519c5d881fe6497dfcb81f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os equipamentos de manobra, proteção e medição nas subestações, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O para-raios, dependendo do valor de tensão em seus terminais, pode operar como isolador ou condutor."
+    },
+    {
+     "letra": "B",
+     "texto": "Em um transformador de potencial, o primário do transformador é ligado ao instrumento elétrico de medição."
+    },
+    {
+     "letra": "C",
+     "texto": "O amperímetro-alicate é um tipo de transformador de corrente do tipo janela."
+    },
+    {
+     "letra": "D",
+     "texto": "Os relés são configurados para atuar quando as grandezas elétricas ultrapassem os limites pré-definidos, mas são incapazes de atuar em relação ao tempo de duração da falta."
+    },
+    {
+     "letra": "E",
+     "texto": "Os relés são projetados para atender a todo o sistema elétrico em uma única zona de proteção, evitando-se a subdivisão do sistema em várias zonas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "764f14018afd20240a8d0c1a45373a7aa9f87e4b0e5ae57dc3295bd59b515c39",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um gerador ligado em triângulo alimenta uma carga em estrela, em um sistema trifásico equilibrado em sequência direta.\n\nAcerca dessa situação hipotética, assinale a opção correta com referência à tensão da fase A.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As tensões do gerador estão na sequência ACB."
+    },
+    {
+     "letra": "B",
+     "texto": "No gerador, o módulo da corrente de linha é maior que o da corrente de fase."
+    },
+    {
+     "letra": "C",
+     "texto": "Na carga, a tensão de linha é igual à tensão de fase."
+    },
+    {
+     "letra": "D",
+     "texto": "No gerador, a tensão da fase B está adiantada em 120° em relação à tensão da fase A."
+    },
+    {
+     "letra": "E",
+     "texto": "Há fuga de corrente no neutro da carga."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "d5ee9645da070703b719c98a8b65c1e5d79765ba831b8e9d40c36d4e2937b32f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma impedância com valor em p.u. igual a z = 0,10 + j, considerando-se um sistema em que Sb = 50 MVA e Vb = 100 kV, equivale, em ohms, à",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "z = 1 + j10 Ω."
+    },
+    {
+     "letra": "B",
+     "texto": "z = 5 + j50 Ω."
+    },
+    {
+     "letra": "C",
+     "texto": "z = 10 + j100 Ω."
+    },
+    {
+     "letra": "D",
+     "texto": "z = 20 + j200 Ω."
+    },
+    {
+     "letra": "E",
+     "texto": "z = 40 + j400 Ω."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "3098ffc336faaf07fa06557e353e9a5b858ab6b025816dbe86d59d1f9c9eb25b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A proteção para sobretensões transitórias em linhas de energia causadas por descargas atmosféricas deve ser provida por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "relé térmico."
+    },
+    {
+     "letra": "B",
+     "texto": "contator."
+    },
+    {
+     "letra": "C",
+     "texto": "DPS."
+    },
+    {
+     "letra": "D",
+     "texto": "fusível."
+    },
+    {
+     "letra": "E",
+     "texto": "DR."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "eae55305494fc7e3f223c1bc4c1d9e62dbea86bd09fd2716d1bb24f5ef20d2cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um motor elétrico de indução, ligado a rede de 60 Hz, com quatro pares de polos e escorregamento em plena carga de 5%, possui uma velocidade assíncrona de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1.710 rpm."
+    },
+    {
+     "letra": "B",
+     "texto": "1.750 rpm."
+    },
+    {
+     "letra": "C",
+     "texto": "1.780 rpm."
+    },
+    {
+     "letra": "D",
+     "texto": "1.800 rpm."
+    },
+    {
+     "letra": "E",
+     "texto": "1.830 rpm."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "08078ab7fb140cd93c83e1a97900dc45f9eab968e5ff44516979cad27469b53a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A desenergização para a realização de manutenção elétrica na qual há descontinuidade elétrica total, normalmente pelo acionamento de um dispositivo específico para tal finalidade, é realizada mediante",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o seccionamento."
+    },
+    {
+     "letra": "B",
+     "texto": "o impedimento de reenergização."
+    },
+    {
+     "letra": "C",
+     "texto": "a instalação de aterramento temporário."
+    },
+    {
+     "letra": "D",
+     "texto": "a instalação de sinalização de impedimento de reenergização."
+    },
+    {
+     "letra": "E",
+     "texto": "a proteção dos elementos energizados na zona controlada."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "de11fb68b51c44128793db187335a345e80c9129b4736f11bf58a72631b6cb00",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema de automação industrial que utilize um sensor retrorreflexivo, esse dispositivo é acionado pela",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deformação mecânica gerada em um material ferromagnético."
+    },
+    {
+     "letra": "B",
+     "texto": "deformação mecânica de uma de suas partes."
+    },
+    {
+     "letra": "C",
+     "texto": "geração de refração dupla por forças mecânicas."
+    },
+    {
+     "letra": "D",
+     "texto": "mudança de condutividade elétrica em virtude de variações de temperatura."
+    },
+    {
+     "letra": "E",
+     "texto": "interrupção do feixe entre transmissor e receptor."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "1328e76990a87db68c123fb42cc60e1e22261a243e0c26bbec666d3d452b949f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "À luz da Lei n.º 14.133/2021 (Lei de Licitações e Contratos), assinale a opção correta com relação ao reajustamento de preços nos contratos públicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A manutenção do equilíbrio econômico-financeiro do contrato mediante revisão é direito privativo da administração pública."
+    },
+    {
+     "letra": "B",
+     "texto": "Nos contratos para serviços contínuos com regime de dedicação exclusiva de mão de obra, a repactuação deve observar o interregno mínimo de dezoito meses, contado da data de apresentação da proposta comercial da contratada."
+    },
+    {
+     "letra": "C",
+     "texto": "O reajuste do valor contratual é utilizado para corrigir a desvalorização da moeda em virtude da inflação."
+    },
+    {
+     "letra": "D",
+     "texto": "O denominado fato do príncipe constitui motivo exclusivo para a realização da revisão do valor contratual."
+    },
+    {
+     "letra": "E",
+     "texto": "O reajuste ocorre a partir do momento em que há situações excepcionais, supervenientes à apresentação da proposta comercial, de consequências incalculáveis e capazes de retardar ou obstar a regular execução contratual."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "eef36e300c965417fac132a1aa1452f2e6bf24640d313a32c8c62a97a8f6d642",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 14 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da higiene no trabalho, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A antecipação dos riscos é a fase que tem como objetivo avaliar os riscos ambientais presentes no ambiente de trabalho, podendo levar em consideração os limites de tolerância estabelecidos em normas técnicas."
+    },
+    {
+     "letra": "B",
+     "texto": "A avaliação dos riscos tem como meta avaliar os riscos potenciais no ambiente de trabalho, estabelecendo medidas preventivas."
+    },
+    {
+     "letra": "C",
+     "texto": "O controle dos riscos é a fase que se baseia na eliminação ou minimização dos riscos reconhecidos no ambiente de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "O reconhecimento dos riscos é a fase que estabelece medidas preventivas antes que determinado processo de trabalho possa iniciar-se."
+    },
+    {
+     "letra": "E",
+     "texto": "A antecipação dos riscos permite identificar os riscos ambientais que podem vir a afetar a saúde e a integridade física do trabalhador."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 66,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_014_01.PDF",
+     "numero": 67,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 14",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "3634cd5274e8870364796ad07475224fa4d11f65c0e6ce90c917bc66e1c6eeb7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (cagepa_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 14 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta com relação a doenças profissionais e doenças do trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No caso de doença profissional, considera-se como dia do acidente a data da incapacidade laborativa para o exercício da atividade habitual, ainda que o diagnóstico tenha sido realizado antes."
+    },
+    {
+     "letra": "B",
+     "texto": "É considerada doença do trabalho, ainda que não incluída na relação elaborada pelo Ministério do Trabalho e Emprego, a doença que tenha resultado das condições especiais em que o trabalho é executado e com ele se relacione."
+    },
+    {
+     "letra": "C",
+     "texto": "Não é considerada doença do trabalho a doença endêmica adquirida por trabalhador habitante da região de ocorrência, ainda que a aquisição resulte da exposição ou do contato direto determinado pela natureza do trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "É considerada doença do trabalho a doença adquirida em função das condições em que o trabalho é realizado, ainda que ela não produza incapacidade laborativa."
+    },
+    {
+     "letra": "E",
+     "texto": "Não é considerada doença do trabalho aquela resultante da contaminação acidental do empregado no exercício de sua atividade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_012_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "cagepa_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_014_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 14",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "1820b33ef329066c3f4e5893bf622e7f69423c6d1c8e741121b1858d2217be88",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema de transmissão por polias a seguir, as polias identificadas pelos números de 1 a 4 têm diâmetros iguais a 100 mm, 200 mm, 150 mm e 300 mm, respectivamente. A polia 1 gira a 3.600 rpm.\n\nCom base nessas informações, é correto afirmar que a polia 4 gira a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "500 rpm."
+    },
+    {
+     "letra": "B",
+     "texto": "1.800 rpm."
+    },
+    {
+     "letra": "C",
+     "texto": "1.000 rpm."
+    },
+    {
+     "letra": "D",
+     "texto": "2.000 rpm."
+    },
+    {
+     "letra": "E",
+     "texto": "900 rpm."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q31.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q31-2.png"
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "f6b1a7e21ecfad5b30239cbe51f7deecdcf4806bfb916c371ff5c479ac334a49",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema hidráulico ilustrado na figura a seguir é utilizado para fixar o rolamento R, por interferência, no eixo E. A força Fe necessária para isso é de 100 kgf, em módulo. Na figura, V é uma válvula de retenção; a área do pistão P1 é 150 cm2; a do pistão P2 é 2.000 cm2.\n\nNessa situação, a força F mínima, em módulo, que deve ser aplicada na ponta da alavanca é de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "100 kgf."
+    },
+    {
+     "letra": "B",
+     "texto": "60 kgf."
+    },
+    {
+     "letra": "C",
+     "texto": "30 kgf."
+    },
+    {
+     "letra": "D",
+     "texto": "75 kgf."
+    },
+    {
+     "letra": "E",
+     "texto": "20 kgf."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 32,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q32.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q32-2.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q32-3.png"
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "20f8792684284433b004c8381a22ff79875a318b5978a376e90380e90fe73a48",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se, no sistema de polias precedente, o corpo A pesar 8.000 kgf, então a força F, em módulo, necessária para manter o corpo A suspenso será de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1.500 kgf."
+    },
+    {
+     "letra": "B",
+     "texto": "2.500 kgf."
+    },
+    {
+     "letra": "C",
+     "texto": "4.000 kgf."
+    },
+    {
+     "letra": "D",
+     "texto": "1.000 kgf."
+    },
+    {
+     "letra": "E",
+     "texto": "2.000 kgf."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q33.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q33-2.png"
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "44887028e67679f6f14deeb49f16ed26885b88acbdfcf6fc138e0be9717b4b32",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "diâmetro carga de ruptura (mm) (em kgf) 3,175 550 4,763 1.270 6,350 2.390 7,937 3.720 9,525 5.320 12,700 9.340 15,875 14.400\n\nConsiderando os dados da tabela precedente e assumindo que 1 polegada = 25,4 mm, para um cabo de aço usado para movimentar uma carga de 1.000 kgf, com um fator de segurança igual a 5, o diâmetro, em polegada, desse cabo deverá ser igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3/8."
+    },
+    {
+     "letra": "B",
+     "texto": "3/16."
+    },
+    {
+     "letra": "C",
+     "texto": "1/8."
+    },
+    {
+     "letra": "D",
+     "texto": "5/16."
+    },
+    {
+     "letra": "E",
+     "texto": "1/4."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "228d42fa8dcfc7946684b08f96f284c02535b624e635111b9381999e0490d4c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A seguir, são apresentadas as composições das ligas metálicas A, B e C.\n\n• Liga A: 98,5% Fe, 0,1% C, 1,4% outros (manganês, fósforo, enxofre etc.)\n• Liga B: 97,0% Fe, 2,5% C, 0,5% outros (silício, manganês etc.)\n• Liga C: 67,0% Fe, 0,10% C, 16,0% Cr, 14,0% Ni, 3,0% outros (molibdênio, manganês etc.)\n\nNessa situação, as ligas metálicas A, B e C, correspondem, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aço inox, aço hipereutetoide e ferro fundido."
+    },
+    {
+     "letra": "B",
+     "texto": "ferro fundido, aço hipereutetoide e bronze."
+    },
+    {
+     "letra": "C",
+     "texto": "duralumínio, latão e monel."
+    },
+    {
+     "letra": "D",
+     "texto": "aço eutetoide, aço inox e ferro fundido."
+    },
+    {
+     "letra": "E",
+     "texto": "aço hipoeutetoide, ferro fundido e aço inox."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 35,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q35.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q35-2.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q35-3.png"
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "7831d004ac5b1b099875e813c61c7e6b046071e70732bdfa1976a37df53ff2c1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": "Figura 3A1 A seguir, é apresentado o círculo de Mohr para uma barra metálica.",
+   "enunciado": "Na situação do círculo de Mohr apresentado na figura 3A1, a tensão normal e a tensão de cisalhamento atuando no plano AB, que faz ângulo  = π/8 com a linha de centro da barra, são respectivamente iguais a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 e τ3."
+    },
+    {
+     "letra": "B",
+     "texto": "1 e τ1."
+    },
+    {
+     "letra": "C",
+     "texto": "4 e τ4."
+    },
+    {
+     "letra": "D",
+     "texto": "6 e τ2."
+    },
+    {
+     "letra": "E",
+     "texto": "3 e τ3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "64587d538d5001c088488481bda304316386d7a387eaf16d199388be0e6ddf90",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na situação do círculo de Mohr apresentado na figura 3A1, a tensão de cisalhamento será máxima quando os valores de  e  forem respectivamente iguais a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "π/2 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "0 e 1."
+    },
+    {
+     "letra": "C",
+     "texto": "π/8 e 6."
+    },
+    {
+     "letra": "D",
+     "texto": "π e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "π/4 e 4."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "fc965f8cef55140b6a58c317593dc26532d66b1bf4e49f42663d0b974c87e62d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base no resultado dos testes de tração em corpos de prova para os materiais A e B mostrado no diagrama tensão versus deformação precedente, assinale a opção que apresenta, respectivamente, as relações corretas entre A e B para os parâmetros resiliência (R), ductibilidades (D) e tenacidades (T).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R de B > R de A; D de B > que D de A; T de B > T de A"
+    },
+    {
+     "letra": "B",
+     "texto": "R de B > R de A; D de A > D de B; T de B > que T de A"
+    },
+    {
+     "letra": "C",
+     "texto": "R de B > R de A; D de A > D de B; T de A > T de B"
+    },
+    {
+     "letra": "D",
+     "texto": "R de A > R de B; D de A > D de B; T de A > T de B"
+    },
+    {
+     "letra": "E",
+     "texto": "R de A > R de B; D de B > D A; T A > T de B"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q38.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q38-2.png"
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "9f5a050b31cae91479abf387b9dd1c9d5ab0028336d94d3fdca877fd0734ddf1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No diagrama tensão versus deformação precedente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 é o limite de ruptura, 1 é o limite de escoamento, 3 é o limite de resistência."
+    },
+    {
+     "letra": "B",
+     "texto": "4 é o limite de ruptura, 3 é o limite de escoamento, 5 é o limite de resistência."
+    },
+    {
+     "letra": "C",
+     "texto": "2 é o limite de ruptura, 5 é o limite de escoamento, 1 é o limite de resistência."
+    },
+    {
+     "letra": "D",
+     "texto": "3 é o limite de ruptura, 4 é o limite de escoamento, 5 é o limite de resistência."
+    },
+    {
+     "letra": "E",
+     "texto": "1 é o limite de ruptura, 3 é o limite de escoamento, 2 é o limite de resistência."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 39,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q39.png",
+    "figuras/cebraspe/cebraspe-cagepa-24-conhecimentos-especificos-cargo-13-992-cagepa-013-01-pdf-q39-2.png"
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "44bbf691d770fd02bece9841b288a698b4dc71331039bf658a4a7e1e94aeda16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos sistemas hidráulicos e pneumáticos, são componentes que têm funções equivalentes em ambos os sistemas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "filtro hidráulico e tanque de ar pneumático."
+    },
+    {
+     "letra": "B",
+     "texto": "compressor pneumático e válvula hidráulica."
+    },
+    {
+     "letra": "C",
+     "texto": "bomba hidráulica e filtro pneumático."
+    },
+    {
+     "letra": "D",
+     "texto": "reservatório hidráulico e válvula pneumática."
+    },
+    {
+     "letra": "E",
+     "texto": "cilindro hidráulico e cilindro pneumático."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "3fb9017dc01be0ff5e719e40be1f79b0d8e6b765d3057ac6a95481d399096bab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (cagepa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Turbinas a vapor são máquinas de fluxo utilizadas para converter a energia do vapor em trabalho mecânico. Considerando os diferentes tipos de turbinas a vapor e suas características, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Turbinas de ação expandem o vapor em bocais antes de atingir o rotor, provocando uma mudança de direção e acionando as lâminas do rotor."
+    },
+    {
+     "letra": "B",
+     "texto": "Turbinas de condensação utilizam o vapor proveniente de outros processos industriais, expandindo-o sem, contudo, condensá-lo; seu uso é limitado, pois elas promovem um aproveitamento parcial da energia do vapor."
+    },
+    {
+     "letra": "C",
+     "texto": "Turbinas de contrapressão convertem toda a energia do vapor em trabalho mecânico, resultando apenas líquido condensado na saída."
+    },
+    {
+     "letra": "D",
+     "texto": "Turbinas de reação expandem o vapor em bocais injetores do tipo Venturi antes do rotor, provocando uma mudança de direção."
+    },
+    {
+     "letra": "E",
+     "texto": "Turbinas de ação criam uma força de reação nas lâminas do rotor e do estator."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAGEPA_24/arquivos/992_CAGEPA_013_01.PDF",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "cagepa_24"
+    }
+   ]
+  }
+ ]
+}

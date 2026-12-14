@@ -1,0 +1,1819 @@
+{
+ "lote": "lote-562",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+   "ano": 2025,
+   "orgao": "SEFAZ RN 25 AUDITOR",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf": {
+   "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+   "ano": 2025,
+   "orgao": "SEFAZ RN 25 AUDITOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "c3ee98877306a0727689fc04fc1b1ba0af46df6309ddce30b0f4fd8642d3e045",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha que, em determinada secretaria de fazenda estadual, se esteja avaliando a aplicação de arquiteturas de deep learning para otimizar processos de fiscalização e gestão. Considerando essa situação hipotética e as propriedades das redes neurais convolucionais (CNNs), cuja arquitetura é baseada em camadas de filtragem para a extração de hierarquias de características espaciais, assinale a opção que indica uma aplicação tecnicamente adequada das CNNs, seguida de sua descrição.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "redução de dimensionalidade — aplicação de camadas convolucionais para o cálculo de indicadores fiscais sintéticos a partir de variáveis estatísticas descorrelacionadas em ambiente Big Data"
+    },
+    {
+     "letra": "B",
+     "texto": "análise econométrica — estimativa da elasticidade-preço da demanda e impacto do PIB na receita estadual por meio do treinamento de filtros convolucionais em variáveis macroeconômicas agregadas"
+    },
+    {
+     "letra": "C",
+     "texto": "agrupamento de contribuintes — utilização de CNNs para a segmentação de empresas por comportamento de crédito, utilizando como entrada bases de dados relacionais e tabelas de histórico de pagamentos"
+    },
+    {
+     "letra": "D",
+     "texto": "modelagem preditiva de receita — aplicação de CNNs para o ajuste de modelos autorregressivos de séries temporais de arrecadação baseados estritamente em dados numéricos tabelados"
+    },
+    {
+     "letra": "E",
+     "texto": "auditoria de documentos fiscais — reconhecimento de padrões e classificação automática de documentos digitalizados (como notas fiscais, faturas ou contratos), com vistas a identificar fraudes ou inconsistências em elementos visuais"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 61,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "00ba757d5bbe9d6e35b246725ac967f957458edc6cec280e3b20b42d5b01513d",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma secretaria de fazenda estadual recebe diariamente milhões de notas fiscais eletrônicas (NF-e). Um desafio central da fiscalização é validar se a descrição textual dos itens comercializados é condizente com o código NCM (nomenclatura comum do Mercosul) declarado. Para automatizar essa classificação semântica em larga escala, utiliza-se processamento de linguagem natural (PLN) e redes neurais.\n\nAssinale a opção em que são apresentadas a técnica adequada para esse cenário e sua descrição.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lemmatization — método de agrupamento não supervisionado (clustering) que organiza descrições de mercadorias por similaridade, prescindindo de rótulos de treinamento para a classificação fiscal"
+    },
+    {
+     "letra": "B",
+     "texto": "stemming — técnica de redução morfológica que mapeia palavras para vetores numéricos densos, preservando a semântica contextual completa do item fiscal"
+    },
+    {
+     "letra": "C",
+     "texto": "word embeddings — representações vetoriais de palavras em um espaço contínuo, em que termos semanticamente semelhantes são projetados em posições próximas (baixa distância vetorial), facilitando a identificação de sinônimos na descrição dos produtos"
+    },
+    {
+     "letra": "D",
+     "texto": "arquiteturas transformer — modelos baseados no mecanismo de atenção (attention), capazes de capturar dependências contextuais e relações de longo alcance entre os termos de uma descrição, sendo altamente eficazes para a tarefa de classificação de texto e compatibilização com a NCM"
+    },
+    {
+     "letra": "E",
+     "texto": "tokenização — processo de detecção de anomalias sintáticas que substitui a necessidade de modelos preditivos ao identificar erros de digitação em documentos fiscais"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 62,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "69bfac794354b5533eaa99d3561f1f386a21e4838d47428d56e543202fa94ce3",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as diretrizes do DAMA-DMBOK (Data Management Body of Knowledge), assinale a opção correta acerca de conceitos de governança e gestão de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A governança de dados deve ser aplicada exclusivamente aos ambientes analíticos (data lakes), sendo prescindível nos sistemas transacionais, dado que estes operam sob regras de integridade referencial nativas dos bancos de dados relacionais."
+    },
+    {
+     "letra": "B",
+     "texto": "A governança de dados foca primordialmente na administração da infraestrutura física (servidores e redes), sendo uma atribuição operacional exclusiva do departamento de tecnologia da informação (TI)."
+    },
+    {
+     "letra": "C",
+     "texto": "A qualidade de dados é tratada como uma disciplina multidimensional cujas dimensões (como acurácia, completude, consistência, tempestividade e unicidade) devem ser definidas e medidas com base nos requisitos e na criticidade do negócio."
+    },
+    {
+     "letra": "D",
+     "texto": "Em modelos de governança robustos, o papel do data steward (curador de dados) torna-se desnecessário, uma vez que as ferramentas de catálogo de dados automatizam as decisões sobre o ciclo de vida da informação."
+    },
+    {
+     "letra": "E",
+     "texto": "Os metadados dividem-se em técnicos, de negócio e operacionais, abrangendo desde a estrutura de tabelas até regras de negócio, linhagem de dados (lineage) e definições de responsabilidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4ee30c75a5d3cdb48d47bb3966f0199d675f5d732a6d24e925441410567417a5",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nos fundamentos da governança de dados, assinale a opção tecnicamente correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A definição de princípios éticos para o uso de dados é uma preocupação restrita a modelos de aprendizado de máquina, não integrando o escopo fundamental ou as áreas de conhecimento de um programa de governança de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "A função primordial da governança de dados é a execução de atividades operacionais e técnicas, como processos de carga (ETL) e armazenamento, enquanto os comitês de governança atuam meramente como instâncias consultivas sem poder deliberativo."
+    },
+    {
+     "letra": "C",
+     "texto": "Os gestores de dados (data stewards) devem ser, preferencialmente, especialistas externos à organização, atuando de forma independente das áreas de negócio produtoras da informação para assegurar a neutralidade técnica e a padronização."
+    },
+    {
+     "letra": "D",
+     "texto": "A governança de dados estabelece o tratamento dos dados como ativos organizacionais, exigindo responsabilidade formal (accountability), definição clara de papéis e procedimentos de controle análogos aos aplicados a ativos físicos e financeiros, garantindo-se o alinhamento com os objetivos estratégicos do negócio."
+    },
+    {
+     "letra": "E",
+     "texto": "A governança de dados é um programa de natureza estritamente tecnológica, sob o qual a área de tecnologia da informação (TI) centraliza as decisões sobre o significado e o uso dos dados, cabendo às unidades de negócio apenas o consumo das informações."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 64,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "dfbed911557cc471e06b941ea7c98d496fdfea373465a1b2eb30386cbb123b4b",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de soluções para problemas complexos fundamentados em evidências, é imperativo distinguir as competências e os objetivos de cada domínio. A respeito da relação técnica entre Big Data, ciência de dados (data science) e análise de dados (data analytics), assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A análise de dados constitui uma etapa conceitual e puramente teórica que antecede a ciência de dados, prescindindo do uso de ferramentas computacionais ou de técnicas de matemática aplicada para sua execução."
+    },
+    {
+     "letra": "B",
+     "texto": "A inteligência artificial e o aprendizado de máquina são áreas adjacentes, porém independentes da ciência de dados, não havendo intersecção metodológica entre a modelagem de algoritmos preditivos e o processo de extração de conhecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "O objetivo final da ciência de dados restringe-se à validação técnica de fluxos de dados (pipelines), sendo a compreensão do problema de negócio e o mapeamento de valor etapas exclusivas da engenharia de dados e do Big Data."
+    },
+    {
+     "letra": "D",
+     "texto": "A ciência de dados caracteriza-se primordialmente pelo estudo e pela implementação de infraestruturas físicas para transmissão de dados, ao passo que o Big Data tem foco estrito na modelagem algorítmica e inferência estatística."
+    },
+    {
+     "letra": "E",
+     "texto": "O Big Data provê o ecossistema tecnológico e as ferramentas para lidar com a coleta, o armazenamento e o processamento distribuído de dados em larga escala (volume, velocidade e variedade), enquanto a ciência de dados utiliza esse suporte para aplicar métodos científicos e matemáticos que permitam a extração de conhecimento e de padrões úteis à tomada de decisão."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 65,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "f42b72d66b1d27b950a4a2d49c0c898006c67e22bbbf1474ae3b08ecc54a8054",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O framework CRISP-DM organiza o ciclo de vida de um projeto de análise de dados em seis fases interconectadas e iterativas. A respeito da dinâmica funcional entre essas fases, assinale a opção tecnicamente correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A fase de modelagem precede cronologicamente a fase de entendimento de dados, uma vez que a escolha prévia do algoritmo de aprendizado de máquina é o que define quais fontes de dados deverão ser coletadas."
+    },
+    {
+     "letra": "B",
+     "texto": "A etapa de avaliação (evaluation) restringe-se à mensuração de métricas estatísticas e de performance técnica do modelo (como acurácia ou erro), sendo o marco final de encerramento do projeto, sem possibilidade de retorno às fases anteriores."
+    },
+    {
+     "letra": "C",
+     "texto": "O fluxo do CRISP-DM é estritamente linear, assegurando que eventuais inconsistências na fase de entendimento de dados (data understanding) sejam mitigadas por meio de ajustes automáticos durante a implantação (deployment)."
+    },
+    {
+     "letra": "D",
+     "texto": "A fase de entendimento do negócio (business understanding) deve ser encerrada de forma definitiva e imutável antes do início da exploração de dados, a fim de garantir a integridade do escopo do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "A fase de preparação de dados (data preparation) é, frequentemente, a que consome maior esforço cronológico no ciclo e mantém uma relação de interdependência cíclica com a fase de modelagem (modeling), visto que os requisitos específicos de um algoritmo podem demandar novas transformações ou seleções de atributos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "68c44a7d159a758b293b784f77ce73611548313acd8c1aa4820719fb8bfc5ee0",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ecossistema de dados corporativos, diferentes abordagens e arquiteturas são aplicadas conforme a natureza dos dados e o objetivo analítico. A esse respeito, considere as descrições a seguir.\n\n1 Refere-se à análise de conjuntos de dados que superam a capacidade de processamento dos sistemas convencionais, integrando alta variedade (estruturados e não estruturados) e exigindo escalabilidade horizontal. 2 Abordagem voltada a conjuntos de dados estruturados e predefinidos, com foco em descrever eventos passados (análise descritiva) e responder a perguntas de negócio por meio de indicadores históricos (KPIs). 3 Caracteriza-se pelo processamento de fluxos (streams) com alta velocidade, em que a geração de valor depende da capacidade de processar e reagir à informação em tempo real ou quase real. 4 Utiliza métodos científicos, estatísticos e modelos computacionais para realizar análises preditivas e prescritivas, visando a descoberta de padrões e a antecipação de tendências.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As descrições 1 e 3 apresentam características fundamentais do conceito de Big Data: volume, variedade e velocidade."
+    },
+    {
+     "letra": "B",
+     "texto": "As descrições 2 e 4 descrevem exclusivamente as propriedades tecnológicas de sistemas de Big Data."
+    },
+    {
+     "letra": "C",
+     "texto": "As descrições 1 e 2 referem-se estritamente à análise de dados tradicional e ao business intelligence (BI), respectivamente."
+    },
+    {
+     "letra": "D",
+     "texto": "As descrições 3 e 4 descrevem, respectivamente, processos de armazenamento estático e persistência de dados em data warehouses."
+    },
+    {
+     "letra": "E",
+     "texto": "Todas as descrições correspondem ao conceito de ciência de dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "92e6d3d8585507101a0c6f275116f2552be15731411d0d945a9eab81bf76a4a2",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma secretaria de fazenda estadual está implementando uma plataforma de Big Data para otimizar o cruzamento de notas fiscais eletrônicas (NF-e). Diante da sensibilidade dos dados e da necessidade de conformidade com a Lei Geral de Proteção de Dados (LGPD) e o sigilo fiscal, a alta gestão formalizou um papel estratégico. O agente que realiza esse papel atua como o elo entre a TI e o negócio, sendo responsável por assegurar a fidedignidade dos metadados de negócio, definir e monitorar os critérios de qualidade dos dados para auditorias e garantir que as políticas de acesso e uso ético sejam aplicadas em sua unidade de competência.\n\nDe acordo com os frameworks de governança de dados (como o DAMA-DMBOK), o papel a que se refere a situação hipotética precedente é desempenhado pelo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "engenheiro de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "cientista de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "engenheiro de machine learning."
+    },
+    {
+     "letra": "D",
+     "texto": "data steward ou gestor/curador de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "analista de infraestrutura."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 68,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "aa20499872fe8f4c9ece340add0c9f822818a99b249555dba9c0dae2e8e3eefe",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os modelos de serviço em nuvem (cloud computing) definem os diferentes níveis de controle e responsabilidade compartilhada entre o provedor e o consumidor. A respeito desses modelos, analise as características técnicas descritas a seguir.\n\nI Fornece infraestrutura computacional virtualizada (processamento, armazenamento e rede), na qual o consumidor detém o controle sobre o sistema operacional, o armazenamento e os aplicativos instalados, mas não gerencia a infraestrutura física subjacente.\nII Oferece uma plataforma que inclui sistemas operacionais, linguagens de programação, bibliotecas e ferramentas de desenvolvimento, permitindo que o consumidor crie e gerencie seus próprios aplicativos, sem o ônus de administrar os servidores e sistemas operacionais subjacentes.\nIII Disponibiliza aplicativos de software prontos para o uso final por meio da Internet, nos quais o consumidor gerencia apenas configurações específicas do usuário, não tendo controle sobre a infraestrutura, os sistemas operacionais ou as capacidades individuais da aplicação.\n\nAssinale a opção que identifica corretamente os modelos descritos em I, II e III, respectivamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PaaS, SaaS e IaaS"
+    },
+    {
+     "letra": "B",
+     "texto": "IaaS, PaaS e SaaS"
+    },
+    {
+     "letra": "C",
+     "texto": "SaaS, PaaS e IaaS"
+    },
+    {
+     "letra": "D",
+     "texto": "PaaS, IaaS e SaaS"
+    },
+    {
+     "letra": "E",
+     "texto": "IaaS, SaaS e PaaS"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "1f18219d1e72a54c1e30f68135c00431412e19ade046895c0496a7d1efa695ba",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de arquiteturas modernas para o ecossistema de Big Data, a organização funcional visa gerenciar o ciclo de vida do dado sob os pilares de volume, velocidade e variedade. Considerando as camadas funcionais e os princípios de processamento distribuído, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O processamento de dados pode ser viabilizado por modelos de computação distribuída, permitindo a execução de cargas de trabalho tanto em lotes (batch) quanto em fluxos contínuos (streaming), visando à conversão de dados brutos em informações estruturadas ou semiestruturadas para consumo posterior."
+    },
+    {
+     "letra": "B",
+     "texto": "Em arquiteturas de Big Data, o paradigma predominante é o schema-on-write, que exige que todos os dados (mesmo os não estruturados) sejam validados e tipados rigidamente antes de serem persistidos no sistema de armazenamento."
+    },
+    {
+     "letra": "C",
+     "texto": "A camada de consumo ou visualização é opcional, dado que a extração de valor e o suporte à decisão ocorrem de forma automática e intrínseca durante o processo de transporte de dados entre os nós do cluster."
+    },
+    {
+     "letra": "D",
+     "texto": "A camada de persistência em Big Data fundamenta-se obrigatoriamente em sistemas relacionais com propriedades ACID, visando garantir a integridade referencial estrita em todas as etapas do pipeline."
+    },
+    {
+     "letra": "E",
+     "texto": "A camada de ingestão limita-se à coleta de dados em repouso via processos puramente batch, sendo tecnicamente incapaz de capturar fluxos de dados contínuos originados de sensores ou logs."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "932794c7d57555cc7e875afaf674dbe7c9c1dc736bd2226a3496e5ee9bbb8907",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei Geral de Proteção de Dados Pessoais (LGPD), o processo pelo qual deixa de ser possível associar um dado a um indivíduo é o de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "consentimento."
+    },
+    {
+     "letra": "B",
+     "texto": "tratamento de dados sensíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "anonimização."
+    },
+    {
+     "letra": "D",
+     "texto": "operação."
+    },
+    {
+     "letra": "E",
+     "texto": "bloqueio."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 71,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "942621f9152446e58d42021be20ae3a890e516778020a898101ff7d8f6b2dcd5",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados NoSQL, a funcionalidade que permite o armazenamento de objetos, e não apenas de registros, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "wide column store."
+    },
+    {
+     "letra": "B",
+     "texto": "key/value store."
+    },
+    {
+     "letra": "C",
+     "texto": "document store."
+    },
+    {
+     "letra": "D",
+     "texto": "graph store."
+    },
+    {
+     "letra": "E",
+     "texto": "column oriented store."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 72,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "c56e567676cec90d72917c2d936b59a0701d9485ae7be1faaafb2a53311856c0",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à estrutura de dicionários na linguagem Python, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode haver dois itens com a mesma chave."
+    },
+    {
+     "letra": "B",
+     "texto": "a quantidade de elementos é imutável após sua criação."
+    },
+    {
+     "letra": "C",
+     "texto": "não há indexação."
+    },
+    {
+     "letra": "D",
+     "texto": "seus valores são limitados ao tipo string."
+    },
+    {
+     "letra": "E",
+     "texto": "as coleções são ordenadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 73,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "9c9b91528bc81c2b33a207b303f997eae43857687384a93ee35832064a486746",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Decreto n.º 7.724/2012 expressamente prevê como objetivo do serviço de informação ao cidadão (SIC)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definir papéis de servidores."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir o anonimato do solicitante das informações."
+    },
+    {
+     "letra": "C",
+     "texto": "informar sobre a tramitação de documentos nas unidades."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer políticas de acesso à informação."
+    },
+    {
+     "letra": "E",
+     "texto": "armazenar dados a serem divulgados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 74,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "1cde601beb7d791b6cd3c296d2757ac47ebe267df9561cacbbcb25a70068996d",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde ao modelo, em Big Data, utilizado para processar paralelamente grandes volumes de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "process control"
+    },
+    {
+     "letra": "B",
+     "texto": "data break"
+    },
+    {
+     "letra": "C",
+     "texto": "map reduce"
+    },
+    {
+     "letra": "D",
+     "texto": "file management"
+    },
+    {
+     "letra": "E",
+     "texto": "volume parallel"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 75,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "869f1f88a930e61ebbb71f81b833a71ceacaa1d7f800fff297d43719b17a9df9",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a arquitetura de computação em nuvem na qual a aplicação e o gerenciamento de recursos como espaço em disco, capacidade de rede, sistema operacional e servidores são feitos exclusivamente pelo provedor de serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PaaS (platform as a service)"
+    },
+    {
+     "letra": "B",
+     "texto": "IaaS (infrastructure as a service)"
+    },
+    {
+     "letra": "C",
+     "texto": "multilayer process"
+    },
+    {
+     "letra": "D",
+     "texto": "SaaS (software as a service)"
+    },
+    {
+     "letra": "E",
+     "texto": "client/server architecture"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 76,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "282165c608a794120daf18af596fc511a688c09dad41fc42b161da98176f07c1",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerada a divisão da governança de dados em planejamento e controle, uma das tarefas que dizem respeito ao controle é a de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estimar o valor dos ativos de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolver a estratégia de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "identificar os gestores dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "monitorar o cumprimento de regulamentações."
+    },
+    {
+     "letra": "E",
+     "texto": "entender as necessidades estratégicas da organização."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 77,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "b8cc5a43f6612f61ef202c16a80ba1078ab359fbbdbfec2c6e74be0728d94ba5",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados NoSQL, o modelo que atende conjuntos altamente conectados é chamado de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "documentos."
+    },
+    {
+     "letra": "B",
+     "texto": "memória."
+    },
+    {
+     "letra": "C",
+     "texto": "pesquisa."
+    },
+    {
+     "letra": "D",
+     "texto": "chave-valor."
+    },
+    {
+     "letra": "E",
+     "texto": "grafos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 78,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "64b54217f3d5da132998a591775fcca310f4cdea19f14913a257323ad78da5d8",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Visando padronizar os serviços públicos digitais, o eMAG recomenda que, na seção de comportamento de acessibilidade em sites governamentais, ocorra a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "organização do código HTML de forma semântica."
+    },
+    {
+     "letra": "B",
+     "texto": "separação em camadas de apresentação, negócios e dados."
+    },
+    {
+     "letra": "C",
+     "texto": "disponibilização de todas as funções via teclado."
+    },
+    {
+     "letra": "D",
+     "texto": "identificação do idioma principal da página."
+    },
+    {
+     "letra": "E",
+     "texto": "atualização automática periódica."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 79,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fb2f3647fc3c08bcb46854605e0f6e00334aac41b2b0cde3b90733bd5377bdc5",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES (P2) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica a plataforma de cloud computing que possui a ferramenta BigQuery.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Snowflake"
+    },
+    {
+     "letra": "B",
+     "texto": "Microsoft Azure"
+    },
+    {
+     "letra": "C",
+     "texto": "Databricks"
+    },
+    {
+     "letra": "D",
+     "texto": "Amazon Web Services"
+    },
+    {
+     "letra": "E",
+     "texto": "Google Cloud Plataform"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/A04377ECD0117203BF0777181EE813F41E59996F099A35C1B9214C3C65E1AD16.pdf",
+     "numero": 80,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES (P2)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "d3cfce45aa6dead18565cf3b2937b2eebd249ff5a2d363391c3cd4821e03b23a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os critérios de interpretação da norma jurídica são, em regra, o gramatical, o histórico, o lógico, o lógico-sistemático e o teleológico. Entretanto, o Código Tributário Nacional (CTN) apresenta algumas particularidades na interpretação da norma tributária. Considerando essas particularidades, assinale a opção correta acerca da aplicação da legislação tributária brasileira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A equidade pode resultar na dispensa de tributo devido."
+    },
+    {
+     "letra": "B",
+     "texto": "Aplicam-se os princípios de direito público antes da aplicação dos princípios gerais de direito tributário."
+    },
+    {
+     "letra": "C",
+     "texto": "A lei tributária definidora de infrações deve ser interpretada de forma mais favorável à aplicação da pena."
+    },
+    {
+     "letra": "D",
+     "texto": "Na ausência de disposição expressa, a autoridade competente que aplica a legislação tributária deve utilizar primeiramente a analogia e, por último, a equidade."
+    },
+    {
+     "letra": "E",
+     "texto": "O emprego da analogia poderá resultar na exigência de tributo sem previsão em lei."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 1,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b3f63383fef292882dfe78dfbc922bbc160aaaed21fe9af532b3a5c9e39105b1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta em relação às espécies de tributo previstas no CTN.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É de competência estadual a instituição de empréstimos compulsórios."
+    },
+    {
+     "letra": "B",
+     "texto": "A Constituição Federal de 1988 (CF) acrescentou às espécies de tributo as contribuições especiais e os empréstimos compulsórios."
+    },
+    {
+     "letra": "C",
+     "texto": "Os empréstimos compulsórios são contribuições especiais."
+    },
+    {
+     "letra": "D",
+     "texto": "As espécies tributárias existentes no Brasil são: impostos, taxas e contribuição de melhoria."
+    },
+    {
+     "letra": "E",
+     "texto": "O CTN aplicou a teoria pentapartida na previsão das espécies de tributos."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 2,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "6b009f1171f8e1b275281069a21674111335dfbd1bf6e473448049b9b25510e1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta no que diz respeito aos impostos e aos respectivos fatos geradores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os impostos são cobrados independentemente da atividade estatal que beneficia o contribuinte."
+    },
+    {
+     "letra": "B",
+     "texto": "Os impostos têm como fato gerador a utilização efetiva de serviço público."
+    },
+    {
+     "letra": "C",
+     "texto": "Os impostos são uma remuneração paga ao estado pela exploração de seus bens."
+    },
+    {
+     "letra": "D",
+     "texto": "Um imposto pode ter como fato gerador a valorização imobiliária."
+    },
+    {
+     "letra": "E",
+     "texto": "O fato gerador do imposto pode ter como causa o princípio do não enriquecimento injusto."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 3,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "9c100d1c17a1e64f3799f18bfbdfee94ad9ee9360b7bb80e09b148fb2a7d665f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta no que se refere aos elementos constitutivos dos tributos em geral.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aquele que se reveste da condição de sujeito ativo e a quem a lei expressamente outorga a responsabilidade de retenção e recolhimento do tributo é o responsável tributário."
+    },
+    {
+     "letra": "B",
+     "texto": "Os elementos constitutivos dos tributos em geral são os seguintes: elemento pessoal e elemento material."
+    },
+    {
+     "letra": "C",
+     "texto": "A base de cálculo do tributo é um elemento material da exação fiscal, porque cuida do montante considerado para a incidência da alíquota."
+    },
+    {
+     "letra": "D",
+     "texto": "Sujeito ativo da obrigação tributária é aquele que exige a prestação compulsória do contribuinte; é a pessoa jurídica de direito público titular da competência para cobrar o tributo."
+    },
+    {
+     "letra": "E",
+     "texto": "Contribuinte, na condição de sujeito passivo da obrigação principal, é aquele que tem relação direta, ou mesmo indireta, e pessoal com a situação que constitua o fato gerador do tributo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 4,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "f4b27c85f65f327aeb5a30d48017f1483ddedf5962836fe3e63decccfd31077b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "À luz das normas gerais de direito tributário previstas no CTN e da repartição constitucional de competências, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na ausência de lei complementar que disponha sobre conflito de competência tributária entre entes federados, é legítima a instituição do mesmo imposto por dois entes distintos, desde que não haja identidade absoluta de base de cálculo."
+    },
+    {
+     "letra": "B",
+     "texto": "Compete à lei complementar estabelecer normas gerais sobre prescrição e decadência tributárias, sendo inconstitucionais leis ordinárias que disponham sobre tais matérias, ainda que editadas pelos próprios entes titulares da competência tributária."
+    },
+    {
+     "letra": "C",
+     "texto": "As normas gerais de direito tributário veiculadas por lei complementar vinculam apenas os entes federados distintos daquele que editou a lei, não se aplicando, por força da autonomia federativa, ao próprio ente legislador."
+    },
+    {
+     "letra": "D",
+     "texto": "Lei ordinária federal pode definir fatos geradores, bases de cálculo e contribuintes de impostos estaduais e municipais, desde que não altere a materialidade constitucional dos tributos."
+    },
+    {
+     "letra": "E",
+     "texto": "De acordo com a definição legal de tributo, constante no art. 3.º do CTN, a prestação deve ser instituída exclusivamente por lei complementar, razão por que taxas criadas por lei ordinária são inconstitucionais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "5cb930fdf056871f18dcd255d26b14dc696d2651771c1d616bf7514d86e26fab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Sistema Tributário Nacional estrutura-se a partir de princípios constitucionais que limitam a atuação do Estado na instituição e cobrança de tributos. A respeito desses princípios, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O princípio da vedação ao confisco impede exclusivamente a instituição de tributos com alíquotas fixas."
+    },
+    {
+     "letra": "B",
+     "texto": "O princípio da legalidade tributária admite exceções amplas sempre que houver interesse arrecadatório do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "O princípio da capacidade contributiva aplica-se apenas aos impostos indiretos, em razão da repercussão econômica do tributo."
+    },
+    {
+     "letra": "D",
+     "texto": "O princípio da isonomia tributária autoriza tratamento não uniforme entre contribuintes sempre que houver distinção econômica mínima."
+    },
+    {
+     "letra": "E",
+     "texto": "O princípio da anterioridade anual impede a cobrança de tributo no mesmo exercício financeiro em que haja sido publicada a lei que o instituiu ou aumentou, salvo exceções expressamente previstas na CF."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 6,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "1731a706f029301567eead6a5b12caab1fb08d697d2676370d3cc5cdcc5c3241",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere às imunidades tributárias, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A imunidade recíproca aplica-se a empresas públicas e sociedades de economia mista, independentemente da atividade exercida."
+    },
+    {
+     "letra": "B",
+     "texto": "A imunidade dos templos de qualquer culto restringe-se às atividades estritamente religiosas, não alcançando seu patrimônio."
+    },
+    {
+     "letra": "C",
+     "texto": "As imunidades configuram benefícios fiscais concedidos discricionariamente pelo ente tributante."
+    },
+    {
+     "letra": "D",
+     "texto": "Tais imunidades decorrem exclusivamente de lei complementar, podendo ser livremente alteradas pelo legislador ordinário."
+    },
+    {
+     "letra": "E",
+     "texto": "As imunidades tributárias alcançam os impostos, não se estendendo, em regra, às taxas e contribuições."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 7,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "42cd72403d42ca036d5989ce3e183627fe9cf69527848b74947879d2380284a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às espécies tributárias, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A contribuição de melhoria pode ser cobrada independentemente da valorização imobiliária."
+    },
+    {
+     "letra": "B",
+     "texto": "Os impostos são tributos vinculados a uma atuação estatal específica em favor do contribuinte."
+    },
+    {
+     "letra": "C",
+     "texto": "As taxas decorrem do exercício do poder de polícia ou da utilização, efetiva ou potencial, de serviço público específico e divisível."
+    },
+    {
+     "letra": "D",
+     "texto": "As taxas têm como fato gerador uma situação independente de qualquer atividade estatal específica."
+    },
+    {
+     "letra": "E",
+     "texto": "A contribuição de melhoria tem como fato gerador o aumento da capacidade contributiva do proprietário do imóvel."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 8,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "976ca31790e734b93a7195dda18404cca4b7e559ced316ac2d0371ffd6cf1cbe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas regras constitucionais de repartição das receitas tributárias entre os entes federativos, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A repartição das receitas tributárias tem por finalidade promover o equilíbrio federativo."
+    },
+    {
+     "letra": "B",
+     "texto": "A repartição das receitas depende exclusivamente de lei ordinária federal."
+    },
+    {
+     "letra": "C",
+     "texto": "A repartição das receitas tributárias autoriza a delegação da competência para instituir tributos."
+    },
+    {
+     "letra": "D",
+     "texto": "A repartição das receitas tributárias altera a competência tributária dos entes federativos."
+    },
+    {
+     "letra": "E",
+     "texto": "A União pode dispor livremente sobre a totalidade da arrecadação dos impostos estaduais e municipais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5bed75e670e853d7d5711bd03c1d884c93c53d6adc2e6bad7d1666a36fd7db71",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da competência tributária e de suas limitações, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A competência tributária decorre exclusivamente das disposições do CTN, não tendo fundamento constitucional direto."
+    },
+    {
+     "letra": "B",
+     "texto": "A competência tributária pode ser delegada a outro ente federativo, desde que mediante lei complementar e por prazo determinado."
+    },
+    {
+     "letra": "C",
+     "texto": "A competência tributária é renunciável, desde que o ente federativo opte por não exercer sua competência constitucional."
+    },
+    {
+     "letra": "D",
+     "texto": "A atribuição da capacidade tributária ativa transfere também a titularidade da competência legislativa tributária."
+    },
+    {
+     "letra": "E",
+     "texto": "A competência tributária é indelegável, mas a capacidade tributária ativa pode ser atribuída a outra pessoa jurídica de direito público."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "04c7ac8f5f9de5f6ea230dcb124795d6fe2325500045424a72c698fe7a605962",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da imunidade tributária, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os entes da Federação não poderão se utilizar do tributo com efeito de confisco, regra que se aplica às multas tributárias, de modo que a imposição de multa punitiva aplicada em virtude de sonegação, fraude ou conluio, no percentual de 100% do valor do tributo, viola o princípio da vedação ao confisco, conforme entendimento do STF."
+    },
+    {
+     "letra": "B",
+     "texto": "Lei ordinária federal pode regulamentar a imunidade de contribuições para a seguridade social no caso de entidades beneficentes sem fins lucrativos."
+    },
+    {
+     "letra": "C",
+     "texto": "A imunidade tributária musical não se estende à importação de suportes materiais produzidos fora do território nacional gravados com obras musicais de artistas brasileiros."
+    },
+    {
+     "letra": "D",
+     "texto": "Os templos de qualquer culto têm imunidade tributária sobre o IPTU e a TLP de imóveis alugados de terceiros que sejam utilizados para suas atividades institucionais, salvo caso o contrato de locação transfira a responsabilidade do IPTU e da TLP do proprietário (locador) para a entidade religiosa (locatária)."
+    },
+    {
+     "letra": "E",
+     "texto": "É vedado à União, aos estados, ao Distrito Federal (DF) e aos municípios instituir impostos sobre entidades religiosas e templos de qualquer culto, não se estendendo essa imunidade, de forma automática, às suas organizações assistenciais e beneficentes, que deverão demonstrar o atendimento aos requisitos legais para reconhecimento da imunidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 11,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2abc5df7da8e174153bad0df1fe9f9ca0e8bc139e14a855652c1f6322b965f36",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme o Sistema Tributário Nacional e o disposto na Constituição Federal de 1988, a competência tributária é indelegável. No entanto, a capacidade tributária ativa (função de arrecadar e fiscalizar) pode ser objeto de delegação. Diante do advento da Reforma Tributária (Emenda Constitucional n.º 132/2023) e da criação do Comitê Gestor do Imposto sobre Bens e Serviços (IBS), é correto afirmar, quanto à capacidade tributária, que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a capacidade ativa do IBS pode ser delegada a pessoas jurídicas de direito privado, mediante procedimento licitatório a ser conduzido pelo Comitê Gestor, com a finalidade de otimizar a eficiência da arrecadação, sendo vedada, nesse caso, a delegação da competência tributária."
+    },
+    {
+     "letra": "B",
+     "texto": "a reforma tributária extinguiu a distinção entre competência e capacidade tributária ativa em relação ao IBS, fundindo-as e atribuindo-as ao Senado Federal, que fixará a alíquota de referência."
+    },
+    {
+     "letra": "C",
+     "texto": "o IBS é de competência compartilhada entre estados, DF e municípios, sendo a capacidade ativa exercida de forma coordenada pelo Comitê Gestor, preservadas as atribuições de fiscalização e lançamento dos respectivos entes, conforme dispuser a lei complementar."
+    },
+    {
+     "letra": "D",
+     "texto": "a competência para instituir o IBS está na esfera de atribuição do Comitê Gestor, composto por representantes dos estados, do DF e dos municípios, a quem compete atuar de forma independente e centralizada na arrecadação e fiscalização, com o objetivo de buscar a máxima eficiência tributária."
+    },
+    {
+     "letra": "E",
+     "texto": "o IBS possui envergadura de tributo federal, cuja competência foi transferida para a União, a quem caberá promover a arrecadação e o repasse aos estados, ao DF e aos municípios, a fim de diminuir o alto custo de conformidade e simplificar o procedimento arrecadatório."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "0ffa143cc8f594d87bcad3ed731217a8eed43a1c949ab99001b0c5c50ebe5979",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a ocorrência de uma operação de venda intermediada via comércio eletrônico (marketplace) de um produto remetido de Natal – RN para um consumidor final não contribuinte domiciliado em Fortaleza – CE. Com base nesse caso hipotético e nas previsões da Lei Complementar n.º 214/2025 a respeito do imposto sobre bens e serviços (IBS), julgue os itens a seguir.\n\nI O imposto será devido integralmente ao estado de origem (Rio Grande do Norte), e o recolhimento do tributo deverá ser feito pelo vendedor.\nII O imposto será devido à União, que posteriormente repassará o fruto da arrecadação tanto ao estado do Ceará (50%) quanto ao estado do Rio Grande do Norte (50%), por intermédio do Fundo de Participação dos Estados (FPE) e durante o período de transição, sendo o consumidor final responsável pelo recolhimento da diferença de alíquota (DIFAL).\nIII O imposto é devido no local de destino, mas o recolhimento é dispensado se o vendedor for optante do Simples Nacional, devido ao tratamento diferenciado extensível às microempresas nas vendas interestaduais.\nIV O imposto será devido ao estado de destino (Ceará) e ao município de destino, e o recolhimento deverá ser realizado pela plataforma digital (marketplace) na qualidade de responsável tributária.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas o item IV está certo."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas os itens I, II e III estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 13,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "a05e5ea6767c18b1dcea04254d38d802375ec9f6752fd912121eabf2846c0a74",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A empresa Alfa adquiriu o fundo de comércio da sociedade empresarial Beta, que encerrou suas atividades imediatamente após a referida operação de compra e venda.\n\nConsiderando-se essa situação hipotética e a regra de responsabilidade tributária na sucessão empresarial, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a responsabilidade pelos tributos devidos por Beta até a data do ato de compra e venda do fundo de comércio será preservada integralmente em relação à empresa Beta, considerando que a aquisição de fundo de comércio, conhecido como trespasse, é negócio jurídico bilateral, formal e oneroso."
+    },
+    {
+     "letra": "B",
+     "texto": "a extensão da responsabilidade da empresa Alfa pelos tributos devidos por Beta até a data da compra e venda do fundo de comércio será limitada ao montante do patrimônio transferido, e restrita ao débito tributário atualizado."
+    },
+    {
+     "letra": "C",
+     "texto": "a responsabilidade pelos tributos devidos por Beta até a data do ato de compra e venda do fundo de comércio será solidária entre Alfa e Beta, podendo o fisco dirigir a cobrança em face das duas sociedades empresárias."
+    },
+    {
+     "letra": "D",
+     "texto": "a responsabilidade pelos tributos devidos por Beta até a data do ato de compra e venda do fundo de comércio será integral de Alfa, abarcando todo o crédito tributário, inclusive multas moratórias e punitivas."
+    },
+    {
+     "letra": "E",
+     "texto": "a extensão da responsabilidade da empresa Alfa pelos tributos devidos por Beta até a data da compra e venda do fundo de comércio será subsidiária, devendo o ente competente priorizar a cobrança em relação à empresa Beta e de seus sócios."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 14,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "2cac73f1cbce2aae25470374f5ac7da33ecc1e0411d1fb5bcd350847d9c91bea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um contribuinte do Rio Grande do Norte obteve uma decisão liminar favorável proferida em sede de mandado de segurança, a fim de obter a suspensão da exigibilidade de débito de ICMS do exercício de 2024. Posteriormente, a decisão foi cassada pelo Tribunal de Justiça do Rio Grande do Norte, e o contribuinte manifestou interesse em pagar o débito, sem a incidência de juros de mora e multa pelo atraso no pagamento, referente ao período em que a liminar vigorou.\n\nConsiderando a situação hipotética precedente, assinale a opção correta, a respeito das causas de suspensão, extinção e exclusão do crédito tributário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não será devida a correção monetária, que ficará a cargo da instituição financeira, caso o contribuinte tenha efetuado o depósito judicial em dinheiro do montante integral na data devida, incidindo sobre o valor, todavia, juros de mora e multa, retroativos à data do vencimento original da obrigação."
+    },
+    {
+     "letra": "B",
+     "texto": "A dívida deve ser paga pelo valor original, sem qualquer acréscimo (correção, juros e multa), em observância à segurança jurídica imposta pela decisão liminar obtida pelo contribuinte."
+    },
+    {
+     "letra": "C",
+     "texto": "Sobre o valor devido incidirá apenas correção monetária, sendo vedada a cobrança de juros e multa moratória."
+    },
+    {
+     "letra": "D",
+     "texto": "São devidos, além da correção monetária, juros de mora e multa, retroativos à data do vencimento original da obrigação, caso o contribuinte não tenha depositado em juízo o valor devido."
+    },
+    {
+     "letra": "E",
+     "texto": "Haverá a incidência de correção monetária, que não representa um acréscimo (plus), mas visa apenas evitar uma perda (minus), mas não incidirão juros de mora nem multa, já que a exigibilidade estava suspensa por força de determinação judicial."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 15,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "a015eed8c4df3945df175cedf84d5f143c415b1dd165ed23fd11d332548608dc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A taxa é uma espécie de tributo que deve ser suportada pelo contribuinte, em virtude de um serviço prestado pelo poder público ou em razão do exercício regular do poder de polícia. Acerca das taxas, assinale a opção correta, à luz do CTN e do entendimento do STF.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São constitucionais a instituição e a cobrança de taxa por emissão ou remessa de carnês e(ou) guias de recolhimento de tributos."
+    },
+    {
+     "letra": "B",
+     "texto": "São inconstitucionais normas municipais que disciplinem a cobrança de taxas relativas à prevenção e extinção de incêndio."
+    },
+    {
+     "letra": "C",
+     "texto": "As taxas decorrem do exercício do poder de polícia, atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público, concernente exclusivamente a segurança, higiene, ordem, costumes e tranquilidade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "A taxa é uma espécie tributária de competência comum, e será instituída de acordo com a competência de cada ente, podendo o município de Natal – RN, na sua base territorial, instituir taxa pela emissão de passaporte, mesmo que essa seja uma atividade de competência federal."
+    },
+    {
+     "letra": "E",
+     "texto": "O STF entende ser constitucional utilizarem-se elementos da base de cálculo de um imposto no cálculo da taxa, mesmo que a identidade seja integral entre as bases do imposto e da taxa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "63793e5d6cf41bfe862f1b64b89b3eed909b46122bd8241e0fbb5c080b7c5493",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das garantias e dos privilégios do crédito tributário, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em qualquer hipótese, a administração pública da União, dos estados, do Distrito Federal, ou dos municípios não poderá celebrar contrato ou aceitar proposta em concorrência pública, caso o contratante ou proponente não faça prova da quitação de todos os tributos devidos à fazenda pública interessada, relativos à atividade em cujo exercício contrata ou concorre."
+    },
+    {
+     "letra": "B",
+     "texto": "Presume-se fraudulenta a alienação ou oneração de bens ou rendas por sujeito passivo em débito para com a fazenda pública, por crédito tributário regularmente inscrito como dívida ativa, mesmo que o contribuinte tenha reservado bens suficientes ao pagamento total da dívida inscrita."
+    },
+    {
+     "letra": "C",
+     "texto": "O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição."
+    },
+    {
+     "letra": "D",
+     "texto": "No caso de falência, o crédito tributário prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, podendo a lei estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "Os créditos tributários decorrentes de fatos geradores ocorridos no curso de processo de falência são extraconcursais."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 17,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "798c58278d70f187d1cf7d44a706b6b51b7b2d42c226b6127fb57d44a72712c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da administração tributária, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É possível o intercâmbio de informação sigilosa no âmbito da administração pública, desde que seja realizado mediante processo regularmente instaurado para esse fim, e desde que a entrega seja feita pessoalmente à autoridade solicitante, mediante recibo capaz de formalizar a transferência e assegurar a preservação do sigilo."
+    },
+    {
+     "letra": "B",
+     "texto": "Em observância aos princípios da soberania nacional, independência nacional e não-intervenção, a fazenda pública da União não poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos, salvo se houver autorização específica do Congresso Nacional para a troca de informações."
+    },
+    {
+     "letra": "C",
+     "texto": "É vedada a divulgação de informações relativas a incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica."
+    },
+    {
+     "letra": "D",
+     "texto": "Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nele efetuados deverão ser conservados por 10 anos, contados desde a data das operações a que se refiram."
+    },
+    {
+     "letra": "E",
+     "texto": "Os inventariantes são obrigados a prestar à autoridade administrativa todas as informações de que disponham com relação aos bens, negócios ou atividades de terceiros, bastando haver intimação escrita da autoridade administrativa tributária."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "af08aade041fd66f9a59660426f6bfb6c7feafdbf7898cc4743bfddfd8b2006e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Emenda Constitucional n.º 132 de 2023 introduziu o imposto seletivo (IS) no sistema tributário brasileiro, também conhecido como sin tax, com uma finalidade extrafiscal (ou regulatória), para desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente. Acerca desse tributo e de sua interação com os demais impostos do sistema, julgue os itens a seguir.\n\nI A receita do IS, de competência da União, pertence integralmente ao referido ente, não havendo previsão de repartição ou repasses aos estados, ao Distrito Federal e aos municípios.\nII O IS incide sobre aeronaves e embarcações, e as alíquotas aplicáveis nesse caso serão estabelecidas em lei ordinária e poderão ser graduadas conforme critérios de sustentabilidade ambiental nos termos da lei ordinária.\nIII Não integra a base de cálculo do IS os montantes da CBS, do IBS e do próprio imposto seletivo incidentes na operação.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 19,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "9903c944ff401367892c552bd37abd3e91eb25431514b1b350653fb6390af14e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (P3) (sefaz_rn_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Código Tributário Nacional (CTN), em seu art. 116, parágrafo único, introduziu a chamada norma antielisiva. Considerada essa norma geral antievasão, para que a autoridade administrativa possa desconsiderar atos ou negócios jurídicos tidos por simulados, é necessária",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a regulamentação do dispositivo por lei ordinária específica, que defina os procedimentos a serem seguidos."
+    },
+    {
+     "letra": "B",
+     "texto": "a lavratura imediata do competente auto de infração com multa qualificada, dispensando-se o procedimento especial de fiscalização."
+    },
+    {
+     "letra": "C",
+     "texto": "autorização judicial prévia, uma vez que a desconsideração de negócio jurídico consolidado é matéria reservada ao contraditório e à ampla defesa."
+    },
+    {
+     "letra": "D",
+     "texto": "a constatação de que houve dolo específico de sonegação fiscal, sendo irrelevante se a relação jurídica firmado possuía propósito negocial."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas a constatação de que o contribuinte optou pela forma tributária menos onerosa, isto é, que escolheu o caminho do planejamento tributário abusivo. DIREITO TRIBUTÁRIO II – REFORMA TRIBUTÁRIA"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RN_25_AUDITOR/arquivos/355613AE6F4CBAEBA889E8A28F0DB4FC3887AE80F556A18EFF6980A58F662096.pdf",
+     "numero": 20,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS (P3)",
+     "certame": "sefaz_rn_25_auditor"
+    }
+   ]
+  }
+ ]
+}

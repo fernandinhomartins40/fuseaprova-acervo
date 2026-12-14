@@ -1,0 +1,1413 @@
+{
+ "lote": "lote-1958",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+   "ano": 2023,
+   "orgao": "SEFIN FORTALEZA CE",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "3832bd68224d7a6f2362dc0eec3e6526c8eea47ad571fdf9b3dc141e6941079a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "real c, b, d; real x, y; c = 5; b = 8; d = 3; x = (c < b) ou (b < d) e (c < d); y = ((c < b) ou (b < d)) e (c < d); escreva(x); escreva(y);",
+   "enunciado": "Com base no algoritmo precedente, julgue o item a seguir, relativo a operadores e expressões.\n\nApós a execução desse algoritmo, os valores das variáveis x e y serão diferentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d0f0951c5a98a850e8b42e27ccea02dee00d3675068e3efd2efa601397841a7d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, relativos a conceitos de avaliação de expressões.\n\nApós o algoritmo a seguir ser executado, os valores das variáveis c e d serão iguais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "627cf4abc5beea8a22eb06ddf656d700e89d2c53fb1d792eb9542415cc4aeded",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "real d real c d = 6 / -2 + -3 * -2 – 3 escreva (d) c = 6 / -2 + 3 * 2 – 3 escreva(c)\n\nApós o algoritmo a seguir ser executado, o valor da variável soma1 será maior que o da variável soma2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "bd16b576dfd8c6ea5b95784462c46f34925820fb418ce698b3911fd5e1ba09f0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "vetor a[7]; real soma1, soma2; inteiro i; a = [1,3,9,27,81,243,729];} soma1 = 0; i = 0; enquanto (i < 7) faça soma1 = soma1 + a[i] i = i + 1 fim enquanto soma2 = 1 * (1-3^7)/(1-3)\n\nescreva(soma1) escreva(soma2)",
+   "enunciado": "Julgue os próximos itens, relacionados a métodos de ordenação e pesquisa.\n\nO selection sort (ordenamento por seleção) faz sempre (n^2n)/2 comparações, independentemente do vetor inicial.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "36ef10d0202cdeae7286bf1336aeba3661940adb1456b7f50505cde62102670d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "vetor a[7]; real soma1, soma2; inteiro i; a = [1,3,9,27,81,243,729];} soma1 = 0; i = 0; enquanto (i < 7) faça soma1 = soma1 + a[i] i = i + 1 fim enquanto soma2 = 1 * (1-3^7)/(1-3)\n\nescreva(soma1) escreva(soma2)",
+   "enunciado": "Julgue os próximos itens, relacionados a métodos de ordenação e pesquisa.\n\nPara que a pesquisa binária possa ser utilizada para localizar uma entrada, é requisito que os dados estejam em vetor cujo tamanho seja múltiplo de dois.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "9185d3632c668713766c3ef0abbe50da713a89f1b230b980a1362dd3bbf0e5b6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de programação estruturada e orientada a objetos, julgue os itens subsequentes.\n\nEm programação orientada a objetos, abstração é a propriedade que permite que um método de determinado nome tenha comportamentos distintos, em função de diferentes parâmetros recebidos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a5f98645af4ccec0af7a8dd0cef9a9aba2238441a309cc767d2c987c8e13e24b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de programação estruturada e orientada a objetos, julgue os itens subsequentes.\n\nA programação estruturada é formada por código em um único bloco para a criação de estruturas simples nos programas, e as sub-rotinas e funções são formas de facilitar a manutenção de programas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "e70c2b603d210419a193a8215299501c0cd3c0f2057965b426a868d24ec32d63",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquitetura de software, julgue os itens a seguir.\n\nAs técnicas de componentização de software são usadas para dividir um sistema de software em componentes independentes e reutilizáveis, o que ajuda a diminuir a complexidade do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "4fdec4bfdbf6c80736cf91b43e0c06fdfb9679556caf785998c74c29d12a51a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquitetura de software, julgue os itens a seguir.\n\nAs arquiteturas voltadas para o desenvolvimento de microsserviços apresentam uma lógica simétrica, em que o uso de contêineres é considerado chave para tornar um processo mais eficiente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "3efd8d538cf595193a41538f946c29c7e8f02edc4bea1a83a5f9b5d71655ec9e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquitetura de software, julgue os itens a seguir.\n\nA arquitetura orientada a eventos aborda diferentes tópicos, como modelagem de eventos, fluxo de eventos, gerenciamento de estado, integração de sistemas e operações, e é frequentemente utilizada em sistemas centralizados e em aplicações em tempo real.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "2762c0134f66623f05cf3d147c35ffeded69397384f2d72248cbcc4e66b81984",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquitetura de software, julgue os itens a seguir.\n\nA arquitetura cloud native concentra-se em projetar e desenvolver aplicativos para serem executados em ambientes de nuvem e caracteriza-se pela adoção de práticas como microsserviços, contêineres e automação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "701f4bc72bd51814cd0df457f8f0f334e677b702fb620898d90f6e4352f73297",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, a respeito da interoperabilidade entre aplicações.\n\nOAuth, que é um protocolo utilizado para autorizar aplicações web, desktop, mobile e dispositivos em geral, não separa o papel do cliente do papel do proprietário do recurso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "f2fc45995a89acb66b1e2223a219cb8e21851ff8644aca17d76e551263fe3999",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, a respeito da interoperabilidade entre aplicações.\n\nPara alcançar a interoperabilidade entre aplicações, é necessário adotar padrões abertos e comuns, tais quais serviços web, REST, JSON, XML, OAuth e OpenID Connect.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "0f2fc7f0839c4f5daab86b6e312b48c226f8b9400ca5f6f5a770558c45b30246",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de API Gateway, julgue o próximo item.\n\nConsidere-se que seja necessário criar uma API Gateway para um serviço back-end que responde a solicitações HTTP na rota /api/fiscalização. Nessa situação hipotética, na etapa de configuração da rota para o serviço de back-end, é necessário especificar, na API Gateway, o método HTTP (GET, POST etc.) que a aplicação back-end suporta, para que a integração funcione corretamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "2c5cccb74e27ade1001d79ff985e55251110a4b368910e24b626d8e63726b045",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que, no atual cenário de desenvolvimento de aplicações web, é essencial considerar princípios, como consistência e escalabilidade, e práticas, como automação do processo de implantação e integração do código-fonte, julgue os itens subsequentes.\n\nAs ferramentas DevOps incluem o Kubernetes, uma plataforma de orquestração de contêineres que permite gerenciar e escalonar aplicativos em contêineres em diferentes ambientes e pode ser integrada a outras ferramentas DevOps, como Docker e Jenkins.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "706b42529d095e52d15ac5444904a56623a605ea508b7eb9780a5670d93ac6a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que, no atual cenário de desenvolvimento de aplicações web, é essencial considerar princípios, como consistência e escalabilidade, e práticas, como automação do processo de implantação e integração do código-fonte, julgue os itens subsequentes.\n\nUm exemplo prático de conteinerização de aplicação é a utilização do Docker para criar um ambiente consistente; nesse caso, é correto criar um arquivo Dockerfile por meio do comando docker build.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "86aaef4df7f784ba420fc32114eb85a34d498ed2801717c2e5e2c2c52281b8ca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que, no atual cenário de desenvolvimento de aplicações web, é essencial considerar princípios, como consistência e escalabilidade, e práticas, como automação do processo de implantação e integração do código-fonte, julgue os itens subsequentes.\n\nA adoção de tecnologias de conteinerização, como o Docker, permite à equipe orquestrar vários contêineres em conjunto, por exemplo, um contêiner para a aplicação Node.js e outro, para o banco de dados MongoDB.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "248c5290b8f43975c6a0e78c37d7015df914d2965d80d89b0879684d68f8aa28",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que, no atual cenário de desenvolvimento de aplicações web, é essencial considerar princípios, como consistência e escalabilidade, e práticas, como automação do processo de implantação e integração do código-fonte, julgue os itens subsequentes.\n\nO Ansible é uma ferramenta de integração contínua que permite automatizar o processo de construção, teste e implantação de software e pode ser integrado a outras ferramentas DevOps, como Git, Docker e Kubernetes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "10cd877d702a0693f55c86566f6bdbf9084d290a6db4f0a1445f6be0dd0d1740",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, com relação a técnicas de integração e implantação contínua de código.\n\nEmbora as técnicas de integração contínua sejam essenciais para garantir a qualidade do software e a eficiência do processo de desenvolvimento, elas não possibilitam a realização de testes automatizados de aceitação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "7a7f34f588c1078704d218ac2f29eba2680e2b86adfc950c099a2c329ad09dc1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, com relação a técnicas de integração e implantação contínua de código.\n\nPara configurar um projeto Freestyle no Jenkins, devem-se definir o pipeline de compilação, o teste e a implantação que serão executados quando o projeto for construído.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "38eb30d8853b335c19a62e29615ee607a502bee278913d1258dc162776d8afba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, com relação a técnicas de integração e implantação contínua de código.\n\nA implantação contínua é uma prática que envolve a entrega automatizada do software em diferentes ambientes, como ambientes de teste, pré-produção e produção, reduzindo o tempo necessário para implantar novas funcionalidades e corrigir bugs.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "f955c9628bcbf7a1a8cf1e288079f743c8a131d0e4a91508ad054a6fc3c36b65",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de HTTPRequest e JSON, julgue os próximos itens.\n\nO processo de adição de comentários em arquivos JSON é igual ao das linguagens de programação, pois, assim como estes, tipicamente ignora comentários quando são executados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "bd14127f11e612d0f30ec9fe1e3f7f0d6007bcb2679e16f2c053ff5166a95970",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de HTTPRequest e JSON, julgue os próximos itens.\n\nO nó HTTPRequest é utilizado para interagir com um web service e está disponível nos seguintes modos de operação: desenvolvedor, application integration suite, padrão, avançado, express, escala e adaptador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 83,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ca9724747d4ac68962b8ec8c4a47ecc86b16bfa0de68e0eaa675cd03a441ecfa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos testes de software e das ferramentas para automatização de testes, bem como do desenvolvimento orientado por comportamento, julgue os itens que se seguem.\n\nEm um teste de integração, cada uma das unidades é testada separadamente para se observar se elas funcionam de forma adequada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "f8029e153af9686267e05c24f349001d948dbf11350f0121e5748010d48687a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos testes de software e das ferramentas para automatização de testes, bem como do desenvolvimento orientado por comportamento, julgue os itens que se seguem.\n\nNo desenvolvimento orientado por comportamento (BDD), as palavras-chave utilizadas nos blocos que formam os cenários são given, when e then.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4016cbbd95a7bb01b7e1f2312ff21352924eb840301b6e2d28f56a36b629e92b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos testes de software e das ferramentas para automatização de testes, bem como do desenvolvimento orientado por comportamento, julgue os itens que se seguem.\n\nNo particionamento de equivalências para a criação de casos de teste, devem ser consideradas apenas as partições válidas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "8ec0204e89d395ce910ecba973456748f4b992821cdbaf6f387fed44a4770f94",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos testes de software e das ferramentas para automatização de testes, bem como do desenvolvimento orientado por comportamento, julgue os itens que se seguem.\n\nEm um teste funcional de software, os elementos de uma classe devem se comportar de maneira equivalente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "7a62a4d3842018cce0867f0a750ecc36e166dfaee566535c92099f572307c43c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos testes de software e das ferramentas para automatização de testes, bem como do desenvolvimento orientado por comportamento, julgue os itens que se seguem.\n\nNa análise do valor limite, casos de teste podem ser derivados dos domínios de entrada e de saída.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "4f5016abc5e8270a3fe632f27c00f782c9473b7acf5c37667d7c98d5d5694da7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nNo método Scrum, o backlog da sprint é um documento entregue pela equipe de desenvolvimento e que contém os resultados alcançados durante a sprint.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "06116ffa9428b535e797dda8dac93fb1e9b960b200ad122027754ff166bb3f7b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nTo do, doing e done são três estágios básicos do método Kanbam usados para caracterizar o andamento das atividades de um projeto de desenvolvimento de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2b6791bd0d70cf70dfee9eafa3f37674d97227d5c4ff23c0a04c3adad0fb3e4a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nUma equipe scrum é formada pelos seguintes artefatos: um dono do produto, o scrum master e a equipe de desenvolvimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "de6360d6b698cba9ab944be8c121d17b3db99d1d0b1e92351c4fd1af13494ce6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nO just in time e o poka yoke são duas ferramentas utilizadas no método ágil XP para desenvolvimento de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "d2d30008a815403d5854c3c0593388a07fca7119d69b636cd17816bc1eb684b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nA retrospectiva da sprint é a reunião que se faz para se avaliar o que foi feito na sprint anterior.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 93,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "1d6be84e38f2321ea619ef75619279abb36f6b2dc50ed6ecf57bb247287901af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito dos métodos e das práticas ágeis para desenvolvimento de software.\n\nO dono do produto é responsável por garantir que os ritos do scrum sejam adotados corretamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 94,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "2c03e4cc998e39ffd753c9f6c289fc877ba0d775ed47093482ded655a2350d7d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à elicitação e ao gerenciamento de requisitos, julgue os itens subsequentes.\n\nUm requisito funcional pode ser expresso em termos de segurança e desempenho de um software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "7dcd3fdec9a8136ce127d3e73b7652d9dd3b1c03b80cd9f2b3416a3a6b88f587",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à elicitação e ao gerenciamento de requisitos, julgue os itens subsequentes.\n\nA seguinte frase representa a sintaxe de uma história de usuário: como [persona], eu [quero], [para que].",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "2d4882f9649cf5060a2a10a12f587710fa6428ca8c2e4814a50bd02a6d1e10a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à elicitação e ao gerenciamento de requisitos, julgue os itens subsequentes.\n\nAs histórias de usuários podem ser divididas em partes menores chamadas de épicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4761cdc8f9f7c3c9dd09be8abd16ebbbb8176a1488eace356d22bc5f10bba041",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à elicitação e ao gerenciamento de requisitos, julgue os itens subsequentes.\n\nUm critério de aceitação, depois de testado, significa que um requisito foi implementado corretamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "ce2f0427898e3744209ce82b8702a65fe3496dda0ba1029cc29975ffafe4fccb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à elicitação e ao gerenciamento de requisitos, julgue os itens subsequentes.\n\nRequisito é uma condição necessária que o sistema deverá realizar para atender a uma necessidade do usuário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "52930c9a7a8961921b3772e3af7917a9467942fe8d85d80e84b807f3d10ac749",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de inteligência artificial (IA) e machine learning.\n\nK-means é um algoritmo de aprendizado não supervisionado, em que se calcula a distância entre os objetos da base e cada um dos centroides; em que se atribui cada objeto ao centroide mais próximo; e em que se classifica cada item para sua média mais próxima.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_002_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  }
+ ]
+}

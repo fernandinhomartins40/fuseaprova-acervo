@@ -1,0 +1,1351 @@
+{
+ "lote": "lote-033",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+   "ano": 2026,
+   "orgao": "ARS AL 26",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "1cddbe615ee69c149c8726ba10fe1c81908c4cf07e698a5974b9ff8d5eb29c9c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, no circuito precedente, V1 = 20 V, I1 = 2 mA, R1 = R2 = R3 = 4 kΩ, julgue os itens a seguir.\n\nAs equações a seguir estão de acordo com a lei de Kirchhoff dos nós para os nós VC e VA, respectivamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2c46e3d6a7a1573d8caf92e290177d8b65dba194d335eb6dd2297b605a174c89",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "VC −V1 −I1 + VC −VA = 0 (nó VC) R1 R2",
+   "enunciado": "VA −VC + I1 + VA −0 = 0 (nó VA) R2 R3\n\nCaso o resistor R3 seja retirado do circuito em questão, o modelo equivalente de Thévenin entre os terminais VA e VB desse novo circuito será dado por uma fonte de tensão fixa de 12 V em série com um resistor de 8 kΩ.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "864ad06cbb0d73eb31fecdc52a2e2e493f27425d20688ac8179ae753bafef3cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "VC −V1 −I1 + VC −VA = 0 (nó VC) R1 R2",
+   "enunciado": "VA −VC + I1 + VA −0 = 0 (nó VA) R2 R3\n\nConsiderando-se i1 como a corrente na malha que contém a fonte de tensão e i2 como a corrente que percorre R2, é correto afirmar, de acordo com a lei das malhas, que i2 = I1 = 2 mA e −V1 + i1R1 + (i1 + i2)R2 + i1 R3 = 0.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "6737be949b4b723b7fd7b8f1330e2894705c2fc4b3e6d9a4c3b533dce569c6e5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Em um circuito, um dos polos de uma fonte senoidal, com frequência de 50 Hz e amplitude de 200∠0° VRMS está conectado a um resistor, R1, de 50 Ω, que, por sua vez, está conectado a um capacitor C = 1/(5.000π) F. Esse capacitor está conectado a uma combinação em paralelo de um resistor de carga, RL = 100 Ω, e um indutor com indutância L = 1/π H. Por fim, o outro terminal da referida combinação em paralelo está conectado ao outro polo da fonte senoidal.",
+   "enunciado": "Com base nas informações precedentes, julgue o item seguinte.\n\nA tensão e a corrente fornecidas pela fonte senoidal estão defasadas 45° entre si.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a05c8e626258151b8a76c0251f96762517653e2fcb43d4d4b9f833ded9692d96",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "No circuito representado na figura precedente, vE(t) corresponde à tensão de entrada, e a tensão de saída é representada por vS(t). A região destacada pela linha tracejada representa um quadripolo a ser analisado, em que Rs=1 kΩ, RL=10 kΩ, R1=R2=2 kΩ e β = 80.",
+   "enunciado": "Em relação a esse circuito, julgue o item que se segue.\n\nOs parâmetros híbridos hie, hre, hfe e hoe do quadripolo mostrado valem, respectivamente, 2 kΩ, 1 kΩ, 80 e 1 kΩ.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "b985d3014ea5b7b9729a5ee74ba7156a619f810be362ba12c46db78598f53343",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue o item subsecutivo, que se refere a um amplificador com um transistor TBJ embasado na configuração coletor comum.\n\nEsse amplificador apresenta ganho de tensão consideravelmente maior que 1, sendo, por esse motivo, o mais indicado, entre as três configurações básicas de amplificador com um transistor TBJ, para aplicações que exigem amplificação de tensão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "9924a9f0ed44a65dfa0e0f5579178a548c64fe019c4d88b9c55748205a1eda33",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando, no circuito precedente, que todos os componentes são ideais, que vE(t) é a entrada e vS(t) a saída do circuito, bem como R1 = 5 kΩ, R2 = 10 kΩ, e C = 1/(2π × 106) F, julgue o item a seguir.\n\nSe vE(t) for um degrau unitário, vS(t) = 4(1 − e−200πt).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "f79dc414ef015b1cdf6fef1652cbc7dd4cedbb905cee1143dc9fb60a8723e1ed",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, no circuito precedente, todos os componentes são ideais e que vE(t) e vS(t) correspondem, respectivamente, à entrada e à saída do circuito, julgue o item seguinte.\n\nA função de transferência do circuito em questão é dada pela expressão que se segue.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "104e04ada7dca890cd4f5c6cd4b333b9f12389ade596ac36ebf67e27df692dff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "H(s) = 1 + R2 1 R1 1 + sCR2 Em relação ao diagrama esquemático do circuito precedente, em que C = 220 µF e R = 1 kΩ, julgue o seguinte item.\n\nNo circuito em apreço, a tensão média em R é maior que 18 V, e a tensão de ripple seria duas vezes maior se C fosse igual a 440π F.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "4fb74fb3194d51ced0fda14550f4c83e56943e993d24e11b5b249a71bc41da53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um circuito lógico combinacional tem três entradas —A, B e C —, sendo A o bit mais significativo do número binário sem sinal representado (0 a 7). A saída Y desse circuito deverá ser igual a 1 se, e somente se, o número binário da entrada convertido para número decimal pertencer ao conjunto {0, 1, 4}.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue o item que se segue.\n\nUma forma mínima em soma de produtos, utilizando-se apenas portas AND, OR e NOT para a saída do circuito em questão, é dada pela expressão a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "6eec232de119bdba3aad29e839e58988815ca969c55e4a40cc1821636e8a92c3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "𝑌= 𝐴̅𝐵̅ + 𝐵̅𝐶̅ Supondo que o circuito sequencial mostrado na figura precedente seja composto por dois flip-flops do tipo JK acionados pela borda de descida do clock, com as entradas assíncronas preset e clear mantidas inativas, tomando o estado na forma Q1Q0, e considerando os estados estáveis imediatamente após cada borda de descida do clock, julgue o próximo item.\n\nO ciclo de transição de estados do circuito pode ser representado por 00 → 01 → 11 → 10 → 00 e esse ciclo correspondente à sequência do código de Gray de 2 bits.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "116a834c352e31e77d9166908be4449a835274f9a6df437ca51c4e81008ebc53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de circuitos integrados digitais, as famílias lógicas TTL e CMOS apresentam diferentes características quanto a níveis lógicos, consumo de potência, impedância de entrada e margem de ruído. Considerando as características gerais dessas tecnologias, julgue o item seguinte.\n\nA tecnologia TTL possui, em geral, maior margem de ruído (noise margin) que a tecnologia CMOS, sendo, sob esse critério, geralmente mais robusta que a CMOS em ambientes sujeitos a interferência eletromagnética.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "a0eb1c1d6c9f15a5938220b5b23828821f81ca5bb68c65ef2e4e1e3c85cf5558",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um conversor CC-CC do tipo abaixador (buck), considerado ideal e sem perdas e operando em regime permanente no modo de condução contínua, é alimentado por uma tensão de entrada constante Vin = 24 V, com razão cíclica (duty cycle) do interruptor principal D = 25%.",
+   "enunciado": "Acerca da situação precedente, julgue o item a seguir.\n\nA tensão média de saída desse conversor é de 8 V.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "cdf1fe81a0bcc70804844ddd9e3801ded3af39cd3f974abaf7c10c87fc6b96ff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um engenheiro necessita realizar uma conversão A/D de um sinal analógico cuja tensão varia entre 0 V e 5 V e quer garantir que o passo de quantização não seja superior a 5 mV.",
+   "enunciado": "A respeito da situação precedente, julgue o item subsequente.\n\nO menor número de bits que o engenheiro deve usar para garantir a resolução desejada é de 8 bits.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "37d17f0ce56889e08ff61f5e2a3e65f17623a598873ca9cba9cc1c0c5bdf8382",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nA contribuição magnética da força de Lorentz depende do produto vetorial entre velocidade e campo magnético.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "2acd470d80d24f4c6c1db0ea40e7b0f3631a2222f6d5960f6bdae9b86f713d41",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nPara dielétricos, pode existir ângulo de Brewster quando o campo elétrico for paralelo ao plano de incidência, mas não quando a polarização for perpendicular.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "ebb71e79a054ad470935875dc72bd122e66972535dfce4ebc990ed94ce745c84",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nGuias metálicos ocos são capazes de propagar ondas do tipo TEM.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "3c4c7ffea6aa030f1a085eacaff17ade9fb97a8177e0c263799df299c9cf3fd2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nEm uma onda plana polarizada, a direção de polarização é, por definição, a direção do campo elétrico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "a5fb84ed3c2d7ca082e13ced344da3a6df9ed434bf9216dbd580302c71d8036c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nNa magnetostática, o fluxo de B⃗⃗ por uma superfície fechada corresponde à corrente elétrica encerrada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c3deec9362e85203adaab3e1297b7ac4b68f623c19838c0c96c9895b85898f41",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos conceitos relacionados a eletromagnetismo, julgue os itens que seguem.\n\nSe as permissividades elétricas de dois meios diferentes forem iguais, então a componente normal de E⃗⃗ deve ser necessariamente contínua.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "2aaaa5692d24099c15b67939e4e0b15eb67d5ece230223aeae105f8838825d1b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de monitoramento de uma turbina hidrelétrica foi projetado utilizando-se sensores analógicos cujos sinais possuem largura de banda igual a 10 kHz. Para a transmissão destes dados até a central de controle, os dados são digitalizados via PCM com taxa de amostragem igual a 25 kHz e quantização uniforme com 10 bits por amostra. A rede local utiliza uma matriz de comutação digital temporal para gerenciar canais simultâneos.",
+   "enunciado": "A partir das informações fornecidas na situação hipotética precedente, julgue os itens a seguir.\n\nSe o sistema migrasse para uma comutação de pacotes, a eficiência no uso do canal seria reduzida caso os sensores apresentassem períodos de inatividade (rajadas), eliminando-se o desperdício de slots vazios do TDM.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "011dd1fcc8bd052b0daa8417b3ac35a6e21a341e38633dd750dd84a635762382",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de monitoramento de uma turbina hidrelétrica foi projetado utilizando-se sensores analógicos cujos sinais possuem largura de banda igual a 10 kHz. Para a transmissão destes dados até a central de controle, os dados são digitalizados via PCM com taxa de amostragem igual a 25 kHz e quantização uniforme com 10 bits por amostra. A rede local utiliza uma matriz de comutação digital temporal para gerenciar canais simultâneos.",
+   "enunciado": "A partir das informações fornecidas na situação hipotética precedente, julgue os itens a seguir.\n\nA largura de banda mínima necessária para transmitir o sinal digitalizado de um sensor, sem compressão, é de 125 kHz.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d6b8df35c910f5f3a223f1b4cfa498edb970da6601bcd91c180ad50e5f3ef49b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de monitoramento de uma turbina hidrelétrica foi projetado utilizando-se sensores analógicos cujos sinais possuem largura de banda igual a 10 kHz. Para a transmissão destes dados até a central de controle, os dados são digitalizados via PCM com taxa de amostragem igual a 25 kHz e quantização uniforme com 10 bits por amostra. A rede local utiliza uma matriz de comutação digital temporal para gerenciar canais simultâneos.",
+   "enunciado": "A partir das informações fornecidas na situação hipotética precedente, julgue os itens a seguir.\n\nCaso a frequência máxima do sinal analógico fosse alterada para 15 kHz, mantida a taxa de amostragem, ocorreria aliasing na transmissão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "82b4c5fabb95d2bafc43711559540cb73d543ee6269a2839d63bf8ca90203c14",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de monitoramento de uma turbina hidrelétrica foi projetado utilizando-se sensores analógicos cujos sinais possuem largura de banda igual a 10 kHz. Para a transmissão destes dados até a central de controle, os dados são digitalizados via PCM com taxa de amostragem igual a 25 kHz e quantização uniforme com 10 bits por amostra. A rede local utiliza uma matriz de comutação digital temporal para gerenciar canais simultâneos.",
+   "enunciado": "A partir das informações fornecidas na situação hipotética precedente, julgue os itens a seguir.\n\nSe a matriz de comutação fosse do tipo espacial analógica, o isolamento entre os canais (diafonia) seria superior ao isolamento obtido na comutação descrita na situação hipotética.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c0c3acff1b3d3ea9de11c290d1b71891de1503b1ecf9209eac6e6383b93b8cd8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nUma das desvantagens dos sistemas operacionais do tipo microkernel é que um erro em uma unidade periférica causa o travamento do computador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4120cc60178a2029ccc7985fc20ad259ec66943ad675904da2394a0f9d3e8201",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nUm microcomputador é composto de microprocessador, armazenamento e facilidade de entrada/saída, elementos que devem ser controlados por diferentes chips, dedicados cada um ao seu fim específico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "bed56ef0fc7ddd90c697c7a9b75323bb94f378e055d64cb32254cdc4beaf206c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nA unidade central de processamento (CPU) em um processador possui registradores para armazenar endereços ou dados de forma temporária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "8ed88020d3afe54cce9c66ab11095357150b60cee97fce38b2a807c7c3bbb6ef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nA unidade lógica e aritmética (ULA) é o componente responsável por controlar a operação de toda a unidade central de processamento (CPU).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "114a88b720b35a107fc5df62c56b8b3d8791ca4b77e5bbbca35abda41a2860c4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nA memória SRAM é mais lenta e mais barata que a DRAM, por isso as duas são utilizadas de forma combinada em projetos computacionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "727d27fa7fdef625388a78cb537c539f89603084c932a1981639ed1403c5e1ad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nEm uma arquitetura com conexão dedicada de alta velocidade entre CPU e controlador de memória, o tráfego CPU-memória não necessita passar pelo barramento PCI.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2dbf4578f292bff438df258017de56ff9725a9f5a3f254524285a019e6a07d0d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos microcomputadores, seus componentes, sua organização e seus sistemas operacionais, julgue os itens que seguem.\n\nNa tradução de endereços em memória virtual paginada, o hardware consulta primeiro a tabela de páginas em memória principal e depois, caso não encontre o endereço, verifica a TLB (buffer de tradução antecipada).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "6c58564de350bf9013be423896e6670e5b0fd780d3f9d415e4b106a7fe0c3448",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de controle de velocidade de um motor, linearizado em torno de um ponto de operação, é modelado no tempo contínuo pela função de transferência em malha aberta a seguir. 10 G(s)= (s + 2)(s + 5)\n\nInicialmente emprega-se realimentação unitária com um controlador proporcional de ganho K = 4. Uma representação em variáveis de estado para o sistema é dada pelas expressões a seguir. ẋ(t) = [ 0 −7] x(t)+ [0 1 1] u(t) −10 y(t) = [10 0]x(t)\n\nPara implementação digital, o sistema é amostrado com período igual a T = 0,1 s por retenção de ordem zero. Além disso, o sensor do sistema de controle está sujeito a um ruído senoidal de frequência igual a 8 Hz.",
+   "enunciado": "A partir dessa situação hipotética, julgue os itens a seguir.\n\nO sistema apresentado é BIBO estável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f1224740915dd38afc55eec30c2ee55364e5dbc6cd51fcb143ecfc775e4333a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de controle de velocidade de um motor, linearizado em torno de um ponto de operação, é modelado no tempo contínuo pela função de transferência em malha aberta a seguir. 10 G(s)= (s + 2)(s + 5)\n\nInicialmente emprega-se realimentação unitária com um controlador proporcional de ganho K = 4. Uma representação em variáveis de estado para o sistema é dada pelas expressões a seguir. ẋ(t) = [ 0 −7] x(t)+ [0 1 1] u(t) −10 y(t) = [10 0]x(t)\n\nPara implementação digital, o sistema é amostrado com período igual a T = 0,1 s por retenção de ordem zero. Além disso, o sensor do sistema de controle está sujeito a um ruído senoidal de frequência igual a 8 Hz.",
+   "enunciado": "A partir dessa situação hipotética, julgue os itens a seguir.\n\nPara eliminar o aliasing da componente de 8 Hz, basta aplicar um filtro digital após a amostragem, mesmo sem filtro analógico antes do conversor A/D.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c8c972e1559e2bd9ec8c73761117d19e66c0d78433158bb4b71f0ba539153bd7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de controle de velocidade de um motor, linearizado em torno de um ponto de operação, é modelado no tempo contínuo pela função de transferência em malha aberta a seguir. 10 G(s)= (s + 2)(s + 5)\n\nInicialmente emprega-se realimentação unitária com um controlador proporcional de ganho K = 4. Uma representação em variáveis de estado para o sistema é dada pelas expressões a seguir. ẋ(t) = [ 0 −7] x(t)+ [0 1 1] u(t) −10 y(t) = [10 0]x(t)\n\nPara implementação digital, o sistema é amostrado com período igual a T = 0,1 s por retenção de ordem zero. Além disso, o sensor do sistema de controle está sujeito a um ruído senoidal de frequência igual a 8 Hz.",
+   "enunciado": "A partir dessa situação hipotética, julgue os itens a seguir.\n\nO ganho do sistema, em frequência nula, é unitário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "014eaf20100431586935f278bcdc95245ff51a5c982873f67b8a6aa3b9cf06a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "Um sistema de controle de velocidade de um motor, linearizado em torno de um ponto de operação, é modelado no tempo contínuo pela função de transferência em malha aberta a seguir. 10 G(s)= (s + 2)(s + 5)\n\nInicialmente emprega-se realimentação unitária com um controlador proporcional de ganho K = 4. Uma representação em variáveis de estado para o sistema é dada pelas expressões a seguir. ẋ(t) = [ 0 −7] x(t)+ [0 1 1] u(t) −10 y(t) = [10 0]x(t)\n\nPara implementação digital, o sistema é amostrado com período igual a T = 0,1 s por retenção de ordem zero. Além disso, o sensor do sistema de controle está sujeito a um ruído senoidal de frequência igual a 8 Hz.",
+   "enunciado": "A partir dessa situação hipotética, julgue os itens a seguir.\n\nAlterando-se a matriz de saída para C = [1 0], a função de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "92fcc52cc5a95147debfa7c3ec1860555df5609c2251ffe036f437bb19fd6f69",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "1 transferência do sistema é alterada para (s + 2)(s + 5).",
+   "enunciado": "Julgue os itens a seguir, relativos à teoria de controle.\n\nO critério de estabilidade de Routh verifica a existência de raízes instáveis em uma equação polinomial sem a necessidade de resolução da equação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "27914f451115bf3073680e7d7b2ec9cc1a494f2f1bbc82c68fe5582dcf4f3779",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": "1 transferência do sistema é alterada para (s + 2)(s + 5).",
+   "enunciado": "Julgue os itens a seguir, relativos à teoria de controle.\n\nA representação de um sistema linear por variáveis de estado é baseada na relação entrada-saída, ou seja, na função de transferência do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "2984e45e9515606ffd2b00113c8d3331dba4216887ec7f514442f5b3d93f44fb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às técnicas de polarização em materiais dielétricos e a características dos materiais ferromagnéticos, julgue os itens seguintes.\n\nApós a retirada do campo externo usado para polarizar um dielétrico polar, os dipolos permanentes retornam às suas posições iniciais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "e41157f20b75cbb50dec9ad5fcb527418fc6ef7883d64b1dfc1b47d57e6d468c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às técnicas de polarização em materiais dielétricos e a características dos materiais ferromagnéticos, julgue os itens seguintes.\n\nA principal vantagem da polarização eletrônica é ser imune ao aumento da temperatura, porque o número de partículas por unidade de volume do material não diminui durante o processo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "1e8e8a3fca2473c58d1278947801a36339ae731ccfd0e0b5cb158e55e05e4240",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (arsal_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às técnicas de polarização em materiais dielétricos e a características dos materiais ferromagnéticos, julgue os itens seguintes.\n\nEm materiais ferromagnéticos, à medida que o campo magnético externo aplicado aumenta, a densidade de fluxo tende a parar de aumentar, o que é interpretado como redução da sua permeabilidade magnética.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ARSAL_26/arquivos/CCCB01135912CA9D3EB46C71CCE35FFED6CADB9D4B9A1C0F1D82111C6C218953.pdf",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "arsal_26"
+    }
+   ]
+  }
+ ]
+}

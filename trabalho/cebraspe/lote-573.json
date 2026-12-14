@@ -1,0 +1,1822 @@
+{
+ "lote": "lote-573",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+   "ano": 2025,
+   "orgao": "SEMA AM 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "6af0cc45430fc409d3743106f4371d5387159118ced1a31d2ca0bfcf5efb2632",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a tolerância das aplicações de voz sobre IP, assinale a opção correta no que se refere a atrasos e variação de atrasos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O jitter ocorre apenas em redes com comutação de circuitos."
+    },
+    {
+     "letra": "B",
+     "texto": "O jitter não afeta aplicações de voz, pois o áudio é reconstruído integralmente no destino."
+    },
+    {
+     "letra": "C",
+     "texto": "O aumento do tamanho do buffer reduz simultaneamente o atraso e o jitter percebidos."
+    },
+    {
+     "letra": "D",
+     "texto": "Buffers de reprodução podem suavizar o jitter, ao custo de aumento do atraso fim a fim."
+    },
+    {
+     "letra": "E",
+     "texto": "Buffers de reprodução eliminam atrasos e perdas de pacotes em aplicações de voz sobre IP."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "ac26c673509e179eed61c73cd39adb8e0c55484f5e4cf19ac80a7d591520319f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "INVITE sip:destinatario@dominio2.com SIP/2.0 Via: SIP/2.0/UDP 167.180.112.24 From: sip:remetente@dominio1.com To: sip:destinatario@dominio2.com Call-ID: a2e3a@pigeon.dominio1.com Content-Type: application/sdp Content-Length: 960\n\nc=IN IP4 167.180.112.24 m=audio 38060 RTP/AVP 0\n\nCom base nessa mensagem invite do protocolo SIP, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A última linha da mensagem determina a forma como o remetente quer receber o áudio da ligação SIP."
+    },
+    {
+     "letra": "B",
+     "texto": "O endereço 167.180.112.24 corresponde ao próximo salto que a mensagem deverá fazer para chegar ao destino."
+    },
+    {
+     "letra": "C",
+     "texto": "O endereço a2e3a@pigeon.dominio1.com corresponde ao endereço do servidor SIP."
+    },
+    {
+     "letra": "D",
+     "texto": "A linha Content-Type determina os formatos de arquivo que podem ser anexados durante a chamada SIP."
+    },
+    {
+     "letra": "E",
+     "texto": "A linha Content-Lenght indica o comprimento, em bits, do tamanho da mensagem SIP."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f233c6cbf8648a242272bdfbccb55882766ece4bc0b391ddcf50db3ca580c465",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma transmissão de dados limitada a ocorrer apenas quando o pacote transmitido tiver comprimento menor ou igual a 120 bytes, como forma de se obter qualidade de serviço (QoS) na comunicação, constitui exemplo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controle de admissão."
+    },
+    {
+     "letra": "B",
+     "texto": "roteamento proporcional."
+    },
+    {
+     "letra": "C",
+     "texto": "programação de pacotes."
+    },
+    {
+     "letra": "D",
+     "texto": "algoritmo de balde furado."
+    },
+    {
+     "letra": "E",
+     "texto": "reserva de recursos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "dc73e7b74d6ac1164b760599c70cf0e1037378bcfe1c2b7a9ce3b53c46934749",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A área de gerenciamento de rede cuja meta é controlar o acesso aos recursos da rede de acordo com alguma política bem definida denomina-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerenciamento de segurança."
+    },
+    {
+     "letra": "B",
+     "texto": "gerenciamento de configuração."
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciamento de contabilização."
+    },
+    {
+     "letra": "D",
+     "texto": "gerenciamento de desempenho."
+    },
+    {
+     "letra": "E",
+     "texto": "gerenciamento de falhas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "47224012685fb18a942fd9eb18a3a39decd81f4350bb8c7f1decae21703acfa6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma rede corporativa, o administrador pretende reduzir o tráfego de gerenciamento entre os dispositivos e o sistema central, mantendo informações detalhadas sobre desempenho, erros e padrões de tráfego.\n\nNessa situação hipotética, considerados os conceitos de SNMP, MIB, NMS, agentes e RMON,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a combinação de SNMP e RMON exige que o protocolo SNMP utilize TCP para suportar grandes volumes de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "a utilização de sondas RMON permite que os agentes coletem e armazenem estatísticas localmente, expondo-as ao NMS por meio de objetos definidos em MIB."
+    },
+    {
+     "letra": "C",
+     "texto": "o RMON substitui o papel do NMS, pois realiza análise, decisão e visualização dos dados de gerenciamento."
+    },
+    {
+     "letra": "D",
+     "texto": "o SNMP opera de forma totalmente distribuída, sem entidade central, dispensando o uso de agentes."
+    },
+    {
+     "letra": "E",
+     "texto": "o administrador deve configurar o NMS para realizar polling contínuo dos agentes SNMP."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-sema-am-25-conhecimentos-especificos-cargo-2-fdfababd4a6299c4fbd9574f9453adf10875-q55.png"
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "588a46248d208fb289d73ee65112b9e5f44061635c8556c4c729d6de516ed914",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": "Texto 2A2\n\nNa rede exemplificada acima, os hosts acessam serviços disponíveis em todos os servidores representados e o router 0, o router 1, o router 2 e o router 3 estão localizados em cidades diferentes.",
+   "enunciado": "Com base na rede exemplificada no texto 2A2, considerando que, para se garantirem níveis de qualidade de serviço no acesso aos servidores, uma reserva de recursos tenha sido configurada por meio do protocolo RSVP entre o router 0 e o router 1, e que tenham sido configuradas classes de serviço entre o router 1, o router 2, o router 3 e o router 4, com encaminhamento garantido, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entre o router 0 e o router 1 foi configurado serviço diferenciado, e configurado serviço integrado no router 1, no router 2, no router 3 e no router 4."
+    },
+    {
+     "letra": "B",
+     "texto": "Entre o router 0 e o router 1 foi configurado serviço integrado, e configurado serviço diferenciado no router 1, no router 2, no router 3 e no router 4."
+    },
+    {
+     "letra": "C",
+     "texto": "Não foram configurados nem serviços integrados, nem serviços diferenciados nos roteadores da rede em questão."
+    },
+    {
+     "letra": "D",
+     "texto": "Entre o router 0 e o router 1 foi configurado serviço diferenciado, assim como no router 1, no router 2, no router 3 e no router 4."
+    },
+    {
+     "letra": "E",
+     "texto": "Entre o router 0 e o router 1 foi configurado serviço integrado, assim como no router 1, no router 2, no router 3 e no router 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2b8910dc4149f49d6f52a6e8bf8aeaaac3f7d39bc733607ff5187c7a794a466a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": "Texto 2A2\n\nNa rede exemplificada acima, os hosts acessam serviços disponíveis em todos os servidores representados e o router 0, o router 1, o router 2 e o router 3 estão localizados em cidades diferentes.",
+   "enunciado": "Ainda com base na rede exemplificada no texto 2A2, assinale a opção correta em relação aos conceitos de redes de computadores e aos elementos de interconexão de redes de computadores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Caso o server 1 e o server 2 estejam localizados em cidades diferentes, então eles deverão ser configurados em VLAN diferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "A topologia da zona delimitada como núcleo da rede é estrela."
+    },
+    {
+     "letra": "C",
+     "texto": "O protocolo MPLS é uma alternativa para o encaminhamento de informação no núcleo da rede."
+    },
+    {
+     "letra": "D",
+     "texto": "A solução mais viável para realizar a conexão entre os hosts 0 e 1 ao switch 0 são os cabos coaxiais."
+    },
+    {
+     "letra": "E",
+     "texto": "Um protocolo de roteamento é necessário para a realização da comunicação entre o server 2 e o router 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "62ebdce796655122ecbef0b07f93824b4cf6867387dcee6253f3ae6e7d05fcdf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na comunicação entre dois hosts, o gerenciamento de token, uma das facilidades existentes no modelo OSI, ocorre na camada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de apresentação."
+    },
+    {
+     "letra": "B",
+     "texto": "de transporte."
+    },
+    {
+     "letra": "C",
+     "texto": "de sessão."
+    },
+    {
+     "letra": "D",
+     "texto": "física."
+    },
+    {
+     "letra": "E",
+     "texto": "de enlace de dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 58,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "1aafd8cdde2d2572cf09bcaf80ca1d5179f63fd41d0e2ec229c6ffe51233aaf5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta no que se refere às bandas de operação dos padrões IEEE 802.11.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O padrão 802.11n opera apenas na banda de 2,4 GHz."
+    },
+    {
+     "letra": "B",
+     "texto": "O padrão 802.11ac funciona em uma faixa de frequências que não sofre interferências por micro-ondas."
+    },
+    {
+     "letra": "C",
+     "texto": "O padrão 802.11g funciona em uma faixa de frequências que não sofre interferências por micro-ondas."
+    },
+    {
+     "letra": "D",
+     "texto": "Os padrões 802.11b e 802.11g operam na banda de 5 GHz."
+    },
+    {
+     "letra": "E",
+     "texto": "Os padrões 802.11a e 802.11ac operam apenas na banda de 5 GHz."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 59,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "a42ee83f27b08643476916ecd6f86b7851543b6742d626cc56e713214f524420",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta acerca dos protocolos do modelo TCP/IP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em uma conexão HTTPS, a resolução de nomes via DNS acontece depois no estabelecimento da conexão TCP."
+    },
+    {
+     "letra": "B",
+     "texto": "O DNS e o DHCP são protocolos da camada de transporte."
+    },
+    {
+     "letra": "C",
+     "texto": "A resolução iterativa de nomes, no DNS, ocorre apenas no cliente final."
+    },
+    {
+     "letra": "D",
+     "texto": "A utilização preferencial do protocolo UDP pelo DNS deve-se à redução de latência que aquele protocolo propicia."
+    },
+    {
+     "letra": "E",
+     "texto": "Enquanto o DHCP fornece o endereço IP a um host, o DNS fornece os demais parâmetros de rede."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7c5a4548ae5346b53be3f175da7cbf3810156d9c964f48f5924aa62309b03e63",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": "GOVERNANÇA DE TI",
+   "enunciado": "Um dos objetivos da governança de I&T, conforme o COBIT 2019, é assegurar que o uso da informação e da tecnologia esteja alinhado à estratégia organizacional. Esse alinhamento contribui para a geração de valor e para a tomada de decisões mais eficazes, devendo a governança atuar como elo entre estratégia e execução. De acordo com a literatura especializada de Jean Ribeiro a respeito do COBIT 2019, a governança de I&T deve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assegurar que a I&T suporte e amplifique a estratégia organizacional."
+    },
+    {
+     "letra": "B",
+     "texto": "centralizar decisões técnicas da organização na área de I&T."
+    },
+    {
+     "letra": "C",
+     "texto": "priorizar principalmente iniciativas de I&T de curto prazo."
+    },
+    {
+     "letra": "D",
+     "texto": "garantir padronização total das tecnologias da organização."
+    },
+    {
+     "letra": "E",
+     "texto": "reduzir o número de projetos de I&T no âmbito da organização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "c58ed37a22526d2fa13e7b42f34059674e63f82e57acfb0e315cab8f92162a2e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A norma NBR ISO/IEC 38500:2018 adota o modelo “avaliar, dirigir e monitorar” (ADM) como base para a governança de TI. Esse modelo fornece uma estrutura para orientar decisões estratégicas e acompanhar o desempenho da TI em relação aos objetivos organizacionais. De acordo com o modelo ADM, a atividade “dirigir” corresponde a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definir e implementar soluções tecnológicas."
+    },
+    {
+     "letra": "B",
+     "texto": "executar serviços de TI."
+    },
+    {
+     "letra": "C",
+     "texto": "monitorar e avaliar indicadores operacionais de TI."
+    },
+    {
+     "letra": "D",
+     "texto": "resolver problemas técnicos e identificar sua causa-raiz."
+    },
+    {
+     "letra": "E",
+     "texto": "definir políticas e direcionamentos para orientar o uso da TI."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 62,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "08064186b27a6658044d1e2ab38b7eba14129d157d6ac6cd83f4c1070fad26ed",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A norma NBR ISO 31000:2018 apresenta uma definição ampliada de risco. Assinale a opção em que é corretamente apresentado o conceito de risco adotado pela referida norma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "situação que deve ser sempre evitada"
+    },
+    {
+     "letra": "B",
+     "texto": "evento indesejado que causa prejuízo financeiro"
+    },
+    {
+     "letra": "C",
+     "texto": "probabilidade de ocorrência de falhas operacionais"
+    },
+    {
+     "letra": "D",
+     "texto": "efeito da incerteza sobre os objetivos da organização"
+    },
+    {
+     "letra": "E",
+     "texto": "ameaça externa que pode gerar incidentes"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "3053aa69bfcf68ce1c611adc58f5cd942755b8204d0a5b56acd43b8bae98f3ac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos mecanismos do Kanban é a limitação do trabalho em progresso (WIP – work in progress), mecanismo amplamente utilizado por times de tecnologia. O principal objetivo do estabelecimento de limites de WIP é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "possibilitar que todos trabalhem simultaneamente em várias atividades."
+    },
+    {
+     "letra": "B",
+     "texto": "aumentar a quantidade de tarefas iniciadas em determinado período."
+    },
+    {
+     "letra": "C",
+     "texto": "otimizar o fluxo das atividades e reduzir acúmulo de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "reduzir o número total de demandas recebidas em determinado período."
+    },
+    {
+     "letra": "E",
+     "texto": "controlar o desempenho individual dos membros da equipe."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "35385edb91f8a3c4acfa6f63414b18ffa4b763806fc761327d7e2bd36f67bc23",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A visualização é um dos pilares do Kanban, e seu principal benefício resulta do fato de que ela",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "elimina a necessidade de reuniões de acompanhamento."
+    },
+    {
+     "letra": "B",
+     "texto": "torna explícito o fluxo de trabalho e possibilita a identificação de gargalos."
+    },
+    {
+     "letra": "C",
+     "texto": "controla o tempo individual que cada colaborador leva para concluir determinada tarefa."
+    },
+    {
+     "letra": "D",
+     "texto": "substitui a necessidade de elaboração de relatórios gerenciais formais."
+    },
+    {
+     "letra": "E",
+     "texto": "automatiza o controle do trabalho, prescindindo-se da gestão humana."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "f4edb264e838c7f07e8f115863c214f5e9edb56411b8fcc15e1eb0d6dc00816c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Guia PMBOK organiza o gerenciamento de projetos em domínios de desempenho que interagem entre si. Esses domínios não representam fases sequenciais, mas áreas de foco que devem ser gerenciadas ao longo do ciclo de vida do projeto. Com base na 7.ª edição do referido guia, assinale a opção em que é corretamente apresentado um dos domínios de desempenho do PMBOK.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerenciamento do cronograma"
+    },
+    {
+     "letra": "B",
+     "texto": "aquisições"
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciamento do escopo"
+    },
+    {
+     "letra": "D",
+     "texto": "equipe"
+    },
+    {
+     "letra": "E",
+     "texto": "custos"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 66,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c3f0f8e5341592238f782893b73faae7deca24eb6fb1261d07e27f8a15359947",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Guia PMBOK 7.ª edição, a prática denominada tailoring corresponde a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar processos que reduzam a necessidade de controles formais em projetos ágeis."
+    },
+    {
+     "letra": "B",
+     "texto": "aplicar de forma padronizada a mesma metodologia em todas as etapas do gerenciamento de projetos."
+    },
+    {
+     "letra": "C",
+     "texto": "selecionar e ajustar as práticas de gerenciamento conforme o contexto do projeto e da organização."
+    },
+    {
+     "letra": "D",
+     "texto": "eliminar processos considerados burocráticos e dispensáveis para o andamento do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "aplicar processos que substituam a estrutura de governança da organização."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "2a6affcc92144c8f51784432c7e774a88149fc0594bbbe0d3f07ad74bc4dfe0e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme o Scrum, o scrum team é composto por três papéis, com responsabilidades claramente definidas. Assinale a opção em que esses três papéis são corretamente apresentados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerente de projeto, analista e desenvolvedor"
+    },
+    {
+     "letra": "B",
+     "texto": "product owner, stakeholder e scrum master"
+    },
+    {
+     "letra": "C",
+     "texto": "desenvolvedor, líder técnico e scrum master"
+    },
+    {
+     "letra": "D",
+     "texto": "product owner, scrum master e gerente de projeto"
+    },
+    {
+     "letra": "E",
+     "texto": "product owner, scrum master e desenvolvedores"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 68,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "f33742e7db01bfe5dc68b86b44240df8f2a6c9b115b41208e4f22ef4211c501b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Certo scrum team está conduzindo sua 5.ª sprint. Durante o sprint review, stakeholders identificam a necessidade de ajustes relevantes em funcionalidades recém-entregues. Diante disso, foi tomada a decisão de se reorganizar o product backlog, incluindo-se novos itens derivados do feedback. Paralelamente, parte dos itens originalmente planejados para a sprint não atingiu a definition of done. A equipe questiona como tratar os itens incompletos e como o feedback recebido deve impactar o planejamento futuro, considerando o papel do refinamento contínuo.\n\nNa situação hipotética apresentada, a conduta que a equipe deve adotar é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bloquear alterações no product backlog até o encerramento do ciclo do produto."
+    },
+    {
+     "letra": "B",
+     "texto": "incluir o feedback no product backlog, reordenar o backlog conforme valor e tratar itens não concluídos como não entregues."
+    },
+    {
+     "letra": "C",
+     "texto": "considerar os itens parcialmente concluídos como parte do incremento, se tiverem sido testados."
+    },
+    {
+     "letra": "D",
+     "texto": "prorrogar a sprint até que todos os itens atinjam a definition of done."
+    },
+    {
+     "letra": "E",
+     "texto": "transferir automaticamente os itens incompletos para a próxima sprint."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "973e47179f17484fab41b63b60fc9f6192ef7304272aa5dc4dcd2cd3385f6920",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização pública decidiu reformular sua central de serviços após recorrentes reclamações sobre lentidão na resolução de incidentes. A alta gestão da organização determinou que qualquer mudança deveria priorizar valor ao usuário final, evitar desperdícios de esforço e considerar as capacidades já existentes na equipe antes de adquirir novas ferramentas. Durante o planejamento da melhoria, a equipe de TI propôs: revisar fluxos de atendimento, redefinir acordos de nível de serviço e analisar causas recorrentes de incidentes, sem alterar inicialmente a estrutura organizacional.\n\nAs necessidades de melhoria da organização da situação hipotética precedente podem ser atendidas por meio de uma combinação entre um princípio orientador do ITIL v4 e práticas nele previstas. Assinale a opção em que esse princípio e essas práticas são corretamente apresentados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "princípio “pensar e trabalhar holisticamente” e práticas de gerenciamento de fornecedores"
+    },
+    {
+     "letra": "B",
+     "texto": "princípio “progredir iterativamente com feedback” e práticas de gerenciamento de mudança"
+    },
+    {
+     "letra": "C",
+     "texto": "princípio “focar no valor” e práticas de central de serviços e gerenciamento de incidentes"
+    },
+    {
+     "letra": "D",
+     "texto": "princípio “focar no valor” e práticas de gerenciamento de capacidade"
+    },
+    {
+     "letra": "E",
+     "texto": "princípio “colaborar e promover visibilidade” e práticas de central de serviços e gerenciamento de incidentes"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 70,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "46dc1c3d6125ed0562a63dd7b9d6467655759f76c56fb3d322e07a66b27db121",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um gestor de TIC do SEMA/AM deve elaborar um instrumento de planejamento voltado para a área de TI do órgão. No patamar estratégico do documento, deve ser descrito como realizar a transição da situação atual para a futura, por meio de metas e ações, com base na definição de objetivos específicos de longo prazo.\n\nNessa situação hipotética, de acordo com o Guia de Elaboração de PDTI, produzido pela Secretaria de Governo Digital, o documento a ser elaborado pelo gestor é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o planejamento estratégico institucional (PEI)."
+    },
+    {
+     "letra": "B",
+     "texto": "o plano plurianual (PPA)."
+    },
+    {
+     "letra": "C",
+     "texto": "o plano diretor de tecnologia da informação e comunicação (PDTIC)."
+    },
+    {
+     "letra": "D",
+     "texto": "o plano estratégico de tecnologia da informação e comunicação (PETIC)."
+    },
+    {
+     "letra": "E",
+     "texto": "a estratégia de governo digital (EGD)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 71,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b3e4511140c7c6d16d32e9f893983898e5036c1d5e3ecf2593873e8cf37ed1d4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Guia de elaboração de PDTI, produzido pela Secretaria de Governo Digital, o subprocesso denominado planejamento, parte do ciclo de elaboração do PDTIC, contempla atividades relacionadas à priorização das necessidades e metas, sob o ponto de vista de pessoal, orçamento e riscos. Acerca da atividade “definir metas e ações” desse subprocesso, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Devem-se estimar, nesse subprocesso, os prazos e os recursos humanos necessários ao desenvolvimento das ações planejadas, incluindo-se data provável de início e conclusão das ações; os recursos orçamentários para o desenvolvimento das ações só devem ser estimados no subprocesso seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "No relacionamento entre as necessidades, metas e ações, é possível que uma necessidade possa ser satisfeita com o alcance de uma ou mais metas, assim como uma meta pode ser alcançada com a execução de uma ou mais ações."
+    },
+    {
+     "letra": "C",
+     "texto": "Devem ser estabelecidos indicadores com prazos estimativos, de modo que se possam alcançar as metas estabelecidas, sem a necessidade de elencar, nesse subprocesso, os respectivos responsáveis principais."
+    },
+    {
+     "letra": "D",
+     "texto": "No âmbito do planejamento, a necessidade deve ser considerada mais concreta que a meta, uma vez que, para se satisfazer uma necessidade, as metas devem ser utilizadas como referências para a identificação de ações e indicadores."
+    },
+    {
+     "letra": "E",
+     "texto": "A descrição de todas as características importantes para a resolução das necessidades de TIC inventariadas dispensa a definição das soluções tecnológicas dessa resolução, uma vez que estas serão detalhadas no próximo subprocesso."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "dd7dffdb90745d8d8e0d1b64097064b726ca6969f1152308ecff970711077521",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta com base na Instrução Normativa SGD/ME n.º 94, que rege o processo de contratação de soluções de TIC.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na contratação de infraestrutura de centro de dados, os órgãos que necessitem criar ou renovar infraestrutura de centro de dados deverão fazê-lo por meio da contratação de serviços on-premises, salvo nos casos de expansão de sua estrutura em cloud computing, em que poderão seguir a mesma arquitetura, exigindo-se, em quaisquer casos, a demonstração de viabilidade em estudo técnico preliminar da contratação."
+    },
+    {
+     "letra": "B",
+     "texto": "Pertencente à equipe de fiscalização do contrato, o fiscal requisitante do contrato é servidor representante das unidades desconcentradas de um órgão, devendo ser indicado pela autoridade competente da área administrativa para o acompanhamento da execução do contrato na esfera de negócio e na esfera funcional da solução de TIC."
+    },
+    {
+     "letra": "C",
+     "texto": "Na contratação de licenciamento de software e serviços agregados, deve-se incluir cláusula que, direta ou indiretamente, exija a contratação conjugada de serviços de suporte técnico e de atualização de versões, quando não houver a necessidade de ambos."
+    },
+    {
+     "letra": "D",
+     "texto": "Durante o monitoramento da execução do contrato, o fiscal técnico deve confeccionar, com base na avaliação da qualidade dos serviços realizados e na conformidade e aderência aos termos contratuais, com o apoio do fiscal requisitante do contrato, o termo de recebimento definitivo (TRD), que deverá ser assinado pelo fiscal administrativo."
+    },
+    {
+     "letra": "E",
+     "texto": "Na contratação de solução de autenticação para serviços públicos digitais, é permitida a contratação de soluções de autenticação em aplicações destinadas a serviços públicos digitais, desde que prevista no PDTIC do órgão e observadas, em quaisquer circunstâncias, as normas publicadas pelo Gabinete de Segurança Institucional da Presidência da República."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 73,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "8d8d71d94b148b58057d4d6536ab323a844ef6a004f6d783a24dd4ceb3b59182",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ainda à luz da Instrução Normativa SGD/ME n.º 94, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O termo de referência deve garantir, por meio de cláusulas vinculantes, que, após a assinatura do contrato e durante toda sua vigência, o gestor do contrato exerça vínculo de subordinação com funcionário da empresa prestadora de serviço, não sendo esse fato considerado intervenção da administração em sua gestão interna."
+    },
+    {
+     "letra": "B",
+     "texto": "O termo de referência deverá ser assinado pela autoridade máxima da área de TIC, sendo obrigatória a definição precisa do objeto da contratação, vedadas especificações que limitem a competição, exigindo-se também que se assegure sua prorrogação por meio de cláusulas contratuais, as quais devem conter a indicação do prazo da prorrogação e da duração do contrato."
+    },
+    {
+     "letra": "C",
+     "texto": "O contrato que previr a operação continuada de sistemas estruturantes de tecnologia da informação — sistemas de informação desenvolvidos para sustentar atividades como orçamento ou administração financeira comuns a todos os órgãos da administração que, a critério do Poder Executivo, necessitem de coordenação central — poderá ter vigência máxima de 15 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "O apoio técnico aos processos de gestão das soluções de TIC não pode ser objeto de contratação, salvo quando a contratada que provê a solução de TIC seja a mesma que mensura a fiscalização."
+    },
+    {
+     "letra": "E",
+     "texto": "Para fins de prorrogação contratual, fica a critério do gestor do contrato, desde que neste previsto, realizar ou não pesquisa de preços que venha a compor a documentação e vise subsidiar a decisão da administração de renovar a contratação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 74,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "7f894110cf9c0cf30cb722fd15faf6305d7c865f00a594dd2c1eeb79abb59d87",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "À luz do disposto no Guia Prático de Gestão de Processos, elaborado pela Secretaria de Gestão do Ministério da Economia, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "De acordo com as diretrizes metodológicas para a gestão de processos, ao se analisar um processo, é preciso realizar o levantamento das apresentações gráficas dos processos de negócio existentes (AS IS) e realizar o desenho do novo processo, com a visão melhorada (TO BE) do processo, inclusive com o plano inicial de ação para sua implantação."
+    },
+    {
+     "letra": "B",
+     "texto": "A utilização de indicadores é importante no fluxo de melhoria de processos, pois evidencia o grau de sucesso alcançado, sendo, portanto, necessário que todos os processos sejam acompanhados por indicadores, incluindo-se a implantação das rotinas de coleta de dados e a análise desses indicadores."
+    },
+    {
+     "letra": "C",
+     "texto": "O planejamento do projeto de melhoria de um processo engloba atividades de estudo preliminar, plano de trabalho e cronograma, bem como a definição de escopo e reuniões de sensibilização para garantir o engajamento dos responsáveis pelo processo."
+    },
+    {
+     "letra": "D",
+     "texto": "A governança de processos estabelece papéis e responsabilidades, cabendo ao gestor do processo, dada a sua função central, com responsabilidade geral pelo processo de ponta a ponta, patrocinar as iniciativas em gerenciamento de processos de forma a disponibilizar os recursos necessários para sua implantação."
+    },
+    {
+     "letra": "E",
+     "texto": "Espera-se que haja ciclo virtuoso de melhoria contínua por meio da gestão de processos desde que a modelagem do processo se restrinja à documentação de manuais e fluxos, e não enseje transformação de processos de trabalho que elevem custos financeiros para o órgão."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 75,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a2837b68190da7febaf5b3e8704f78c342364051c60b04f7f36955031e5ab0f5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente citado o princípio estabelecido pela ABNT NBR ISO/IEC 38500:2018, segundo o qual TI é adequada à finalidade de suporte da organização, fornecendo os serviços, os níveis de serviço e a qualidade dos serviços necessários para o atendimento dos requisitos do negócio, tanto atuais quanto futuros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estratégia"
+    },
+    {
+     "letra": "B",
+     "texto": "desempenho"
+    },
+    {
+     "letra": "C",
+     "texto": "responsabilidade"
+    },
+    {
+     "letra": "D",
+     "texto": "conformidade"
+    },
+    {
+     "letra": "E",
+     "texto": "capacidade"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "78b8a5d8e9511f59dee01c80f72dd00aec811cee2dc1c262bbe169f5e581f188",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O BSC (balanced scorecard), técnica de planejamento empresarial, propicia o alinhamento das iniciativas de TI aos objetivos estratégicos do negócio. Especificamente, a satisfação do cliente é, no BSC, considerada resultado diretamente associado à perspectiva",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "financeira."
+    },
+    {
+     "letra": "B",
+     "texto": "de fator crítico de sucesso."
+    },
+    {
+     "letra": "C",
+     "texto": "de aprendizado e crescimento."
+    },
+    {
+     "letra": "D",
+     "texto": "de processo interno."
+    },
+    {
+     "letra": "E",
+     "texto": "de conhecimento."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "9398cc0aeed512538b6ddf042059630715a3fffdf4eb6e2037dc4fe4cb09c5da",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as etapas de construção de um BSC, deve-se\n\nI estabelecer a visão da empresa sobre o futuro que ela deseja atingir.\nII definir tanto os indicadores de resultado quanto os indicadores de desempenho para cada objetivo estratégico.\nIII determinar relações de causa e efeito, descrevendo-se como os objetivos se relacionam entre si.\nIV determinar metas quantitativas para cada um dos indicadores de resultado.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas os itens I, II e III estão certos."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I, II e IV estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I, III e IV estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II, III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 78,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "6dd14bc15942ba9f2dadbef05265a2109b937284de7047761363aed278710cd3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a ABNT NBR ISO/IEC 27001:2022, ao planejar o sistema de gestão da segurança da informação (SGSI) a organização deve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fazer apenas o levantamento de riscos, sem avaliações ou tratamento, pois, no caso de um SGSI, a gestão de riscos é executada assim que o sistema é aprovado pela alta direção."
+    },
+    {
+     "letra": "B",
+     "texto": "manter critérios para avaliação de riscos, mas não de tratamento nem de aceitação de riscos."
+    },
+    {
+     "letra": "C",
+     "texto": "estabelecer critérios de aceitação de riscos para as avaliações de riscos, assim como estabelecer e aplicar processo de tratamento de riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "manter critérios para tratamento de riscos, mas não sobre avaliação de riscos."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar norma complementar, pois a norma 27001:2022 não sugere ações afetas a riscos na fase de planejamento."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 79,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "6b2c2551a4f0f7adef976526facbf74dc98f41ec38f1ee3887a66af842c9c058",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta em relação ao disposto na ABNT NBR ISO/IEC 27002:2022 acerca de itens afetos ao uso de serviços em nuvem, à privacidade e proteção de dados pessoais (personally identifiable information), e ao trabalho remoto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não há previsão de controles específicos para nenhum dos itens mencionados, em que se pese a existência de tratamento indireto de todos eles, por meio de outros controles."
+    },
+    {
+     "letra": "B",
+     "texto": "Os processos de uso e gestão de serviços em nuvem devem ser estabelecidos de acordo com os requisitos de segurança da informação da organização, não havendo controles específicos para os itens afetos ao uso de serviços em nuvem e à privacidade e proteção de dados pessoais (personally identifiable information)."
+    },
+    {
+     "letra": "C",
+     "texto": "São previstos controles específicos para todos os itens mencionados."
+    },
+    {
+     "letra": "D",
+     "texto": "As medidas de segurança devem ser implementadas durante o trabalho remoto para a proteção das informações acessadas ou armazenadas fora das instalações da organização, não sendo previstos controles específicos para os itens afetos ao uso de serviços em nuvem e à privacidade e proteção de dados pessoais (personally identifiable information)."
+    },
+    {
+     "letra": "E",
+     "texto": "A organização deve atender aos requisitos relativos à preservação da privacidade de dados pessoais, não sendo previstos controles específicos para os itens afetos ao uso de serviços em nuvem e ao trabalho remoto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 80,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2b90bdac70f9608f9c41447471bdfeece5168e542b46e85f37772ef2d1682f68",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": "SEGURANÇA DA INFORMAÇÃO",
+   "enunciado": "Uma organização pública avalia a adoção da ABNT NBR ISO/IEC 27001 como referência para estruturar a gestão da segurança da informação, com o intuito de proteger seus ativos informacionais, apoiar seus objetivos institucionais e tratar adequadamente os riscos associados ao uso da informação. No diagnóstico preliminar, verificou-se que existem iniciativas pontuais de segurança, porém sem integração formal entre políticas, processos e responsabilidades organizacionais.\n\nNa situação hipotética precedente, a escolha pela adoção da NBR ISO/IEC 27001:2013 seria benéfica para a organização em questão, considerando-se que tal norma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabelece um modelo de gestão baseado em política formal, liderança da alta administração e abordagem sistemática e preventiva de gestão de riscos no contexto da segurança da informação."
+    },
+    {
+     "letra": "B",
+     "texto": "orienta a implementação de controles de segurança apenas como resposta a incidentes já ocorridos, priorizando uma abordagem corretiva e reativa."
+    },
+    {
+     "letra": "C",
+     "texto": "restringe a responsabilidade pela segurança da informação às áreas de TI, concentrando a tomada de decisão em equipes com especialização técnica."
+    },
+    {
+     "letra": "D",
+     "texto": "prioriza exclusivamente a implementação de controles técnicos de segurança, como firewalls e antivírus, reduzindo a necessidade de controles administrativos."
+    },
+    {
+     "letra": "E",
+     "texto": "define um conjunto fixo e obrigatório de controles de segurança que devem ser aplicados de forma uniforme, independentemente do contexto e dos riscos da organização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "40a07ecf9212f0f7287ff3bca0ed1bb2f75959633d315d82f25c211ef6a44388",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a implantação de um sistema de gestão da segurança da informação (SGSI) na secretaria de meio ambiente de certo estado da Federação, a equipe responsável identificou que já existiam controles técnicos de segurança em operação, porém sem diretrizes formais documentadas, sem definição clara de responsabilidades e sem um processo estruturado de análise de riscos. Diante desse cenário, a alta administração solicitou a adoção de práticas que permitissem integrar governança, gestão de riscos e controles de segurança da informação, de forma consistente e alinhada às boas práticas de gestão da segurança da informação.\n\nNessa situação, de acordo com as disposições da NBR ISO/IEC 27001:2013 relativas à gestão da segurança da informação, a medida prioritária que a secretaria deve adotar para atender à solicitação da alta administração é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definir os controles de segurança da informação adotando uma abordagem puramente reativa, baseada apenas nos incidentes de segurança que já ocorreram na organização."
+    },
+    {
+     "letra": "B",
+     "texto": "delegar a responsabilidade pela segurança da informação exclusivamente às equipes de TI, a fim de não sobrecarregar a alta administração, cujo envolvimento direto poderá ser dispensado."
+    },
+    {
+     "letra": "C",
+     "texto": "estabelecer uma política de segurança aprovada pela alta administração e baseada em análise sistemática de riscos para a seleção coerente de controles organizacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "implantar novos controles técnicos de forma imediata, com foco em tecnologias avançadas, mas sem a devida formalização de políticas ou uma prévia análise de riscos institucionais."
+    },
+    {
+     "letra": "E",
+     "texto": "focar a elaboração de procedimentos operacionais para as áreas técnicas, postergando a definição da política de segurança da informação, que é o documento norteador."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 82,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "c7cb68627118bc39dd27013245bc5dc71ba9b9f61baff1bf656e9a098b91b172",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização pública, após decidir pela adoção da norma NBR ISO/IEC 27001:2013, iniciou a implementação de um SGSI. Durante esse processo, a organização buscou estruturar suas ações de modo a garantir que a segurança da informação fosse mantida e aprimorada ao longo do tempo.\n\nConsiderando a situação hipotética precedente e as disposições da NBR ISO/IEC 27001:2013, assinale a opção em que é apresentada prática necessária à efetividade do SGSI no caso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adoção de controles de segurança focados predominantemente no atendimento a exigências formais de auditoria e conformidade"
+    },
+    {
+     "letra": "B",
+     "texto": "implementação inicial de controles de segurança, dispensando-se revisões posteriores do SGSI após sua formalização"
+    },
+    {
+     "letra": "C",
+     "texto": "centralização das decisões relativas à segurança da informação no âmbito exclusivo da área de tecnologia da informação"
+    },
+    {
+     "letra": "D",
+     "texto": "definição de controles de segurança estáveis, mantidos independentemente de mudanças no contexto organizacional"
+    },
+    {
+     "letra": "E",
+     "texto": "realização periódica de avaliações e ajustes no SGSI em função de alterações nos riscos e nos objetivos institucionais"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 83,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "2e4d390e2f9a5e11d677dcaa4186625696db19abd109bb7b454292974531e728",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme os fundamentos da NBR ISO/IEC 27001:2013, a política de segurança da informação cumpre adequadamente seu papel quando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabelece diretrizes gerais alinhadas aos objetivos organizacionais e define responsabilidades relacionadas à segurança da informação."
+    },
+    {
+     "letra": "B",
+     "texto": "é elaborada exclusivamente para atender exigências formais de auditoria, dispensando ampla divulgação interna."
+    },
+    {
+     "letra": "C",
+     "texto": "permanece inalterada ao longo do tempo, independentemente de mudanças no contexto organizacional ou nos riscos associados à informação."
+    },
+    {
+     "letra": "D",
+     "texto": "define regras técnicas de segurança, sendo sua aplicação delegada exclusivamente à área de tecnologia da informação."
+    },
+    {
+     "letra": "E",
+     "texto": "descreve de forma detalhada procedimentos operacionais e controles técnicos específicos para todos os sistemas da organização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "e20fa4432bcfc54a977b217cd6ac3aca0ad0f78eda3704e6771bab47849bf56b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a NBR ISO/IEC 27001:2013, com a literatura especializada de Sêmola e Stallings e com as exigências da Lei Geral de Proteção de Dados Pessoais (LGPD), é compatível com a estruturação adequada de um SGSI e com o regime legal aplicável à proteção de dados pessoais a ação de\n\nI definir e divulgar uma política formal de segurança da informação, devidamente aprovada pela alta administração da organização, estabelecendo-se diretrizes para controle de acesso, classificação da informação, tratamento de incidentes e uso aceitável de recursos.\nII realizar processo sistemático de avaliação e tratamento de riscos de segurança da informação, contemplando ameaças e vulnerabilidades associadas ao tratamento de dados pessoais, com seleção e documentação de controles técnicos e administrativos.\nIII instituir mecanismos formais de registro e gestão de incidentes de segurança da informação que envolvam dados pessoais, com procedimentos para detecção, resposta, comunicação às partes interessadas e registro de evidências.\nIV assegurar que o uso de criptografia em trânsito e em repouso seja adotado de forma isolada, dispensando-se monitoramento contínuo e revisões periódicas de sua efetividade.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 85,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "6cb978425f74868e175cd1fed249180a5c28eab7a873f75093d91e2a4a698f6e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização pública adota um mecanismo no qual, após a validação inicial das credenciais do usuário, é emitido um artefato digital assinado que passa a acompanhar as requisições subsequentes ao sistema, permitindo que o servidor valide a identidade e os atributos do usuário sem a necessidade de nova autenticação a cada solicitação.\n\nA partir da descrição do mecanismo adotado na situação hipotética precedente, é correto concluir que a referida organização faz o uso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autenticação baseada em certificado digital."
+    },
+    {
+     "letra": "B",
+     "texto": "autenticação por token físico."
+    },
+    {
+     "letra": "C",
+     "texto": "autenticação de dois fatores (2FA)."
+    },
+    {
+     "letra": "D",
+     "texto": "OAuth 2.0."
+    },
+    {
+     "letra": "E",
+     "texto": "JWT (JSON web token)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 86,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "26facc6f2dbaa9db1dc39cba034a8f86538b12cc5bc69c54856bcf5bf0f5c4c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de aplicações distribuídas, uma organização adota um modelo no qual o usuário realiza autenticação junto a um provedor de identidade e, a partir desse processo, passa a acessar diferentes aplicações sem necessidade de novas autenticações diretas em cada serviço. Nesse contexto, são utilizados mecanismos distintos para autenticar o usuário, delegar autorização de acesso a recursos e transportar informações de identidade entre os sistemas envolvidos.\n\nConsiderando esse cenário, assinale a opção em que é apresentada a combinação adequada de tecnologias para autenticação do usuário, delegação de autorização e transporte de informações de identidade, respectivamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "OpenID Connect; JWT; OAuth 2.0"
+    },
+    {
+     "letra": "B",
+     "texto": "OAuth 2.0; JWT; OpenID Connect"
+    },
+    {
+     "letra": "C",
+     "texto": "JWT; OAuth 2.0; OpenID Connect"
+    },
+    {
+     "letra": "D",
+     "texto": "OpenID Connect; OAuth 2.0; JWT"
+    },
+    {
+     "letra": "E",
+     "texto": "OAuth 2.0; OpenID Connect; JWT"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 87,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "92e3c4138ae073fa2131fd5523c0baef15cf3a8903656e9c27de9f528e969368",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma equipe de TI da SEMA/AM está projetando a arquitetura de autenticação de um conjunto de APIs internas acessadas por aplicações web e móveis. A solução deverá: (i) permitir que aplicativos clientes obtenham acesso a recursos protegidos em nome do usuário, sem expor a senha ao serviço consumidor; (ii) padronizar a autenticação única (SSO) entre múltiplas aplicações, com entrega de informações de identidade em formato de token; (iii) suportar autenticação forte com segundo fator (2FA) baseada em aplicativo autenticador ou token físico, integrada ao fluxo de login. Considerando os requisitos de governança definidos no SGSI da organização, alinhado à NBR ISO/IEC 27001, bem como as recomendações de segurança sobre autenticação robusta e controle de acesso, a equipe deve avaliar algumas opções de desenho.\n\nNa situação hipotética precedente, a solução de autenticação que melhor atende, em conjunto, às três necessidades apresentadas consiste na arquitetura em que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada microsserviço possua seu próprio banco de senhas e tokens proprietários, combinando autenticação por senha com 2FA por SMS, sem um provedor de identidade central."
+    },
+    {
+     "letra": "B",
+     "texto": "um provedor de identidade central aplique 2FA e exponha fluxos OAuth 2.0 com OpenID Connect, emitindo tokens de identidade em formato JWT para viabilizar o SSO."
+    },
+    {
+     "letra": "C",
+     "texto": "as APIs exijam certificados digitais de cliente para autenticação mútua TLS, dispensando tokens, e o segundo fator de autenticação seja aplicado apenas na emissão dos certificados."
+    },
+    {
+     "letra": "D",
+     "texto": "a autenticação combine biometria local em dispositivos móveis e sessões por cookies na Web, sem usar protocolos de delegação ou tokens de identidade padronizados."
+    },
+    {
+     "letra": "E",
+     "texto": "um servidor de autorização central com OAuth 2.0 emita tokens de acesso, mas a autenticação de usuários permaneça descentralizada e independente em cada aplicação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "2a4ae5b499fffd97d6809f8f03df150d194e890aaf1873c15aeb822d64df352c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma equipe de TI da SEMA/AM está desenvolvendo um novo sistema de licenciamento ambiental, que será acessado por servidores internos e por cidadãos. A arquitetura proposta prevê: (i) uso de autenticação de dois fatores (2FA) para os servidores internos, combinando-se senha e aplicativo gerador de códigos temporários (OTP); (ii) autenticação baseada em biometria facial em aplicativo móvel para cidadãos, associada a um PIN cadastrado; (iii) utilização de um provedor de identidade que emite JWT assinados, contendo informações de identidade (claims), que serão apresentados às APIs após o processo de autenticação. No desenvolvimento da solução, a equipe deve aplicar corretamente conceitos de autenticação multifator, classificação de fatores de autenticação (conhecimento, posse e inerência) e uso de tokens em protocolos modernos, bem como deve observar as boas práticas de controle de acesso em sistemas de gestão da segurança da informação.\n\nA respeito da aplicação de métodos de autenticação e uso de tokens na arquitetura descrita na situação hipotética precedente, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A biometria facial impede o uso de 2FA, pois esse fator (inerência) não pode ser combinado com PIN ou senha em uma mesma arquitetura, por restrições técnicas."
+    },
+    {
+     "letra": "B",
+     "texto": "A autenticação dos servidores é de fator único, pois senha e OTP pertencem à mesma categoria (conhecimento), enquanto a biometria dos cidadãos constitui fator independente."
+    },
+    {
+     "letra": "C",
+     "texto": "O uso de senha com OTP para servidores, bem como a biometria com PIN para cidadãos, caracteriza 2FA (conhecimento e posse), enquanto os JWT são tokens pós-autenticação."
+    },
+    {
+     "letra": "D",
+     "texto": "Os JWT assinados substituem integralmente os fatores de autenticação, de modo que senha, biometria e PIN passam a ser mecanismos de conveniência para o usuário."
+    },
+    {
+     "letra": "E",
+     "texto": "A biometria com PIN dos cidadãos fornece dois fatores (inerência e conhecimento), mas o uso de JWT assinados elimina a necessidade de 2FA para servidores internos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 89,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "78ed38a7cae3f47d444d0e5ad1164c868d855cd389f7f2c94a2e8f8983a381f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (sema_am_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante análise de uma aplicação web utilizada por certa secretaria estadual de meio ambiente para gerenciamento de autos de infração, a equipe de segurança identificou que campos de formulário não tinham validação adequada no servidor. Foi possível enviar dados contendo comandos de banco de dados por meio de um campo de pesquisa, o que resultou em alteração indevida de registros. Em outro teste, verificou-se que o aplicativo refletia, na resposta HTML, trechos de entrada do usuário sem filtragem, permitindo a inserção de scripts que eram executados no navegador de quem acessava a página. Esses dois achados foram registrados no processo de gestão de vulnerabilidades previsto no SGSI da organização, em conformidade com a NBR ISO/IEC 27001:2013.\n\nConsiderando ameaças e vulnerabilidades em aplicações web, assinale a opção correta a respeito da classificação das duas falhas descritas na situação hipotética apresentada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A primeira falha é um cross-site request forgery, e a segunda, um armazenamento inseguro de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "A primeira falha é uma quebra de autenticação, e a segunda, um injection em diretório LDAP."
+    },
+    {
+     "letra": "C",
+     "texto": "A primeira falha é um armazenamento inseguro de dados, e a segunda, um cross-site request forgery."
+    },
+    {
+     "letra": "D",
+     "texto": "A primeira falha é um cross-site scripting, e a segunda, uma referência insegura a objetos."
+    },
+    {
+     "letra": "E",
+     "texto": "A primeira falha é um SQL injection, e a segunda, um cross-site scripting."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEMA_AM_25/arquivos/ADAFB62434B57264BF85BDD38054FDFABABD4A6299C4FBD9574F9453ADF10875.pdf",
+     "numero": 90,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "sema_am_25"
+    }
+   ]
+  }
+ ]
+}

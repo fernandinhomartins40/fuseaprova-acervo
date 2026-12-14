@@ -1,0 +1,1359 @@
+{
+ "lote": "lote-1715",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+   "ano": 2023,
+   "orgao": "DATAPREV 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+   "ano": 2023,
+   "orgao": "DATAPREV 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "7041f7c7b76ec7c43fadad0ac1cf9b365831a497123b6434bd7f5e7dbf985d8d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": "library('dplyr') lista <- data.frame( id = c(10,11,12,13), nome = c('pedro','mauro','maria','joana'), sexo = c('M','M','F','F'), uf = c('PA','RJ','AL',NA), row.names=c('r1','r2','r3','r4') )",
+   "enunciado": "Considerando o código precedente, julgue os itens a seguir, a respeito da biblioteca dplyr para R.\n\nConsiderando-se o dataframe lista do código R apresentado, ao se executar o comando lista %>% select(c(1,3)), o resultado será o seguinte.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a9c4115c24a84639ac5ff89c1e01a8482adc424e857ce7349ceae168662c7274",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "id nome r1 10 pedro r2 11 mauro r3 12 maria r4 13 joana\n\nConsiderando-se o dataframe lista do código R apresentado, ao se executar o comando dim(lista), o resultado será [1] 4 4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "e4e4dbd80707881f1ea2a95363fcbe911877b17f9ce0c004b541fcf53872df94",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência a linguagem R, julgue os itens subsecutivos.\n\nO resultado da execução do código R a seguir será 2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4ced210bd58c3096db4e06e3fd7cb31d7c5b5b3189b97e10950994682b5ce754",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "x <- 10 y = 12 z = x+y print(z)\n\nO resultado da execução do código R a seguir será [1] -2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "05785514bc17432664afe5c7100ccf001b24fa581ff2d05ed59e909db06349f4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "B <- matrix(1:4, ncol = 2) det(B)\n\nO resultado da execução do código R a seguir será 6.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "eb7f34f01f37d9e39ee6b0dfb3c5b966bb92568c94fa8c6ba926bfc43e0efb11",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "i = 1 n = 5 while i <= n: i = i + 1 print(i)\n\nPara fazer comentários na linguagem R, é necessário acrescentar os caracteres // antes do que se deseja comentar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "98a5bcf803cc50e09dea78392c142557d098b1f81f226159363c96d1e43774cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "i = 1 n = 5 while i <= n: i = i + 1 print(i)\n\nA=matrix(c(1,2,3,4,5,6), ncol=2, nrow=3) B=matrix(c(6,5,4,3,2,1), nrow=3, ncol=2) C=A*B",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "f4ec2fa0898d761bf425bb776e1cbcafca7c6f77dfde66b71b11b092151382f3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O resultado da execução do código R precedente será o seguinte. dim(C) [1] 2 2 Julgue o item a seguir, a respeito de documentação em R.\n\nO R Markdown é a junção da linguagem Markdown com o poder de códigos em R. Em arquivos do tipo .rmd, é possível adicionar textos, códigos e resultados de códigos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "dea5aeeb81143649b4a4cb18c4e6c075c22fde7169995e21ddf8e9a405ea1741",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos ao Hadoop e ao Spark.\n\nHadoop é uma plataforma de código aberto que oferece uma solução tecnológica confiável e escalável para armazenamento e análise de grande quantidade de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "f28d9d778114ee19f825e224fd0f9230ffee5cee51c5244d990d53a98e7da25d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 17 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos ao Hadoop e ao Spark.\n\nSpark é uma arquitetura de sistema operacional para trabalhar com dados organizados de forma hierárquica, utilizando-se o módulo Spark SQL, que permite consultar arquivos pelo seu conteúdo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_017_01.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 17",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "ab08d4e1c2df06f10c9e195070c6c0793cdcd1b3ae3cfdb403160fcc341072fc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de licitações e contratos administrativos, de acordo com a Lei n.º 14.133/2021, julgue os itens a seguir.\n\nO leilão é a modalidade de licitação para alienação apenas de bens móveis inservíveis a quem oferecer o maior lance.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "cef1ecaf8abcfc815511bf223010454bcc2dc1432371d329cd6791eb57b6f47f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de licitações e contratos administrativos, de acordo com a Lei n.º 14.133/2021, julgue os itens a seguir.\n\nNa modalidade de licitação denominada diálogo competitivo, os licitantes previamente selecionados devem apresentar as respectivas propostas finais após o término das conversações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "0eee51a246257161d1c0ea2119bc7c66870b6fe8010d539f11d4030f8d38bc89",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de licitações e contratos administrativos, de acordo com a Lei n.º 14.133/2021, julgue os itens a seguir.\n\nMesmo que os objetos permitam a adoção de minutas padronizadas, a administração deve adotar minutas distintas de edital e de contrato para cada processo licitatório, a fim de evitar conluios.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2087b31860756b53d66ff33e309464301c121355e92061612fa412df4b873955",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de licitações e contratos administrativos, de acordo com a Lei n.º 14.133/2021, julgue os itens a seguir.\n\nO contrato de eficiência tem como objeto a prestação de serviços, que pode incluir a realização de obras e o fornecimento de bens, e é remunerado com base em percentual da economia gerada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "bd003998a9a71cef0f1cefc606198df84ab392f308443d86d2feb15fa563cd1c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": "A DATAPREV realizará licitação para a contratação de serviços técnicos especializados visando à elaboração de projetos executivos de engenharia referentes aos novos data centers, cujo valor estimado é de R$ 310.000. O critério de julgamento do certame se dará por técnica e preço. A aludida contratação atende ao arcabouço legal vigente e está prevista no Plano de Contratações Anual e no Plano Diretor de Tecnologia da Informação e Comunicação da entidade.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes, de acordo com a Lei n.º 14.133/2021.\n\nO atraso injustificado na execução do contrato acarretará ao contratado multa de mora, na forma estipulada em edital ou contrato.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "d1b7d29967b8eef8dd04d32cd1a2ba618bebb6f47498da21d06c7e8d6d8c79e5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": "A DATAPREV realizará licitação para a contratação de serviços técnicos especializados visando à elaboração de projetos executivos de engenharia referentes aos novos data centers, cujo valor estimado é de R$ 310.000. O critério de julgamento do certame se dará por técnica e preço. A aludida contratação atende ao arcabouço legal vigente e está prevista no Plano de Contratações Anual e no Plano Diretor de Tecnologia da Informação e Comunicação da entidade.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes, de acordo com a Lei n.º 14.133/2021.\n\nA modalidade de licitação concorrência é inutilizável para a referida contratação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "47b3d318fab5649b7116c3ca4223c54dbb145ecd2f4f3cc2e3884e1cec38bc17",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": "A DATAPREV realizará licitação para a contratação de serviços técnicos especializados visando à elaboração de projetos executivos de engenharia referentes aos novos data centers, cujo valor estimado é de R$ 310.000. O critério de julgamento do certame se dará por técnica e preço. A aludida contratação atende ao arcabouço legal vigente e está prevista no Plano de Contratações Anual e no Plano Diretor de Tecnologia da Informação e Comunicação da entidade.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes, de acordo com a Lei n.º 14.133/2021.\n\nA proporção de valoração da proposta técnica em relação à proposta de preço pode ser de 80%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c674ba3f8d1657a615274f3dc6ffedc0c3a7b603089db13b9b6ca1b0b16011a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": "A DATAPREV realizará licitação para a contratação de serviços técnicos especializados visando à elaboração de projetos executivos de engenharia referentes aos novos data centers, cujo valor estimado é de R$ 310.000. O critério de julgamento do certame se dará por técnica e preço. A aludida contratação atende ao arcabouço legal vigente e está prevista no Plano de Contratações Anual e no Plano Diretor de Tecnologia da Informação e Comunicação da entidade.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes, de acordo com a Lei n.º 14.133/2021.\n\nO termo de referência para a contratação dos serviços técnicos especializados deve conter, entre outros aspectos, a fundamentação da contratação, o modelo de gestão do contrato e os critérios de medição e pagamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "123ef3c8bbd5fb0492c39e83568f8872722afe09cb09c223fba5df1b978860b1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do processo de contratação de soluções de tecnologia da informação e comunicação na administração pública, julgue os itens que se seguem, com base na Instrução Normativa SGD/ME n.º 94/2022.\n\nO fiscal técnico do contrato é o empregado com atribuições gerenciais, preferencialmente da área requisitante, designado para coordenar e comandar o processo de gestão e fiscalização da execução contratual, indicado pela autoridade competente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fe7f12c08e3e0f5dca8ccce3f778d253905a58145d9f482c975168b462c88ff8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do processo de contratação de soluções de tecnologia da informação e comunicação na administração pública, julgue os itens que se seguem, com base na Instrução Normativa SGD/ME n.º 94/2022.\n\nO estudo técnico preliminar é o documento constitutivo da primeira etapa do planejamento da contratação que caracteriza o interesse público envolvido e a sua melhor solução, fornecendo a base para a elaboração do termo de referência.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "e46424e3531476abe81927dc2d3495bacf17ebc3ade8ee558a9c13953897aa16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do processo de contratação de soluções de tecnologia da informação e comunicação na administração pública, julgue os itens que se seguem, com base na Instrução Normativa SGD/ME n.º 94/2022.\n\nOs critérios de aceitação são parâmetros objetivos e mensuráveis utilizados para verificar se o bem ou serviço recebido está em conformidade com os requisitos especificados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "1d3c2e0cc87b74fb341e6ffd626ead84962383364d95b9c860aba81283bbb146",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do processo de contratação de soluções de tecnologia da informação e comunicação na administração pública, julgue os itens que se seguem, com base na Instrução Normativa SGD/ME n.º 94/2022.\n\nAs contratações de soluções de tecnologia da informação e comunicação na administração pública possuem duas fases: a de planejamento da contratação e a de seleção do fornecedor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "5904262c9f191c451dcccb25fbd0b8e6f4355b357635419ef9a279eb27022072",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do Sistema de Registro de Preços, consoante o Decreto n.º 11.462/2023, julgue os itens seguintes.\n\nA gestão de atas é a ferramenta informatizada disponibilizada pelo governo federal para controle e gerenciamento dos quantitativos das atas de registro de preços e de seus saldos, bem como das solicitações de adesão e de remanejamento das quantidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "a7d6612937ea39ac0c16912b11c24aef82c3b87979c617a69329cb95949058fc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do Sistema de Registro de Preços, consoante o Decreto n.º 11.462/2023, julgue os itens seguintes.\n\nNo edital de licitação para registro de preços, não é permitida a possibilidade de prever preços diferentes em razão do tamanho do lote de bens a serem adquiridos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "e953d6a2145e2f4a4e640639af0720c9bbf697839a7c8e4371cd50c63d8e28f2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do Sistema de Registro de Preços, consoante o Decreto n.º 11.462/2023, julgue os itens seguintes.\n\nO prazo de vigência da ata de registro de preços é de dois anos, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso à administração.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "d92b070224ef27384d32bf69e52072cd2d49107ad4e5049080db4adacce5919a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do Sistema de Registro de Preços, consoante o Decreto n.º 11.462/2023, julgue os itens seguintes.\n\nO processo licitatório para registro de preços será realizado exclusivamente na modalidade pregão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "985ef8b1d03c3fa7e8400394a24f816d2cf7908607a60108e15a373589af988d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à gestão e à fiscalização dos contratos administrativos, julgue os itens a seguir.\n\nA garantia prestada pelo contratado será liberada ou restituída após a fiel execução do contrato e, quando em dinheiro, prescinde-se de atualização monetária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "f87b051f506a1d77c4fe97b29c6450be83a80d5f597330e404bbf6cbb02eff09",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à gestão e à fiscalização dos contratos administrativos, julgue os itens a seguir.\n\nO registro da variação do valor contratual para fazer face ao reajuste anual deve ser, necessariamente, realizado por meio de termo aditivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "24de0462d3ee3571609d30b5a18307c3a28a62a490395f680982b76b4c4ba5a3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à gestão e à fiscalização dos contratos administrativos, julgue os itens a seguir.\n\nEm caso de impedimento ou ordem de paralisação, o cronograma de execução deverá ser prorrogado automaticamente pelo tempo correspondente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "1616f53155b2066150e8c17f4f833a5326d464e2909a1418741a12d0db8ca29b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à gestão e à fiscalização dos contratos administrativos, julgue os itens a seguir.\n\nÉ obrigatória à administração a convocação dos demais licitantes classificados para a contratação de remanescente de obra, de serviço ou de fornecimento em consequência de rescisão contratual.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "ee0ee2ce6069bfd23802c644030c6962fa017a9f534dbb0c5110e26bb6dc4226",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de logística, armazenagem, movimentação de cargas e logística reversa, julgue os próximos itens.\n\nPreservação do meio ambiente, sustentabilidade empresarial e competitividade são aspectos que justificam o retorno de materiais e produtos pós-venda ou o consumo mediante utilização de canais de distribuição reversos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "0d268a340101775d4abe0bb48aad476366c90e944afaea7ba46fd148b1920ff7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de logística, armazenagem, movimentação de cargas e logística reversa, julgue os próximos itens.\n\nOs processos de logística de uma organização se limitam às atividades de movimentação dos produtos acabados até a entrega ao consumidor final.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "fac516f733a24e3bc88bebc84027e3557e12ed0bf73fdf2ec1c568e1967e50cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de logística, armazenagem, movimentação de cargas e logística reversa, julgue os próximos itens.\n\nA disponibilização de espaço é somente um dos fatores integrantes de um sistema de armazenagem, o qual também deve englobar a definição das estruturas e dos sistemas de movimentação de materiais, equipamentos e pessoas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "db16b379f33e1f3b65150ce3f319b810465ea21db955a7d3243a99500b145619",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de logística, armazenagem, movimentação de cargas e logística reversa, julgue os próximos itens.\n\nOs setores empresariais no Brasil tratam o retorno de produtos pós venda como uma oportunidade para se obter maior lucratividade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "17e4e694d1a106d0ffe101707a2fb2a2ed359a6dd679af3e128408a02550ed81",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos fundamentos de logística e aos princípios de gestão integrada de operações e de logística de suprimento, julgue os itens a seguir.\n\nNo que se refere ao custo das atividades primárias de logística, o processamento de pedidos é mais oneroso que o transporte e a manutenção de estoques.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "896c38f12d824020571c5d16023a1483761830b5ea8b12124858b0b73e3416e9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos fundamentos de logística e aos princípios de gestão integrada de operações e de logística de suprimento, julgue os itens a seguir.\n\nO compartilhamento de informações, o estabelecimento de relações de confiança e a promoção de um ambiente colaborativo são fundamentais para que a gestão integrada de operações de logística e suprimento sejam eficientes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "332743e0f81e6a58020e817eb56abab72ce57df47b38bbd619a43fccc4570a8b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos fundamentos de logística e aos princípios de gestão integrada de operações e de logística de suprimento, julgue os itens a seguir.\n\nA manutenção de estoques de uma empresa pode representar uma vantagem competitiva caso o cliente esteja disposto a pagar mais caro para obter o produto tempestivamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0862530834a584658db18d3088e8d7ab32bf41d0585ad6b7e6eff536e40982ce",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos fundamentos de logística e aos princípios de gestão integrada de operações e de logística de suprimento, julgue os itens a seguir.\n\nPara uma adequada gestão integrada das operações de logística em uma organização, é necessário que a visão dos custos logísticos seja tratada de maneira isolada dos demais processos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "8f3b496d83c86a21008a3e6821338efb3f86470288880ad3fe0dbf9925cbb08f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito de operações logísticas, modo de transporte, logística 4.0 e transformação digital.\n\nA migração dos serviços e processos tecnológicos associados à logística para a computação em nuvem garante maior velocidade das informações e melhoria da relação custo-benefício.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b70e014958c21c4c553537e56836c02ce3de4cf86d2bba5b7b266a13537182da",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 18 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito de operações logísticas, modo de transporte, logística 4.0 e transformação digital.\n\nO critério de menor custo é insuficiente para definir o meio de transporte mais vantajoso, sendo necessário considerar outros fatores, como capacidade de transporte, natureza da carga, segurança e rapidez.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_018_01.PDF",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 18",
+     "certame": "dataprev_23"
+    }
+   ]
+  }
+ ]
+}

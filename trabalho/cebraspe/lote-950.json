@@ -1,0 +1,1379 @@
+{
+ "lote": "lote-950",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+   "ano": 2024,
+   "orgao": "CPNUJE 24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "523dd4caef1e3206186dd1fe1f436a8de9302722189a58daeff687e7a048e523",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "CREATE TABLE Orgao ( IdOrgao INT NOT NULL PRIMARY KEY, NomeOrgao VARCHAR(45) NULL, FOREIGN KEY (Processo) REFERENCES Processo (IdOrgao) );\n\nCREATE TABLE Processo ( idProcesso INT NOT NULL PRIMARY KEY, NumeroProcesso VARCHAR(45) NULL, IdOrgao INT NULL);",
+   "enunciado": "Em relação a metodologias de desenvolvimento de sistemas, julgue os itens subsequentes.\n\nO modelo cascata é mais adequado para uso em sistemas cujos requisitos são bem definidos e estáveis que para sistemas em que os requisitos são alterados continuamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "fc660d770b52111622c98d48429977ae7ec1aab3765c0f33cbd594eec960eb0d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "CREATE TABLE Orgao ( IdOrgao INT NOT NULL PRIMARY KEY, NomeOrgao VARCHAR(45) NULL, FOREIGN KEY (Processo) REFERENCES Processo (IdOrgao) );\n\nCREATE TABLE Processo ( idProcesso INT NOT NULL PRIMARY KEY, NumeroProcesso VARCHAR(45) NULL, IdOrgao INT NULL);",
+   "enunciado": "Em relação a metodologias de desenvolvimento de sistemas, julgue os itens subsequentes.\n\nNo Scrum, a sprint review visa inspecionar o resultado da sprint e determinar as adaptações futuras, caso necessário, e é executada após a sprint ser finalizada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "09ea1fa75f73916706fc0480e1f4bfa8a850db3a7cfb50d79ed6daaf8d75c29e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "CREATE TABLE Orgao ( IdOrgao INT NOT NULL PRIMARY KEY, NomeOrgao VARCHAR(45) NULL, FOREIGN KEY (Processo) REFERENCES Processo (IdOrgao) );\n\nCREATE TABLE Processo ( idProcesso INT NOT NULL PRIMARY KEY, NumeroProcesso VARCHAR(45) NULL, IdOrgao INT NULL);",
+   "enunciado": "Em relação a metodologias de desenvolvimento de sistemas, julgue os itens subsequentes.\n\nNo Scrum, o product backlog é uma lista ordenada e emergente do que é necessário para melhorar o produto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "f27802bfcd6ba4a37f01d58c85944c7239d36584c34d1c103011cc0eb8378223",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "CREATE TABLE Orgao ( IdOrgao INT NOT NULL PRIMARY KEY, NomeOrgao VARCHAR(45) NULL, FOREIGN KEY (Processo) REFERENCES Processo (IdOrgao) );\n\nCREATE TABLE Processo ( idProcesso INT NOT NULL PRIMARY KEY, NumeroProcesso VARCHAR(45) NULL, IdOrgao INT NULL);",
+   "enunciado": "Em relação a metodologias de desenvolvimento de sistemas, julgue os itens subsequentes.\n\nNo Scrum, a sprint retrospective é a etapa na qual o cliente (usuário) identifica as mudanças mais úteis para melhorar a eficácia do produto; essas mudanças podem ser adicionadas ao sprint backlog da próxima sprint pelo product owner.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "883f5cdb637684328c5ffabc8fd0fa26798aee6ff47c6c7bf5a9f1274895baba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a tecnologias web.\n\nEm XML, o trecho de código </element /> permite criar um elemento vazio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "5ffbbff27f57bd9aaa4e6de90899eb9c93c9aad3dce1a4d27c92b6ea38ee840a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a tecnologias web.\n\nO código HTML a seguir apresentará JUSTIÇA ELEITORAL como resultado de sua execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "ccff086e5cf61cb1c803ccbfd9a78737b7f66b67a002e83544649f6e95773a2d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <head> <style> p.upp { text-transform: capitalize; } </style> </head> <body> <p class=“upp”>justiça eleitoral</p> </body> </html> A respeito de redes de computadores, julgue os itens que se seguem.\n\nNa arquitetura cliente-servidor, há uma confiança mínima nos servidores dedicados, pois a aplicação utiliza a comunicação direta entre duplas de hospedeiros conectados alternadamente, denominados pares.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "3280c1be72403bf1950caadf2b71a950bdbb4f67103ecd479c314cf15ba0f810",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <head> <style> p.upp { text-transform: capitalize; } </style> </head> <body> <p class=“upp”>justiça eleitoral</p> </body> </html> A respeito de redes de computadores, julgue os itens que se seguem.\n\nNa arquitetura TCP/IP, a camada de rede da Internet é responsável pela movimentação de datagramas (pacotes da camada de rede) de um hospedeiro para outro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "3f88caa30975ec781870c7d8d01a325c6e9dee649f4a35fab38d0e053c92e926",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <head> <style> p.upp { text-transform: capitalize; } </style> </head> <body> <p class=“upp”>justiça eleitoral</p> </body> </html> A respeito de redes de computadores, julgue os itens que se seguem.\n\nO HTTP usa o UDP como protocolo de transporte subjacente; assim, o cliente HTTP primeiro inicia uma conexão UDP com o servidor e, uma vez estabelecida tal conexão, os processos do navegador e do servidor acessam o TCP por meio de suas interfaces de socket para garantir a entrega dos pacotes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "533dd0665abe4d3b9c727c57c4fdb4214493c34fa22987bdd1c0efc7d8f6624e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <head> <style> p.upp { text-transform: capitalize; } </style> </head> <body> <p class=“upp”>justiça eleitoral</p> </body> </html> A respeito de redes de computadores, julgue os itens que se seguem.\n\nNa prática, o BGP (Border Gateway Protocol) é o padrão para roteamento entre sistemas autônomos (SA); ele permite que cada sistema autônomo conheça quais destinos podem ser alcançados por meio de seus SA vizinhos, uma vez que os pares de roteadores trocam informações de roteamento por conexões TCP semipermanentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "8fe78e2054311ee568a4603f6280cb32126ae7bb99226c10347c9ae1db01ce26",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nPara lidar com as necessidades de gerenciamento de dados de Big Data, podem ser usados sistemas para armazenamento de chave-valor, mesmo sendo comum que esses sistemas tenham recursos de consulta limitados e não aceitem o uso da SQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "946cfe212155fb63af02b2a226a6925ab79b77f2c5f1e93ccd1cbd6a55460567",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nAinda que se use um sistema gerenciador do banco de dados, a melhor opção para que o software possa acompanhar as mudanças na estrutura do arquivo correspondente é embutir os metadados nos programas de aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d1f38cc562fcba7f379bc693032dca387ce04fe5428eabd79adb6e01e2b83834",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nEm banco de dados, para que a integridade de uma entidade seja observada, exige-se que seja atribuído à chave primária um conteúdo que pertença a um conjunto de valores válidos dessa entidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "ebad41ee814f4ee1c901f4389ef3b137671b0fdc215ae9f8fd7306e7225e71f4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nNa arquitetura ANSI/SPARC de banco de dados, a visão interna é separada dos registros do nível físico, uma vez que ela não lida com blocos ou páginas, nem com tamanhos de cilindros ou trilhas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "ea207de6ac0f134757909a0ecbcb26a422bf2a5430c3555563234c8fc007284c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nRegistros de tamanho variável podem ser implementados a partir da organização dos registros dentro de blocos; para tanto, uma técnica adotada é a estrutura de página em slots (slotted page structure), a qual requer a existência de ponteiros que apontem diretamente para os endereços das partes variáveis dos registros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "a65fde56a91522b80446e4e239944dc9db1373f52471bb1bb448ef08b964ed6b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a bancos de dados, julgue os itens subsequentes.\n\nAs atribuições do DBA (database administrator) incluem escrever os esquemas externos necessários e assegurar que os dados de que os usuários necessitam estejam disponíveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "6fa3ab92746183393c3debae434d54cff5c3e060209ca17880d219592861beb0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "Na relação a seguir, criada para armazenar determinados dados, os atributos sublinhados compõem a chave primária.\n\nDESIGNA-PROFESSOR-SEMESTRE (matricula-professor, codigo-curso, nome-professor, nome-curso, quantidade-horas, regime-dedicacao, matricula-do- professor-coordenador)\n\nNesse caso, são aplicadas as seguintes regras: • um professor pode ser designado para mais de um curso; • um curso tem apenas um professor designado como coordenador; • um professor pode ser coordenador de mais de um curso; • o regime-dedicação de cada professor é determinado em função da quantidade de horas de trabalho designadas.",
+   "enunciado": "Com base nas informações precedentes, julgue os itens que se seguem, a respeito das regras de modelagem e normalização de dados.\n\nPara que a relação apresentada esteja na quarta forma normal (4FN), uma das relações geradas no processo de decomposição deve ser a seguinte.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "6ff1c77f4b3e6d3043ef3c4a325c25b31d9003265c67e11e33b4048812233a45",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "DESIGNA-PROFESSOR-COORDENADOR (matricula- professor, matricula-professor-coordenador, codigo-curso)\n\nPara que esteja na terceira forma normal (3FN), a relação apresentada deve ser decomposta e deve possuir, no fim do processo de normalização, um total de quatro relações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "c6ad2ededd5de32f4f361f90a61efa2847ced3c4301bb8f785c576f6f851c74a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "Em determinada faculdade, para controlar os dados das monitorias prestadas por alunos a seus colegas, foram criadas as tabelas Aluno, Disciplina e Monitoria por meio dos scripts SQL a seguir.\n\nCREATE TABLE Aluno ( matricula integer, nome varchar(50), cpf integer, PRIMARY KEY(matricula) );\n\nCREATE TABLE Disciplina ( cod_disciplina integer, nome_disciplina varchar(50), PRIMARY KEY(cod_disciplina) );\n\nCREATE TABLE Monitoria ( cod_monitoria integer, dia_da_semana char(20), numero_de_horas integer, matricula_aluno_atendido integer, matricula_aluno_monitor integer, cod_disciplina_apoiada integer, PRIMARY KEY(cod_monitoria), FOREIGN KEY (matricula_aluno_atendido) REFERENCES Aluno (matricula), FOREIGN KEY (matricula_aluno_monitor) REFERENCES Aluno (matricula), FOREIGN KEY (cod_disciplina_apoiada) REFERENCES Disciplina (cod_disciplina) );",
+   "enunciado": "A partir dessas informações, julgue os próximos itens.\n\nSe as referidas tabelas forem criadas em um banco de dados MySQL, para que seja feita uma mudança no nome do campo dia_da_semana para nome_do_dia na tabela Monitoria, será necessário executar o comando a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "2518e6ba99afd3acb53a35a00aa9035b079a3155314b6e1d0e0b0dc1fe2510cd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ALTER TABLE Monitoria MODIFY COLUMN dia_da_semana TO nome_do_dia\n\nO comando SQL a seguir é capaz de listar pelo nome apenas o Aluno apoiado pela Monitoria, seguido pelo número de horas de atendimento, sendo a lista dada em ordem decrescente do número de horas e apresentada com pelo menos um registro na tabela Monitoria. SELECT a.nome, m.numero_de_horas AS nr_horas_atendimento FROM Aluno a LEFT OUTER JOIN Monitoria m ON a.matricula = m.matricula_aluno_atendido order by 2 desc;",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "6f93e40393aa39653e2a97946c2689c7a9b6f70c4f33add269033b2ddd096c6a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ALTER TABLE Monitoria MODIFY COLUMN dia_da_semana TO nome_do_dia\n\nO comando SQL a seguir permite listar o nome das disciplinas que estão sendo apoiadas pela Monitoria e a respectiva quantidade de alunos atendidos em cada disciplina. SELECT nome_disciplina, COUNT(cod_disciplina_apoiada) as quantidade_de_alunos FROM Monitoria, Disciplina WHERE cod_disciplina = cod_disciplina_apoiada GROUP BY cod_disciplina_apoiada;",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "087da8fcce79e364697947f3f0614e68f210ac7ebcc5f398368a7d01f0c0e325",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ALTER TABLE Monitoria MODIFY COLUMN dia_da_semana TO nome_do_dia\n\nSe a tabela Aluno for eliminada com o comando DROP do SQL, então, para desfazer essa eliminação utilizando o Oracle 21C, o comando a seguir deve ser executado, caso o parâmetro de inicialização RECYCLEBIN esteja definido como ON.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "f3f4347d52ff214d9e57c5db0bf7d49f9aeba09a471245824906132a132dcb81",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "FLASHBACK TABLE Aluno TO BEFORE DROP Em um cadastro utilizado para registrar informações relativas a edições anuais de um torneio de dança, são inseridos os nomes das duplas de dançarinos que se inscrevem para competir uma contra as outras. No torneio, são realizadas cinco provas, associadas a cinco diferentes modalidades. Em cada ano, as duplas poderão apresentar uma formação diferente, ou seja, os nomes das duplas no cadastro não são imutáveis.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes.\n\nA associação entre as pessoas que se relacionam em duplas para fazer uma inscrição no torneio pode ser entendida e representada como um autorrelacionamento (relação unária) da entidade Pessoa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "05cd7b3c73b08fb97a71f4e7212441c7a24339c70a3f7ade3ec7c4e940c5da79",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "FLASHBACK TABLE Aluno TO BEFORE DROP Em um cadastro utilizado para registrar informações relativas a edições anuais de um torneio de dança, são inseridos os nomes das duplas de dançarinos que se inscrevem para competir uma contra as outras. No torneio, são realizadas cinco provas, associadas a cinco diferentes modalidades. Em cada ano, as duplas poderão apresentar uma formação diferente, ou seja, os nomes das duplas no cadastro não são imutáveis.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes.\n\nSe a entidade Inscricao associa cada dupla inscrita às cinco ocorrências da entidade Prova, então Prova é uma entidade fraca.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "bd5e104263ed68707e8771470e95f4c02a55ebd5be6ff43cbb97b3e97e6ec12c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": "FLASHBACK TABLE Aluno TO BEFORE DROP Em um cadastro utilizado para registrar informações relativas a edições anuais de um torneio de dança, são inseridos os nomes das duplas de dançarinos que se inscrevem para competir uma contra as outras. No torneio, são realizadas cinco provas, associadas a cinco diferentes modalidades. Em cada ano, as duplas poderão apresentar uma formação diferente, ou seja, os nomes das duplas no cadastro não são imutáveis.",
+   "enunciado": "Considerando a situação hipotética precedente, julgue os itens subsequentes.\n\nA tentativa de inclusão de um mesmo nome nos dois registros de nomes de uma dupla de dançarinos será limitada pela integridade referencial das entidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "f87a160fd4a9d4bf59b9267d192eb887ceb30a77c9577a3997a110b140ffb210",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da modelagem de dados dimensional, julgue os itens a seguir.\n\nNa modelagem dimensional, as tabelas fato armazenam informações para as tabelas dimensionais, que, por sua vez, armazenam informações descritivas a respeito dos fatos para aprimorar a compreensão e a análise dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "611e8f3738142fa31b118567e4ee319764b8cd8643355d05c91cc5011b24ec43",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da modelagem de dados dimensional, julgue os itens a seguir.\n\nEntre os modelos de dados dimensionais, tanto o modelo em floco de neve quanto o modelo em estrela possuem tabela fato; no entanto, os esquemas do modelo em estrela são mais normalizados que os esquemas do modelo em floco de neve.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "f4565af26f0513e0cd9fc63f2aa3045826587a18ec318956e2a21ec923841aef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos a linguagem de consulta estruturada (SQL), linguagem de definição de dados (DDL) e linguagem de manipulação de dados (DML).\n\nO comando TRUNCATE é mais eficiente que o comando DELETE para remover os registros de uma tabela, no sentido de que não apenas deleta todos os dados da tabela como, também, libera o espaço ocupado pela tabela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "0676e73c1cc4cf33216ce2425f3abdf2c153b98a44628fc371776b3a986febc8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos a linguagem de consulta estruturada (SQL), linguagem de definição de dados (DDL) e linguagem de manipulação de dados (DML).\n\nOs comandos SQL são instruções ou consultas usadas para interagir com um banco de dados relacional, a exemplo do comando COMMIT disponibilizado na DML para manipular dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "93be7edfb58cae04323b49f98b2d7a0de24e42fbbb33c867c388acf9227e5c95",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsecutivos, no que concerne a sistemas de gestão de banco de dados (SGBD) e a propriedades de bancos de dados.\n\nUm sistema de banco de dados deve garantir uma visão totalmente abstrata do banco de dados para o usuário; em seu nível mais baixo, essa abstração identifica quais dados estão armazenados e quais são as suas relações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "1359e58008565d54e313753cda758a2f445293356c882fed56449bbce4d1c9cf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsecutivos, no que concerne a sistemas de gestão de banco de dados (SGBD) e a propriedades de bancos de dados.\n\nUm SGBD funciona como uma interface entre o banco de dados e seus usuários, concedendo aos usuários permissões para recuperação, atualização e gerenciamento da organização e da otimização das informações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 103,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "564bc3bcd6023f346b74ef5cb3893dd3d96e3a9d920735c9348dc227c33d5f70",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsecutivos, no que concerne a sistemas de gestão de banco de dados (SGBD) e a propriedades de bancos de dados.\n\nEm banco de dados, atomicidade é o critério que define os elementos que compõem uma transação completa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "373a056cd99bf00afca5375b031f96274a2569d9114921bd73bcbe212050cd70",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a banco de dados NoSQL, julgue os próximos itens.\n\nNo banco de dados NoSQL do tipo graph, os elementos são armazenados como nós, arestas e propriedades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "1b45bcf2b614d9cb2c51ba07e43f336aedf5a4898ff8548e176f9e856d4b6964",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a banco de dados NoSQL, julgue os próximos itens.\n\nOs bancos de dados NoSQL do tipo documento ampliam o conceito do banco de dados do tipo chave-valor, pois organizam os documentos inteiros em grupos chamados coleções.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "3f2109cb77e3395b24e56a85c0f58de6cf557534f5496db0428968f8b623982e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a banco de dados em memória, soluções para Big Data e dados estruturados e não estruturados, julgue os itens que se seguem.\n\nDocumentos de uma empresa e postagens nas redes sociais são exemplos de dados estruturados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "cbf6f633a710ceee81fd13101de5530ce6dc4b26b7d98d5878360af38df27e0a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a banco de dados em memória, soluções para Big Data e dados estruturados e não estruturados, julgue os itens que se seguem.\n\nOs bancos de dados em memória apresentam baixa latência, respostas em tempo real e baixo throughput.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 108,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "6880e3510afa9162bf08e2a68bf8483af91203b4e7ccdd7639ee454575c28c64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a banco de dados em memória, soluções para Big Data e dados estruturados e não estruturados, julgue os itens que se seguem.\n\nO Hadoop é uma solução para Big Data e foi desenvolvido para armazenar e processar dados em diferentes máquinas com alta velocidade e baixo custo, permitindo a integração de dados por meio da orquestração deles.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "defb9f2b3c27cd0670f6d7e526154003f9ac7982ea8a5f7650cf3906b4220b00",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de técnicas de ingestão de dados, análise de dados e Big Data.\n\nNo armazenamento de dados em Big Data, valor é o critério que observa a integração de informações coletadas em diferentes fontes, com vistas a enriquecer as análises.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "bdf37e32e5dd7532cd0d3f827ff8a8f79bd69f598de724ea70b1cf7b5179060e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de técnicas de ingestão de dados, análise de dados e Big Data.\n\nNa ingestão de dados, a arquitetura lambda utiliza o processamento em lote para fornecer visualizações das informações e utiliza a atualização em tempo real para ajudar os gestores a visualizarem dados críticos e urgentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 111,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "3e5ac0659c17bfe344a01084b2f3ba5a2c8e4e29a5fd378256c9776cd615eaca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (cpnuje_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de técnicas de ingestão de dados, análise de dados e Big Data.\n\nNa abordagem ETL, os dados são carregados no mesmo estado em que foram extraídos e são transformados no estágio posterior ao carregamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CPNUJE_24/arquivos/988_CPNUJE_021_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "cpnuje_24"
+    }
+   ]
+  }
+ ]
+}

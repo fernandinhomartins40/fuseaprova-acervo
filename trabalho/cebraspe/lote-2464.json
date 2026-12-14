@@ -1,0 +1,1385 @@
+{
+ "lote": "lote-2464",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+   "ano": 2021,
+   "orgao": "PETROBRAS 21",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+   "ano": 2021,
+   "orgao": "PETROBRAS 21",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "bfa827fc445409e3b1180898d88163612761015f5407474ed8f505fb133b8bfc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\u000f\u0002,\u0004 \u0010\u0002,\u0004 , , \u0011\u0002,\u0004 em que \u0017 , denota a quantidade de carga do tipo t perdida no ano a, \u0016 , representa a quantidade média de carga do tipo t perdida no ano a, e , refere-se ao desvio padrão da distribuição da quantidade de carga do tipo t perdida no ano a. Como resultado dessa normalização, a média da soma \b\u0006\b\u0006,\u0012 \b\u0006\b\u0006,\u0013 \b\u0006\b\u0006,\u0014 será igual à média da soma \b\u0006\b\u0007,\u0012 \b\u0006\b\u0007,\u0013 \b\u0006\b\u0007,\u0014.",
+   "enunciado": "Com respeito a métodos para imputação de dados, julgue os seguintes itens.\n\nO método de imputação K-NN (k-nearest neighbours) leva em consideração os padrões de similaridade presentes no conjunto de dados para predizer os valores faltantes. No entanto, a escolha da função de distância para a aplicação desse método, como, por exemplo, HEOM (heterogeneous euclidean-overlap metric) ou HVDM (heterogeneous value difference metric), pode influenciar significativamente nos resultados da imputação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a3349cfbe63d10e462fa89791feb3a0b5855f1772607174705a8765c3ffb496a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\u000f\u0002,\u0004 \u0010\u0002,\u0004 , , \u0011\u0002,\u0004 em que \u0017 , denota a quantidade de carga do tipo t perdida no ano a, \u0016 , representa a quantidade média de carga do tipo t perdida no ano a, e , refere-se ao desvio padrão da distribuição da quantidade de carga do tipo t perdida no ano a. Como resultado dessa normalização, a média da soma \b\u0006\b\u0006,\u0012 \b\u0006\b\u0006,\u0013 \b\u0006\b\u0006,\u0014 será igual à média da soma \b\u0006\b\u0007,\u0012 \b\u0006\b\u0007,\u0013 \b\u0006\b\u0007,\u0014.",
+   "enunciado": "Com respeito a métodos para imputação de dados, julgue os seguintes itens.\n\nUm dos passos para tratar com dados faltantes é avaliar o tipo de dado perdido; assim, por exemplo, o método MICE (multivariate imputation by chained equations) não seria aplicável para dados perdidos do tipo MAR (missing at random).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "64f5078055b7d5950b8b6a267ca1341d760a448c30763ad4460bf7c2b919752d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tabela abaixo apresenta parte de um conjunto de dados referentes a uma variável categórica chamada opinião que possui quatro categorias de resposta: muito satisfeito, satisfeito, insatisfeito e muito insatisfeito. observação opinião 1 satisfeito 2 muito satisfeito 3 insatisfeito 4 insatisfeito 5 muito insatisfeito 6 satisfeito Com base nessas informações, julgue o próximo item.\n\nPara lidar numericamente com os dados categóricos, uma codificação binária proporciona uma conversão de cada categoria de resposta para uma sequência de dígitos binários, em que cada dígito binário representa uma variável numérica que assume valores 0 ou 1. Na situação em tela, uma possível codificação binária é exemplificada na tabela abaixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "cb8dc96f65067ead8e6e41f978a343d8efec091a45c29bd253b89c11cc3824cf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um usuário deseja importar para o Python, por meio do módulo Pandas, o arquivo no formato csv de nome pesquisa.csv, cujo conteúdo é mostrado a seguir. Esse arquivo se encontra no diretório (ou pasta ou caminho) D:/. 05/06/2008,16:00,2.5788,2.5813,,, 05/06/2008,16:15,2.5768,2.5793,,, 05/06/2008,16:30,2.5744,2.5769,,, 05/06/2008,16:45,2.574,2.5765,,, 05/06/2008,17:00,2.571,2.5735,,, 05/06/2008,17:15,2.5733,2.5758,,, 05/06/2008,17:30,2.5728,2.5753,,, 05/06/2008,17:45,2.5727,2.5752,,, 05/06/2008,18:00,2.5788,2.5813,,, 05/06/2008,18:15,2.5731,2.5756,,, 05/06/2008,18:30,2.5743,2.5768,,, Considerando essas informações, julgue os próximos itens.\n\nO código abaixo permite importar corretamente o arquivo pesquisa.csv para ser manuseado como um data frame no Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 93,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "69499bb38a75eb8267abbb30a27692f7a0faa4e20c35c3f9725b0ae8049d6780",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "import os os.chdir('D:/') import pandas dados = pandas.read_csv('pesquisa.csv')\n\nO código abaixo permite importar apenas a última linha das duas primeiras colunas do arquivo pesquisa.csv.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 94,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "5011f2c100644b9e3b5e9cc414a8675a91d614c2729ce3e12c2956975ec7a19e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "import os os.chdir('D:/') import pandas dados=pandas.read_csv('pesquisa.csv', header=None,usecols=[1,2], skiprows = range(1,9)) Com base no modelo entidade-relacionamento (MER) precedente, que apresenta a representação das regras de uma instituição de pesquisa, existe um Pesquisador cadastrado com o nome Pedro. Todos os atributos do MER são do tipo caractere e um dos comandos SQL usados para a construção do modelo é mostrado a seguir.\n\ncreate table Projeto (codNacionalProjeto char(2), codPesquisadorResponsavel char(2), codPesquisadorOrientador char(2), tituloProjeto char(50), primary key(codNacionalProjeto));",
+   "enunciado": "A partir das informações constantes no modelo e dos dados sobre o conteúdo dos atributos, julgue os itens subsecutivos.\n\nApós a criação da tabela Projeto, a criação das chaves estrangeiras (FK) do relacionamento Orienta pode ser feita corretamente conforme a seguir. ALTER TABLE Projeto ADD CONSTRAINT id_fk_responsavel FOREIGN KEY(codPesquisadorResponsavel) REFERENCES Pesquisador(codPesquisador);",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 95,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "d03e4b21df5437ecd5bb2a9c98121d687b1359e0e31033d2f801d8532dc7b6b1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "import os os.chdir('D:/') import pandas dados=pandas.read_csv('pesquisa.csv', header=None,usecols=[1,2], skiprows = range(1,9)) Com base no modelo entidade-relacionamento (MER) precedente, que apresenta a representação das regras de uma instituição de pesquisa, existe um Pesquisador cadastrado com o nome Pedro. Todos os atributos do MER são do tipo caractere e um dos comandos SQL usados para a construção do modelo é mostrado a seguir.\n\ncreate table Projeto (codNacionalProjeto char(2), codPesquisadorResponsavel char(2), codPesquisadorOrientador char(2), tituloProjeto char(50), primary key(codNacionalProjeto));",
+   "enunciado": "A partir das informações constantes no modelo e dos dados sobre o conteúdo dos atributos, julgue os itens subsecutivos.\n\nProjeto é uma entidade fraca em relação à entidade Pesquisador, considerando o relacionamento identificado como Responsavel e os atributos do MER.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "e5668b92021c1f5ac8c446fc6481b454f15e19bd59ba86c80b8be128980fe4ed",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "import os os.chdir('D:/') import pandas dados=pandas.read_csv('pesquisa.csv', header=None,usecols=[1,2], skiprows = range(1,9)) Com base no modelo entidade-relacionamento (MER) precedente, que apresenta a representação das regras de uma instituição de pesquisa, existe um Pesquisador cadastrado com o nome Pedro. Todos os atributos do MER são do tipo caractere e um dos comandos SQL usados para a construção do modelo é mostrado a seguir.\n\ncreate table Projeto (codNacionalProjeto char(2), codPesquisadorResponsavel char(2), codPesquisadorOrientador char(2), tituloProjeto char(50), primary key(codNacionalProjeto));",
+   "enunciado": "A partir das informações constantes no modelo e dos dados sobre o conteúdo dos atributos, julgue os itens subsecutivos.\n\nPor meio do comando SQL a seguir, é possível recuperar o nome dos pesquisadores responsáveis por projetos, seguido pelo nome de seu orientador, mas apenas os projetos orientados por Pedro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9a77379f1b583c6ba6501eeca855e82e0d9eea0e7d2e6726e9602e35e8dfed84",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "select responsavel.nome nomeresponsavel, orientador.nome nomeorientador, tituloProjeto from Pesquisador responsavel, Pesquisador orientador, Projeto where orientador.nome = 'Pedro' andcodPesquisadorResponsavel = codPesqui sador and codPesquisadorOrientador = codPesquisador;",
+   "enunciado": "Com referência aos conceitos de banco de dados e data warehouse, julgue os itens seguintes.\n\nEm sistemas NoSQL baseados em armazenamento de chave- valor, a chave é multidimensional e composta pela combinação do nome de tabela com a chave linha-coluna e com o rótulo de data e hora.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "9dda3ad1ceedbc8e3d186323d8e2b9b0a5b35b02d745e9698355f2fb437e62f1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "select responsavel.nome nomeresponsavel, orientador.nome nomeorientador, tituloProjeto from Pesquisador responsavel, Pesquisador orientador, Projeto where orientador.nome = 'Pedro' andcodPesquisadorResponsavel = codPesqui sador and codPesquisadorOrientador = codPesquisador;",
+   "enunciado": "Com referência aos conceitos de banco de dados e data warehouse, julgue os itens seguintes.\n\nO Hadoop Distributed File System (HDFS) é construído usando a linguagem Java, o que permite que sua arquitetura mestre/escravo seja implementada em uma ampla variedade de máquinas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "53545d777674976753876474212e672d0023e106624eddffdd8777e541c6693e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "O volume instantâneo de petróleo, em metros cúbicos por hora (m3/h), produzido por um poço no instante t horas, dentro das primeiras 24 horas de operação, é dado pela função f(t) = α. (300 − 12t2 + t3), com 0 ≤ t ≤ 24, em que 0 < α < 1 é uma constante positiva e t = 0 corresponde ao instante inicial em que o poço iniciou a sua produção.",
+   "enunciado": "Com base nessas informações hipotéticas, julgue os próximos itens.\n\nO volume instantâneo que o poço produz está aumentando no instante t = 10 horas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "ef4d1764b1a2107d2412ebf0f89706844684d505a3e0c5c64f2fb27943a5b8cf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "O volume instantâneo de petróleo, em metros cúbicos por hora (m3/h), produzido por um poço no instante t horas, dentro das primeiras 24 horas de operação, é dado pela função f(t) = α. (300 − 12t2 + t3), com 0 ≤ t ≤ 24, em que 0 < α < 1 é uma constante positiva e t = 0 corresponde ao instante inicial em que o poço iniciou a sua produção.",
+   "enunciado": "Com base nessas informações hipotéticas, julgue os próximos itens.\n\nNas primeiras dez horas de produção, foram extraídos desse poço mais de 1.500 metros cúbicos de petróleo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "3199d778c9ee4673d891f402a426940a171628ceb1e353041d681e5d532c886d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "O volume instantâneo de petróleo, em metros cúbicos por hora (m3/h), produzido por um poço no instante t horas, dentro das primeiras 24 horas de operação, é dado pela função f(t) = α. (300 − 12t2 + t3), com 0 ≤ t ≤ 24, em que 0 < α < 1 é uma constante positiva e t = 0 corresponde ao instante inicial em que o poço iniciou a sua produção.",
+   "enunciado": "Com base nessas informações hipotéticas, julgue os próximos itens.\n\nO volume instantâneo mínimo ocorre após t = 6 horas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "3172b256bc0ef619a29a6ca9714333d0ddd69114ad7dbd7afd871aa93fa33776",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à teoria de funções deriváveis de duas variáveis reais, julgue o item seguinte.\n\nSe P(x,y) = x3/y2 representa o consumo de gasolina em uma cidade em função do preço y e da quantidade x de veículos da cidade, a taxa instantânea de variação do consumo quando y varia e x é mantido fixo é igual a x3/2y.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "49d37b71ac51442002db25fe3944606f93b965e0106488d455d03548522f95c2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Considere três campos de exploração de petróleo, A, B e C, e v = (nA , nB , nC ) como um vetor em que as 3 coordenadas representam, respectivamente, as quantidades de poços de extração nesses campos. Suponha, ainda, que os vetores na tabela a seguir representem as respectivas médias diárias de barris extraídos por poço em cada um dos campos nos 3 primeiros meses de 2021.\n\njaneiro/2021 u1 = (4, 5, 4) fevereiro/2021 u2 = (5, 3, 2) março/2021 u3 = (3, 6, 4)",
+   "enunciado": "Com relação a essa situação hipotética, julgue os itens a seguir.\n\nSe o produto escalar entre v e u1 é igual a 100, então os três campos, juntos, possuem menos de 25 poços para extração de petróleo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "26a640d18ddd5db111af0b5010611f0074068f494e497e48423bde3f325d3e6c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Considere três campos de exploração de petróleo, A, B e C, e v = (nA , nB , nC ) como um vetor em que as 3 coordenadas representam, respectivamente, as quantidades de poços de extração nesses campos. Suponha, ainda, que os vetores na tabela a seguir representem as respectivas médias diárias de barris extraídos por poço em cada um dos campos nos 3 primeiros meses de 2021.\n\njaneiro/2021 u1 = (4, 5, 4) fevereiro/2021 u2 = (5, 3, 2) março/2021 u3 = (3, 6, 4)",
+   "enunciado": "Com relação a essa situação hipotética, julgue os itens a seguir.\n\nO produto vetorial entre os vetores u1 – u3 e u2 é um vetor perpendicular ao vetor w = (2, 2, 1).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "486a3911f3e9004dd40a56dffb5d09562bcc3608e776ef416c3051c20921b0a0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Considere três campos de exploração de petróleo, A, B e C, e v = (nA , nB , nC ) como um vetor em que as 3 coordenadas representam, respectivamente, as quantidades de poços de extração nesses campos. Suponha, ainda, que os vetores na tabela a seguir representem as respectivas médias diárias de barris extraídos por poço em cada um dos campos nos 3 primeiros meses de 2021.\n\njaneiro/2021 u1 = (4, 5, 4) fevereiro/2021 u2 = (5, 3, 2) março/2021 u3 = (3, 6, 4)",
+   "enunciado": "Com relação a essa situação hipotética, julgue os itens a seguir.\n\nSe e1 = (1, 0, 0), e2 = (0, 1, 0), e3 = (0, 0, 1) e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "bd0bb6279baa0538ab23009b8b30e1aedcd6279051cb13c2888ab604f6366081",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "T: R3 --> R3 é transformação linear que satisfaz T (e1) = u1 , T (e2) = u2 , T (e3) = u3, então T (u1) = u2.\n\nSe | . |1 e | . |2 representarem, respectivamente, as normas L1 e L2 em R3, então 2.|u1 – u2|2 < |u2 – u1|1.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "8f9c12bc8142dd4617bc70fc4eac2f16ac799f12579a6def699c551d68a79291",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando np a biblioteca numpy do Python, julgue os itens a seguir.\n\nSe A = np.array([[6],[2],[-1],[0],[-5],[6],[7],[9],[2]]),",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c83b4a31caa77abef17cb7fbe7274c253ffaa9dcf3dc4b3db33f28e54ea09b6f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A1 = A[3:7,0], e A2 = A1.reshape(2,2), então np.linalg.det(A2) > 20.\n\nSe a1 = np.linspace(1,9,5), a2 = np.linspace(3,7,5) e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "5b21b44c2eb4cfc36296dda0e69e41e24dbcdecd4aed9e851865a8e4196e1119",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "b = np.concatenate((a2 , a1)), então b[–4] +b[1] > 10.",
+   "enunciado": "Considerando que uma amostra aleatória simples \u0017\u0006, \u0017\u0007 … , \u0017\u0015 seja retirada de uma distribuição com média \u0016 e variância \b, com respeito à soma ponderada \u0015 ∑ \u0015 \"\u0016 \u0017\u0016, \u0016\u0017\u0006 na qual |\"| $ 1, julgue os itens que se seguem.\n\nSe a soma for representada na forma \u0015 \u0015 \u0007 \"\u0015\u0017\u0015, em que % & 1, então a correlação de Pearson entre \u0015 \u0007 e \u0017\u0015 será igual a \"\u0015.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "82d98b5234aeddcbb1aa614ad55dc84b2b8aa897d6ad82e0059ea67973820604",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "b = np.concatenate((a2 , a1)), então b[–4] +b[1] > 10.",
+   "enunciado": "Considerando que uma amostra aleatória simples \u0017\u0006, \u0017\u0007 … , \u0017\u0015 seja retirada de uma distribuição com média \u0016 e variância \b, com respeito à soma ponderada \u0015 ∑ \u0015 \"\u0016 \u0017\u0016, \u0016\u0017\u0006 na qual |\"| $ 1, julgue os itens que se seguem.\n\nA variância de \u0015 é inferior a % \b.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 111,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "9e294b19be3ee4b081c4fe6d78a9a71e406660a69413137c3f0886a6e2d179a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "b = np.concatenate((a2 , a1)), então b[–4] +b[1] > 10.",
+   "enunciado": "Considerando que uma amostra aleatória simples \u0017\u0006, \u0017\u0007 … , \u0017\u0015 seja retirada de uma distribuição com média \u0016 e variância \b, com respeito à soma ponderada \u0015 ∑ \u0015 \"\u0016 \u0017\u0016, \u0016\u0017\u0006 na qual |\"| $ 1, julgue os itens que se seguem.\n\nCom base no teorema do limite central, é correto concluir que a variável padronizada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ab7ab6be743f27451a952903e4d6aca900c9cb625dc1727dba7cce3406a9482a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\u0018\u0005 \u0019\u001a\u0018\u0005\u001b \u001a\u0018\u0005\u001b converge em distribuição para uma distribuição normal padrão quando % → ∞.",
+   "enunciado": "A figura seguinte mostra o histograma como uma estimativa da função de densidade de uma distribuição \u0017, juntamente com o diagrama boxplot correspondente a esse conjunto de dados. tamanho da amostra 1.000 média amostral 10 desvio padrão amostral 4,7 Considerando a figura e as informações apresentadas no quadro, julgue os itens que se seguem.\n\nO primeiro decil da distribuição do conjunto de dados em tela é igual ou inferior a 5.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "cd0b74db847e337fed157b502151398ae01a4c29a5a1ec472e95a8ab0b29ffc9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\u0018\u0005 \u0019\u001a\u0018\u0005\u001b \u001a\u0018\u0005\u001b converge em distribuição para uma distribuição normal padrão quando % → ∞.",
+   "enunciado": "A figura seguinte mostra o histograma como uma estimativa da função de densidade de uma distribuição \u0017, juntamente com o diagrama boxplot correspondente a esse conjunto de dados. tamanho da amostra 1.000 média amostral 10 desvio padrão amostral 4,7 Considerando a figura e as informações apresentadas no quadro, julgue os itens que se seguem.\n\nO percentual das observações tais que )0,6 + x + 19,4] é igual ou inferior a 70%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 114,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "d71e43f7bca4f78ff80ae7ae3c4af3415a139e1dcf9806372bc019db533ac6df",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\u0018\u0005 \u0019\u001a\u0018\u0005\u001b \u001a\u0018\u0005\u001b converge em distribuição para uma distribuição normal padrão quando % → ∞.",
+   "enunciado": "A figura seguinte mostra o histograma como uma estimativa da função de densidade de uma distribuição \u0017, juntamente com o diagrama boxplot correspondente a esse conjunto de dados. tamanho da amostra 1.000 média amostral 10 desvio padrão amostral 4,7 Considerando a figura e as informações apresentadas no quadro, julgue os itens que se seguem.\n\nA diferença entre a média amostral e a mediana amostral é superior a 0.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "340fe8c80e7b5780324c75e3783694935e4101abfab9984447c6ed0d008cd1c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma variável aleatória .\u0015, com média zero e variância 1, e uma função real /, tal que o valor esperado de /0.\u00151 possa ser escrito como \u0006!\u0006\" 2)/0.\u001513 /001 45% /\b6, \b em que /$001 representa o valor da primeira derivada da função / no ponto zero, e % ∈81,2,3, …}. Com relação à notação assintótica big O, julgue o próximo item.\n\n45% /\b6 significa que existe uma constante real : tal que % /\b 4 ;% \u0007",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 116,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "ce96d5178aa37a071c6a630977a93a95eef53da4162b43960ad911357328c77d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": "\b< $ : para todo % ∈81,2,3, …}.\n\nUm aplicativo para edição de textos foi disponibilizado para seus usuários sob a forma de computação em nuvem. Esses usuários podem se conectar virtualmente, colaborando mutuamente para a elaboração de documentos. Tais documentos, bem como os respectivos históricos de versões anteriores, são armazenados na nuvem.",
+   "enunciado": "Com referência a essa situação hipotética, julgue o próximo item.\n\nA situação descreve um modelo de nuvem denominado PaaS (platform as a service).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "2f3e37c493d362c5865ec3026908c6f612badabd39055dba84f8bfb269ae35db",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a figura anterior mostra o layout de um container, julgue os próximos itens.\n\nO método CI/CD refere-se a um processo de automação para os usuários de um sistema que enviam, de forma contínua, feedbacks para os desenvolvedores desse sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 118,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "b05002ad0a1bf291ed38727814fe2cdac2ba26bafc0b34d0d8c3103038f581cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a figura anterior mostra o layout de um container, julgue os próximos itens.\n\nNa figura em tela, o container se encontra no retângulo (d).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 119,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "28ef9823b147fa2b24beeed8dd99e0968eb92e58f703eb48bc064aa038522aa1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a figura anterior mostra o layout de um container, julgue os próximos itens.\n\nNa situação em tela, a cultura DevOps permite simplificar a implantação e o gerenciamento eficiente de containers.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_007_01.PDF",
+     "numero": 120,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "7acd2ef880b73fe9714812509334a5954cbe31498f73ec50cb3cef1075bb671f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Em economia, duas medidas muito usadas de bem-estar social são o excedente do consumidor e o excedente do produtor. A figura a seguir ajuda a entender esses conceitos. Dadas a curva de demanda e a curva de oferta de um mercado, ambas determinam um preço de equilíbrio p* e uma quantidade de equilíbrio q*. O excedente do consumidor é a área denotada por EC abaixo da curva de demanda, enquanto o excedente do produtor é a área denotada por EP acima da curva de oferta. O bem-estar social, nesse caso, é a soma W = EC + EP.",
+   "enunciado": "Considere o mercado de um produto cuja demanda seja dada pela equação (D) qD = 100p –2, enquanto a oferta seja dada pela equação (S) qS = 800p. Isso marca o primeiro equilíbrio. Um choque de oferta faz a oferta mudar para (S1) qS = 100p. Temos, então, o segundo equilíbrio. A partir dessas informações, julgue os próximos itens.\n\nO preço do segundo equilíbrio é o dobro do preço do primeiro equilíbrio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b65272f7834462700bfcbb35969041e2dbcf6b150c3297fad92345c3beee4a40",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Em economia, duas medidas muito usadas de bem-estar social são o excedente do consumidor e o excedente do produtor. A figura a seguir ajuda a entender esses conceitos. Dadas a curva de demanda e a curva de oferta de um mercado, ambas determinam um preço de equilíbrio p* e uma quantidade de equilíbrio q*. O excedente do consumidor é a área denotada por EC abaixo da curva de demanda, enquanto o excedente do produtor é a área denotada por EP acima da curva de oferta. O bem-estar social, nesse caso, é a soma W = EC + EP.",
+   "enunciado": "Considere o mercado de um produto cuja demanda seja dada pela equação (D) qD = 100p –2, enquanto a oferta seja dada pela equação (S) qS = 800p. Isso marca o primeiro equilíbrio. Um choque de oferta faz a oferta mudar para (S1) qS = 100p. Temos, então, o segundo equilíbrio. A partir dessas informações, julgue os próximos itens.\n\nNo primeiro equilíbrio, o excedente do consumidor é o dobro do excedente do produtor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "361ef7580deab12d26bd1008a1f0f090621e6d3c4399a6d0a3e6393088747b03",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": "Em economia, duas medidas muito usadas de bem-estar social são o excedente do consumidor e o excedente do produtor. A figura a seguir ajuda a entender esses conceitos. Dadas a curva de demanda e a curva de oferta de um mercado, ambas determinam um preço de equilíbrio p* e uma quantidade de equilíbrio q*. O excedente do consumidor é a área denotada por EC abaixo da curva de demanda, enquanto o excedente do produtor é a área denotada por EP acima da curva de oferta. O bem-estar social, nesse caso, é a soma W = EC + EP.",
+   "enunciado": "Considere o mercado de um produto cuja demanda seja dada pela equação (D) qD = 100p –2, enquanto a oferta seja dada pela equação (S) qS = 800p. Isso marca o primeiro equilíbrio. Um choque de oferta faz a oferta mudar para (S1) qS = 100p. Temos, então, o segundo equilíbrio. A partir dessas informações, julgue os próximos itens.\n\nNa passagem do primeiro para o segundo equilíbrio, apesar de o bem-estar social ter diminuído, o aumento de preço fez o excedente do produtor aumentar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "f21685186fa6acfaaed699a0508e7074b2639f0393598e43ee5938c2a3f3a861",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": "João fez um empréstimo de R$ 10.000,00 à taxa de 5% ao mês. Conforme o contrato de financiamento, pagará, a partir do mês seguinte, R$ 800,00 por mês até a dívida estar paga totalmente. No último mês, pagará o saldo devedor final acrescido dos juros devidos. Um empréstimo pago em prestações é uma situação típica de recorrência. Considerando o saldo devedor inicial S0 na data do empréstimo, suponha que o empréstimo tenha sido contratado a uma taxa de 5% ao mês e que, a cada mês, a partir do mês seguinte à tomada do empréstimo, o tomador pague uma prestação R. Assim, no mês k, o saldo devedor Sk será dado pelo saldo devedor do mês anterior acrescido dos juros referentes ao mês, subtraído do valor da prestação que acabou de ser paga.",
+   "enunciado": "A partir dessas informações e da situação hipotética anterior, julgue os itens seguintes.\n\nA relação de recorrência do empréstimo de João é dada pela equação em diferenças Sn = 1,05Sn – 1 – 800, com S0 = 10.000.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "4d34516fdf2e482744f92863fa2e44fa3d995d8a1e0b99d9939ed3c9f3d3448f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": "João fez um empréstimo de R$ 10.000,00 à taxa de 5% ao mês. Conforme o contrato de financiamento, pagará, a partir do mês seguinte, R$ 800,00 por mês até a dívida estar paga totalmente. No último mês, pagará o saldo devedor final acrescido dos juros devidos. Um empréstimo pago em prestações é uma situação típica de recorrência. Considerando o saldo devedor inicial S0 na data do empréstimo, suponha que o empréstimo tenha sido contratado a uma taxa de 5% ao mês e que, a cada mês, a partir do mês seguinte à tomada do empréstimo, o tomador pague uma prestação R. Assim, no mês k, o saldo devedor Sk será dado pelo saldo devedor do mês anterior acrescido dos juros referentes ao mês, subtraído do valor da prestação que acabou de ser paga.",
+   "enunciado": "A partir dessas informações e da situação hipotética anterior, julgue os itens seguintes.\n\nNo n-ésimo mês, logo após o pagamento da prestação correspondente, o saldo devedor será dado pela solução Sn = 10000 ∙ 1,05n – 800n.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "2c7c31e27ff1472e41c6c42cb0abec1c30b9b62eeaec37ff384b2fc952005bbb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tabela A Classes Freq. 10-12 3 12-14 7 14-16 9 16-18 12 18-20 8 20-22 6 22-24 4 24-26 2 Tabela B Classes Freq. 2-4 1 4-6 4 6-8 5 8-10 7 10-12 10 12-14 13 14-16 17 16-18 21 18-20 18 20-22 15 22-24 11 24-26 9 26-28 6 28-30 3 30-32 2 Com base nas tabelas de frequência A e B apresentadas anteriormente, julgue os itens a seguir.\n\nAs médias aritméticas das séries A e B são idênticas, considerando o arredondamento até a segunda casa decimal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "fbec389ed1ce5f40a4a8f108e80890a7860ad67df9f852405a366b35063f6fb5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tabela A Classes Freq. 10-12 3 12-14 7 14-16 9 16-18 12 18-20 8 20-22 6 22-24 4 24-26 2 Tabela B Classes Freq. 2-4 1 4-6 4 6-8 5 8-10 7 10-12 10 12-14 13 14-16 17 16-18 21 18-20 18 20-22 15 22-24 11 24-26 9 26-28 6 28-30 3 30-32 2 Com base nas tabelas de frequência A e B apresentadas anteriormente, julgue os itens a seguir.\n\nO desvio-padrão da série B é menor do que o desvio-padrão da série A.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "77f3fe1911aa673468654d682945f09f946112d46da9076830ad4d385d7b588b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tabela A Classes Freq. 10-12 3 12-14 7 14-16 9 16-18 12 18-20 8 20-22 6 22-24 4 24-26 2 Tabela B Classes Freq. 2-4 1 4-6 4 6-8 5 8-10 7 10-12 10 12-14 13 14-16 17 16-18 21 18-20 18 20-22 15 22-24 11 24-26 9 26-28 6 28-30 3 30-32 2 Com base nas tabelas de frequência A e B apresentadas anteriormente, julgue os itens a seguir.\n\nConsiderando a aproximação das séries A e B para uma Curva Normal, a probabilidade de os valores de ambas as distribuições estarem entre aproximadamente dois desvios-padrão de suas respectivas médias é de 95%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "f8baa058a9ee99277e919c9bdd11b7b6e6b49aedc2552d3e71abde364ec1b4aa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "equação 1: \u0002\u0002 \u0003 \u0004 \u0005 \u0006\u0007\u0002 \u0005 \b equação 2: \u0002\u0002 \u0003 \u0004 \u0005 \u0006\u0003\u0007\u0003 \u0005 \u0006\u0004\u0007\u0004 \u0005 \u0006\u0005\u0007\u0005 \u0005 \b Com base nos modelos de regressão linear simples (equação 1) e de regressão linear múltipla (equação 2), julgue os itens a seguir.\n\nNa equação 2, a multicolinearidade entre \u0007\u0004 e \u0005 é indiferente para a estimação não-viesada do coeficiente \u0006\u0003, desde que \u0007\u0003 não seja correlacionado com \u0007\u0004 ou com \u0007\u0005.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_008_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  }
+ ]
+}

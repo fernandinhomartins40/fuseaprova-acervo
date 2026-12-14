@@ -1,0 +1,1823 @@
+{
+ "lote": "lote-311",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+   "ano": 2025,
+   "orgao": "BANRISUL 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "3138adcd6abdd560eb65b21e3c92170cc824f6557f45798443825baf91813706",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma grande empresa, a prática mais adequada para o balanceamento entre normalização e desempenho em consultas de um banco de dados, considerando-se que o negócio exige leitura intensa e baixa taxa de atualização, seria",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criar índices para todas as colunas que sejam usadas em qualquer tipo de consulta."
+    },
+    {
+     "letra": "B",
+     "texto": "desconsiderar as formas normais e manter os dados em um único JSON, o que aumentaria a velocidade das operações."
+    },
+    {
+     "letra": "C",
+     "texto": "normalizar todas as tabelas até 5FN."
+    },
+    {
+     "letra": "D",
+     "texto": "permitir desnormalizações controladas, como colunas duplicadas, por exemplo, para obtenção de ganho de desempenho."
+    },
+    {
+     "letra": "E",
+     "texto": "usar somente bancos de dados que sejam mais rápidos para leitura, como o NoSQL."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 41,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "df560fbef7546b43be1bd0710c5a5b73fe4f2371aa5c476eaddecbb781ec08cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de banco de dados pretende melhorar o desempenho de relatórios executivos que são lidos com muita frequência e executam joins complexos. Para tanto, ele considera desnormalizar algumas tabelas.\n\nNessa situação hipotética,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "devem ser usadas, no processo de geração dos relatórios, somente tabelas que sejam temporárias e não persistentes."
+    },
+    {
+     "letra": "B",
+     "texto": "devem ser mantidas somente visões materializadas com dados agregados, eliminando-se as tabelas originais."
+    },
+    {
+     "letra": "C",
+     "texto": "a melhor solução é manter as tabelas normalizadas e fazer que os relatórios executem os joins complexos, embora com resultado mais lento."
+    },
+    {
+     "letra": "D",
+     "texto": "alguns dados devem ser duplicados em tabelas de relatório, embora o procedimento crie certo nível de redundância controlada."
+    },
+    {
+     "letra": "E",
+     "texto": "devem ser criados novos índices para todas as tabelas que sejam usadas nos relatórios."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "4bf7c1e796a6391f5578e3457a0e39d7bc8c829ad0eddba3b596af326d86bd7a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": "TÉCNICAS E LINGUAGENS DE PROGRAMAÇÃO",
+   "enunciado": "Julgue os itens a seguir, de acordo com o princípio da responsabilidade única (PRS) do SOLID.\n\nI Uma classe deve ser aberta para extensão, mas fechada para modificação.\nII Objetos em um programa devem ser substituíveis por instâncias de seus subtipos sem alteração da correção do programa.\nIII Uma classe deve depender de abstrações, e não de implementações concretas.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nenhum item está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas os itens II e III estão certos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "1ef6ba1e640e49d877b9701073b93389197e275d7bcec699706f50fbc92c7ca6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <script type=\"text/javascript\" > function passo1(valor) { return valor + 2;} function passo2(valor) { return valor + 3;} function passo1a(valor, callback) { const resultado1a = valor + 2; callback(resultado1a);} function passo2a(valor, callback) { const resultado1a = valor + 3; callback(resultado1a);} let resultado1 = 0 ; resultado1 = passo1(resultado1); resultado1 = passo2(resultado1); console.log('resultado1: ${resultado1}'); passo1a(0,(resultado1a) => { passo2a(resultado1a,(resultado2) => { console.log('resultado2: ${resultado2}'); }); }); </script> </html>\n\nAssinale a opção em que é apresentado o resultado que aparecerá no console de um navegador caso o código precedente seja salvo em um arquivo .html e esse arquivo seja aberto nesse navegador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resultado1: 5 resultado2: 2"
+    },
+    {
+     "letra": "B",
+     "texto": "resultado1: 5 resultado2: 5"
+    },
+    {
+     "letra": "C",
+     "texto": "resultado1: 2 resultado2: 2"
+    },
+    {
+     "letra": "D",
+     "texto": "resultado1: 2 resultado2: 3"
+    },
+    {
+     "letra": "E",
+     "texto": "resultado1: 3 resultado2: 5"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 44,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "e8bc805a66a790abfdea5f7d1a560fa3c87228268353036603d6eeb23b5a2079",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "public class Pessoa{ protected string cpf = \"444.555.666-77\"; protected string nome = \"Pedro Maria Silva\"; public virtual void GetInfo(){ Console.WriteLine($\"Nome: {nome}\"); Console.WriteLine($\"CPF: {cpf}\"); } } class Colaborador : Pessoa { public readonly string id = \"ABC567EFG\"; public override void GetInfo(){ base.GetInfo(); Console.WriteLine($\"ID colaborador: {id}\"); } } class TestClass { static void Main() { Colaborador E = new Colaborador(); E.GetInfo(); } }\n\nAssinale a opção em que é apresentado o resultado da execução do código em C# precedente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nome: Pedro Maria Silva CPF: 444.555.666-77"
+    },
+    {
+     "letra": "B",
+     "texto": "Nome: Pedro Maria Silva CPF: 444.555.666-77 ID colaborador: ABC567EFG"
+    },
+    {
+     "letra": "C",
+     "texto": "ID colaborador: ABC567EFG"
+    },
+    {
+     "letra": "D",
+     "texto": "Nome: Pedro Maria Silva"
+    },
+    {
+     "letra": "E",
+     "texto": "CPF: 444.555.666-77"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "dabf14b7e3cec64a612703dcfaca161bf786c78713058e83d7087679bafa3062",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "public class aluno { private String nome; private int idade; public String getNome() { return nome; } public void setNome(String nome) { this.nome = nome; } public int getIdade() { return idade; } public void setIdade(int idade) { if (idade > 0) { this.idade = idade; } } }\n\nAssinale a opção em que é citada a propriedade da programação orientada a objetos evidenciada no código Java precedente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "composição (composition)"
+    },
+    {
+     "letra": "B",
+     "texto": "interface"
+    },
+    {
+     "letra": "C",
+     "texto": "herança"
+    },
+    {
+     "letra": "D",
+     "texto": "polimorfismo"
+    },
+    {
+     "letra": "E",
+     "texto": "encapsulamento"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "eef345e3571e41591e1b50e57faa1dcab186282a236af277abcc935355f310be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correspondente ao caractere utilizado em CSS3 como seletor universal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "*"
+    },
+    {
+     "letra": "B",
+     "texto": ":"
+    },
+    {
+     "letra": "C",
+     "texto": "@"
+    },
+    {
+     "letra": "D",
+     "texto": "."
+    },
+    {
+     "letra": "E",
+     "texto": "#"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "8342ee06637fe62e89d0d90b46aeb3aef93c0ce7d912d1f1b7b5e1086655de47",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentada a tag que, em HTML5, representa um conteúdo independente de um documento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<nav>"
+    },
+    {
+     "letra": "B",
+     "texto": "<dialog>"
+    },
+    {
+     "letra": "C",
+     "texto": "<article>"
+    },
+    {
+     "letra": "D",
+     "texto": "<aside>"
+    },
+    {
+     "letra": "E",
+     "texto": "<section>"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "a40ba42f9549072b897ef28aca3d6e727e054c247c7e75682ce614547c8463b2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em Java, uma composition",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é um conjunto bem definido de interfaces e classes para representar e tratar grupos de dados como uma única unidade."
+    },
+    {
+     "letra": "B",
+     "texto": "consiste no processo de reconstrução de um objeto a partir de um fluxo de bytes."
+    },
+    {
+     "letra": "C",
+     "texto": "permite a representação de sistemas complexos, concentrando-se em características essenciais e ocultando detalhes de implementação desnecessários."
+    },
+    {
+     "letra": "D",
+     "texto": "garante que uma classe seja projetada com um propósito único e bem definido."
+    },
+    {
+     "letra": "E",
+     "texto": "mantém a referência de uma classe dentro de alguma outra classe."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "476c184829cef381342188307a494b2f3cd6b2a8224ea475df075028e936e51c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é indicado o recurso da linguagem C# que permite a um código inspecionar e manipular sua própria estrutura e comportamento em tempo de execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IntPtr"
+    },
+    {
+     "letra": "B",
+     "texto": "list patterns"
+    },
+    {
+     "letra": "C",
+     "texto": "reflexion"
+    },
+    {
+     "letra": "D",
+     "texto": "lambda expressions"
+    },
+    {
+     "letra": "E",
+     "texto": "auto-default structs"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 50,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "af79edd4e611bf5fe1d8a09c4cef182a117d36c6e1acbbb1bc8b4d20cd010dc8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da programação orientada a objetos, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A classe é a estrutura que define os atributos e comportamentos dos objetos."
+    },
+    {
+     "letra": "B",
+     "texto": "Toda linguagem de programação define automaticamente todas as classes necessárias em tempo de compilação."
+    },
+    {
+     "letra": "C",
+     "texto": "Um objeto não pode ser instanciado a partir de uma classe."
+    },
+    {
+     "letra": "D",
+     "texto": "A classe representa uma instância específica de um objeto."
+    },
+    {
+     "letra": "E",
+     "texto": "Atributos e métodos são definidos apenas no objeto, não na classe."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "7607158ea31883b401c210343586941b0c041fb05d72b972d2b2ebd293476d48",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das interfaces na programação orientada a objetos, julgue os itens a seguir.\n\nI A implementação de uma interface impede que o desenvolvedor declare métodos a ela.\nII Várias interfaces podem ser implementadas em uma classe.\nIII A implementação de uma interface dispensa a necessidade de métodos públicos.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nenhum item está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas os itens II e III estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "5dfefc0228b1869ae435158947816b8f5200d6a89bff2e5a20ef75e1b04ef72f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta em relação ao polimorfismo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O uso de tipos genéricos elimina a necessidade de polimorfismo."
+    },
+    {
+     "letra": "B",
+     "texto": "No polimorfismo, uma variável do tipo superclasse pode referenciar um objeto da subclasse."
+    },
+    {
+     "letra": "C",
+     "texto": "O polimorfismo por subtipagem requer que os métodos tenham a mesma assinatura na superclasse e subclasse."
+    },
+    {
+     "letra": "D",
+     "texto": "A substituição de métodos não afeta o comportamento polimórfico."
+    },
+    {
+     "letra": "E",
+     "texto": "O polimorfismo impede a aplicação do princípio de substituição, proposto por Liskov."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "875203cc2fb55bb22dae6cd446e8ef26149260626b5f6e47ba92e9e01773f2dd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à herança na programação orientada a objetos, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A herança promove acoplamento fraco entre as classes."
+    },
+    {
+     "letra": "B",
+     "texto": "A herança elimina completamente a necessidade de composição."
+    },
+    {
+     "letra": "C",
+     "texto": "A herança permite que uma classe derivada reutilize métodos e atributos da superclasse."
+    },
+    {
+     "letra": "D",
+     "texto": "A herança permite que uma classe filha acesse diretamente os atributos privados da classe pai."
+    },
+    {
+     "letra": "E",
+     "texto": "Na herança, uma classe pode herdar múltiplas superclasses diretamente em todas as linguagens."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "60851f1060a49079cd2c03004681620091e78ef76b4bcc1d10de11508d37178d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta, a respeito de composição na programação orientada a objetos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na composição forte, objetos compostos não podem existir independentemente de seus componentes."
+    },
+    {
+     "letra": "B",
+     "texto": "Composição e herança têm exatamente os mesmos efeitos no tempo de execução."
+    },
+    {
+     "letra": "C",
+     "texto": "A composição estabelece uma relação “é um”."
+    },
+    {
+     "letra": "D",
+     "texto": "A composição representa uma relação “possui um” ou “é parte de”."
+    },
+    {
+     "letra": "E",
+     "texto": "A composição é uma forma de herança indireta."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "60c6d8d7c5956633bb4471f24df43b9dcab020d83dd554a97a724c356a7c71ff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do polimorfismo, julgue os itens a seguir.\n\nI O uso de polimorfismo reduz a duplicação de código visto que permite abstrações genéricas.\nII Interfaces são frequentemente utilizadas na aplicação de polimorfismo por contrato.\nIII Métodos polimórficos devem ser declarados exclusivamente como privados.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "0fe6c39155005414be7daef26224813673669a7ff9238fb9b5d37c62520af347",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta no que se refere a interfaces e classes abstratas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O uso de interfaces impede o uso de herança."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma interface define o comportamento interno de uma classe."
+    },
+    {
+     "letra": "C",
+     "texto": "Em qualquer versão do Java, uma interface pode conter implementações concretas de métodos."
+    },
+    {
+     "letra": "D",
+     "texto": "Classes abstratas não podem conter métodos concretos."
+    },
+    {
+     "letra": "E",
+     "texto": "Interfaces são adequadas quando se pretende simular múltiplas heranças de comportamento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "85ab5727591f66d7a20c01a8f8d71d00895fa7de94bde9ebceab16327a927013",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a escolha entre herança e composição impacta diretamente a flexibilidade e o acoplamento de um sistema orientado a objetos, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Essa escolha não afeta a manutenibilidade do sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "Por modelar comportamentos dinâmicos, a composição permite maior flexibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Herança favorece maior desacoplamento que composição."
+    },
+    {
+     "letra": "D",
+     "texto": "A composição dificulta a reutilização de código."
+    },
+    {
+     "letra": "E",
+     "texto": "A herança múltipla é recomendada sempre que possível."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "8ea9485f8d3588d1e6d0fee3aa8cf310fa85e734794a4b84514708accf6b04ff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Constitui característica fundamental da comunicação assíncrona entre serviços",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a capacidade de enviar e processar mensagens de forma independente, sem que o emissor precise aguardar uma resposta imediata."
+    },
+    {
+     "letra": "B",
+     "texto": "a imposição de tempos de espera fixos para cada mensagem enviada, que garante que todas as mensagens sejam processadas no mesmo intervalo de tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "o bloqueio do fluxo principal da aplicação, que impede que outras tarefas sejam executadas enquanto a resposta é processada."
+    },
+    {
+     "letra": "D",
+     "texto": "o acoplamento rígido entre os serviços, que garante que todas as mensagens sejam entregues de forma síncrona."
+    },
+    {
+     "letra": "E",
+     "texto": "o processamento imediato da resposta dentro da mesma execução do cliente que enviou a requisição."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "6487afad24874249be81b809474ddfc95733884ee0137b3df3e73e84deb341ab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentada característica de um sistema que utiliza filas de mensagens para comunicação entre serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "limitação na quantidade de mensagens que podem ser enviadas, com restrição do fluxo de comunicação entre sistemas"
+    },
+    {
+     "letra": "B",
+     "texto": "dependência de um protocolo exclusivo para garantir a comunicação síncrona entre componentes"
+    },
+    {
+     "letra": "C",
+     "texto": "capacidade de desacoplar processos, que permite maior flexibilidade e escalabilidade na comunicação entre componentes"
+    },
+    {
+     "letra": "D",
+     "texto": "necessidade de que todos os serviços envolvidos na comunicação tenham disponibilidade total e simultânea"
+    },
+    {
+     "letra": "E",
+     "texto": "obrigação de processar todas as mensagens no exato instante em que são enviadas, sem possibilidade de armazenamento temporário"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8bce2d0101a97171b7b22bd83e8c9a01f9513e116976c66d2ecb5e1fecd1f407",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema distribuído que usa eventos para a comunicação entre serviços, uma ação que melhora a escalabilidade da arquitetura é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a exigência de que cada serviço processador de eventos esteja vinculado a um único emissor, sem possibilidade de assinaturas múltiplas."
+    },
+    {
+     "letra": "B",
+     "texto": "a redução da quantidade de eventos gerados para evitar sobrecarga nos serviços consumidores."
+    },
+    {
+     "letra": "C",
+     "texto": "o envio de eventos de maneira síncrona, para garantir que cada componente processe os dados no mesmo instante em que o evento ocorre."
+    },
+    {
+     "letra": "D",
+     "texto": "a utilização de um barramento de eventos que permita a comunicação assíncrona entre múltiplos serviços interessados na mesma mensagem."
+    },
+    {
+     "letra": "E",
+     "texto": "a imposição de um fluxo fixo e sequencial para cada evento, garantindo-se processamento ordenado sem variações."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 61,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "fe1b9130090572edf2e34a75d83bbb1315f229bb42b02b3e32e9fba5dad86455",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em arquiteturas que utilizam mensageria para a comunicação entre sistemas, uma técnica eficiente para a garantia da entrega de mensagens sem perda é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o processamento imediato de todas as mensagens sem necessidade de recuperação em caso de falha."
+    },
+    {
+     "letra": "B",
+     "texto": "a criação de múltiplos canais simultâneos para envio indiscriminado das mensagens, independentemente da ordem de processamento."
+    },
+    {
+     "letra": "C",
+     "texto": "o armazenamento temporário das mensagens em uma fila persistente até que elas sejam processadas com sucesso."
+    },
+    {
+     "letra": "D",
+     "texto": "o envio repetido de mensagens idênticas sem controle de duplicação para que cheguem ao destino."
+    },
+    {
+     "letra": "E",
+     "texto": "a comunicação direta entre serviços em tempo real, eliminando-se a necessidade de armazenamento intermediário."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "986d12d82c5ee36e274151a273852a5c4a8209269d69a43cfb9875ccbe643e52",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o princípio da responsabilidade única (single responsibility principle), em boas práticas de desenvolvimento orientado a objetos, uma classe deve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acumular várias responsabilidades para minimizar a quantidade de código escrito."
+    },
+    {
+     "letra": "B",
+     "texto": "possuir métodos genéricos que possam atender a diversas necessidades sem segregação funcional."
+    },
+    {
+     "letra": "C",
+     "texto": "ser capaz de realizar múltiplas funções relacionadas a diferentes aspectos do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "implementar diversas funcionalidades para reduzir a necessidade de criar novas classes."
+    },
+    {
+     "letra": "E",
+     "texto": "ter apenas uma razão para ser modificada, garantindo que sua responsabilidade seja única e bem definida."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 63,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "a36086b2041b69b534bed5c337e37dd0b1f86cae695d68b231416287108feeee",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O princípio de inversão de dependência (dependency inversion principle) visa tornar o código mais flexível e desacoplado e favorecer sua manutenção e testabilidade. Uma abordagem alinhada a esse princípio consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "evitar o uso de abstrações na comunicação entre módulos para garantir que cada implementação se conecte diretamente com outras classes concretas."
+    },
+    {
+     "letra": "B",
+     "texto": "estabelecer um modelo em que módulos de alto nível interajam de maneira indireta com módulos de baixo nível de forma a garantir que a comunicação entre eles ocorra por meio de abstrações."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir que módulos de alto nível dependam diretamente de módulos de baixo nível para garantir execução eficiente."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer dependência direta entre classes concretas para facilitar a implementação e evitar abstrações desnecessárias."
+    },
+    {
+     "letra": "E",
+     "texto": "criar dependências explícitas entre os componentes do sistema para eliminar a necessidade de interfaces."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "85e022ad2fb83ed42c41f89c27ccf208545a37bb2aa14070a84d064ad785dabe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o desenvolvimento de sistemas que exigem controle sobre a criação de instâncias, o padrão de projeto cuja adoção pode evitar múltiplos objetos redundantes e facilitar o acesso centralizado caracteriza-se por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controlar a criação de instâncias e fornecer um único ponto de acesso global à classe."
+    },
+    {
+     "letra": "B",
+     "texto": "implementar um mecanismo de destruição automática da instância após cada uso."
+    },
+    {
+     "letra": "C",
+     "texto": "criar múltiplas instâncias da mesma classe para otimizar o desempenho do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que diferentes partes do código acessem instâncias distintas da mesma classe."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar herança para garantir que todas as subclasses tenham múltiplas instâncias."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "23b2c2c9e95254373fcaba30c7da9457c15c6e5526fef9c5ece67af86c0dc1f3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O padrão de projeto factory method, utilizado para delegar a criação de objetos a subclasses e permitir maior flexibilidade e desacoplamento,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garante que todas as instâncias criadas sejam idênticas e compartilhadas globalmente."
+    },
+    {
+     "letra": "B",
+     "texto": "impede a criação de novos objetos, limitando a reutilização de instâncias existentes."
+    },
+    {
+     "letra": "C",
+     "texto": "cria objetos diretamente na classe principal, sem necessidade de subclasses."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelece um mecanismo baseado em abstrações para a criação de objetos, o que possibilita que subclasses escolham qual implementação concreta utilizar."
+    },
+    {
+     "letra": "E",
+     "texto": "utiliza um único método estático para criar todas as instâncias do sistema."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 66,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "06392fdb8345341b40d7cb7bb5c54458f19b6223a4e965698c8f3fd0f78f78bf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": "ENGENHARIA DE SOFTWARE",
+   "enunciado": "Considerando que, na engenharia de software, há várias formas de se escrever uma especificação de requisitos de sistema, assinale a opção em que é apresentada a abordagem baseada no uso de uma linguagem de programação com características mais abstratas, para especificar os requisitos, definindo um modelo operacional do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "notações gráficas"
+    },
+    {
+     "letra": "B",
+     "texto": "especificações matemáticas"
+    },
+    {
+     "letra": "C",
+     "texto": "linguagem de descrição de projeto"
+    },
+    {
+     "letra": "D",
+     "texto": "sentenças em linguagem natural"
+    },
+    {
+     "letra": "E",
+     "texto": "linguagem natural estruturada"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "414543892e24e610ae09cc97b15f6be892406a68f629a66eee27bbacd8f539ab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na utilização do padrão MVC (model-view-controller) em uma arquitetura de aplicação web, cabe ao model",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "encapsular o estado de aplicação e o banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "gerir a lógica específica da aplicação e enviar eventos de usuário ao controller."
+    },
+    {
+     "letra": "C",
+     "texto": "validar os dados de entrada e gerenciar os formulários web."
+    },
+    {
+     "letra": "D",
+     "texto": "notificar a visão de mudanças de estado e o processamento de solicitações HTTP."
+    },
+    {
+     "letra": "E",
+     "texto": "gerar as páginas dinamicamente e responder às solicitações de atualização dos dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "cb14facdb3586637fd7b31f77a61f79852af6c3aaaf6edc12447a22f60e98af9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "class ContaBanrisul { consultarSaldo() {} }\n\nclass ContaCorrente extends ContaBanrisul { consultarSaldo() { return \"Conta Corrente: R$ 22.000,01\"; } }\n\nclass PrevidenciaPrivada extends ContaBanrisul { consultarSaldo() { return \"Previdência: R$ 120.000,53\"; } }\n\nconst contaCorrente = new ContaCorrente(); const previdencia = new PrevidenciaPrivada();\n\nconsole.log(contaCorrente.consultarSaldo()); console.log(previdencia.consultarSaldo());\n\nCom base no código precedente, em JavaScript, e nos conceitos da orientação a objetos, é correto afirmar que, nas duas últimas linhas, consultarSaldo() constitui",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma agregação na sobrecarga do método."
+    },
+    {
+     "letra": "B",
+     "texto": "uma composição na classe estática ContaBanrisul."
+    },
+    {
+     "letra": "C",
+     "texto": "uma herança, com encapsulamento privado."
+    },
+    {
+     "letra": "D",
+     "texto": "um polimorfismo."
+    },
+    {
+     "letra": "E",
+     "texto": "uma herança, com encapsulamento protegido."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 69,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "e5ba52c7ae7672f111b216a8beb7c443bbf810817e8f6b96c68399d4cde7fb69",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentada a estratégia para teste de integração de sistemas orientados a objetos com base em sequência de execução que integra o conjunto de classes necessárias para responder a uma entrada onde cada sequência de execução é integrada e testada individualmente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "class partition based testing"
+    },
+    {
+     "letra": "B",
+     "texto": "software process based testing"
+    },
+    {
+     "letra": "C",
+     "texto": "unitary cluster testing"
+    },
+    {
+     "letra": "D",
+     "texto": "usage-based testing"
+    },
+    {
+     "letra": "E",
+     "texto": "thread-based testing"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "b9c923d4eac6b7d80ac898e193acd02be331bc4811274ecf378bf2d9e6bca671",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentado o princípio de segurança do DevSecOps segundo o qual é recomendável a implementação de controles de segurança no início do ciclo de desenvolvimento de software para melhorar a postura de segurança, incluídas práticas como revisões de código, verificação de vulnerabilidades e testes de segurança para detectar e corrigir bugs rapidamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "infrastructure as code automation"
+    },
+    {
+     "letra": "B",
+     "texto": "shift left"
+    },
+    {
+     "letra": "C",
+     "texto": "system of continuous monitoring"
+    },
+    {
+     "letra": "D",
+     "texto": "continuous integration"
+    },
+    {
+     "letra": "E",
+     "texto": "continuous delivery"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "efb63918941da3df3e56c07f489acd892df4d82d9460065b2468d9355cd5dbb6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que são apresentados os princípios da segurança da informação que foram violados, respectivamente, nas seguintes situações hipotéticas: i) um funcionário de uma agência bancária acessou informações pessoais de clientes, como saldos e dados de contato, sem justificativa profissional, utilizando essas informações para fins pessoais, compartilhando- as com terceiros; ii) durante o processamento de uma transferência bancária, um funcionário mal-intencionado alterou deliberadamente o valor da transação, o que resultou em registros inconsistentes e potencial perda financeira para o banco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autenticidade e irretratabilidade"
+    },
+    {
+     "letra": "B",
+     "texto": "irretratabilidade e autenticidade"
+    },
+    {
+     "letra": "C",
+     "texto": "confidencialidade e integridade"
+    },
+    {
+     "letra": "D",
+     "texto": "integridade e não repúdio"
+    },
+    {
+     "letra": "E",
+     "texto": "não repúdio e confidencialidade"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 72,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "d9aff9701cd22bdeef820d4a540ca61a0daca84a876ba31ff3f87e2691861f6c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": "ARQUITETURA",
+   "enunciado": "Acerca da API RESTful, julgue os itens subsequentes.\n\nI API RESTful é uma interface que fornece dados em um formato padronizado baseado em requisições HTTP.\nII A interface uniforme indica que o servidor transfere informações em formato-padrão, sendo o recurso formatado denominado representação em REST.\nIII Um dos benefícios das API RESTful é a independência, o que possibilita a escrita de aplicações de cliente e servidor em várias linguagens de programação sem afetar o design da API.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 73,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "1c5dbdff07e97d8c240d765f36a1b58cb07cc9c96b1b314ae5d4bcc9492005ee",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentada a denominação dada ao método HTTP que permite atualizar recursos existentes no servidor e cujo envio da mesma solicitação várias vezes em um serviço RESTful da Web tem o mesmo resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PATCH"
+    },
+    {
+     "letra": "B",
+     "texto": "OAuth"
+    },
+    {
+     "letra": "C",
+     "texto": "GET"
+    },
+    {
+     "letra": "D",
+     "texto": "POST"
+    },
+    {
+     "letra": "E",
+     "texto": "PUT"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 74,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "f94112284a17cca71bda1a4666ca92119e42775a4cd6130b994244f85c2bcb19",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da arquitetura em camadas, julgue os itens que se seguem.\n\nI O conceito de separação das preocupações facilita a criação de funções eficientes e de modelos de responsabilidade dentro da arquitetura.\nII O padrão sinkhole da arquitetura é um antipadrão que ocorre quando as solicitações passam de camada em camada, sem nenhuma lógica de negócio realizada dentro de cada uma das camadas.\nIII Camada aberta significa que as alterações feitas em uma camada da arquitetura normalmente não impactam os componentes nas outras camadas.\nIV A implementabilidade e a testabilidade são muito bem suportadas no estilo da arquitetura em camadas.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item IV está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas os itens III e IV estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 75,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "24a437f1de9a63913ca83ccb97657d0173c57a489b036b9c0d861659188e2a8e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da arquitetura orientada a eventos, julgue os próximos itens.\n\nI Na topologia do mediador da arquitetura orientada, o fluxo de mensagens é distribuído nos componentes do processador do evento em uma transmissão em cadeia.\nII Uma boa prática na topologia broke consiste em enviar cada evento iniciador para uma fila de eventos iniciadores, que é aceita pelo mediador do evento.\nIII O aumento da capacidade de resposta do sistema e a dificuldade de lidar com as condições de erro constituem, respectivamente, uma vantagem e uma desvantagem da comunicação assíncrona.\nIV Características como desempenho, escalabilidade e tolerância a falhas orientam o uso da arquitetura.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 76,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "1832b6b6fec13fc2d88f1870685fe16adb5d49cc7243375b9bfeac81f12ddd2f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à arquitetura de microsserviços, julgue os itens a seguir.\n\nI Os microsserviços formam uma arquitetura distribuída, na qual cada serviço roda em seu próprio processo.\nII A finalidade, as transações e a coreografia são diretrizes que os arquitetos podem usar para encontrar os limites certos de serviços nos microsserviços.\nIII No estilo de comunicação de orquestração, não há nenhum coordenador central para controlar a sequência de chamadas entre microsserviços, sendo a comunicação geralmente assíncrona.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 77,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "9115482ac10503b91dd7e3015b818346b4445a45c48d965f99c3cfff0d8a9879",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": "TECNOLOGIAS EMERGENTES",
+   "enunciado": "De acordo com os conceitos que dão base à inteligência artificial (IA), existe uma entidade autônoma que se caracteriza por perceber seu ambiente através de sensores, atuar sobre esse ambiente por meio de atuadores, processar internamente dados percebidos e conhecimentos armazenados, e selecionar ações específicas que maximizam sua medida de desempenho esperada, conforme definido pela sequência de percepções e seu conhecimento interno. Essa entidade é definida na IA como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "processo de decisão sequencial."
+    },
+    {
+     "letra": "B",
+     "texto": "rede neural."
+    },
+    {
+     "letra": "C",
+     "texto": "agente racional."
+    },
+    {
+     "letra": "D",
+     "texto": "algoritmo evolutivo."
+    },
+    {
+     "letra": "E",
+     "texto": "modelagem cognitiva."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 78,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "c22f4ac9fdb65ea48eb426660e143cbbccec31be88d464b63d5648eb83830764",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de inteligência artificial foi desenvolvido para dirigir um veículo em um jogo de corrida virtual. O sistema começa sem conhecimento prévio e não recebe exemplos rotulados de como dirigir corretamente. Durante o aprendizado, ele não identifica ou utiliza padrões da pista ou do comportamento de outros veículos. Sua única fonte de informação são as pontuações: pontos positivos ao manter o veículo na pista e fazê-lo completar voltas, pontos negativos quando o veículo sai da pista ou colide, e bônus quando ultrapassa outro veículo ou completa mais rápido a corrida. O sistema ajusta seu comportamento baseando-se unicamente nessas pontuações recebidas após suas ações.\n\nNa situação hipotética precedente, é caracterizado o aprendizado de máquina",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "passivo."
+    },
+    {
+     "letra": "B",
+     "texto": "por transferência."
+    },
+    {
+     "letra": "C",
+     "texto": "supervisionado."
+    },
+    {
+     "letra": "D",
+     "texto": "não supervisionado."
+    },
+    {
+     "letra": "E",
+     "texto": "por reforço."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 79,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "495ee06a53555da8d3facae17b53447f34c2179996bad953bf1db7379d88fcb0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nas IA generativas baseadas em arquiteturas transformer, com mecanismo de atenção, o modelo consegue relacionar diferentes palavras para produzir texto coerente; ao gerar, por exemplo, a frase “Maria foi ao mercado porque ela precisava comprar leite”, o modelo deve lembrar que “ela” se refere a “Maria”. Com base nesse contexto, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelos de IA que geram texto processam simultaneamente todas as palavras de saída, sem considerar a ordem em que elas aparecem."
+    },
+    {
+     "letra": "B",
+     "texto": "Na geração de texto palavra por palavra, a cada nova palavra gerada, o modelo de IA deve dedicar a atenção às palavras que já foram geradas anteriormente."
+    },
+    {
+     "letra": "C",
+     "texto": "A principal função do mecanismo de atenção é verificar a gramática do texto, não suas relações semânticas."
+    },
+    {
+     "letra": "D",
+     "texto": "O mecanismo de atenção distribui o mesmo peso para todas as palavras anteriores, sem priorizar palavras quanto à relevância no contexto."
+    },
+    {
+     "letra": "E",
+     "texto": "O mecanismo de atenção cria conexões para relações entre palavras adjacentes, não conectando palavras que estão distantes entre si no texto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  }
+ ]
+}

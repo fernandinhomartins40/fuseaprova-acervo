@@ -1,0 +1,1389 @@
+{
+ "lote": "lote-419",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+   "ano": 2025,
+   "orgao": "MP CE 25 SERVIDOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a0cf3b38709d97c2621c8aee50663e0a53d5ef3831465704c742975c427d4141",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de RPA (robotic process automation).\n\nA padronização de processos em RPA garante consistência e conformidade; enquanto a formatação estabelece regras, a validação e a operação asseguram o funcionamento adequado dentro das diretrizes estabelecidas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0f07d2b342873bafe85b750430673023bfb3738206ee0c5bed1a7ed71b995cb1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de RPA (robotic process automation).\n\nRPA é uma tecnologia que permite a automação de processos manuais repetitivos, mas não é possível integrá-la com sistemas de inteligência artificial para melhorar a tomada de decisões.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f9934374f6d3fd3c8f5b1d73c01d249e141d319812cba758df0fee834509671e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de desenvolvimento de software, julgue os itens que se seguem.\n\nConsidere os arquivos dados.xml e regras.xsl que são apresentados a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "ae65edafb2593b1b2709c36e1e10bb57c80b0c8fa62b4f07b41d046061f3a1a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "arquivo dados.xml <?xml version=“1.0” encoding=“UTF-8”?> <?xml-stylesheet type=“text/xsl” href=“regras.xsl” ?> <aluno> <s> <nome> Divonsir Souza </nome> <curso> Ciencia da Computacao </curso> <idade> 18 </idade> <cidade> Curitiba </cidade> </s> <s> <nome> Antonio Carvalho </nome> <curso> Ciencia da Computacao </curso> <idade> 20 </idade> <cidade> Rio de Janeiro </cidade> </s> </aluno>\n\narquivo regras.xsl <?xml version=“1.0”?> <xsl:stylesheet version=“1.0”\n\nxmlns:xsl=“http://www.w3.org/1999/XSL/Transform ”> <xsl:output method=“html”/> <xsl:template match=“/”> <html> <body> <xsl:value-of select=“/aluno/s/nome”/> <xsl:value-of select=“/aluno/s/idade”/> <xsl:apply-templates select=“/aluno/s/cidade”/> </body> </html> </xsl:template> </xsl:stylesheet>\n\nSe as regras do arquivo regras.xsl forem aplicadas ao arquivo dados.xml, o trecho de código seguinte será exibido no terminal.",
+   "enunciado": "<html>\\n <body> Divonsir Souza 18 Curitiba </body>\\n</html>\n\nO código JavaScript a seguir, ao ser executado, apresentará 8 como resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "7e58aaed864bc993a8ee765ce573efc4944e751a1812b3015b8f1fefd9a9e0ce",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<script> const numbers = [66, 4, 55, 8 ]; numbers.sort(); console.log(numbers[1]); </script>\n\nConsidere o código em Python a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "cf3a75cf6145a2dd1f816b57cbcb7f787feb6b55f19585593508dc4f392d49f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "lista = [14, 57, 8, 14, 25, 57, 25, 57, 89] saida = dict() for item in lista: if item in saida: saida[item] += 1 else: saida[item] = 1 print( saida )\n\nEsse código, ao ser executado, apresentará o seguinte resultado.",
+   "enunciado": "{14: 2, 57: 3, 8: 1, 25: 2, 89: 1}\n\nA regra do escoteiro é um princípio do clean code que determina que o código precisa estar mais limpo do que estava antes de haver quaisquer alterações no código.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "78f4a4c18bd040f935d20d05be7d511902cea9e9703222e2226467d09df19376",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "lista = [14, 57, 8, 14, 25, 57, 25, 57, 89] saida = dict() for item in lista: if item in saida: saida[item] += 1 else: saida[item] = 1 print( saida )\n\nEsse código, ao ser executado, apresentará o seguinte resultado.",
+   "enunciado": "{14: 2, 57: 3, 8: 1, 25: 2, 89: 1}\n\nA finalidade do teste de carga é determinar como a aplicação em seu ambiente do lado do servidor responderá a várias condições de carga.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "64fadfd0b44d2a3b3748bb728e23c8664a6fef8bf44a0485a95c80403b3141be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "Na configuração de um ambiente de desenvolvimento para um novo projeto, é necessário definir variáveis de ambiente específicas a fim de garantir que a aplicação funcione corretamente em diferentes ambientes (desenvolvimento, teste e produção). Para isso, decidiu-se, utilizando o Docker, criar um contêiner e definir as variáveis de ambiente necessárias.",
+   "enunciado": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos às práticas DevOps.\n\nNa situação apresentada, é necessário adicionar uma nova dependência à aplicação e, então, modificar diretamente a imagem Docker já criada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "7b072eaaa703640a16c9ab6a98c059d1b96ef04fdd7760182cec4805a85118c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "Na configuração de um ambiente de desenvolvimento para um novo projeto, é necessário definir variáveis de ambiente específicas a fim de garantir que a aplicação funcione corretamente em diferentes ambientes (desenvolvimento, teste e produção). Para isso, decidiu-se, utilizando o Docker, criar um contêiner e definir as variáveis de ambiente necessárias.",
+   "enunciado": "Com base na situação hipotética apresentada, julgue os itens a seguir, relativos às práticas DevOps.\n\nA configuração de variáveis de ambiente específicas em um contêiner Docker utilizando o comando docker create permite que essas variáveis sejam definidas antes da inicialização do contêiner, o que garante maior controle sobre o ambiente de execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "d83026093db5876a50478c4f00d5a419102a295b98d27d945b34215d347ab24b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de gerência de contêineres e segurança com Docker, julgue os itens a seguir.\n\nPara executar duas instâncias do PostgreSQL em contêineres separados, é correto utilizar os seguintes comandos, mapeando-se portas diferentes do host para a porta padrão do PostgreSQL (5432) no contêiner.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "f90f6ad8fae6ace1cd3d34a8cd5b3543e88a67f997584d9180965071009e296d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p 5433:5432 --name postgres_dev postgres docker run -d -p 5434:5432 --name postgres_test postgres\n\nO Registry Access Management permite controlar quais registries os desenvolvedores podem acessar usando o Docker Desktop; esse recurso opera no nível de DNS e garante suporte a registries somente locais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "901768dd8d991311a70c32f0ed14f069add0b79f7469bee3f3f00fbc06ab354a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p 5433:5432 --name postgres_dev postgres docker run -d -p 5434:5432 --name postgres_test postgres\n\nNo trecho de código a seguir, a opção -p mapeia uma porta específica do host para uma porta correspondente no contêiner, o que permite o acesso aos serviços em execução dentro do contêiner a partir do host.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "9312711fec63d9567d510e191aca02eb5d578ca0fd78e314460f6ea1b6c09918",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p HOST_PORT:CONTAINER_PORT postgres Julgue os itens a seguir, a respeito dos conceitos de qualidade de software.\n\nConforme o MR-MPS-SW:2024, a gerência da organização tem autoridade para direcionar a alocação ou a realocação de recursos para apoiar eficazmente a melhoria de processos organizacionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "00d0e5d28a463de2d3f26ad4b25a666e2ee3a429ce8aaaca113c1057bdd39afe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p HOST_PORT:CONTAINER_PORT postgres Julgue os itens a seguir, a respeito dos conceitos de qualidade de software.\n\nO modelo MPS para software (MPS-SW) baseia-se nos requisitos de gestão de pessoas dos modelos e das normas que objetivam a definição, a avaliação e a melhoria dessa gestão, uma vez que o desenvolvimento de software é feito basicamente por pessoas devidamente formadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "3cc66572603e7a53f90d54a0af2b2e15ccbd747eed313a28f50f5b9fcf56eb62",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p HOST_PORT:CONTAINER_PORT postgres Julgue os itens a seguir, a respeito dos conceitos de qualidade de software.\n\nDe acordo com o modelo de referência MPS para software MR-MPS-SW:2024, o propósito do processo de gerência de projetos é estabelecer e manter atualizados os planos que definam atividades, recursos, riscos, prazos e responsabilidades do projeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "9d56a2e0b57599faeb64e48ab9c1f3ebd351b6bdc89f4ecef7d57a6957996a64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "docker run -d -p HOST_PORT:CONTAINER_PORT postgres Julgue os itens a seguir, a respeito dos conceitos de qualidade de software.\n\nO modelo de referência MPS para software MR-MPS-SW:2024 determina que técnicas estatísticas e outras técnicas quantitativas devem ser utilizadas para determinar ou prever o alcance dos objetivos de qualidade e de desempenho dos processos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "28695f596ef8be83c5d078280e1cfd6f571087938187b12ae28d3d5e7adf0287",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a técnicas de visualização de dados em business intelligence, a data lakes e a regras de associação em mineração de dados.\n\nEmbora os data lakes possam armazenar dados estruturados, como tabelas de bancos relacionais, eles não oferecem suporte para dados semiestruturados e não estruturados, tais como arquivos JSON, XML, imagens e vídeos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "0336838b3405a1ec5b720146f2c2da19312b2152c30ea74ec7022e452c4d757a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a técnicas de visualização de dados em business intelligence, a data lakes e a regras de associação em mineração de dados.\n\nEm mineração de dados, as regras de associação podem ser utilizadas para identificar combinações recorrentes entre argumentos jurídicos e decisões judiciais, revelar padrões entre tipos de ação e desfechos processuais, e auxiliar na recomendação de precedentes com base em casos semelhantes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "8c27d8ffe8a81b182ae6b47684c7f1d3f4f2296b1b4a39231d06c9fc25502b72",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a técnicas de visualização de dados em business intelligence, a data lakes e a regras de associação em mineração de dados.\n\nA utilização de gráficos de dispersão e histogramas em grandes conjuntos de dados permite visualizar a distribuição das variáveis e a correlação entre elas; a escolha das variáveis independentes e dependentes influencia a percepção de tendências e padrões.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "81949deff88d86b401e243453954a46afbe85d1b6665835aa5b3a261438a1ae9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": "A seguir, são apresentadas as tabelas Pessoas, Processos e Partes que existem em um banco de dados: a primeira armazena dados acerca das pessoas envolvidas nos processos; a segunda armazena dados dos processos; e a terceira relaciona pessoas aos processos, com indicação do papel de cada uma (autor, réu, testemunha, etc.). Por fim, uma mesma pessoa pode estar envolvida em mais de um processo, e assumir diferentes papéis em cada um deles.",
+   "enunciado": "Pessoas id_pessoa nome 101 João da Silva 102 Maria Souza 103 Carlos Pereira 104 Ana Lima Processos id_processo numero_processo 1 20250012345 2 20250067890 3 20250111112 4 20250155555 Partes id_parte id_processo id_pessoa tipo_parte 1 1 101 autor 2 1 102 réu 3 2 103 testemunha 4 4 104 réu 5 2 101 réu A partir das informações apresentadas, julgue o item que se segue.\n\nA execução da consulta SQL a seguir listará todos os processos, inclusive aqueles que ainda não têm partes associadas, e exibirá o nome das pessoas e os seus respectivos papéis nos processos em que estão envolvidas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "0311eca53dcbe47fb28c151df8c6a00003a114dde074cf7d3833379e8e1d9c5b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "SELECT p.numero_processo, ps.nome, pa.tipo_parte FROM Processos p LEFT JOIN Partes pa ON p.id_processo = pa.id_processo LEFT JOIN Pessoas ps ON pa.id_pessoa = ps.id_pessoa Acerca dos conceitos relacionados a business intelligence, julgue os itens que se seguem.\n\nNa implementação do slowly changing dimension tipo 2, o valor antigo é sobrescrito pelo valor novo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "e76c97f125f0cffc18a3f85ec4e3fe294dda7e67268c50b34df9ffa7818a552f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "SELECT p.numero_processo, ps.nome, pa.tipo_parte FROM Processos p LEFT JOIN Partes pa ON p.id_processo = pa.id_processo LEFT JOIN Pessoas ps ON pa.id_pessoa = ps.id_pessoa Acerca dos conceitos relacionados a business intelligence, julgue os itens que se seguem.\n\nDimensões degeneradas são atributos de evento inseridos diretamente na tabela de fatos, de modo que se dispensa a criação de uma tabela de dimensão dedicada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 80,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "b131cffef8ed64b711cfae0174aca2de2554f28595b29e0832226328ede524fd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "SELECT p.numero_processo, ps.nome, pa.tipo_parte FROM Processos p LEFT JOIN Partes pa ON p.id_processo = pa.id_processo LEFT JOIN Pessoas ps ON pa.id_pessoa = ps.id_pessoa Acerca dos conceitos relacionados a business intelligence, julgue os itens que se seguem.\n\nNa abordagem bottom-up, deve-se, primeiro, criar data marts específicos para cada área de negócio, que serão posteriormente integrados em um data warehouse corporativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 81,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e49a8385af8f3887392a8568d44ddd8dacdb4f95f6b1a3082f80b760123dde82",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de máquinas de vetores de suporte e de avaliação de modelos de regressão, julgue os próximos itens.\n\nMSE (mean squared error) é uma medida usada para a avaliação da acurácia de modelos de classificação e representa a métrica de fidelidade de acerto de um modelo em relação ao atributo alvo (target attributes), portanto, pode ser utilizada para avaliar o desempenho de assertividade do modelo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "1c6a85b2fffffc30686cf7c3b8e82df4ff362e2de8b6db81c05e25b89aa6e368",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de máquinas de vetores de suporte e de avaliação de modelos de regressão, julgue os próximos itens.\n\nSVM (support vector machines) é um classificador não probabilístico que utiliza um hiperplano com margem máxima para separar dados em diferentes categorias, combina modelos lineares com técnicas de aprendizagem baseadas em instâncias e pode executar classificações lineares ou realizar classificações não lineares.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "6ab5f809e5f2deea3b10ea302a7d0868feb8835a851fddccc065563acd9fcd92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação a técnicas de agrupamento, a técnicas de redução de dimensionalidade, e a processamento de linguagem natural.\n\nConsidere que se queira aplicar técnicas de processamento de linguagem natural na frase Paulo nasceu no Ceará, de forma tal que Paulo e Ceará sejam considerados, respectivamente, o nome da pessoa e o nome do local de nascimento dela. Nessa situação, é correto utilizar o NER (named entity recognition), pois, por meio da utilização do algoritmo K-means, os grupos relacionados aos termos que se deseja segmentar — no caso, pessoa e local — podem ser encontrados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a4557c4964aa450534214a40dba323b8a0516048b83f37c9bddca79ff2886ff8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação a técnicas de agrupamento, a técnicas de redução de dimensionalidade, e a processamento de linguagem natural.\n\nA análise de componentes principais (PCA) é uma técnica usada para enfatizar a variação e trazer os padrões fortes em um conjunto de dados, e pode ser utilizada para facilitar a exploração e visualização dos dados, pois permite a redução do número de dimensões de um sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "ee6219f5506a65eb29c929111145d31e97e602d1da7a9d93de52a90bade7df1b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação a técnicas de agrupamento, a técnicas de redução de dimensionalidade, e a processamento de linguagem natural.\n\nNos algoritmos aglomerativos, ocorre primeiramente a classificação de cada objeto em um grupo e, então, combinam-se os grupos com base em suas proximidades, processo repetido até que exista um cluster, que inclua todos os objetos; já nos algoritmos divisivos, todos os pontos são inicialmente considerados como grupo único, subdividido sucessivamente até que alguma regra de parada seja satisfeita.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "80b56856e0a7d04912a00ae8b8ca3b991f8b53c960e5f5fc9ea5408340200885",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos aos conceitos de Internet das coisas (IoT).\n\nO broker MQTT é um dos hardwares mais populares empregados na arquitetura de IoT.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ec33bdf5cba88d597a51a5739bbacf5597faada57cc80910fc50bfc9b57e6322",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos aos conceitos de Internet das coisas (IoT).\n\nSistemas de IoT demandam alto poder de computação, o que torna inviável a execução de arquiteturas de baixo custo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "b0ef4d4b938a009d8f44c602fa3e73859d8a43002525d6141ba871e5a00d65c4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos aos conceitos de Internet das coisas (IoT).\n\nA troca de dados com sistemas computacionais em nuvem é fundamental para que os dispositivos conectados a sistemas de IoT consigam se comunicar e, assim, permitir que haja aplicações desse tipo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 89,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c9d6c349bb1b8eebf85c0b0d0a8c75f3981f3ea395f329c88d4deccd537b2375",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de conceitos relacionados à computação em nuvem, julgue os itens que se seguem.\n\nEm uma nuvem Azure, os grandes desafios do estilo de arquitetura controlada por eventos são o tratamento de erros e a perda de dados, em razão de a comunicação ser assíncrona.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "e1d73c83f2a4553e5e79b37dc235e3c2024c0448bfa65f526bb974aa65d57d05",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de conceitos relacionados à computação em nuvem, julgue os itens que se seguem.\n\nAs vantagens da computação em nuvem, em relação ao modelo tradicional, incluem as possibilidades de se testarem pilotos de uma nova solução em ambientes sem riscos, antes de efetivar a sua adoção em produção, tais como a agilidade para colocar novas aplicações no ar, e a elasticidade e escalabilidade do produto ou serviço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "ade226a15f1c335a15bf3490e2ac8975557277af1a3f4d1cda0c11452ff4a7c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de conceitos relacionados à computação em nuvem, julgue os itens que se seguem.\n\nNuvem pública é aquela em que os recursos computacionais dedicados a determinada organização estão isolados daqueles utilizados por outras empresas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "0e761e5c75897201cde2460f498f47818e87b9565e984f9061b6e2c9b573a44a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de conceitos relacionados à computação em nuvem, julgue os itens que se seguem.\n\nEm computação em nuvem, escalabilidade é a capacidade que um sistema tem de se adaptar às alterações de carga de trabalho pela alocação e liberação de recursos, criando-se um ambiente elástico, isto é, que permite que a alocação e a liberação dinâmica de recursos ocorram de acordo com a demanda.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 93,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "959901537ea2bc176c539694f1a7eab7a7faaa1d807404dfe2b8be82ba2ee1aa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, referentes a ferramentas de integração assíncrona, microsserviços, arquitetura orientada a serviços e gerenciamento de serviços.\n\nAs quatro dimensões da gestão de serviço do ITIL 4 — organizações e pessoas; informações e tecnologia; parceiros e fornecedores; e fluxos de valor e processos — são independentes entre si e não afetam a eficácia do sistema de valor de serviço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 94,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "b9f99852a9bba45c65fd11b819fd19aba36344e5b3eac426e8fe0b54799b93b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, referentes a ferramentas de integração assíncrona, microsserviços, arquitetura orientada a serviços e gerenciamento de serviços.\n\nO WS-Security (web services security) utiliza XML signature e XML encryption para garantir a integridade e a confidencialidade das mensagens SOAP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "e1d4bb4249299261d2d04ed594b83aaf8bea67626175035cdb0610723c3fb366",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, referentes a ferramentas de integração assíncrona, microsserviços, arquitetura orientada a serviços e gerenciamento de serviços.\n\nNo NATS CLI, um contexto é uma configuração nomeada que guarda definições como URLs de servidores, credenciais e certificados, o que facilita a alternância entre diferentes ambientes de conexão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "7e17cd5dfc384b895c5a32702d64bdd71b391bbb7b6091f9db16fac843ea67ac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, referentes a ferramentas de integração assíncrona, microsserviços, arquitetura orientada a serviços e gerenciamento de serviços.\n\nUm API gateway é responsável pelo armazenamento de dados temporários, e, apesar de executar várias tarefas transversais, não realiza algumas funções, tais como terminação de SSL, TLS mútuo e limitação de taxa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "516a789fc8f093033aecf59cdfe39cb796647a9f0e1e952c9cdd0e330662ea19",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mp_ce_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de virtualização, consolidação de servidores e integração de plataforma alta com plataforma baixa, julgue os próximos itens.\n\nA consolidação de servidores reduz a quantidade de equipamentos físicos e melhora o gerenciamento dos recursos de um datacenter, mas gera o aumento dos custos com o consumo de energia em razão da necessidade de servidores mais potentes para a consolidação de muitos servidores virtuais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MP_CE_25_SERVIDOR/arquivos/055_MPCE_005_01.pdf",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mp_ce_25_servidor"
+    }
+   ]
+  }
+ ]
+}

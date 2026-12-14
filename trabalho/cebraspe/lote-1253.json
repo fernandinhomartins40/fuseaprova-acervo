@@ -1,0 +1,1401 @@
+{
+ "lote": "lote-1253",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+   "ano": 2024,
+   "orgao": "MPO 24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+   "ano": 2024,
+   "orgao": "MPO 24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "43851d3d5671a8be9c1f8741a4a2beeebd049545e27a9e29ac8d4f1e19fa96e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a características dos bancos de dados distribuídos (BDDs), julgue os itens a seguir.\n\nNos BDDs, os dados estão próximos do local de maior demanda e os sistemas de banco de dados são paralelizáveis, permitindo um balanceamento entre os servidores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_005_01.PDF",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "9aa34e800c70eb27331bdea7ffa644cf0d76344d19a588986f7870a85270a3e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a características dos bancos de dados distribuídos (BDDs), julgue os itens a seguir.\n\nOs BDDs heterogêneos permitem a existência de um ou mais sistemas de gerenciamento de banco de dados (SGBD) para cada nó, partilhando bancos de dados com esquemas conceituais necessariamente iguais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_005_01.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f8ee330990b9f402f8f161df811ca10973f47d36ae8fb77ef7d0c408dcaaee08",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando aspectos da análise de desempenho e otimização de consultas SQL, julgue os próximos itens.\n\nA consulta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_005_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "5498917d5e42d751b789e06dc8b460e52cda9d0983e810d0ee786999a0b8ae2a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (mpo_24)"
+   ],
+   "textoApoio": "SELECT _ FROM Empregado WHERE Nome = @P OR Login = @P;\n\né menos eficiente que a seguinte consulta.",
+   "enunciado": "SELECT _ FROM Empregado WHERE Nome = @P UNION SELECT _ FROM Empregado WHERE Login = @P;\n\nA consulta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_005_01.PDF",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "e6591bf66ccf585bd4253391e04c7b77458203055535baf8418894948cdb68d1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CIÊNCIA DE DADOS Acerca de dados abertos, bem como de processos de coleta, tratamento, armazenamento, integração e recuperação de dados, julgue os itens que se seguem.\n\nData warehouse e data mart dizem respeito às estruturas dimensionais de dados, remodeladas com o objetivo de prover análises diferenciais, ao passo que o OSD (operational data store) está relacionado ao armazenamento e tratamento de dados, de forma também consolidada, porém sem as características dimensionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "38255af87552842ddcd3a2f212986ac363d60236c7877832fcaad3dcaa13cf50",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CIÊNCIA DE DADOS Acerca de dados abertos, bem como de processos de coleta, tratamento, armazenamento, integração e recuperação de dados, julgue os itens que se seguem.\n\nNa fase de carregamento de um processo ETL (extract transform load), são realizadas a deduplicação e a validação dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "019b4d26c772ebe17face8cab45714f41161a82e09a6ac3a0d372f46cc9fb233",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CIÊNCIA DE DADOS Acerca de dados abertos, bem como de processos de coleta, tratamento, armazenamento, integração e recuperação de dados, julgue os itens que se seguem.\n\nUm dado governamental disponibilizado na Internet é considerado aberto desde que seja primário, livre de licença e esteja disponível em algum formato proprietário, devendo os usuários se identificar para utilizá-lo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "0d2a213186f8764368325e31e4791a4cc43625a8009841e239650553acb980ce",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à representação de dados numéricos e aos conceitos de bancos de dados relacionais, julgue os itens seguintes.\n\nA junção natural ocorre quando se juntam duas tabelas que envolvem colunas de mesmo nome nas tabelas-argumento e não há outras colunas nas tabelas com nomes iguais, sendo o resultado uma tabela com todas as combinações das tabelas em que os atributos em comum são iguais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "5b3a2a4c7fc0f742676c97d5671c98bed654fbf9218abc12e99944a71028639d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à representação de dados numéricos e aos conceitos de bancos de dados relacionais, julgue os itens seguintes.\n\nConvertendo-se o número binário 1001001111110101 em hexadecimal, obtém-se 93F5.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "306d09e420b2c2e5b72ce35d470223c599677628bca5ad62d301c0dc6eea1c64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à representação de dados numéricos e aos conceitos de bancos de dados relacionais, julgue os itens seguintes.\n\nCaso conste, no modelo de dados referente ao cadastro de empregados de determinada empresa, o atributo idade do empregado, não é necessário que esse dado esteja fisicamente armazenado no banco de dados, uma vez que ele pode ser calculado com a data de nascimento em tempo de execução, o que caracteriza um atributo do tipo derivado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "c89c5ecb015d9693cb4b256fafcccd0858ea7e4ff933ec2b852153e67f5b2303",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à representação de dados numéricos e aos conceitos de bancos de dados relacionais, julgue os itens seguintes.\n\nUma das regras de Codd para bancos de dados relacionais é a independência física de dados, em que aplicativos e recursos ad hoc não são afetados logicamente quando os métodos de acesso ou as estruturas de armazenamento físico são alterados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "54d3d92c6ac558a84de58262b7401dc5f8d4bc884f39b9f5d6d7d732d7156064",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos à linguagem de definição de dados SQL, à linguagem de manipulação de dados SQL, à linguagem de controle de dados SQL e à linguagem de consulta de dados SQL.\n\nA cláusula with estipula uma relação temporária cuja definição está disponível apenas à consulta em que essa cláusula ocorre.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "16bd94d7d737f530c01fcde809dbb31fe7862ffc5f34fb6afe0308551d41b997",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos à linguagem de definição de dados SQL, à linguagem de manipulação de dados SQL, à linguagem de controle de dados SQL e à linguagem de consulta de dados SQL.\n\nUm usuário que receba alguma forma de autorização poderá passá-la adiante, para outros usuários, bastando, para tanto, que anexe a cláusula with extended permission no comando grant apropriado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "97c97f76dd080df1a2c5be0ce350c0bec9bdcb8719e46f780c2154900ba541db",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos à linguagem de definição de dados SQL, à linguagem de manipulação de dados SQL, à linguagem de controle de dados SQL e à linguagem de consulta de dados SQL.\n\nOs comandos insert e delete servem, respectivamente, para inserir e deletar uma tabela no banco de dados; o comando insert permite, ainda, as restrições not null, unique e check.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "2490c457be2da962cefda3cd22eef67ea8a386842c7bd2885ae2b490d799efe1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos à linguagem de definição de dados SQL, à linguagem de manipulação de dados SQL, à linguagem de controle de dados SQL e à linguagem de consulta de dados SQL.\n\nNo exemplo de comando UPDATE a seguir, é utilizada a construção case, em que as atualizações nas tuplas são realizadas com um único comando, evitando-se problemas com a ordem das atualizações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "2af1a7bbb23cd2bce8f05800182558aa2ff7c34623f2c10dc8c806cd9dd19e91",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": "UPDATE tabela SET coluna = case When predicado1 then resultado1 When predicado2 then resultado2 ... When predicado3 then resultadoN else resultadoN End;",
+   "enunciado": "No que diz respeito a linguagens procedurais em um banco de dados SQL e a técnicas de análise de desempenho e otimização de consultas SQL, julgue os itens subsecutivos.\n\nAs regras da heurística de otimização são utilizadas para transformar as consultas da álgebra relacional e incluem as seguintes ações, nesta ordem: realizar operações de produtos cartesianos o mais cedo possível e evitar realizar projeções e seleções.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "3726e23833ac498b89605e00c8931fb172bbdaeb078bbc55c4f2eba4b43ce95d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": "UPDATE tabela SET coluna = case When predicado1 then resultado1 When predicado2 then resultado2 ... When predicado3 then resultadoN else resultadoN End;",
+   "enunciado": "No que diz respeito a linguagens procedurais em um banco de dados SQL e a técnicas de análise de desempenho e otimização de consultas SQL, julgue os itens subsecutivos.\n\nO UTL_HTTP do Oracle Database é um pacote utilizado em PL/SQL e SQL para inclusão de dados de arquivos no padrão UTL ou HTML advindos de páginas com o protocolo HTTP da Internet.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "05ed772e7381b35073e90a4ef536f71961e833ab218f526bacc3a0e82bf7010b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": "UPDATE tabela SET coluna = case When predicado1 then resultado1 When predicado2 then resultado2 ... When predicado3 then resultadoN else resultadoN End;",
+   "enunciado": "No que diz respeito a linguagens procedurais em um banco de dados SQL e a técnicas de análise de desempenho e otimização de consultas SQL, julgue os itens subsecutivos.\n\nEm uma trigger, em vez da execução de uma ação para cada linha afetada, pode-se executar uma única ação para o comando SQL inteiro que causou a inserção, a exclusão ou a atualização; para tanto, utiliza-se a cláusula for each table.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "3ad2dd4e86e295fbfd16d9560b3050c4a1003f72d0317b85264b5498f18eb94c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": "UPDATE tabela SET coluna = case When predicado1 then resultado1 When predicado2 then resultado2 ... When predicado3 then resultadoN else resultadoN End;",
+   "enunciado": "No que diz respeito a linguagens procedurais em um banco de dados SQL e a técnicas de análise de desempenho e otimização de consultas SQL, julgue os itens subsecutivos.\n\nO depurador Transact-SQL permite depurar stored procedures de forma interativa, mostrando a sequência de chamadas SQL, variáveis locais/globais, e controla pontos de interrupção e parâmetros associados a esses procedimentos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "06304e634fb1f32a91d29eabe43f4bae19100836cbe6f37b224f06c0b53f8366",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a sistemas de gerenciamento de banco de dados não relacionais NoSQL, julgue os itens que se seguem.\n\nHashes Redis são coleções não ordenadas de strings exclusivas que agem como os conjuntos de uma linguagem de programação; como tal, os hashes Redis assemelham-se aos dicionários Python, Java HashMaps e Ruby hashes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "867e43f9dc29f234b96b6bcfbfe9e28e35e037bcdb843fd9546b7379e6ba6a66",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a sistemas de gerenciamento de banco de dados não relacionais NoSQL, julgue os itens que se seguem.\n\nNo MongoDB, o comando replSetStepDown força o atual primário a renunciar e a se tornar secundário, forçando uma eleição.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "909774ea7b9acf7a770df551134f4ee495cb6db07d22852e89cfa257dd2ce13e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos fundamentos da análise de dados, julgue o próximo item.\n\nO JSON apresentado a seguir é um exemplo de dados não estruturados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "2d36cd3a59cdbc33c0906fc8207a61b0521fecce3573b6047a7728fa17687b4f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "{ “nome”: “João”, “idade”: 30, “cidade”: “São Paulo”, “profissao”: “Engenheiro” } Acerca de Big data, bancos de dados distribuídos e soluções de suporte à decisão, julgue os itens seguintes.\n\nOs data lakes não oferecem visão multidimensional dos dados por padrão, sendo mais apropriados para armazenar uma ampla variedade de dados brutos, enquanto as análises multidimensionais são geralmente realizadas pelos data warehouses.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "770c075b3fd7c715eb41e85dd042f3b274d404b5934476a241bf70240113dd78",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "{ “nome”: “João”, “idade”: 30, “cidade”: “São Paulo”, “profissao”: “Engenheiro” } Acerca de Big data, bancos de dados distribuídos e soluções de suporte à decisão, julgue os itens seguintes.\n\nA veracidade em Big data aborda os possíveis problemas que os dados gerados podem apresentar, como a presença de dados incompletos, corrompidos ou com anomalias, os quais podem resultar em diferentes níveis de incerteza e confiabilidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "f9dd68b080b11880a19b60a0b1edddaadc7d81bbf8075d21621172d6c6cf3a1a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "{ “nome”: “João”, “idade”: 30, “cidade”: “São Paulo”, “profissao”: “Engenheiro” } Acerca de Big data, bancos de dados distribuídos e soluções de suporte à decisão, julgue os itens seguintes.\n\nNo processo ETL (extract, transform e load), a transformação dos dados brutos ocorre na fase de preparação para adequá-los ao esquema do data warehouse de destino e garantir a qualidade e a acessibilidade dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 71,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "c8edb43db9ff6a5ac0eea73b294db31ac5d2e305079851a87c91367054d4a66b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "{ “nome”: “João”, “idade”: 30, “cidade”: “São Paulo”, “profissao”: “Engenheiro” } Acerca de Big data, bancos de dados distribuídos e soluções de suporte à decisão, julgue os itens seguintes.\n\nAs APIs REST do serviço web Hadoop HDFS oferecem acesso ao cluster, às aplicações e a outros recursos relacionados ao gerenciamento de recursos e execução de aplicativos no ambiente do Hadoop YARN.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 72,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "d5348672b3f5c45a74bd22dc7ff14227c394534d19bb8891c0dc14c78fefe0b3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "{ “nome”: “João”, “idade”: 30, “cidade”: “São Paulo”, “profissao”: “Engenheiro” } Acerca de Big data, bancos de dados distribuídos e soluções de suporte à decisão, julgue os itens seguintes.\n\nOs data warehouses são orientados por assunto, variáveis no tempo e não voláteis, no entanto, eles não são a melhor opção para o armazenamento de dados históricos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 73,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "e3008204533350d4e8a5435cdba213804074103996784d9800c136be2c682d83",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de análise exploratória de dados, julgue os itens a seguir.\n\nNa análise exploratória de dados, é comum categorizar os valores não numéricos como variáveis qualitativas, que podem ser subdivididas em discreta, como raça e cor, e em ordinal, como tamanho de uma roupa ou classe social.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "814367863b8724af1489d6990d7231483211327dab1dc08b2b562919453adc22",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de análise exploratória de dados, julgue os itens a seguir.\n\nUm dado anômalo, ou outlier, é um valor que se destaca significativamente dos demais em um conjunto de dados e pode ser identificado visualmente por meio do gráfico boxplot.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "11099b85d819e3ab8a3ecd0910562ef52c5bc7a75a54310dc8b610fff25173f5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de análise exploratória de dados, julgue os itens a seguir.\n\nNa etapa de pré-processamento de dados, a discretização envolve o ranqueamento estatístico dos dados, dividindo-os em faixas ou intervalos e agrupando-os em classes definidas com base em suas características intrínsecas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 76,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "1882780c03974c959c7c4c0b389461ec8253e17887bbaa9f1249e0102c32d4de",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da governança de dados, julgue o item seguinte.\n\nOs dados mestres armazenam informações essenciais sobre tabelas, incluindo sua definição e localização físicas, além de permitirem a adição de atributos relevantes aos negócios e o monitoramento das mudanças nos dados ao longo do tempo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "922174435d11df3683af4bab0fd788d12006195ff898805ef8ccb67b52c157f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nA pseudonimização é uma técnica de desidentificação de dados que consiste na remoção completa de identificadores pessoais, tornando impossível a identificação do titular dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b1df41ac73bb3c74256e65eaecec24cb5e454e3796bc71d6cc9c9dd3089cb77b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nPara a identificação de outliers, deve-se calcular o intervalo interquartil (IQR) e identificar dados que estão a mais de 1,5 vezes o IQR abaixo do primeiro quartil ou acima do terceiro quartil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "0cd0d9aacaeb0b23634de083cc0009c3b3a7dd97f067fa8b41fca73381ed275a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nOutliers podem ser resultantes de erros de medição, entrada de dados ou processamento de dados, ou amostragem não representativa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "f5ffec4a3c21a4995ead18ce3578881e27ee3a58709f763c56db20afbb0c2d44",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nMatching, ou correspondência de dados, é o processo de identificação de registros que se referem ao mesmo item na mesma fonte de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "bfc1bb6427c4071d652ac68449a1b06e47e3d902b40f3c19dfe49409e58e48a9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nNormalização de dados é um processo que organiza os dados em um banco de dados para minimizar a redundância e promover a integridade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "2128d3c9d261ed7151761cc0ef0fa222ff664a2c6721626dcd7869dac180ea6c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nA deduplicação equivale à compressão de dados, pois ambas reduzem o tamanho dos dados, eliminando redundâncias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "1b9757b269b7cc30dab37b2dc4cc2c9e78ecddb96feebef5bd1018bda9ef8580",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nO tratamento de dados ausentes é prescindível, pois muitos algoritmos de aprendizado de máquina funcionam bem com dados incompletos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "6bd4e2dd51d2d125ec4e578c1afa4efd3b8b9a4f8200f44cb3c08c745659a48d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nA discretização de frequência igual divide os dados de modo que cada intervalo tenha aproximadamente o mesmo número de valores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "113a0a60c6b0931821835635ca6ed264b2eb42507fa53b9ed2642a4e525de6c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (mpo_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à qualidade e visualização de dados, julgue os itens a seguir.\n\nSoma (SUM), Média(AVG), Máximo(MAX), Mínimo( MIN), Contagem(COUNT) e Agrupamento(GROUP BY) são exemplos de técnicas de agregação de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPO_24/arquivos/958_MPO_ANALISTA_006_01.PDF",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "mpo_24"
+    }
+   ]
+  }
+ ]
+}

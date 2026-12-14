@@ -1,0 +1,1347 @@
+{
+ "lote": "lote-1721",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+   "ano": 2023,
+   "orgao": "DATAPREV 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+   "ano": 2023,
+   "orgao": "DATAPREV 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "da1724d0557a4c7d2142de7715b11c2ab94480b415694fc7980a652fa342c233",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao desenvolvimento Java EE, a padrões e antipadrões de projeto Java EE, a software de versionamento e guarda de fontes e a conceitos de arquitetura monolítica e microsserviços, julgue os itens subsequentes.\n\nO antipadrão de programação denominado âncora de barco decorre da situação em que os programadores deixam um trecho do código na base de código, com a intenção de utilizá-lo posteriormente, caso precisem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "79f391e9c93d43c383dc0d16a79c0efc9b401ecaeecb0e841a67c213b5cde184",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao desenvolvimento Java EE, a padrões e antipadrões de projeto Java EE, a software de versionamento e guarda de fontes e a conceitos de arquitetura monolítica e microsserviços, julgue os itens subsequentes.\n\nÉ uma desvantagem de um sistema de controle de versão centralizado o ponto único de falha incorporado no servidor centralizado, pois, se o servidor remoto falhar, ninguém da equipe de desenvolvimento poderá trabalhar no código ou enviar alterações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "b01ff4ac1d04150b42bf29b24c56744aefca1bbb719211d2bcfafe0360ea4221",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a Shell Script e a Java, julgue os itens a seguir.\n\nO resultado da execução do código a seguir, escrito em Java, será SubA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 116,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "68b5b49de6860639cef0d4beb538d12223226d8e9f61e50c0c58ef0b89879275",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "abstract class FuncaoA { FuncaoA() { this(null); System.out.print(“FuncaoA”); } FuncaoA(SubA s) { this.init(); } abstract void init(); } class SubA extends FuncaoA { void init() { System.out.print(“SubA”); } public static void main (String[] arg) { SubA a = new SubA(); } }\n\nA execução da linha de código apresentada a seguir, em Shell Script, resultará na troca de todas as ocorrências do verbete FORA pelo verbete CIMA no arquivo texto.txt.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 117,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "fca223ed490701f85661bb8bc14693485254fe0836caa4909c2ac713b413fac9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "sed -i 's\\FORA\\CIMA\\g' texto.txt Julgue os itens subsequentes, relativos a JVM, NGINX e Jboss.\n\nBytecode é um conjunto de instruções independente de plataforma principalmente, pois é interpretado e executado pela JVM.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "257cfc2a5c9a7a92dbfd4a5b679b157f490a18aed6b45abc0b1bba6fbd521af9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "sed -i 's\\FORA\\CIMA\\g' texto.txt Julgue os itens subsequentes, relativos a JVM, NGINX e Jboss.\n\nJGroups é uma ferramenta do JBoss destinada a gerenciar grupos de usuários com as respectivas aplicações em seus bancos de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "d45120da72daf6a4c07c57fc63f685834ff2f6891e65959c55061cd0c114ac9f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 21 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "sed -i 's\\FORA\\CIMA\\g' texto.txt Julgue os itens subsequentes, relativos a JVM, NGINX e Jboss.\n\nO arquivo .httpacess é utilizado de forma nativa no servidor NGINX para controle de acesso por usuários às páginas web hospedadas no servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_021_01.PDF",
+     "numero": 120,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 21",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "e0de15cabc791a989e812179dd4d1c4b1b683f3bbadb5688bf4b44d5146c53c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, com base na Resolução CNP n.º 1.329/2017, relativa ao fator acidentário de prevenção (FAP).\n\nOs acidentes de trajeto não serão considerados como eventos no cálculo do FAP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "72ee6e6d54d32e815975946ef1ef50a221eec2a27fa379adc7c991aef2f1b1ae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, com base na Resolução CNP n.º 1.329/2017, relativa ao fator acidentário de prevenção (FAP).\n\nO FAP é um multiplicador que, calculado anualmente, incide sobre a alíquota do seguro acidentário do trabalho (SAT), podendo-se obter um valor de alíquota que varia desde a metade até o dobro do valor original.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "9fd0fd90989b106a918879df4a908d96026cef5b393fe2ebc54692a27f5ce0ce",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, com base na Resolução CNP n.º 1.329/2017, relativa ao fator acidentário de prevenção (FAP).\n\nO FAP é calculado conforme a probabilidade, a gravidade e o custo das ocorrências acidentárias em cada estabelecimento, e quanto mais graves forem os acidentes, maior será a alíquota de contribuição devida pelo estabelecimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "2d9167700b927d3796511503b373b2e6ac05a2c80e206c49fe5002f691afca12",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, com base na Resolução CNP n.º 1.329/2017, relativa ao fator acidentário de prevenção (FAP).\n\nAcidentes de trabalho sem concessão de benefícios, devidamente informados pelas comunicações de acidente de trabalho (CAT), não serão considerados como evento para o cálculo do FAP, excetuando-se os acidentes que resultem em óbito.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1e4fafae811a5e7c17eac19fd7e3e9def80d3cdc5873524c2e454666a4853876",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o que dispõe a Lei n.º 8.213/1991 acerca de acidente do trabalho, julgue o próximo item.\n\nConsidera-se acidente do trabalho a doença profissional, assim entendida como a adquirida em razão da condição especial de realização do trabalho, relacionando-se diretamente com ele, conforme descrição do Ministério do Trabalho e Emprego.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "aa60e44a08fefb5b59a2baa9649a30b8f58a868270b30bbd2e839323f2d00ae1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, constituídos de situações hipotéticas seguidas de uma assertiva a ser considerada de acordo com as definições e os conceitos vinculados ao acidente do trabalho, sua tipologia e nexos técnicos estabelecidos na Lei n.º 8.213/1991.\n\nUm empregado desenvolveu doença em razão do exercício do trabalho que executa, sem haver limitação ou perda de sua capacidade laborativa. Nessa situação hipotética, a doença não é considerada doença do trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "dfd93758479b02ae0b32429e69740d1879832ad272c8113000b77b56ba2e054f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, constituídos de situações hipotéticas seguidas de uma assertiva a ser considerada de acordo com as definições e os conceitos vinculados ao acidente do trabalho, sua tipologia e nexos técnicos estabelecidos na Lei n.º 8.213/1991.\n\nO Instituto Nacional do Seguro Social (INSS) comprovou, por meio de perícia médica, o nexo técnico epidemiológico entre o trabalho e a natureza acidentária da incapacidade de determinado empregado após o prazo em que a empresa deveria ter feito o comunicado. Nesse caso, a referida empresa está sujeita ao pagamento de multa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "f7cb5965e85b3347953c0ed720af3a94126ca7af72b9d6405a53cc340cfe0e3e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, constituídos de situações hipotéticas seguidas de uma assertiva a ser considerada de acordo com as definições e os conceitos vinculados ao acidente do trabalho, sua tipologia e nexos técnicos estabelecidos na Lei n.º 8.213/1991.\n\nUm empregado sofreu um acidente fora do local e horário de trabalho enquanto executava uma atividade que traria lucro para a empresa. Nessa hipótese, o acidente sofrido pelo referido empregado é considerado acidente de trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "10a1d385a272b33d870b59e33ad9ebb75a5fc855ae0838cacd5069dcddf80d26",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, constituídos de situações hipotéticas seguidas de uma assertiva a ser considerada de acordo com as definições e os conceitos vinculados ao acidente do trabalho, sua tipologia e nexos técnicos estabelecidos na Lei n.º 8.213/1991.\n\nJosé, que ocupa o cargo de gerente em uma empresa, deixou seu computador pessoal em uma loja de assistência técnica de computadores e solicitou que Carlos, um subordinado seu, buscasse, durante a folga deste, o referido objeto e o levasse para o escritório da empresa no próximo dia de trabalho. A caminho da loja, Carlos sofreu um acidente. Nessa situação, o acidente sofrido por Carlos não é considerado acidente de trabalho, pois o empregado estava de folga e só levaria o computador no seu próximo dia de trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "cfd7671077188dd989921aeb629366484a6f3aff9b901bf54a3b08883e0499e4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, constituídos de situações hipotéticas seguidas de uma assertiva a ser considerada de acordo com as definições e os conceitos vinculados ao acidente do trabalho, sua tipologia e nexos técnicos estabelecidos na Lei n.º 8.213/1991.\n\nJoão, com a intenção de fazer uma brincadeira com Mário, seu colega de trabalho, afastou furtivamente, durante o horário de expediente, a cadeira onde Mário se sentaria e este, ao tentar se sentar, caiu no chão, feriu a cabeça e ficou afastado do trabalho por três dias, em decorrência da lesão sofrida. Nessa situação, o acidente sofrido por Mário é caracterizado como acidente de trabalho, ainda que tenha sido causado por um colega de trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e2f7b1f2f32d44feef992b68d5227123169beef9602ccaac6c28b4e2a7054c33",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos benefícios previdenciários de natureza acidentária, julgue os itens a seguir.\n\nFaz jus ao auxílio-doença acidentário o trabalhador que continue trabalhando mesmo que sua capacidade de trabalho tenha sido reduzida por doença do trabalho, e ao auxílio-acidente, o trabalhador que esteja temporariamente incapacitado de trabalhar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "27b4281989281bff9e65d8ac35b598cf340ebb953534299ec133b147b50fd5a1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos benefícios previdenciários de natureza acidentária, julgue os itens a seguir.\n\nA aposentadoria por invalidez acidentária diferencia-se da previdenciária principalmente pelos fatores que deram causa à invalidez e pelo valor do benefício, que é maior em se tratando de invalidez acidentária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "365fd724ad470aee50dd827588d3264eb10e02f3058859b37e8d98333770cd46",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos benefícios previdenciários de natureza acidentária, julgue os itens a seguir.\n\nConfigurado o acidente de trabalho, o auxílio-doença acidentário gera ao empregado uma estabilidade de 12 meses a contar da constatação do nexo entre a doença e o trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "b9d86b9a52b4c904bafd8fc4e24bb7770694b521dc58e97b353b73695bcdbc9c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos benefícios previdenciários de natureza acidentária, julgue os itens a seguir.\n\nCaso o trabalhador venha a óbito em decorrência de doença ocupacional ou acidente de trabalho, seus dependentes poderão fazer jus ao benefício previdenciário de pensão por morte acidentária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "742b86a026c646dae2e140397ad3cf670e232bb7b6154838893b1171ab7814a1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito das métricas de cálculo do FAP.\n\nCaso o estabelecimento apresente casos de morte ou invalidez permanente, desconsiderados os decorrentes de acidentes de trajeto, ou apresente uma taxa média de rotatividade anual acima de 75%, o cálculo do FAP não poderá ser inferior a 1,0000.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "6b95900d8eb46268b96f2ef3c4f5875ace1f2ba5b88eb4638c20d455fe58062a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito das métricas de cálculo do FAP.\n\nPara cada espécie de afastamento do trabalho, é atribuído um peso diferente no cálculo da gravidade do motivo do afastamento, sendo 0,5 o peso para pensão por morte, 0,3 para auxílio-doença e aposentadoria por invalidez, e 0,1 para auxílio-acidente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e003374ed0d64e74c2108ce2228b740d7fd627becf93be29fe5fd8ddb31c1cc0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito das métricas de cálculo do FAP.\n\nNo cálculo do FAP, o índice de custo representa as despesas da previdência social com pagamentos de benefícios de natureza previdenciária e acidentária e sua relação com as contribuições das empresas, excetuados os pagamentos decorrentes de acidentes de trajeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "d8957b3d842cffedc21c3b6492ec0247537674631c1a5acc7f9338cbbd4b9dc1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nUm trabalhador que, repetidamente e sem motivo justo, se recuse a utilizar os equipamentos de proteção individual (EPI) fornecidos pelo empregador poderá ser demitido por justa causa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "41ed8b8823d2525b9e4e87ee0f943fdcb77162d4f0b6cf6d30856e8b571b64f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nCompete à comissão interna de prevenção de acidentes (CIPA) a elaboração de um plano de trabalho e monitoramento de metas, indicadores e resultados de segurança e saúde do trabalho da empresa na qual a referida comissão tenha sido instituída.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "0575d5eeaaac11762ed23a0b95969d99060a52529c85575a9d14b1fdd9a67d1c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nEm uma empresa, o serviço especializado em segurança e medicina do trabalho (SESMT) em cuja composição haja um médico, um engenheiro ou um enfermeiro não poderá ser coordenado por técnico de segurança do trabalho ou técnico em enfermagem do trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "bb75f2331fb2be5f5066c1ed52286800082d946daff77ef55bd699424f63219a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nPara o dimensionamento do serviço especializado em segurança e medicina do trabalho (SESMT), devem ser levadas em conta a atividade econômica principal e a atividade econômica preponderante, e a que tiver o maior grau de risco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "90278bc481cf15eb16611ae03bf21f9e200d7d29eefcfb74b4a9b1d3d4f30c5b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nEm se tratando de creme protetor, por exemplo, caso uma organização garanta, em quantidade suficiente para cada trabalhador, a disponibilidade desse produto de proteção individual, devidamente identificado com nome do fabricante, lote, data de validade e certificado de aprovação, fica a organização dispensada de efetuar o registro de fornecimento do equipamento de proteção individual (EPI).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "90474babb002adebef9003a60e11a0fd997597aa936843d565415cd01245e06f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nCaso o empregado não esteja exposto a riscos ocupacionais devidamente identificados e classificados no programa de gerenciamento de riscos, o exame clínico periódico, previsto no programa de controle médico de saúde ocupacional (PCMSO), poderá ser realizado a cada dois anos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "d8dec5e4e541abd5847ef611ea9513ee955d58b07846c33ca9368783c56f7b4c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nO exame clínico demissional poderá ser dispensado caso o exame clínico ocupacional mais recente tenha sido realizado há menos de noventa dias contados da data da demissão do empregado, independentemente do grau de risco da organização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "34c21bf502859af4ec5e6bb9306dbe1720ddbc5ed3392abf29dab4fa4a998277",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas Normas Reguladoras (NR) do Ministério do Trabalho e Emprego, julgue os itens que se seguem.\n\nPerigo é a probabilidade de ocorrência de lesão ou agravo à saúde causados por evento perigoso ou exposição a agente nocivo, ou, ainda, decorrentes de exigência da atividade de trabalho combinada com a severidade da lesão ou do agravo à saúde.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b3bd72c0485efe424eb8b101447add16365b772506450684a665b9274fb7051c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nAs NRs não são de observância obrigatória pelos empregados celetistas contratados por órgãos públicos da administração direta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c740198a3b5ae440d55439e896d6c623da23d0601f0cf1d864cb30740002bad6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nCabe ao empregador implementar medidas de prevenção, estabelecendo, quanto aos fatores de risco, prioritariamente a sua eliminação e, em seguida, sua minimização e seu controle, primeiramente mediante medidas de proteção coletiva e, por último, por meio de medidas administrativas ou de organização do trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "526b641d9fa0e7363a67251e695d61d5e2119096f65a0310b2414eeb348b519e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nAinda que comprovada pelo empregado situação de grave e iminente risco, a empresa poderá exigir a volta dos trabalhadores à atividade, mediante aceite à permissão de trabalho produzida via análise preliminar de risco que garanta a integridade deles.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9993976051df6fec2f333d341b2edd5f844cb5471a1082134759781ea7154086",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nA avaliação de riscos deve ser revista após a implementação das medidas de prevenção, para avaliação de riscos residuais ou inovações e modificações em tecnologias e procedimentos que impliquem novos riscos ou modifiquem os riscos existentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "65628c16e38d199fc32a4c85239aa393692be8906fcf9217cb2e8eb2407e767e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nO microempreendedor individual (MEI), a microempresa (ME) e a empresa de médio porte (EPP), com graus de risco 3 e 4, que declararem as informações digitais e não identificarem fatores de risco físicos, químicos, biológicos e ergonômicos ficam dispensados de elaboração do programa de controle médico de saúde ocupacional (PCMSO).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "5a22cb432b48ef7881a749402279bb2b5a7b98c668f8255217928942fbf95853",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nO inventário de riscos ocupacionais deve ser mantido atualizado pelo período mínimo de dois anos; no caso de organizações que possuem certificações em sistema de gestão de segurança e saúde no trabalho (SST), tal prazo poderá ser de até três anos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "d203311591270bffe8d09ae7ae6973815db5b4c62cee9917425885213047b265",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nO PGR previsto pela NR n.º 01 não é passível de multas em razão de fiscalização, exatamente pelo seu caráter de guia e de diretriz geral para todas as NRs.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "8cb8000fc940eadddf0ce0759effe4611f0ee407231fc6a8f0a38d599aa83390",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (dataprev_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características do programa de gerenciamento de risco (PGR), às previsões da Norma Regulamentadora (NR) n.º 01, ao inventário de risco e ao plano de ação, inclusive perante contratados, julgue os itens que se seguem.\n\nA NR n.º 01 aplica-se para fins tanto de prevenção e gerenciamento dos riscos ocupacionais quanto de caracterização de atividades ou operações insalubres ou perigosas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DATAPREV_23/arquivos/893_DATAPREV_022_01.PDF",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "dataprev_23"
+    }
+   ]
+  }
+ ]
+}

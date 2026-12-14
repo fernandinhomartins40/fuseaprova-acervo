@@ -1,0 +1,1815 @@
+{
+ "lote": "lote-556",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+   "ano": 2025,
+   "orgao": "SEFAZ/RJ 25 AUDITOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "7113b5629a07375747992c645d7b187eaadb2efc9b5e4d0bc8efda41c188b944",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O plano de execução de consultas (execution plan) é uma ferramenta importante para a otimização de desempenho, pois",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementa o particionamento automático de tabelas grandes."
+    },
+    {
+     "letra": "B",
+     "texto": "executa automaticamente a reescrita de consultas SQL para melhorar o desempenho."
+    },
+    {
+     "letra": "C",
+     "texto": "mostra a sequência de operações que o SGBD realizará para executar uma consulta."
+    },
+    {
+     "letra": "D",
+     "texto": "cria automaticamente índices para as colunas mais utilizadas em consultas."
+    },
+    {
+     "letra": "E",
+     "texto": "realiza a normalização automática das tabelas do banco de dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "3add69732fb3848adc58e9e28b8b16a6de9607b17a9938dd96b99b6b3cd97353",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de data warehousing, o esquema estrela (star schema) caracteriza-se como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma tabela de fatos central conectada a múltiplas tabelas de dimensão desnormalizadas."
+    },
+    {
+     "letra": "B",
+     "texto": "uma estrutura normalizada com múltiplas tabelas de fatos interconectadas."
+    },
+    {
+     "letra": "C",
+     "texto": "um conjunto de data marts independentes, sem dimensões compartilhadas."
+    },
+    {
+     "letra": "D",
+     "texto": "uma estrutura hierárquica que representa diferentes níveis de agregação de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "um modelo de dados orientado a documentos com estruturas aninhadas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "adeba7091f1a373d88502fc12775626d98d0858b784b4d07a02987c70bc367e9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em data warehousing, o processo ETL é responsável por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerenciar o ciclo de vida dos dados, inclusive arquivamento e exclusão."
+    },
+    {
+     "letra": "B",
+     "texto": "extrair dados de fontes heterogêneas, transformá-los e carregá-los no data warehouse."
+    },
+    {
+     "letra": "C",
+     "texto": "analisar dados multidimensionais por meio de operações como drill-down e roll-up."
+    },
+    {
+     "letra": "D",
+     "texto": "criar esquemas estrela e floco de neve para modelagem dimensional."
+    },
+    {
+     "letra": "E",
+     "texto": "implementar controles de acesso e segurança para dados sensíveis."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "dc172a74c12fae4196c6c86eee2c1287cd20add1dcfe766455a3b05fc42f9710",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Governança de dados consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma metodologia para migração de dados entre sistemas legados e modernos."
+    },
+    {
+     "letra": "B",
+     "texto": "um conjunto de processos, políticas e padrões que garantem o uso efetivo e eficiente das informações."
+    },
+    {
+     "letra": "C",
+     "texto": "um software que automatiza a gestão de metadados e qualidade de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "um processo exclusivo do departamento de TI para o gerenciamento de bancos de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "uma técnica para armazenar grandes volumes de dados em sistemas distribuídos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "3a50edacc338d5395bd67b9baaaeb0674005ec6f59b16e108b2bdc7bc06e950e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A abordagem de qualidade de dados conhecida como quality by design caracteriza-se pela",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "delegação da responsabilidade pela qualidade exclusivamente aos usuários finais."
+    },
+    {
+     "letra": "B",
+     "texto": "incorporação de controles de qualidade nos processos de captura e transformação de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "correção de problemas de qualidade após o armazenamento dos dados no banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "utilização de ferramentas automatizadas para a detecção de anomalias em dados históricos."
+    },
+    {
+     "letra": "E",
+     "texto": "realização de auditorias periódicas para a verificação da conformidade com padrões de qualidade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "908c00fc532faa4f1ced57da4b30103a0e68f13f6847d8bb9a88bc7184b189ac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o gerenciamento de workloads em um ambiente de nuvem, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os workloads em nuvem prescindem de monitoramento constante."
+    },
+    {
+     "letra": "B",
+     "texto": "A utilização de instâncias de computação preemptivas é sempre adequada para qualquer workload."
+    },
+    {
+     "letra": "C",
+     "texto": "O auto-scaling ajusta a capacidade computacional conforme a necessidade, com possível aumento dos custos na falta de controle adequado."
+    },
+    {
+     "letra": "D",
+     "texto": "As instâncias reservadas são apropriadas para todos os tipos de workloads."
+    },
+    {
+     "letra": "E",
+     "texto": "A utilização de uma única zona de disponibilidade para todos os workloads não afeta o downtime."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "10386edb712efe216134482e2543616e26b0b39012bdd776226541cc54708aa9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das características da arquitetura serverless, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A execução de workloads em paralelo não é suportada, o que limita a capacidade de processamento."
+    },
+    {
+     "letra": "B",
+     "texto": "As aplicações devem ser constantemente reescritas para que se adaptem às mudanças na infraestrutura do provedor de nuvem."
+    },
+    {
+     "letra": "C",
+     "texto": "O custo é baseado no tempo de execução e na quantidade de recursos consumidos pelas funções."
+    },
+    {
+     "letra": "D",
+     "texto": "O desenvolvedor é responsável por gerenciar a escalabilidade horizontal dos servidores."
+    },
+    {
+     "letra": "E",
+     "texto": "A arquitetura elimina a necessidade de monitoramento e logging."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "461066dd6748b0b025233d8fc83f7c627b5f45f226fe16b2a889f0f0128f37a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente descrito um dos principais benefícios da implementação do DevSecOps em um pipeline de desenvolvimento de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "promoção de uma cultura de colaboração na qual todos os membros da equipe sejam responsáveis pela segurança, com vistas ao aumento da eficácia e da qualidade do software"
+    },
+    {
+     "letra": "B",
+     "texto": "aumento do tempo de entrega em verificações manuais de segurança em todas as etapas do pipeline"
+    },
+    {
+     "letra": "C",
+     "texto": "garantia de identificação de vulnerabilidades críticas por meio de testes automatizados realizados desde as fases iniciais de desenvolvimento"
+    },
+    {
+     "letra": "D",
+     "texto": "eliminação da necessidade de ferramentas de segurança nas etapas do pipeline CI/CD nativo"
+    },
+    {
+     "letra": "E",
+     "texto": "diminuição da necessidade frequente de auditorias externas nas verificações automatizadas de segurança no ciclo de desenvolvimento"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "ccd83fadb50d389cbac7a6e747ae4b2dac34331719b02f451606e6d8f0165ba8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é indicada a ferramenta mais adequada para a integração contínua, haja vista a automatização e a integração de processos de desenvolvimento, operações e segurança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SonarQube"
+    },
+    {
+     "letra": "B",
+     "texto": "Jenkins"
+    },
+    {
+     "letra": "C",
+     "texto": "Docker"
+    },
+    {
+     "letra": "D",
+     "texto": "Kubernetes"
+    },
+    {
+     "letra": "E",
+     "texto": "Ansible"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "64c9a4fae4aab6ffca77f79439c5da015ce26d6c7c598c6f9b19d1e99cf36d76",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Certa organização precisa realizar uma atualização de software em seus servidores críticos. Essa mudança foi classificada como normal e será avaliada pelo CAB (change advisory board).\n\nConsiderando essa situação hipotética, assinale a opção em que é apresentado o fator que o CAB deve priorizar para decidir se aprova ou rejeita a mudança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recomendação do gerente de projeto para a implantação da atualização"
+    },
+    {
+     "letra": "B",
+     "texto": "recursos financeiros não previstos para a atualização"
+    },
+    {
+     "letra": "C",
+     "texto": "probabilidade de a atualização impactar a estabilidade dos serviços"
+    },
+    {
+     "letra": "D",
+     "texto": "disponibilidade da equipe para a execução da atualização"
+    },
+    {
+     "letra": "E",
+     "texto": "quantidade de pessoas que utilizarão o serviço"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 35,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "de9d2dc8cf4e7b2c4e5460fbec566a973a0ded4a1c4e1fa4e4fe35a5667b6036",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após análise detalhada, a equipe de gerenciamento de problemas de determinada empresa identificou falhas recorrentes em um sistema de reservas on-line causadas por um bug em uma atualização recente do software. Um workaround foi documentado e compartilhado com o Service Desk, mas a correção definitiva só estará disponível na próxima versão do sistema, que estará pronta em 30 dias.\n\nCom base nessa situação hipotética, assinale a opção em que é apresentada a terminologia correta para o registro da situação no sistema de gerenciamento de serviço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "liberação planejada"
+    },
+    {
+     "letra": "B",
+     "texto": "requisição de serviços"
+    },
+    {
+     "letra": "C",
+     "texto": "incidente crítico"
+    },
+    {
+     "letra": "D",
+     "texto": "mudança emergencial"
+    },
+    {
+     "letra": "E",
+     "texto": "erro conhecido"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "03c867ab8198b41f0e7596b6fbb3d455b788c026c6f91f2842baf7bbb5460f0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um analista forense coletou um arquivo de um servidor suspeito e calculou seu hash SHA-256 antes e após a transferência, tendo obtido o mesmo valor: hash original: a1b2c3d4e5f6... hash após transferência: a1b2c3d4e5f6... Ao abrir o arquivo, o analista verificou que parte do conteúdo estava corrompida, embora o tamanho do arquivo e os metadados permanecessem inalterados.\n\nNessa situação hipotética, conforme os procedimentos forenses padrão, o referido analista deverá",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ignorar a corrupção, pois o hash comprova a autenticidade do arquivo."
+    },
+    {
+     "letra": "B",
+     "texto": "usar um algoritmo de hash diferente (como MD5) para verificar novamente o arquivo."
+    },
+    {
+     "letra": "C",
+     "texto": "registrar a inconsistência, coletar novamente o arquivo e verificar os hashes."
+    },
+    {
+     "letra": "D",
+     "texto": "descartar imediatamente a evidência, devido à corrupção verificada."
+    },
+    {
+     "letra": "E",
+     "texto": "considerar a evidência válida porque o hash não foi alterado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b46df28f926ab0387a762aba4a6d4387e5bd5642f77b9f630a9b380b5ed05bfe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das técnicas antiforenses, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A esteganografia em imagens JPEG é detectável com 100% de precisão com o uso de assinaturas estatísticas, ainda que sejam utilizados algoritmos avançados, como o F5."
+    },
+    {
+     "letra": "B",
+     "texto": "O TrueCrypt, apesar de descontinuado, ainda é considerado seguro para a criptografia de discos devido à implementação de algoritmos pós-quânticos, que resistem a ataques de computadores quânticos."
+    },
+    {
+     "letra": "C",
+     "texto": "O sistema de arquivos Rubberhose foi projetado para fornecer negação plausível por meio de criptografia, o que permite a existência — não provada sem a chave — de múltiplos volumes ocultos."
+    },
+    {
+     "letra": "D",
+     "texto": "O apagamento seguro é suficiente para impedir a recuperação de dados em SSD modernos, pois ignora o wear-leveling."
+    },
+    {
+     "letra": "E",
+     "texto": "A criptografia homomórfica é técnica antiforense eficaz para evitar a detecção de conteúdo durante análises dinâmicas, visto que permite operações com dados criptografados sem descriptografá-los."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "9b17572716505a3652337f5378c5b04e6a3fdacf75456bc3089bed3e501243c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O WAF (web application firewalls)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "elimina a necessidade de desenvolvimento de código seguro nas aplicações web."
+    },
+    {
+     "letra": "B",
+     "texto": "protege as aplicações web contra todos os tipos de ataques cibernéticos conhecidos."
+    },
+    {
+     "letra": "C",
+     "texto": "funciona exclusivamente no nível de rede (camada 3 do modelo OSI) para proteger aplicações web."
+    },
+    {
+     "letra": "D",
+     "texto": "substitui outras práticas de segurança, como o uso de SSL/TLS e a implementação de políticas de segurança de rede."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser implementado em modo de detecção (passivo) ou em modo de prevenção (ativo)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "9d73c6ef8206ff99b86046b86df342ba35c224ae5345edf7bbaf341b271f614f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito das tecnologias MPLS (multiprotocol label switching) e SD-WAN (software-defined wide area network).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O SD-WAN utiliza uma abordagem centrada em software para gerenciar a conectividade WAN."
+    },
+    {
+     "letra": "B",
+     "texto": "A implementação do SD-WAN requer a substituição completa da infraestrutura de rede existente."
+    },
+    {
+     "letra": "C",
+     "texto": "A tecnologia MPLS substitui completamente o roteamento IP nas redes."
+    },
+    {
+     "letra": "D",
+     "texto": "O MPLS permite a criação de rotas virtuais privadas, sem o isolamento do tráfego de diferentes clientes em uma rede compartilhada."
+    },
+    {
+     "letra": "E",
+     "texto": "A principal vantagem do SD-WAN sobre o MPLS é a sua capacidade de fornecer uma largura de banda garantida e previsível para todas as aplicações."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "22122d619fb148c752cc4d23647697a186d9a0a08e135615c1a5aa6321b54d2d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para o estabelecimento do escopo do sistema de gestão da segurança da informação, uma organização deverá necessariamente considerar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as interfaces e dependências entre as atividades desempenhadas pela organização e por outras organizações."
+    },
+    {
+     "letra": "B",
+     "texto": "a garantia de que a implantação de um sistema de gestão da segurança da informação alcançará os resultados pretendidos em patamares certificados internacionalmente."
+    },
+    {
+     "letra": "C",
+     "texto": "a conformidade e o alinhamento com os requisitos das normas internacionais ISO/IEC 9000, ISO/IEC 14001 e ISO/IEC 27005."
+    },
+    {
+     "letra": "D",
+     "texto": "as atribuições de responsabilidades das autoridades para relatar o desempenho do sistema de gestão da segurança da informação dentro da organização."
+    },
+    {
+     "letra": "E",
+     "texto": "o comprometimento com a satisfação dos requisitos aplicáveis da segurança da informação e com a melhoria contínua do sistema de gestão da segurança."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "0620c6b1cfc97fabdee0026eb3e73cff01871eb07f5c506aa8281f847ace9ad4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é indicado critério necessário para a seleção de estratégias e soluções da continuidade de negócios.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "limitação do impacto de disrupção nos produtos e serviços da organização"
+    },
+    {
+     "letra": "B",
+     "texto": "avaliação dos benefícios associados de forma integralmente desvinculada dos custos envolvidos"
+    },
+    {
+     "letra": "C",
+     "texto": "proteção e conformidade irrestritas das atividades e dos processos prioritários da organização"
+    },
+    {
+     "letra": "D",
+     "texto": "consideração sobre o tamanho e o tipo de risco que a organização pode ou não assumir"
+    },
+    {
+     "letra": "E",
+     "texto": "análise dos custos envolvidos de forma integralmente desvinculada dos benefícios associados"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "514e39743044345d4a56c33a82f589c6ed19cf2543a7a04b7e152f3a62b76d0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é citado o processo que, no gerenciamento de identidade e acesso, corresponde à criação e ao gerenciamento de contas de usuário, incluindo-se a especificação dos usuários e dos recursos a que eles têm acesso bem como a atribuição de permissões e níveis de acesso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controle de acesso"
+    },
+    {
+     "letra": "B",
+     "texto": "provisionamento de usuários"
+    },
+    {
+     "letra": "C",
+     "texto": "federação de identidade"
+    },
+    {
+     "letra": "D",
+     "texto": "autenticação de usuários"
+    },
+    {
+     "letra": "E",
+     "texto": "autorização de usuários"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "ea2efc6ad17f8cd7571bb7476295e7e221d9b7734132874578e45b7c7db68705",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentado item a ser necessariamente considerado na definição de critérios básicos de impacto desenvolvidos em função do montante dos danos ou custos à organização causados por um evento relacionado à gestão de riscos de segurança da informação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "expectativas e percepções das partes interessadas"
+    },
+    {
+     "letra": "B",
+     "texto": "diferentes critérios para a aceitação do risco"
+    },
+    {
+     "letra": "C",
+     "texto": "perda de oportunidades de negócio e de valor financeiro"
+    },
+    {
+     "letra": "D",
+     "texto": "recurso para monitoramento de controles relacionados"
+    },
+    {
+     "letra": "E",
+     "texto": "plano de tratamento dos riscos vigente"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "8e903fe3e52613e37f6557b6a098dc78e6673268f3fa168e5a5f48f936183940",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A característica da arquitetura zero trust definida como a divisão dos perímetros de segurança das redes em pequenas zonas para manter os acessos compartimentados, impedir o movimento lateral de ameaças e reduzir a superfície de ataque em casos de violações de segurança é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controle dos dispositivos."
+    },
+    {
+     "letra": "B",
+     "texto": "autenticação multifator."
+    },
+    {
+     "letra": "C",
+     "texto": "privilégio mínimo."
+    },
+    {
+     "letra": "D",
+     "texto": "monitoramento constante."
+    },
+    {
+     "letra": "E",
+     "texto": "microssegmentação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "671987720e7f6645023a3952bd3e637a78737693f4be820fdc5452512c4a7dca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na gestão de vulnerabilidades técnicas, a realização de testes de invasão planejados, documentados e repetíveis bem como a utilização de ferramentas de varredura inserem-se no processo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "relatoria de vulnerabilidades."
+    },
+    {
+     "letra": "B",
+     "texto": "comunicação de vulnerabilidades."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliação de vulnerabilidades."
+    },
+    {
+     "letra": "D",
+     "texto": "enfrentamento de vulnerabilidades."
+    },
+    {
+     "letra": "E",
+     "texto": "identificação de vulnerabilidades."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "7a3cb74328ec9aaeeb8993ead3f07dd8ca78e77d837200afb88cd131a0af93c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de consulta a registros de rede, disponível em uma intranet corporativa, recebe parâmetros de entrada a partir de requisições HTTP e utiliza-os na composição de comandos de consulta ao seu repositório de dados. Durante um teste de vulnerabilidades relacionadas a ataques contra aplicações, a seguinte entrada foi fornecida por um programa testador no parâmetro de consulta de endereço IP da aplicação:\n\n10.0.0.1'; DELETE FROM registros; --\n\nApós o envio da requisição, um comportamento indesejado ocorreu e verificou-se que o artifício poderia ser objetivamente usado em um ataque real.\n\nEm relação à situação hipotética apresentada, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O ataque foi viabilizado por uma falha do sistema operacional relacionada ao controle de permissões de arquivos temporários, o que permitiu a execução arbitrária de comandos de manipulação de dados pelo usuário remoto."
+    },
+    {
+     "letra": "B",
+     "texto": "A vulnerabilidade decorre do uso de interpolação textual sem mecanismos de separação lógica entre dados e comandos, o que permite a injeção de código no interpretador de consultas."
+    },
+    {
+     "letra": "C",
+     "texto": "O ataque caracteriza uma parametrização adicional indevida, viabilizada pela ausência de isolamento entre a camada de rede e o sistema operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso do método HTTP para envio de dados é incorreto, o que impede o tratamento seguro de entradas potencialmente maliciosas."
+    },
+    {
+     "letra": "E",
+     "texto": "A entrada fornecida manipula a lógica booleana da cláusula de filtragem, o que resulta em uma condição sempre falsa e instrui incorretamente o sistema sobre como manusear os dados."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ed4343444c2e9320722820ec0e95f22daf2b051b4cae89c960e0a970e8f73817",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentada recomendação de segurança em norma padrão a usuários de dispositivos endpoint corporativos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "encerramento de sessões ativas e finalização de serviços quando não forem mais necessários"
+    },
+    {
+     "letra": "B",
+     "texto": "utilização de dispositivos corporativos em propósitos pessoais somente quando conectados a redes externas à organização"
+    },
+    {
+     "letra": "C",
+     "texto": "não realização de backup dos dados armazenados no dispositivo quando conectados a redes sem fio"
+    },
+    {
+     "letra": "D",
+     "texto": "bloqueio da limpeza remota de dados nos dispositivos corporativos para evitar a perda de dados sensíveis armazenados"
+    },
+    {
+     "letra": "E",
+     "texto": "armazenamento em nuvem privada dos artefatos privados desenvolvidos nos equipamentos corporativos"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "93411db6b0a20ca50c36d21713a7afa83ebc09431fddc94118faec87e4cc3519",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os certificados digitais autoassinados são utilizados com baixo ou nenhum risco de segurança para as organizações",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "para criptografia de conteúdo de email pela Internet."
+    },
+    {
+     "letra": "B",
+     "texto": "no acesso de usuários externos a redes corporativas por meio de VPN."
+    },
+    {
+     "letra": "C",
+     "texto": "na proteção de tráfego entre servidores web e navegadores e de comunicações."
+    },
+    {
+     "letra": "D",
+     "texto": "em ambiente de desenvolvimento de software para testagem da comunicação segura pela rede."
+    },
+    {
+     "letra": "E",
+     "texto": "para assinatura digital de códigos de software em ambientes de produção."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "b5bf51349e4e7ea5adab3d2c55d33bfb9efb25009ebcf1322231ddd7f617015b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à prevenção e tratamento de incidentes de segurança da informação, o processo que consiste em identificar, analisar e caracterizar artefatos reportados de software suspeitos de constituir técnicas e métodos dos adversários denomina-se análise",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "funcional."
+    },
+    {
+     "letra": "B",
+     "texto": "de sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "de rede."
+    },
+    {
+     "letra": "D",
+     "texto": "de malware."
+    },
+    {
+     "letra": "E",
+     "texto": "forense."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "697705f5fd850975dfb84d46982d31eb51313935f347b9273396781aeeb26b64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": "CONTABILIDADE GERAL, CONTABILIDADE DE CUSTOS E AUDITORIA",
+   "enunciado": "Sociedade anônima do setor comercial deve reconhecer contabilmente como despesa, no momento de sua ocorrência,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proposição dos dividendos a serem distribuídos aos acionistas."
+    },
+    {
+     "letra": "B",
+     "texto": "ICMS incidente sobre a compra de mercadorias para revenda."
+    },
+    {
+     "letra": "C",
+     "texto": "adiantamento de recursos por serviços que lhe serão prestados no mês seguinte."
+    },
+    {
+     "letra": "D",
+     "texto": "consumo de material de expediente."
+    },
+    {
+     "letra": "E",
+     "texto": "descontos comerciais obtidos de um fornecedor de mercadorias."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9f6d234bbb52336c7e8a3324ad89e5cd779b6a8110445817f6415e215753eb35",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que são apresentados os ativos que, segundo a legislação societária, estão sujeitos à provisão para ajuste ao valor de mercado, quando este valor for inferior ao custo de aquisição desses ativos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direitos classificados no intangível"
+    },
+    {
+     "letra": "B",
+     "texto": "direitos que tenham por objeto mercadorias do comércio da companhia"
+    },
+    {
+     "letra": "C",
+     "texto": "direitos classificados no imobilizado"
+    },
+    {
+     "letra": "D",
+     "texto": "investimentos em participação no capital social de outras sociedades"
+    },
+    {
+     "letra": "E",
+     "texto": "aplicações em instrumentos financeiros destinados à negociação"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "d5d1238c203d7f228a0e200c35e768a8a677b0eb7be99df486fa2a4b86c4504d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é indicado o evento contábil que é evidenciado na demonstração das mutações do patrimônio líquido da organização e que representa um aumento do valor do patrimônio líquido durante o período coberto pela referida demonstração.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aquisição de ações de emissão própria"
+    },
+    {
+     "letra": "B",
+     "texto": "aumento de capital social com a utilização de reservas de lucros"
+    },
+    {
+     "letra": "C",
+     "texto": "reversão da reserva para contingências constituída em período anterior"
+    },
+    {
+     "letra": "D",
+     "texto": "valor obtido com a venda de partes beneficiárias"
+    },
+    {
+     "letra": "E",
+     "texto": "proposição dos dividendos a serem distribuídos aos acionistas"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "17974b2c4fee0e24f656de5da306a3c6706fa277949bc6fc98d83ba50b2380d5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As informações a seguir estão relacionadas a determinado ativo imobilizado de uma companhia aberta, ao final de certo exercício social.\n\n• valor contábil: R$ 250.000\n• valor justo: R$ 240.000\n• valor em uso: R$ 230.000\n• valor residual: R$ 50.000\n• despesas incrementais diretamente atribuíveis à venda do ativo imobilizado: R$ 3.000\n\nCom base nos dados hipotéticos apresentados, é correto afirmar que o valor da perda por desvalorização do ativo em apreço é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 0."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 10.000."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 13.000."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 20.000."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 60.000."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5722d3b5f26207676adc84f2f75780579a900ba2fe5ad586b97c9404c17ca273",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A amortização de empréstimos de longo prazo por uma companhia aberta do setor industrial deve ser apresentada na demonstração dos fluxos de caixa da referida companhia como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fluxo de caixa das atividades de financiamento."
+    },
+    {
+     "letra": "B",
+     "texto": "caixa e equivalentes de caixa."
+    },
+    {
+     "letra": "C",
+     "texto": "fluxo de caixa das atividades de investimento."
+    },
+    {
+     "letra": "D",
+     "texto": "fluxos de caixa em base líquida."
+    },
+    {
+     "letra": "E",
+     "texto": "fluxo de caixa das atividades operacionais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "3eeb02a305486f99cbf5200451986f34de6ffdf8b81cc00c92322afa31cb60fc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da taxa de aplicação dos custos indiretos de produção, julgue os itens a seguir.\n\nI A taxa de aplicação dos custos indiretos de produção permite que o custo de um produto seja conhecido sem que se tenha encerrado o período considerado como base para a realização do rateio dos custos indiretos de produção.\nII A taxa de aplicação dos custos indiretos de produção depende da estimação de três variáveis: o volume de produção, os custos indiretos de produção a incorrer e a forma de distribuição desses custos indiretos aos produtos.\nIII A diferença entre os valores estimados e os valores reais dos custos indiretos de produção deve ser eliminada na contabilidade, com reflexo no custo dos produtos vendidos e no custo dos produtos que eventualmente ainda estiverem sendo mantidos em estoque.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 56,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "aba2780a4f060446ed8a38b3d1e509179771715d4e6acbeabe923b6597d5ace2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinada empresa industrial que se dedica à fabricação de um único produto apresentou os seguintes dados em março de 2025, mês em que deu início às suas operações.\n\n• custos totais de produção: R$ 2.400.000\n• unidades iniciadas no período: 20.000 unidades\n• unidades inacabadas no período: 5.000 unidades\n\nConsiderando-se que as unidades inacabadas alcançaram um percentual de conclusão igual a 20%, é correto afirmar que o custo unitário das unidades produzidas em março de 2025 foi de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 96."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 120."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 150."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 160."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 300."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "3954f1acc5b32d27e90b4861cc1be04036c08f9138f941fd2e9f7f446bb9113b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No âmbito de uma empresa industrial, o sistema de produção por ordem apresenta como características, em regra,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "produção intermitente, acumulação dos custos em uma conta específica para cada encomenda, padronização dos produtos fabricados, processo de fabricação anterior ao processo de venda."
+    },
+    {
+     "letra": "B",
+     "texto": "produção intermitente, acumulação dos custos em uma conta específica para cada encomenda, flexibilidade e personalização dos produtos fabricados, processo de venda anterior ao processo de fabricação."
+    },
+    {
+     "letra": "C",
+     "texto": "produção por processo, acumulação dos custos em contas representativas das diversas linhas de produção, flexibilidade e personalização dos produtos fabricados, processo de venda anterior ao processo de fabricação."
+    },
+    {
+     "letra": "D",
+     "texto": "produção por processo, acumulação dos custos em uma conta específica para cada encomenda, padronização dos produtos fabricados, processo de venda anterior ao processo de fabricação."
+    },
+    {
+     "letra": "E",
+     "texto": "produção intermitente, acumulação dos custos em contas representativas das diversas linhas de produção, flexibilidade e personalização dos produtos fabricados, processo de fabricação anterior ao processo de venda."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "ea1b3784486ed559113cc012bde88042f29b5d3b11868ba36419a14447b20a03",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As informações apresentadas a seguir estão relacionadas a uma empresa industrial fabricante de um único produto.\n\nPreço unitário de venda ............................... R$ 100\n\nCustos variáveis unitários de fabricação: matéria-prima ......................................... R$ 20 mão de obra direta .................................. R$ 10 custos indiretos variáveis ........................ R$ 6\n\nCustos fixos no período ........................R$ 240.000\n\nDespesas administrativas e de vendas: variáveis, por unidade vendida ........... R$ 10 despesas fixas no período ................... R$ 140.000 quantidade produzida no período ....... 10.000 unidades\n\nCom base nos dados hipotéticos apresentados, é correto afirmar que a margem de contribuição unitária do produto no período considerado importou em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 16."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 30."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 54."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 64."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 70."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "cdb054b6a1f0a985a0f0fe9ee44c2787317bc140eee783d57304e3f917e2bd43",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se for aumentada a participação dos custos fixos nos custos totais de uma empresa industrial, sem que haja qualquer outra alteração, inclusive no valor desses custos totais, será provocado, sobre as variáveis que costumam ser utilizadas na gestão de custos de empresas industriais, o efeito de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "redução dos custos a serem rateados entre os produtos."
+    },
+    {
+     "letra": "B",
+     "texto": "redução da margem de contribuição total do período."
+    },
+    {
+     "letra": "C",
+     "texto": "redução do lucro calculado com base no custeio por absorção."
+    },
+    {
+     "letra": "D",
+     "texto": "aumento do grau de alavancagem operacional."
+    },
+    {
+     "letra": "E",
+     "texto": "aumento da quantidade de produtos necessária ao atingimento do ponto de equilíbrio."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 60,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "363a73339481754352d44ac4ecd7591b881acec07c5371d6921b3c6dfa66b374",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as definições e os escopos da NBC TA e da NBC PA, assinale a opção que corretamente delimita a aplicação de cada norma no contexto da auditoria contábil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A NBC TA foca na elaboração do relatório final e a NBC PA, na coleta de evidências documentais, sem sobreposição de funções."
+    },
+    {
+     "letra": "B",
+     "texto": "A NBC TA trata dos aspectos técnicos da auditoria, enquanto a NBC PA se limita à padronização dos relatórios gerenciais."
+    },
+    {
+     "letra": "C",
+     "texto": "A NBC TA é dedicada exclusivamente à auditoria de demonstrações contábeis, enquanto a NBC PA trata apenas de questões operacionais de auditoria interna."
+    },
+    {
+     "letra": "D",
+     "texto": "A NBC TA orienta a execução dos procedimentos de auditoria sobre demonstrações contábeis, enquanto a NBC PA estabelece diretrizes complementares para trabalhos específicos de auditoria."
+    },
+    {
+     "letra": "E",
+     "texto": "A NBC TA e a NBC PA possuem escopos idênticos e podem ser adotadas de maneira concorrente em auditorias externas e internas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 61,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "dd5bda95b5c353350f3cfd42a98669970578f39d002e50ff1124c942d72339c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a NBC TA 530, que foi aprovada pela Resolução CFC n.º 1.222/2009, o objetivo da adoção da amostragem no trabalho de auditoria é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reduzir intencionalmente o risco de auditoria, mesmo que isso resulte no aumento do volume de trabalho detalhado."
+    },
+    {
+     "letra": "B",
+     "texto": "substituir os testes substantivos para agilizar o processo de auditoria."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir ao auditor obter evidências representativas da população, reduzindo custos sem comprometer a segurança razoável."
+    },
+    {
+     "letra": "D",
+     "texto": "assegurar a verificação completa de todas as transações, eliminando o risco de não detecção de erros."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir a identificação de todos os erros existentes, independentemente de seu valor monetário."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "935875028c0f132b0e0f4e185d2fda3bbbc1fcb5f5bdc9cf08e01a01fef1f4cf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da auditoria, o propósito dos testes de observância é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concentrar-se na avaliação dos controles operacionais, suficientes para a robustez das evidências de auditoria."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir a revisão integral de todas as transações registradas."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar investigações detalhadas apenas em casos de suspeita de fraude."
+    },
+    {
+     "letra": "D",
+     "texto": "substituir a necessidade de testes substantivos na verificação dos saldos contábeis."
+    },
+    {
+     "letra": "E",
+     "texto": "avaliar de forma crítica a conformidade dos controles internos e a aderência aos procedimentos definidos pela administração."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 63,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "a963f706a00ea039c9f438131c66b7b81ea5f4ce9f6d5bd5f2be4c5437d75159",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na auditoria de demonstrações financeiras, a principal finalidade dos testes substantivos é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "confirmar a integridade e a exatidão dos registros por meio de evidências consistentes."
+    },
+    {
+     "letra": "B",
+     "texto": "substituir a necessidade de auditoria analítica dos registros financeiros."
+    },
+    {
+     "letra": "C",
+     "texto": "evitar a necessidade de verificação da veracidade dos saldos no âmbito do tratamento contábil aplicado."
+    },
+    {
+     "letra": "D",
+     "texto": "conduzir auditorias operacionais e evitar a intervenção na avaliação dos controles internos."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar a análise dos controles internos, dispensando a verificação dos saldos contábeis."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "f616091be9e7a70f1f15c9fd96562b33461708efb5c0972dd43afccda8e493d1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS I (sefaz_rj_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da realização de testes voltados a identificar subavaliação e superavaliação e assegurar a consistência dos registros contábeis, deve-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar análises comparativas entre os valores registrados e os parâmetros técnicos."
+    },
+    {
+     "letra": "B",
+     "texto": "aplicar os testes na verificação dos registros de receitas, ignorando os registros de ativos e passivos."
+    },
+    {
+     "letra": "C",
+     "texto": "focar na verificação isolada de documentos fiscais."
+    },
+    {
+     "letra": "D",
+     "texto": "confiar nas informações fornecidas pela administração, sem buscar evidências externas."
+    },
+    {
+     "letra": "E",
+     "texto": "concentrar a auditoria na análise dos custos operacionais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_RJ_25_AUDITOR/arquivos/060_SEFAZRJAUDITOR_001_01.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS I",
+     "certame": "sefaz_rj_25_auditor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1494 @@
+{
+ "lote": "lote-715",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+   "ano": 2025,
+   "orgao": "TJ PA 25 SERVIDOR",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+   "ano": 2025,
+   "orgao": "TJ PA 25 SERVIDOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "0165a60e31c7ee231a5ff296d5303d084e2357e1223ca6938c98827833f59fbb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, conforme as Portarias CNJ n.º 131/2021 e n.º 162/2021, e as Resoluções CNJ n.º 396/2021 e n.º 468/2022.\n\nNa contratação relativa a desenvolvimento de software em órgão submetido ao controle administrativo e financeiro do CNJ, diante da dificuldade de mensurar o esforço, a adoção da métrica homem-hora somente será permitida caso haja justificativa e vinculação à entrega de produtos de acordo com prazos e qualidade previamente definidos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "6d168fd4881db5c7b0a54dd1c11351278b7fa11bd72919efc9e87ffda5cc105b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a Java, Swagger, PostgreSQL e JSON.\n\nO código em Java a seguir, ao ser executado, apresentará 22 como resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "6df526bf005a1c21f77b614517e640546e6828f022b20245917bcaad41c09d16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "public class Main { public static void main(String[] args) { Object valor = “22 TJ PA”; if (valor instanceof String s) { valor = s.replaceAll(“[^a-zA-Z]”, ““); }",
+   "enunciado": "switch (valor) { case String s -> System.out.println(s); case Integer i -> System.out.println(i); default -> System.out.println(valor); } } }\n\nO Swagger, quando utiliza a OpenAPI 3.0, permite descrever as APIs protegidas por meio do esquema de segurança bearer authentication.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "0eb6cd374e9594b57e68b118f4a53570b682aa7177b8c807e221ca714e4ee4f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "public class Main { public static void main(String[] args) { Object valor = “22 TJ PA”; if (valor instanceof String s) { valor = s.replaceAll(“[^a-zA-Z]”, ““); }",
+   "enunciado": "switch (valor) { case String s -> System.out.println(s); case Integer i -> System.out.println(i); default -> System.out.println(valor); } } }\n\nConsidere o código em Java a seguir, especialmente em relação aos valores descritos na notação JSON.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "fbdae0f589a937156f917aff5ea7216537a31327bdc5c6c9fa34edda3ce9e30d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "import java.util.Arrays; import java.util.Collections; public class JsonSortDescendingExample { public static void main(String[] args) { String jsonString = “{\\”TJPA\\”:[\\”Tribunal\\”,\\”Justica\\”,\\”Estado\\” ,\\”Para\\”]}”; String arrayContent = jsonString.substring( jsonString.indexOf(“[“) + 1, jsonString.indexOf(“]”) ); String[] values = arrayContent.replaceAll(“\\”“, ““).split(“,”); Arrays.sort(values, Collections.reverseOrder());\n\n// Exibindo os valores ordenados System.out.println(“Resultado:”); for (int i = values.length - 1; i >= 0; i--) { System.out.println(values[i]); } } }\n\nEsse código, ao ser executado, apresentará o resultado a seguir.\n\nResultado: Estado Justica Para Tribunal CREATE TABLE processos ( idproc INT PRIMARY KEY, descricao VARCHAR(50), referencia INT REFERENCES processos(idproc) );\n\nINSERT INTO processos (idproc, descricao, referencia) VALUES (1, 'Gabinete', NULL), (2, 'Processo A', 1), (3, 'Processo B', 2), (4, 'Recurso 1', 3);",
+   "enunciado": "Considerando que os comandos precedentes tenham sido executados no PostgreSQL 14, julgue o item subsequente.\n\nSuponha que, no mesmo banco de dados e imediatamente após a execução dos comandos apresentados, tenha sido executado o código SQL a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "e72f16911fd574c8e5141ba6fdea9025316858b4b64f4657f2c0c02ae6e736d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "WITH RECURSIVE processop AS ( SELECT idproc, descricao, referencia FROM processos WHERE referencia IS NOT NULL\n\nUNION ALL\n\nSELECT p.idproc, p.descricao, p.referencia FROM processos p INNER JOIN processop pp ON p.referencia = pp.idproc ) SELECT distinct idproc, descricao, (SELECT descricao FROM processos WHERE idproc = processop.referencia) AS descricao_pai FROM processop ORDER BY idproc;\n\nNessa situação hipotética, após as referidas ações, será apresentado o resultado a seguir.",
+   "enunciado": "Julgue os próximos itens, relativos a Keycloak, RabbitMQ, GitHub e Kubernetes.\n\nAs políticas de autorização do Keycloak, em sua versão mais recente, embora não permitam controle de acesso com referência temporal por questões de segurança, permitem o controle de acesso com base no usuário e em atributos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "366fedde1bb8577f7cc594daedf0e15cb590107dd8a52a7ddb2bb68e21ec4209",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "WITH RECURSIVE processop AS ( SELECT idproc, descricao, referencia FROM processos WHERE referencia IS NOT NULL\n\nUNION ALL\n\nSELECT p.idproc, p.descricao, p.referencia FROM processos p INNER JOIN processop pp ON p.referencia = pp.idproc ) SELECT distinct idproc, descricao, (SELECT descricao FROM processos WHERE idproc = processop.referencia) AS descricao_pai FROM processop ORDER BY idproc;\n\nNessa situação hipotética, após as referidas ações, será apresentado o resultado a seguir.",
+   "enunciado": "Julgue os próximos itens, relativos a Keycloak, RabbitMQ, GitHub e Kubernetes.\n\nNo RabbitMQ, em sua versão mais recente, as filas de quórum devem ser utilizadas especialmente quando envolvem filas temporárias ou transitórias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "2d92249a3e98b77d8e035876dd98995ff065d954e29a21cb967abc31c495f469",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "WITH RECURSIVE processop AS ( SELECT idproc, descricao, referencia FROM processos WHERE referencia IS NOT NULL\n\nUNION ALL\n\nSELECT p.idproc, p.descricao, p.referencia FROM processos p INNER JOIN processop pp ON p.referencia = pp.idproc ) SELECT distinct idproc, descricao, (SELECT descricao FROM processos WHERE idproc = processop.referencia) AS descricao_pai FROM processop ORDER BY idproc;\n\nNessa situação hipotética, após as referidas ações, será apresentado o resultado a seguir.",
+   "enunciado": "Julgue os próximos itens, relativos a Keycloak, RabbitMQ, GitHub e Kubernetes.\n\nNo GitHub, pode-se utilizar o comando git stash caso seja necessário mudar de branch por um tempo sem fazer o commit de um trabalho incompleto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 65,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 67,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9f2a53758f39fb97354f3b6e4c8019162b3b02093eeb3654e092ff8ba4ac2af5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "WITH RECURSIVE processop AS ( SELECT idproc, descricao, referencia FROM processos WHERE referencia IS NOT NULL\n\nUNION ALL\n\nSELECT p.idproc, p.descricao, p.referencia FROM processos p INNER JOIN processop pp ON p.referencia = pp.idproc ) SELECT distinct idproc, descricao, (SELECT descricao FROM processos WHERE idproc = processop.referencia) AS descricao_pai FROM processop ORDER BY idproc;\n\nNessa situação hipotética, após as referidas ações, será apresentado o resultado a seguir.",
+   "enunciado": "Julgue os próximos itens, relativos a Keycloak, RabbitMQ, GitHub e Kubernetes.\n\nKubernetes é uma plataforma unificada nativa que, ainda que não ofereça autenticação centralizada, permite a implantação de bare metal e de nuvens públicas com a utilização de contêineres.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/74B82550FDF43960DCCACFC9A9E23443D47460AED41749058FB3A27504372EDD.pdf",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ddd8cfe7fa555e1994a52e254ef7aee9da7371459dc68e36b8c3009a4b062c40",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos modelos de versionamento semântico e dos padrões de branches, julgue os itens a seguir.\n\nO incremento do número MAJOR é obrigatório apenas quando há mudanças que quebram a compatibilidade com versões anteriores, mesmo que a alteração inclua novos recursos sem impacto na API existente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "c7b6e7427be600949facac4bfc37132dc92406e31939a64650f9fe9714b95778",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos modelos de versionamento semântico e dos padrões de branches, julgue os itens a seguir.\n\nNo GitFlow, branches do tipo hotfix devem ser criadas a partir da branch main e, após corrigir o problema, mescladas tanto em main quanto em develop para garantir sincronização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "dce7c986e41573486751a642eee6b01bbb0e9b839ca2c36caa909a141b20d358",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes a respeito de CI/CD (continuous integration/continuous delivery).\n\nNa etapa de CI, desenvolvedores devem mesclar (merge) suas alterações na branch principal apenas uma vez por semana para reduzir conflitos e economizar tempo de build.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "df63fa6a08a9bf03607f4e350c727b52f6bd5bbf6f7b95252f46f3e351d39d03",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes a respeito de CI/CD (continuous integration/continuous delivery).\n\nO CD exige que toda alteração no código seja automaticamente implantada em produção sem intervenção humana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "f5fe3f5a175b7f7c65209fd2c562cf073b5032c7f1cf8e558f3e5eb58ce3a567",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a Kubernetes e Openshift, julgue os próximos itens.\n\nAo usar, em um StatefulSet com volume persistente, um PodDisruptionBudget com maxUnavailable: 0, o Kubernetes garantirá que nenhum pod seja interrompido durante operações de manutenção, mesmo que isso impeça a atualização de nós do cluster ou a aplicação de patches de segurança críticos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "52f76f5980b465fcd6b1b38b44004f2a3e08b21c4e925f1d7ffabf07be788e0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a Kubernetes e Openshift, julgue os próximos itens.\n\nNo Openshift, o uso de ImageStream para gerenciar imagens de contêineres é essencial para garantir atualizações automáticas de deployments quando novas versões de uma imagem são construídas, mesmo em ambientes com múltiplos namespaces ou clusters.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ce8766d5c4d519b4c2b0a4083a356baa5ab64c6dac1f29915d05c71460338c64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de arquiteturas de microsserviços, julgue os itens que se seguem.\n\nNo trecho de código a seguir, se config.name estiver definido como Spring em algum arquivo de configuração da aplicação, o Spring Boot injetará o valor na variável name, exibindo Hello Spring ao acessar a rota “/”.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 73,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "9b37395251889c0efc06c1a20fc43d1ce448d1353c196da961cf6f814fe120f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "@Configuration @EnableAutoConfiguration @RestController public class Application {\n\n@Value(“$ {config.name}”) String name = “World”;\n\n@RequestMapping(“/”) public String home() { return “Hello “ + name; }\n\npublic static void main(String[] args) { SpringApplication.run(Application.class, args); }",
+   "enunciado": "}\n\nO MapStruct exige que todas as propriedades dos objetos de origem e destino tenham exatamente o mesmo nome; caso contrário, o mapeamento falhará durante a compilação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "1af0c6a66af6d227da5ce6b8ed4eef0811b49768d36712bc7212ae316f7d0126",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "@Configuration @EnableAutoConfiguration @RestController public class Application {\n\n@Value(“$ {config.name}”) String name = “World”;\n\n@RequestMapping(“/”) public String home() { return “Hello “ + name; }\n\npublic static void main(String[] args) { SpringApplication.run(Application.class, args); }",
+   "enunciado": "}\n\nConsidere que o arquivo application.yml contenha as instruções a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 75,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "ec1e7ceca79bcc95898fa98aedec5f10a817ef70cdc4b5c5308dbf576e8f27e7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "zuul : ignoredServices : '*' rotas : usuarios : /myusers*",
+   "enunciado": "Nesse caso, a configuração ignoredServices : '*' faz que o Zuul ignore todos os serviços automaticamente, enquanto a rota personalizada usuarios : /myusers* define um caminho específico para redirecionamento, o que garante que apenas as rotas explicitamente mapeadas sejam atendidas pelo gateway.\n\nDurante a inicialização, microsserviços configurados como clientes Eureka registram-se automaticamente no servidor Eureka, fornecendo metadados, como nome do serviço, endereço IP ou hostname, e porta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "1ff2d5531b12f8120b65932282f178bff56ab6eea407164f46024a1555f4817f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "zuul : ignoredServices : '*' rotas : usuarios : /myusers*",
+   "enunciado": "Nesse caso, a configuração ignoredServices : '*' faz que o Zuul ignore todos os serviços automaticamente, enquanto a rota personalizada usuarios : /myusers* define um caminho específico para redirecionamento, o que garante que apenas as rotas explicitamente mapeadas sejam atendidas pelo gateway.\n\nNo Swagger/OpenAPI, o atributo format em JSON Schema é obrigatório — de modo que sua ausência invalida o esquema — e serve para refinar a semântica de validação de um tipo primitivo, como no caso de strings formatadas como date ou email.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "0cf153983ec06452e6e8914e483833fc53796499b274c69768dc330a794fa4c3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de domain‐driven design, de especificação OpenAPI e de design patterns, julgue os itens a seguir.\n\nEm domain‐driven design, a infrastructure layer deve conter a lógica de negócios central e coordenar as regras de domínio, enquanto a domain layer é responsável apenas por implementar detalhes técnicos, como conexões com bancos de dados e chamadas a APIs externas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "9a262fd73ab3c6027674629f6ef5ef52946c221e12065033777543ea7bb23de5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de domain‐driven design, de especificação OpenAPI e de design patterns, julgue os itens a seguir.\n\nEm arquivos de configuração baseados em esquema, dados YAML devem adotar estrutura e sintaxe compatíveis com o formato JSON, para garantir validação adequada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "4da1efefe98037b156bbc12780b3094b80b244b104ab089c13a32083a9312668",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de domain‐driven design, de especificação OpenAPI e de design patterns, julgue os itens a seguir.\n\nEm JSON Schema, o formato format é opcional e não valida dados por padrão, sendo alguns tipos, como int32 e password, definidos pela OpenAPI, mas seu suporte varia entre ferramentas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "4d24433115a37273d8a69c760041ffa0ae37ed2cfad5ee39d2644e503e4d1e56",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de domain‐driven design, de especificação OpenAPI e de design patterns, julgue os itens a seguir.\n\nEm design patterns, o padrão strategy introduz forte hierarquia de herança entre algoritmos, violando o OCP (open/closed principle) ao exigir modificações no contexto sempre que uma nova estratégia é adicionada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "94a5dff9b08056fa9363d8528af4365fcd7830b3fb76af4da80a10396ceba0ed",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de criptografia, do clean code e das técnicas de refactoring, julgue os itens seguintes.\n\nConsidere que um tribunal necessite transmitir dados de processos sensíveis para outras varas remotas, mas esteja enfrentando restrições de largura de banda e requisitos de baixa latência. Considere, ainda, que, a fim de proteger os dados, a equipe pretenda usar criptografia simétrica de fluxo, sem impactar o desempenho da transmissão. Nessa situação, para máxima segurança, será necessário gerar uma nova chave simétrica para cada pacote de dados, que deverá ser enviada junto com o pacote criptografado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "bc0d93241e4ed28e07d1750231ae3cf333750190ec4edbd6a375f084d4c3b712",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de criptografia, do clean code e das técnicas de refactoring, julgue os itens seguintes.\n\nUm código limpo ou clean code deve priorizar legibilidade semântica e baixo ruído de manutenção, devendo comentários ser usados apenas quando a intenção da lógica não puder ser claramente expressa pelo código em si.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "8b396abfc89b0c05fa280ede35c4beffb2ad0c8090da3061a8e73ef2ea9ba4ea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de criptografia, do clean code e das técnicas de refactoring, julgue os itens seguintes.\n\nO refactoring extract superclass é utilizado para esconder dependências indiretas entre objetos, promovendo encapsulamento de delegações e reduzindo o acoplamento estrutural do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "10cb50f9895fbc323895c9425da3de322ec7c27b1a812cc1b2ed96f9cf554654",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das ferramentas Karma e SonarQube, julgue os itens que se seguem.\n\nO parâmetro browserDisconnectTolerance do Karma Runner especifica quantas reconexões são permitidas entre servidor e navegadores durante falhas temporárias de rede, com valor padrão zero (sem tentativas de reconexão).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "8ac6cf44ab4b8a9376415b97963fbb173d06ca33e14aa1850cc19865ce8109b7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das ferramentas Karma e SonarQube, julgue os itens que se seguem.\n\nO SonarQube exige que todo código analisado seja compilado antes da execução da análise estática, mesmo para linguagens interpretadas como Python ou JavaScript.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "fc9ac5198c2f7c71ec70fe1b7ea7e122584287da78297ce03b007ba073660601",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação aos serviços de mensageria, webhooks e JSON.\n\nO RabbitMQ permite a comunicação assíncrona entre aplicações por meio de filas, em que producers enviam mensagens e consumers as recebem, o que garante entrega confiável em sistemas distribuídos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "0421d06bdda6a70c74b59778e8d43624f87ab4d218d4f92f1976a4863f62eb16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação aos serviços de mensageria, webhooks e JSON.\n\nNo Kafka, embora producer e consumer utilizem a mesma dependência Maven (kafka-clients), cada um exige configurações distintas: o producer requer, por exemplo, serializadores (key.serializer), enquanto o consumer utiliza desserializadores (key.deserializer).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "d6cb2d617dd2b5ef800de2abf776b651698e3103f66cc57469114b70193ba0b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação aos serviços de mensageria, webhooks e JSON.\n\nProvedores de API reversa devem usar WebSockets para enviar notificações em tempo real, dispensando filas ou mecanismos de retentativa com sistemas externos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "c7d5661911976ba833bc0c45b6ab3c47a5747665308dbf7117e42a8879fa1726",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, em relação aos serviços de mensageria, webhooks e JSON.\n\nO código JSON a seguir está de acordo com boas práticas de representação de dados de usuários, e pode ser utilizado diretamente, sem adaptações na integração entre front-end e banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 90,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "f59e210654a980419aa8e47cafbcf787e4e40b09f8eb6e18eaf64d9dfdac65c6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "{ “usuario”: { “id”: 12345, “nome”: “Maria Oliveira”, “ativo”: “true”, “permissoes”: [“admin”, “leitura”], “$ schema”:",
+   "enunciado": "“http://meuesquema.com/schema” }, “status”: true } Julgue os itens a seguir, a respeito de servidores de aplicação e ferramentas de versionamento.\n\nO comando git-cherry-pick aplica as alterações introduzidas por alguns commits existentes, sendo necessário, nesse caso, que a árvore de trabalho esteja limpa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "8aa839baf6032eb5581e429070e3c1a10e44342deee7b59b5d608cbc41344545",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "{ “usuario”: { “id”: 12345, “nome”: “Maria Oliveira”, “ativo”: “true”, “permissoes”: [“admin”, “leitura”], “$ schema”:",
+   "enunciado": "“http://meuesquema.com/schema” }, “status”: true } Julgue os itens a seguir, a respeito de servidores de aplicação e ferramentas de versionamento.\n\nUm realm no servidor Tomcat verifica a integridade de um arquivo ao comparar o seu resumo de mensagem com o do arquivo original.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "5861a0450849a13fdc721e8068e1c66213057cfe88ace2ef961d0c480b6b9f5a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de Ajax e TypeScript e seus frameworks, julgue os itens seguintes.\n\nO código a seguir, ao ser executado, apresentará number como resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 93,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "136db74d531a157e375f0ac38379030b0b3833eff3d234193af6dc7820b14cea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "let x: alk = “ABC”; x = 10; console.log(typeof x);\n\nO objeto XMLHttpRequest manipula somente dados em formato JSON.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 94,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "9c188624178d7696ec697e0093fce8a3dbaee22e0da99a555570e5d2871c7816",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, referentes a Python e Java.\n\nx = [10, 20, 30] y = x y += [60, 50, 40] print(x) print(y)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "686a9aadf1281e4a80d54e53102e835fabf7890577069f1b147be63592cd7f8f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": "O código Python precedente, ao ser executado, apresentará o resultado a seguir.",
+   "enunciado": "[10, 20, 30] [60, 60, 60]\n\nimport java.util.*; public class Prova { public static void main(String[] args) { Set<String> conjunto = new HashSet<>(); conjunto.add(“Java”); conjunto.add(“Python”); conjunto.add(“Javascript”); conjunto.add(“Java”); System.out.println(conjunto); } }",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "a5c494bdf1650ae0d681eb1cf41cf478e5f60785dd59bfea9f8a71c4e200a7c2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 3 (tj_pa_25_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O código Java precedente, ao ser executado, apresentará o resultado a seguir. [Java, Javascript, Python] <html> <table border=1> <tr> <td rowspan=2> abcd </td> <td colspan=2> efgh </td> </tr> <tr> <td> ijkl </td> <td rowspan=2> mnop </td> </tr> <tr> <td colspan=2> rstu </td> </tr> </table> </html> Com base no código precedente, em HTML 5, julgue o item seguinte, acerca dos conceitos de XML e de HTML.\n\nO código apresentará como resultado uma tabela com 3 linhas e 3 colunas: as linhas 1, 2 e 3 contendo 2, 3 e 2 elementos, respectivamente; e as colunas 1, 2 e 3 contendo 2, 3 e 2 elementos, respectivamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TJ_PA_25_SERVIDOR/arquivos/974BCB3ECE2FC89963D9FB7F28413DE2FD7947B199629C0C2D3DFADFB003C520.pdf",
+     "numero": 97,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 3",
+     "certame": "tj_pa_25_servidor"
+    }
+   ]
+  }
+ ]
+}

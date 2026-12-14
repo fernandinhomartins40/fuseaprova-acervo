@@ -1,0 +1,1355 @@
+{
+ "lote": "lote-1752",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+   "ano": 2023,
+   "orgao": "INPI 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF": {
+   "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+   "ano": 2023,
+   "orgao": "INPI 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "eb30c396189e993933359f4373f0dc020a1381c0392037afa7e453d88e0823a9",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relacionados a modelagem de dados.\n\nOs bancos de dados na nuvem podem seguir modelos de dados SQL e NoSQL; as suas principais desvantagens em relação ao banco de dados local são a privacidade e a segurança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "43ee2b0f532df687f2a4a2683dd866f1af061b4d6d7c941209a94d1c93ad9ba9",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relacionados a modelagem de dados.\n\nO fato de haver um campo de chave estrangeira com o valor NULL não viola a restrição de chave estrangeira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "50e9c268d8964663769d1a3f9fd1e58b9790bb898aad02cf5d0839be3b048698",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": "ALUNOS(ID,Nome,Endereço,Cidade,UF) DISCIPLINA(Cod_disciplina, Nome_diciplina, Carga_horaria)",
+   "enunciado": "Considerando que as tabelas precedentes façam parte de um banco de dados relacional, julgue os itens subsequentes.\n\nO comando a seguir está sintaticamente correto em PostgreSql.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "439d2cf92bffdad955d4f352318ac8725806dce1f60b238854bf7904b0a89d72",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "select count(_) total, Cidade, UF from ALUNOS group by Cidade, UF having nome like 'maria%' and count(_) > 5 order by count(_) desc;\n\nA seguir, é apresentado um exemplo de comando DDL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 73,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "bf81fb52a873879ae0df0ca873ae99f411e30f1107805c8d73e2bbac555f88be",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "DELETE TABLE DISCIPLINA WHERE Carga_horaria > 3;\n\nO comando DML a seguir está correto, pois a cláusula WHERE é opcional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "c0f1fd1ca22b5a645e0e0b9de567793c8c477f47feccb6e58c9e2dbd67c8fc86",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": "UPDATE ALUNOS SET Cidade=’Curitiba’, UF=’PR’;",
+   "enunciado": "Julgue os itens a seguir, que tratam de computação em nuvem.\n\nDos principais modelos de serviços de computação em nuvem, a infraestrutura como serviço (IaaS) é aquele que oferece o nível mais alto de controle sobre os recursos de TI, sendo, ainda, o mais semelhante aos recursos tradicionais de TI no local.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "4b08b2545dd2ae93af8a113ccbc7c50585a736c656164bccc40a4204ab745238",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": "UPDATE ALUNOS SET Cidade=’Curitiba’, UF=’PR’;",
+   "enunciado": "Julgue os itens a seguir, que tratam de computação em nuvem.\n\nEm computação em nuvem, a escalabilidade atende às demandas repentinas na carga de trabalho por um pequeno período, enquanto a elasticidade atende a um aumento estático da carga de trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "dd1bfb9e96c23a8b08601084263ca4af96a3c6b9936bd9e1aa33881c55c19ced",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos componentes centrais da arquitetura em nuvem, julgue os itens subsequentes.\n\nNa computação em nuvem, as plataformas de front-end contêm a infraestrutura do cliente, como recursos de computação, armazenamento e mecanismos de segurança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "7a54a983133f8c169ec5f19e6126bde90ba3b2c909d7e54c44a8ebb78fcc7743",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos componentes centrais da arquitetura em nuvem, julgue os itens subsequentes.\n\nUma zona de disponibilidade (AZ) é um conjunto de data centers de regiões distintas cuja finalidade é a de disponibilizar uma coleção de recursos em uma localização geográfica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "4e3b46dcff773845b1c540b057d4c62eecef78e5097185388c43cb97f3682c7a",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos componentes centrais da arquitetura em nuvem, julgue os itens subsequentes.\n\nNa computação em nuvem, uma região envolve a disponibilização de uma coleção de recursos em uma localização geográfica que pode afetar características como a latência, a qual será menor quanto mais próximo à região estiverem os clientes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "d7cefcdda22ad71ce74ef0d7b4af8a33f73e053dc69162206a152be0ca522e59",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito das características gerais de identidade, privacidade, conformidade e segurança na nuvem.\n\nA segurança da nuvem é compartilhada entre os provedores de serviço e os clientes, e as competências de cada um variam de acordo com o tipo de serviço oferecido; na plataforma como serviço (PaaS), por exemplo, os clientes são responsáveis por proteger tudo que está relacionado ao sistema operacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "073dcc2b3b96eb210ef76697d4b88281f40b2bd1beafa581f5fb470d71b7f7b1",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito das características gerais de identidade, privacidade, conformidade e segurança na nuvem.\n\nSASE (Secure Access Service Edge) é uma arquitetura de rede que, entre outros componentes, possui o acesso à rede zero-trust, o qual verifica as identidades dos usuários e confirma a segurança do dispositivo antes de conceder acesso às aplicações autorizadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "22ee1c12d1e90424347134db8664ecd1636d09854e05bf8dba1625a16da1edd7",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de gerência de riscos e sistema de gestão de continuidade de negócios (SGCN).\n\nA gestão de continuidade de negócios envolve prioritariamente os processos de análise de impacto no negócio, avaliação de risco e plano de contingência.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2b21d7fd5a8ead158a5fe5a9206cb59d7c5d844ec22f81c91257d0fad88df45a",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de gerência de riscos e sistema de gestão de continuidade de negócios (SGCN).\n\nNo gerenciamento de riscos, devem ser considerados os contextos externo e interno da organização, incluindo-se o comportamento humano e os fatores culturais locais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "eb5453f33490b5e2205612048da212e8c626a3aaee8ce0b54eb83ea9c40d0870",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de gerência de riscos e sistema de gestão de continuidade de negócios (SGCN).\n\nEm uma organização, as mudanças no contexto interno organizacional são os fatores responsáveis pela eliminação completa dos riscos ou alteração de sua configuração.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "7065e847e1946ab4ef7e911d6f707e6e3fc8ebbd3acff57f9ba473f4468d94ba",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de gerência de riscos e sistema de gestão de continuidade de negócios (SGCN).\n\nNa etapa de identificação de riscos, devem ser incluídos todos os riscos, com exceção dos das fontes que não estão sob seu controle, apontando-se as fontes de risco, áreas de impacto, as causas e possíveis consequências tangíveis ou intangíveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "8d1e69f4620dc39d8ca27f15de973b9b9b088d5d15bddca7b97f83de5dc5a633",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de gerência de riscos e sistema de gestão de continuidade de negócios (SGCN).\n\nEm um SGCN, a organização deve estabelecer as partes da organização a serem incluídas no sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c2a5dc7077c794ec3a026f4cd4e4e79b4fada3f89e51a24ecdba030f71646ca1",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a conceitos de ameaça, vulnerabilidade e impacto em sistemas de informação.\n\nSão exemplos de vulnerabilidade em segurança da informação nas empresas públicas brasileiras: falhas humanas; malware; ransomware e spyware.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "93a9874f57376ad939dbd4ef7e3647cebd4178452929b9e0622ca0cf1cf77915",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a conceitos de ameaça, vulnerabilidade e impacto em sistemas de informação.\n\nO impacto de um incidente de segurança da informação diz respeito às consequências de determinado evento que acomete a segurança dos ativos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "1225140c435e194cf12aeea5576f39ea0dfd8391eacf10395f6f043f1f04af99",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nO responsável pela transmissão, comutação ou roteamento de dados tem o dever de tratar de forma isonômica quaisquer pacotes de dados, e a eventual ocorrência de discriminação ou degradação no tráfego desses pacotes será regulamentada nos termos das atribuições conferidas ao Congresso Nacional pelo inciso IV do art. 84 da Constituição Federal de 1988, ouvidos o Comitê Gestor da Internet e a Agência Nacional de Telecomunicações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "4dc25944ed86d7f6bfc61e96741c016bc503f86412ce7fee0aac24850b12ac40",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nAs entidades privadas sem fins lucrativos que tenham recebido recursos públicos para a realização de ações de interesse público estão subordinadas, no que couber, à Lei n.º 12.527/2011 (Lei de Acesso à Informação).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "ba4f48bb9e273785fda3467824efd0d8c519774a5d3908b8032e18c469279518",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nO acesso às informações de interesse público exige a necessária solicitação do interessado, que deve ser dirigida ao gestor máximo do órgão detentor dessa informação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d5586f53f5e3de5c38c5c0d5d896f1671b71975ce8458cd321070998310f016d",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nPara efeitos da Lei de Acesso à Informação (Lei n.º 12.527/2011), documento é considerado como a unidade física de registro de informações, utilizada para materializar conhecimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "fc988be2d1bc051969107adb7aba5287a638563301d5ae71025a87fd94829f81",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nA proteção dos dados pessoais, que visa garantir a privacidade das pessoas, está prevista na Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais – LGPD) e na Lei n.º 12.965/2014 (Marco Civil da Internet).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "15a541fe8834b5476ef93b2d0418c43bec74ed1dbcdf0f26ccb5203d3308de4c",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nA proteção de dados pessoais é um dos princípios elencados na Política Nacional de Segurança da Informação (Decreto n.º 9.637/2018).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "9df0d73de1d875e0e2cc600ea4e5c5e26fce7b30083a65d83424990f11558adc",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a legislação acerca de privacidade e proteção de dados, julgue os itens a seguir.\n\nÉ permitido o tratamento de dados pessoais durante estudos realizados por órgãos de pesquisas, sendo obrigatória a anonimização desses dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "7b8972e33e0a85eb32dc166dfe55e0b2908d832e7cdcd5a6616053f186d55dc1",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": "Entre os serviços prestados pelo INPI, estão o registro de marca, o de patente e o de programa de computador. Considere que as empresas Alfa, Beta e Gama tenham solicitado, cada uma, apenas um dos serviços citados, que os serviços tenham sido diferentes para cada empresa e que haja prazos para as solicitações serem respondidas, sendo estes diferentes para cada tipo de serviço. Além disso, considere verdadeira cada proposição a seguir. I “A empresa Beta fez uma solicitação de registro de patente.” II “A solicitação de marca é respondida em 15 dias.” III “A solicitação da empresa Gama será respondida em 10 dias.”",
+   "enunciado": "Essas informações estão logicamente reunidas na tabela-verdade a seguir. Note que, se o relacionamento entre o elemento da linha e o da coluna for verdadeiro, a letra V aparecerá no cruzamento da relação. A letra F indica que o relacionamento é falso. serviço prazo registro registro de registro 10 15 30 de programa de de marca dias dias dias patente computador Alfa F empresa Beta F V F Gama F V 10 dias F prazo 15 dias V F F 30 dias F A partir dessa situação hipotética, bem como considerando a tabela-verdade precedente e seu completo preenchimento, julgue os itens que se seguem.\n\nA proposição “A solicitação da empresa Beta será atendida no prazo de 30 dias, e a empresa Alfa solicitou o registro de programa de computador.” é verdadeira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "5a19e90f5aacec2c936944311656a2e2bc8797ef153fc55ccee41f181840ddcb",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": "Entre os serviços prestados pelo INPI, estão o registro de marca, o de patente e o de programa de computador. Considere que as empresas Alfa, Beta e Gama tenham solicitado, cada uma, apenas um dos serviços citados, que os serviços tenham sido diferentes para cada empresa e que haja prazos para as solicitações serem respondidas, sendo estes diferentes para cada tipo de serviço. Além disso, considere verdadeira cada proposição a seguir. I “A empresa Beta fez uma solicitação de registro de patente.” II “A solicitação de marca é respondida em 15 dias.” III “A solicitação da empresa Gama será respondida em 10 dias.”",
+   "enunciado": "Essas informações estão logicamente reunidas na tabela-verdade a seguir. Note que, se o relacionamento entre o elemento da linha e o da coluna for verdadeiro, a letra V aparecerá no cruzamento da relação. A letra F indica que o relacionamento é falso. serviço prazo registro registro de registro 10 15 30 de programa de de marca dias dias dias patente computador Alfa F empresa Beta F V F Gama F V 10 dias F prazo 15 dias V F F 30 dias F A partir dessa situação hipotética, bem como considerando a tabela-verdade precedente e seu completo preenchimento, julgue os itens que se seguem.\n\nA proposição “A empresa Alfa solicitou o registro de programa de computador.” é verdadeira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "200f498ef27c5ecea961d06265d5b193a1412eef758af13653543371d885253a",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de contagem, probabilidade e teoria de conjuntos, julgue os itens a seguir.\n\nConsiderando-se que os pedidos de registro de patentes diariamente recebidos pelo INPI tenham um número de protocolo e que um atendente disponha de 6 números de protocolo para registrar 3 pedidos, é correto afirmar que esse atendente terá 15 maneiras diferentes de protocolar os pedidos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "f26d388bcaddae633635c320fca8a2640521ac5f6dc440de28b4697cb025b7a0",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de contagem, probabilidade e teoria de conjuntos, julgue os itens a seguir.\n\nSuponha que, em uma amostra de 250 processos protocolados no INPI por variadas empresas, tenha-se verificado que havia 150 pedidos de registro de patente, 120 pedidos de registro de marca e 110 pedidos de registro de programa de computador: 50 pedidos eram de registro de patente e de programa de computador; 90 pedidos eram de registro de patente e de marca; 40 pedidos eram de registro de marca e de programa de computador; e 30 pedidos eram de registro de patente, de marca e de programa de computador. Com base nessa situação hipotética, é correto concluir que a quantidade de processos em que se pedia somente o registro de patente é igual a 40 e que a quantidade de processos em que se pedia somente o registro de marca é igual a 20.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2e36c4f2b0968330858b2f716963ddf7018d0967b1194db71618743cf63bbd62",
+   "cargos": [
+    "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de contagem, probabilidade e teoria de conjuntos, julgue os itens a seguir.\n\nConsidere que, em 2019, a Diretoria de Patentes (DIRPA) do INPI tenha iniciado um projeto de combate ao backlog (fila de solicitações), para a redução da quantidade de pedidos de patente de invenção, que, em agosto de 2019, havia cerca de 149 mil pedidos de patente e que, em novembro de 2023, havia cerca de 4.200 pedidos restantes. Nesse caso, a probabilidade de um pedido de patente ainda ter aguardado atendimento ao término do mês de novembro de 2023 é inferior a 3%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_CC2_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS COMPLEMENTARES – CARGOS 9, 10 E 11",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b24a503094dd56a79c2fd3cecc5af489322ce0731d6993cf67b96fc659641380",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do planejamento estratégico organizacional, julgue os itens subsecutivos.\n\nO mapa estratégico consiste na representação textual e na descrição pormenorizada da concepção das estratégias de uma organização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "ff257fbb56525695ce5bb3284266cd2355eeb724d2aab840e5bc2463da56ff8a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do planejamento estratégico organizacional, julgue os itens subsecutivos.\n\nA análise do ambiente interno tem por intuito identificar as qualidades e as deficiências da organização, isto é, os seus pontos fortes e fracos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "b98980dfaca82c24d604216f60310ad9be4f454fbf58abb85d3b013e331fc7ef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do planejamento estratégico organizacional, julgue os itens subsecutivos.\n\nComo exemplos de oportunidades para a organização estão o advento de novos concorrentes e a introdução, no ambiente externo, de novas tecnologias de difícil adoção e alto investimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "479093444319f2c12f2604d61c5b83b3e0b085c2a2cf423c9c6de8ef43ad232a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do planejamento estratégico organizacional, julgue os itens subsecutivos.\n\nImpulsionar a inovação por meio da propriedade industrial pode ser entendido como a missão do INPI.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "8800a60645418fe0b9d9b3e17085fe6f6b8e727f9096cf9b86ef4b8d3e0aba6b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a BSC (balanced scorecard), julgue os itens seguintes.\n\nO investimento em qualificação dos empregados (avaliado pela relação reais/empregado) é exemplo de indicador na perspectiva de aprendizado e crescimento organizacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "b117ce27f531f5897fe1efd7254f24e3a0af7a6bca60ddb690c4a7042af4e8b2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a BSC (balanced scorecard), julgue os itens seguintes.\n\nNa perspectiva dos clientes, são identificados e mapeados os processos críticos organizacionais que causam o maior impacto na satisfação dos consumidores e na obtenção dos objetivos financeiros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "ab3b543c487e5a8306d92c6df4a4ff0baff234595f4e20c5f6d84bb431ab2ac5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos à gestão de pessoas.\n\nNo processo de racionalização, após o recebimento de um feedback, o ideal é que o empregado reflita sobre seus pontos fortes e fracos com vistas a melhorar seu desempenho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "66187f59e55c17beaa4d4052dbc2ed09754654c6126b9b43286e1b474e893a67",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos à gestão de pessoas.\n\nConsoante o modelo contingencial, o desenho do cargo organizacional encerra-se na análise da variedade das habilidades exigidas, na autonomia do ocupante para executar o trabalho e na sua identificação com a tarefa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "cacb3d9914c1a4887208886bcb4c271ee0721c93e972f92a375ae7418882fc62",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 1 (inpi_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos à gestão de pessoas.\n\nA política salarial equitativa está relacionada ao pagamento proporcional ao esforço, à habilidade e à capacidade profissional do empregado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/INPI_23/arquivos/930_INPI_001_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 1",
+     "certame": "inpi_23"
+    }
+   ]
+  }
+ ]
+}

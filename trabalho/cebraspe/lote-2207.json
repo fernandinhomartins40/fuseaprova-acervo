@@ -1,0 +1,1407 @@
+{
+ "lote": "lote-2207",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+   "ano": 2022,
+   "orgao": "POLC/AL 2022",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+   "ano": 2022,
+   "orgao": "POLC/AL 2022",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "43139f50d6a03645a95be1cc3a0118686ee05af819afd78322677b9e788d2cab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "select P.CPF, P.NOME from POLITEC.PESSOA P where P;CPF exists (select C.CPF from POLITEC.CRIME C where C.CPF=P.CPF and C.TIPO = ‘HEDIONDO’);",
+   "enunciado": "A respeito de sistemas operacionais, julgue os itens subsecutivos.\n\nO sistema de arquivos NTFS apresenta limitações quanto ao nome de cada arquivo e permite a diferenciação entre letras maiúsculas e minúsculas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "b0fc8305116f0f972a7c6530d8d7c3ca017a536a571e4712b3f88c282a896c5c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "select P.CPF, P.NOME from POLITEC.PESSOA P where P;CPF exists (select C.CPF from POLITEC.CRIME C where C.CPF=P.CPF and C.TIPO = ‘HEDIONDO’);",
+   "enunciado": "A respeito de sistemas operacionais, julgue os itens subsecutivos.\n\nA memória virtual é indicada para processamento sem multiprogramação, já que o sistema operacional não consegue gerenciar as múltiplas partes do mesmo programa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "00214f8fae15d0c5496bdec369f3a34659cd8c7db024ef94487f03acbc04c93d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "select P.CPF, P.NOME from POLITEC.PESSOA P where P;CPF exists (select C.CPF from POLITEC.CRIME C where C.CPF=P.CPF and C.TIPO = ‘HEDIONDO’);",
+   "enunciado": "A respeito de sistemas operacionais, julgue os itens subsecutivos.\n\nRegistro lógico e registro físico são expressões sinonímicas que representam um conjunto de informações armazenadas em um arquivo no computador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "7e074bd5bf80e0e75fd3ff0451c0c23721970cbfc1b16412ca1e2ce060b45c05",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "select P.CPF, P.NOME from POLITEC.PESSOA P where P;CPF exists (select C.CPF from POLITEC.CRIME C where C.CPF=P.CPF and C.TIPO = ‘HEDIONDO’);",
+   "enunciado": "A respeito de sistemas operacionais, julgue os itens subsecutivos.\n\nO sistema Linux possibilita atribuir permissões de acesso diferentes em um mesmo diretório para distintas categorias: usuário dono, grupo dono do arquivo e demais usuários.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "b461b0c35864bb547c87157aa1da56510dc2eebc1a0d4b96708d66d6e7a1b22b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "select P.CPF, P.NOME from POLITEC.PESSOA P where P;CPF exists (select C.CPF from POLITEC.CRIME C where C.CPF=P.CPF and C.TIPO = ‘HEDIONDO’);",
+   "enunciado": "A respeito de sistemas operacionais, julgue os itens subsecutivos.\n\nSistemas monousuários são utilizados por apenas um usuário por vez e permitem o intercâmbio entre usuários diferentes, porém em momentos distintos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "ce77ba46df0d403a5f866495d643b79e9fc48133a374628d30ff8f081dcf8c21",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue o próximo item, a respeito de tipos de dados elementares e estruturados.\n\nEm uma estrutura de dados tipo lista, o elemento eliminado do conjunto é o mais recentemente inserido. A lista implementa uma política em que o último a entrar é o primeiro a sair.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "0a767843ca2fddf340587f45d78bbb5b3a1f3ef29ad536ca67febdd0996f6fba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue o item a seguir, acerca de funções e procedimentos.\n\nAs funções executam um ou mais comandos e sempre retornam um resultado para quem fez uma chamada à função.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "44d374295539ca60411cfca2abd0750f7052d063e23d7532212b7657caebf8d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue o próximo item, no que se refere a estruturas de controle de fluxo.\n\n// codigo 1 i = 1 fim = 7 enquanto i < fim faça escreva(i) i = i + 1 fim enquanto depois = i",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "beff3ca9fb93977a6da036993b74cf0c9f0ccbd895b2ec81c85fa552bcd7a9d1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "// codigo 2 fim = 6 i = 0 enquanto i < fim faça i = i + 1 escreva(i) fim enquanto depois = i\n\nConsiderando a estrutura precedente, é correto afirmar que o código 1 e o código 2 apresentam o mesmo resultado.",
+   "enunciado": "Julgue os itens subsequentes, no que concerne a montadores, compiladores, ligadores e interpretadores.\n\nCompilador é um software para criar aplicações que combinam ferramentas comuns de desenvolvimento em uma única interface gráfica de usuário. Esse programa ajuda os desenvolvedores na criação de novas aplicações de forma rápida, já que os vários utilitários não precisam ser ajustados e integrados manualmente durante a configuração.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "48420d23f59708ebb31747205e4b8235599b0bb2f05930a68810adc7dc91c873",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": "// codigo 2 fim = 6 i = 0 enquanto i < fim faça i = i + 1 escreva(i) fim enquanto depois = i\n\nConsiderando a estrutura precedente, é correto afirmar que o código 1 e o código 2 apresentam o mesmo resultado.",
+   "enunciado": "Julgue os itens subsequentes, no que concerne a montadores, compiladores, ligadores e interpretadores.\n\nA expressão A*(B+(C*(D+(E*(F+G))))) tem como equivalente, em notação polonesa, A B C D E F G + * + * + *.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "0f68677a0518b3912fb3ee31386128dd6d26806d5e32fd516025e7ee629d974f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nO DNS (domain naming system) utiliza um esquema hierárquico de atribuição de nomes com base no domínio e um sistema de bancos de dados distribuídos para mapear nomes de hosts em endereços IP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "05e47d2610386c893a489ef5022c2675041abf4ddd0bd3700ffdd7cd379b6754",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nO servidor proxy atribui a cada sub-rede um único endereço IP para tráfego de internet, e dentro da sub-rede todo computador obtém um endereço TCP/IP, que é usado para roteamento do tráfego interno.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "f6e0ac2ec7e1095632cdb52fe82b7d0e8728740a2ff895ee33b134f6082cb4e0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nEm uma rede ponto a ponto (peer to peer) de computadores, que não depende de servidores interconectados, cada ponto torna-se tanto um cliente quanto um servidor, possibilitando a troca de informações entre si ou até mesmo compartilhando periféricos conectados à rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "60ddb217102b1f30a7987a70ec4f4c67097639a1f1f5a7444ce9c7df80f781af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nOs modelos DTN (delay-tolerant network, ou disruption-tolerant network) são utilizados para se gerenciar os pacotes de mensagens quando eles crescem nos roteadores, sem o descarte de pacotes, e cabe à camada de transporte receber feedback da camada de rede e diminuir a taxa de tráfego enviado para a rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "33a62ee6047ada43a14f1185f350c464c974393414c47521958e98249a0273fe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nNo modelo de referência OSI (open systems interconnection), a camada de transporte determina o tipo de serviço a ser fornecido à camada de sessão e aos usuários da rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 101,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "7eaeb859e7b1e5bf5ca486981d5cb9257203a79a19634e0836034bf22fab33a7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nO SMTP é um protocolo usado quando acontece um evento inesperado durante o processamento do pacote em um roteador, que é relatado ao transmissor pelo protocolo de mensagem de controle da internet.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c90a37f627384833acebbffd87c11b7cb32e6ac2c520c69691d97c1f1de66320",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nO roteamento por QoS (quality of service), o qual se refere ao ajuste pelo qual se escolhe uma rota diferente para o fluxo que tenha capacidade em excesso, objetiva controlar a rede wi-fi, priorizando-se o sinal a determinados usos e dispositivos, de modo a assegurar que a rede wi-fi não fique sobrecarregada quando utilizada por vários usuários.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 103,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "966b4aafbff5c28a2d6bc5cb7d9ef2cbebd33fed96c03764f4acaea2a1c2b8cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de comunicação de dados e assuntos correlatos, julgue os itens que se seguem.\n\nA utilização de um hub é a solução mais adequada e menos dispendiosa para se aperfeiçoar o sinal de uma rede e segmentá-la.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "097e7f3f7e5abee091a8144851c962ff2998656840f5f29a7f7d0560d9ca50bd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de criptografia.\n\nO pilar base da assinatura digital é prover confidencialidade da mensagem, que, uma vez assinada, não pode ser decifrada, bem como o texto não pode se obtido às claras, tendo-se, assim, a confidencialidade garantida.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "8927b32455060dc5c5198a0b4e3c0415a872c50bf07838c3a1a60df3e9fe007a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de criptografia.\n\nNa cifração utilizando-se algoritmos simétricos de bloco, uma cifra de bloco processa o texto de entrada (às claras) como entrada em blocos de tamanho fixo e produz um bloco de texto cifrado usando como referência o tamanho da chave empregada, variando o tamanho de cada bloco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "64a4699d40bd0e2efb8e0fd05832fa4e772bc688d9de5e05373d65cda2c70fd6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de criptografia.\n\nEm uma hipotética troca de mensagens, para o emissor criar sua assinatura digital, ele deve aplicar uma função de hash para a mensagem a ser enviada e cifrar o código de hash com sua chave pública. Nesse caso, se a validação de hash for realizada, o receptor terá certeza de que a mensagem foi enviada pelo emissor, uma vez que será impossível alterar a mensagem sem alterar o hash, pois, uma vez alterada, não é mais possível autenticá-la em termos de origem e de integridade de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "21e87c5a83928c415a4ce53a500dbd93b202cd5c9ed183fc31e7734bf3ae4ed3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de criptografia.\n\nA esteganografia visa ocultar informação, de modo que a mensagem é embutida em uma imagem, por exemplo, fazendo-se pensar que não há nada oculto, por meio da alteração do bite menos significativo de cada byte de cada pixel, para ocultar as partes da mensagem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "918fd31ab10bed87a27e23a744ab89e1cb74aaf9b0121c3cc6c5441224bf9e1b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de criptografia.\n\nSHA-1 e MD5 são exemplos de funções hash. O primeiro produz um valor de hash de 160 bites, com tamanhos de bloco de 512 bites; e o segundo tem comprimento de hash de 128 bites.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "97fc47444853abd086fbbefd3b6b56b71992cf14a0bd08445ec46b3d0a2e8d13",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nA confidencialidade trata da proteção de dados contra ataques passivos e envolve mecanismos de controle de acesso e criptografia.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "ebb8a018c02230b0c3e0928830844f208b851bcd325873dff283becac1f240d8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nA análise qualitativa de riscos utiliza a valoração financeira dos ativos, para gerar a escala de probabilidade de ocorrência de determinado risco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "f6c6b9a754ad4428987a8a48b808501eb93b781f6f80dc6f3ceab565dd30dc47",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nAs decisões acerca da retenção do risco são tomadas com base na inclusão, na exclusão ou na alteração de controles, para se reduzir o risco, conforme a norma aplicável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "48ee6bf9edf6187f2410e6dbc0513d4f462621665558a09f046a90b077c17796",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nNo contexto da prevenção de incidentes relacionados a vulnerabilidades e ataques a sistemas computacionais, é na etapa de avaliação de riscos que são tomadas as decisões para gerenciamento do risco, mediante controles de prevenção e detecção.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 113,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "f2b117bfa59722030e01ed631b09ff60d2075810803f8b75e5270d361c1eca67",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nA análise de impacto do negócio (business impact analysis – BIA) objetiva identificar vulnerabilidades e fornecer material para o estabelecimento de estratégias de enfrentamento de riscos potenciais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "19e3ea233e141a9f20e38769e113640d4f133ad008c12a6e9f0679acef0eddf2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de segurança da informação e com base nas normas da ABNT aplicáveis à temática, julgue os próximos itens.\n\nO conjunto de segurança IPSec adiciona cabeçalhos aos protocolos IPv4 e IPv6 para criptografar os pacotes IP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "a7db8d5528c8d59dd606b53187b3150628ac2b093ed7903c5580686f5cc0e237",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue os itens seguintes.\n\nConforme o PMBOK, termo de abertura é o documento que formaliza o projeto, estabelecendo suas premissas e seus objetivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "3b3078f3deeae9cb5abff585b3b5b0f714a48e6d1b31d7eb37b6a20396a072a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue os itens seguintes.\n\nO grande diferencial do ITIL v4, em relação às demais versões, é basear-se somente na entrega de valor para os clientes, o que otimiza o gerenciamento de serviços de TI na organização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "f4b751dcfadb5491b12c07a8ebce0c1aeca4d989495036c1d6f5ea8dcc348dac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue os itens seguintes.\n\nO surgimento do ITIL v4 teve como objetivo viabilizar às empresas uma jornada de transformação digital.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "4913b055ed540e2d94cc87492ec3d27219b5144d9a11a1f911c31a08e3d35041",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue os itens seguintes.\n\nO processo denominado de monitoramento do desempenho e da conformidade gerenciado tem como propósito prover transparência do desempenho e conformidade, bem como dirigir o atingimento dos objetivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 119,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "6278da12a1d88af5793f9bf5fb3e7579b16b4796226d5e9e1e7098609443fb4a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue os itens seguintes.\n\nOs processos designados como mudanças de TI gerenciadas e segurança gerenciada pertencem ao domínio EDM (assegurar, dirigir e monitorar).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_002_01.PDF",
+     "numero": 120,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "77528840afc63309b73f0dbbacab060b7ab7ed2d71bbd7dfb24742cdae81f22f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das técnicas de biologia molecular, julgue os itens a seguir.\n\nO emprego do Sybr Green I é plenamente vantajoso, uma vez que esse corante liga-se a qualquer DNA dupla-fita.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "ad98f899fc03edcf02dbdeac8945cf0cc07ce91407ca8eca73578a02fb8f0f8b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das técnicas de biologia molecular, julgue os itens a seguir.\n\nA reação em cadeia da polimerase (PCR) permite reproduzir in vitro um grande número de moléculas de DNA iguais, a partir de uma pequena amostra de sangue, osso, pele, esperma, pelos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "ba27ebc16835adc7af4f0c2903afa26e75b3184a7681385a25c16eb193c98565",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das técnicas de biologia molecular, julgue os itens a seguir.\n\nEmbora a técnica de PCR seja bastante utilizada nos diagnósticos de doenças infecciosas causadas por fungos, vírus e protozoários, ela é dispensável para os casos de diagnóstico de câncer, por limitar-se a estudos com DNA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "af842fa6cc663059a58cbf9dee0f3a0a4a8e1b31e14d3bb25f63fa52c69f9456",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das técnicas de biologia molecular, julgue os itens a seguir.\n\nA PCR em tempo real, uma evolução da PCR, permite tanto quantificar a intensidade de fluorescência mediante o emprego de Sybr Green I intercalando o DNA, como relacionar essa intensidade à quantidade de moléculas de DNA amplificadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "d9cadb87f7505fe5ed3cc89f91f49c55877781c3723f661e7ef0ac569b9e2b4f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das técnicas de biologia molecular, julgue os itens a seguir.\n\nO cDNA pode ser obtido mediante a reação da transcriptase reversa; e os níveis do acúmulo de transcritos (mRNA) podem ser relativamente quantificados por meio da PCR em tempo real usando o cDNA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "2a6a0e9619eeaf7ae373b1433f49efa3b229ddc535051e3ba2f182668d0bee50",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (polc_al_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Agente etiológico da amebíase, a E. histolytica é considerada a segunda causa de mortes por parasitose, caracterizando-se como um importante problema de saúde pública. Acerca desse tema e de aspectos pertinentes à parasitologia, julgue os itens seguintes.\n\nA E. histolytica pode apresentar-se de quatro formas: trofozoíta ou forma vegetativa, cisto ou forma de resistência, pré-cisto e metacisto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/POLC_AL_22/arquivos/701_POLC_AL_003_01.PDF",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "polc_al_22"
+    }
+   ]
+  }
+ ]
+}

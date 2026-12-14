@@ -1,0 +1,1835 @@
+{
+ "lote": "lote-567",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+   "ano": 2025,
+   "orgao": "SEFAZ SE 25 AUDITOR",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+   "ano": 2025,
+   "orgao": "SEFAZ SE 25 AUDITOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e4ccfc54fc3032747707138053b5ff24b111154dfb027b68dc889dc3719db404",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Alguns algoritmos de mineração de dados requerem que os atributos sejam categóricos, o que impossibilita o uso direto de dados numéricos. Para contornar essa limitação, pode-se aplicar a discretização. Acerca desse processo, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A discretização não é recomendada para atributos contínuos, pois reduz a capacidade dos algoritmos de aprender padrões úteis."
+    },
+    {
+     "letra": "B",
+     "texto": "A discretização baseada em histograma utiliza os intervalos de frequência do histograma para segmentar os dados, e os valores são substituídos conforme a faixa em que se encontram."
+    },
+    {
+     "letra": "C",
+     "texto": "A discretização baseada em entropia é uma função linear por meio da qual se busca maximizar o ganho de informação ao se dividir o conjunto de dados, obtendo-se intervalos com maior relevância para classificação."
+    },
+    {
+     "letra": "D",
+     "texto": "A discretização por agrupamento atribui aleatoriamente os valores do atributo numérico a grupos fixos, sem levar em conta critérios ou similaridades entre os dados."
+    },
+    {
+     "letra": "E",
+     "texto": "A técnica de encaixotamento (binning) substitui os valores de um atributo por limites máximos e mínimos arbitrários, desconsideradas a média e a mediana."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a25dbcfb808f9a11e3140a76199af759dd4b7b786c282e4609371673b6ef4ee5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito ao fenômeno de sobreajuste (overfitting), assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O sobreajuste ocorre quando um modelo preditivo é avaliado por seu desempenho em exemplares não utilizados no treinamento, o que resulta em avaliações positivas."
+    },
+    {
+     "letra": "B",
+     "texto": "Modelos que se sobreajustam não representam os dados de treinamento com total fidelidade, o que resulta em avaliações ruins para todos os tipos de exemplares."
+    },
+    {
+     "letra": "C",
+     "texto": "O sobreajuste é um fenômeno benéfico, pois garante que o modelo preditivo seja altamente preciso tanto para dados de treinamento quanto para novos exemplares."
+    },
+    {
+     "letra": "D",
+     "texto": "O sobreajuste ocorre apenas quando o conjunto de dados de treinamento é muito pequeno, podendo ser solucionado com a sintonização manual dos parâmetros do modelo."
+    },
+    {
+     "letra": "E",
+     "texto": "Modelos que se sobreajustam representam os exemplares de treinamento com alta fidelidade, mas perdem desempenho quando aplicados a novos exemplares, o que resulta em avaliações ruins."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 102,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "cfc16da21bd4318706cd67ca4089f545629d628896cf67f23f6f58739216c95a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o contexto da mineração de dados, assinale a opção correta a respeito do funcionamento e das características das árvores de decisão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A impureza de uma partição em uma árvore de decisão será considerada maior quanto mais homogênea ela for em relação às classes dos exemplares."
+    },
+    {
+     "letra": "B",
+     "texto": "Por não serem adequadas a atributos numéricos, as árvores de decisão são utilizadas de forma exclusiva para atributos categóricos."
+    },
+    {
+     "letra": "C",
+     "texto": "Cada caminho de uma árvore de decisão — do nó-raiz até uma folha — representa um conjunto de decisões aleatórias aplicadas ao conjunto de treinamento."
+    },
+    {
+     "letra": "D",
+     "texto": "A interpretação de uma árvore de decisão não é recomendada para justificar decisões, pois o modelo resultante tende a ser opaco e de difícil compreensão."
+    },
+    {
+     "letra": "E",
+     "texto": "A árvore de decisão pode ser percorrida por um exemplar de teste desde a raiz até uma folha; as decisões são tomadas com base nos atributos, gerando-se uma classificação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 103,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "45f40aaf16143e9d1501e14ffeb6a30ad3824c7e8940353df78d66202d5df9a2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a aplicação do algoritmo Apriori sobre um conjunto de dados transacionais, assinale a opção correta no que concerne aos conceitos envolvidos na geração de regras de associação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O total de itens frequentes depende exclusivamente da quantidade de regras geradas."
+    },
+    {
+     "letra": "B",
+     "texto": "A confiança de uma regra mede a proporção de transações que contêm o antecedente e também o consequente em relação ao total de transações que contêm apenas o antecedente."
+    },
+    {
+     "letra": "C",
+     "texto": "O total de regras geradas é sempre igual ao número de itens frequentes multiplicado pela confiança mínima."
+    },
+    {
+     "letra": "D",
+     "texto": "O suporte de uma regra é calculado como a razão entre o número de regras geradas e o total de itens frequentes."
+    },
+    {
+     "letra": "E",
+     "texto": "O algoritmo Apriori não leva em consideração o valor mínimo de suporte ao gerar os conjuntos frequentes, mas sim a confiança das regras."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "9df06f743b17cd675b0ef5817eed15f45a2ebfc3304312ebb04155525bfbc05f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente apresentada uma limitação do particionamento final produzido pelo algoritmo k-means.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inaplicabilidade para grupos com formato aproximadamente esférico e de tamanhos variados"
+    },
+    {
+     "letra": "B",
+     "texto": "exigência de que os dados de entrada estejam previamente rotulados"
+    },
+    {
+     "letra": "C",
+     "texto": "imutabilidade do resultado final, independentemente da inicialização dos centroides"
+    },
+    {
+     "letra": "D",
+     "texto": "não utilização de medidas de distância, como a euclidiana, para o cálculo da similaridade entre pontos e centroides"
+    },
+    {
+     "letra": "E",
+     "texto": "necessidade de que o número de grupos (k) seja definido antes da execução do algoritmo"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 105,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "8dacbfa0f8804b5c91c9ecc7a332fafe8b91550eced6f12e659b1c2260ffd0f5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O uso de big data no setor jurídico tem-se mostrado promissor na identificação de padrões em jurisprudências e na otimização de processos. Considerando os 5 Vs do Big Data e a aplicação dessa tecnologia ao setor jurídico, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A correlação entre volume e veracidade é o desafio mais comum e mais crítico enfrentado por analistas jurídicos que utilizam o Big Data, pois a grande quantidade de informações não garante sua precisão, e a falta de padronização em documentos oficiais exige um esforço significativo para se garantir a confiabilidade dos dados."
+    },
+    {
+     "letra": "B",
+     "texto": "A variedade de documentos digitais e o alto volume de processos judiciais são facilmente superados por sistemas de big data, o que torna a análise de dados jurídicos um processo direto e automatizado."
+    },
+    {
+     "letra": "C",
+     "texto": "A velocidade na geração de novas leis e decisões e o ritmo com que novas informações jurídicas são disponibilizadas podem tornar rapidamente desatualizadas as ferramentas de análise de Big Data, o que exige atualizações constantes, sendo o principal desafio para a aplicação dessa tecnologia no meio jurídico."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma vez garantidas a veracidade e a autenticidade das fontes oficiais, os demais Vs são desafios tecnológicos secundários no âmbito da aplicação do big data ao setor jurídico."
+    },
+    {
+     "letra": "E",
+     "texto": "O valor é o V menos importante no setor jurídico, pois as análises de Big Data sempre geram insights valiosos que justificam o alto custo de aquisição e manutenção dos sistemas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "b229a649c57574fc4f5a2fab955fa929e219499256538ed403e3f31c063f51c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "arrecadação município (R$ milhões) A 12,4 B 15,2 C 18,0 D 14,7 E 20,3\n\nConsiderando os dados apresentados na tabela precedente, relativos à arrecadação de ISS de cinco municípios em determinado mês, assinale a opção em que é apresentada uma interpretação correta das medidas descritivas da amostra (média, mediana e desvio padrão).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A mediana da amostra é menor que a sua média, o que indica que a maioria dos municípios arrecada valores abaixo da média e sugere uma possível assimetria positiva (distribuição assimétrica à direita)."
+    },
+    {
+     "letra": "B",
+     "texto": "A média e a mediana da amostra são iguais, o que indica uma distribuição perfeitamente simétrica da arrecadação entre os municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "O desvio padrão baixo indica que os dados são muito dispersos, o que dificulta a definição de políticas fiscais homogêneas."
+    },
+    {
+     "letra": "D",
+     "texto": "A média da amostra é de aproximadamente R$ 16,1 milhões, o que indica que os municípios têm arrecadação próxima e pouca variação."
+    },
+    {
+     "letra": "E",
+     "texto": "O desvio padrão elevado sugere que a arrecadação é muito homogênea entre os municípios."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "7ac6b404943b9ab0d58a95fc6ddfe9a8b08ab9423a33aecb82d0a2a9e78be200",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Caso se pretendesse representar, em um relatório técnico, a relação entre duas variáveis quantitativas de determinado estado — o volume de arrecadação tributária e o número de fiscalizações realizadas —, seria mais adequado o uso de um gráfico de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gantt, que ilustraria as etapas e a duração de um processo de fiscalização."
+    },
+    {
+     "letra": "B",
+     "texto": "pizza, que mostraria a proporção de arrecadação por tipo de tributo (ICMS, IPVA, entre outros impostos) em determinado ano."
+    },
+    {
+     "letra": "C",
+     "texto": "linhas, que demonstraria a evolução da arrecadação de determinado tributo ao longo de cinco anos."
+    },
+    {
+     "letra": "D",
+     "texto": "dispersão, que exibiria a correlação entre o volume de arrecadação tributária e o número de fiscalizações realizadas."
+    },
+    {
+     "letra": "E",
+     "texto": "barras, que compararia o volume de arrecadação tributária entre diferentes regiões do estado."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 108,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "5e8e18d29007ab6613fa074bbab77c08218c7bf87b417a0ab909b917048a43b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um analista de dados da Secretaria de Fazenda do estado\nX recebeu a incumbência de consolidar dados de repasses intergovernamentais no Microsoft Excel. Com a finalidade de assegurar a consistência e a qualidade dos dados, o analista deve aplicar técnicas de limpeza e transformação.\n\nNessa situação hipotética,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "para verificar se o nome de um município em uma tabela de referência corresponde a um código específico, o analista pode usar a função PROCV combinada com SE, que retorna o nome do município ou uma mensagem de erro caso o código não seja encontrado."
+    },
+    {
+     "letra": "B",
+     "texto": "para converter uma coluna de datas armazenadas como texto (por exemplo, 2023-01-15) em formato de data reconhecido pelo Excel, o analista só poderá usar a função DATA.VALOR se o texto estiver no formato DD/MM/AAAA."
+    },
+    {
+     "letra": "C",
+     "texto": "para identificar valores únicos em uma coluna de repasses, o analista pode criar uma tabela dinâmica, que só exibirá valores únicos se os dados forem previamente ordenados por ordem alfabética."
+    },
+    {
+     "letra": "D",
+     "texto": "para identificar registros duplicados em uma coluna de códigos de municípios, o analista pode usar a função CONT.SE combinada com formatação condicional, mas essa técnica só funciona se a coluna contiver apenas valores numéricos."
+    },
+    {
+     "letra": "E",
+     "texto": "para combinar valores de duas colunas, como um município e seu respectivo estado, em uma única célula no formato município  estado, o analista pode usar a função CONCATENAR, que, entretanto, não permite incluir um delimitador personalizado, como o hífen."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "12465bf8dd26ca6dc5b9141f0652f3b5940d33fd807abb0393e79ee242b925da",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE empresas (id_empresa INT PRIMARY KEY, nome_empresa VARCHAR(100), cnpj VARCHAR(18)); CREATE TABLE auditorias (id_auditoria INT PRIMARY KEY, id_empresa INT, data_auditoria DATE, FOREIGN KEY (id_empresa) REFERENCES empresas(id_empresa));\n\nA partir das tabelas precedentes, referentes a empresas em que foram realizadas auditorias, assinale a opção em que a consulta SQL apresentada retorna corretamente a lista de empresas que foram objeto de nenhuma ou de apenas uma auditoria no ano de 2025.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT e.id_empresa, e.nome_empresa FROM empresas e LEFT JOIN auditorias a ON e.id_empresa = a.id_empresa WHERE a.data_auditoria >= '2025-01-01' AND a.data_auditoria <= '2025-12-31' GROUP BY e.id_empresa, e.nome_empresa HAVING COUNT(*) <= 1"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT e.id_empresa, e.nome_empresa FROM empresas e LEFT JOIN auditorias a ON e.id_empresa = a.id_empresa AND a.data_auditoria BETWEEN '2025-01-01' AND '2025-12-31' GROUP BY 1, 2 HAVING COUNT(a.id_auditoria) <= 1"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT e.id_empresa, e.nome_empresa FROM empresas e INNER JOIN auditorias a ON e.id_empresa = a.id_empresa AND a.data_auditoria BETWEEN '2025-01-01' AND '2025-12-31' GROUP BY e.id_empresa, e.nome_empresa HAVING COUNT(*) <= 1"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT e.id_empresa, e.nome_empresa FROM empresas e LEFT JOIN auditorias a ON e.id_empresa = a.id_empresa GROUP BY e.id_empresa, e.nome_empresa HAVING COUNT(*) <= 1"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT e.id_empresa, e.nome_empresa FROM empresas e LEFT JOIN auditorias a ON e.id_empresa = a.id_empresa WHERE a.data_auditoria BETWEEN '2025-01-01' AND '2025-12-31' GROUP BY e.id_empresa, e.nome_empresa HAVING COUNT(*) <= 1"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-sefaz-se-25-auditor-conhecimentos-especificos-ii-especialidade-1-tarde-2860ce6b13-q110.png",
+    "figuras/cebraspe/cebraspe-sefaz-se-25-auditor-conhecimentos-especificos-ii-especialidade-1-tarde-2860ce6b13-q110-2.png",
+    "figuras/cebraspe/cebraspe-sefaz-se-25-auditor-conhecimentos-especificos-ii-especialidade-1-tarde-2860ce6b13-q110-3.png"
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7ed825ca8c16fea92575f7fd4a1a67ad3f99e535eccf01b04daa027caaa01794",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": "ESTATÍSTICA Texto 4A8\n\nOs diagramas de box-plot precedentes correspondem às distribuições das produtividades das equipes de dois setores de determinada secretaria da fazenda.",
+   "enunciado": "Considerando os diagramas de box-plot apresentados no texto 4A8, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em relação ao setor B, 1/6 da distribuição das produtividades é maior ou igual a 78."
+    },
+    {
+     "letra": "B",
+     "texto": "Em ambas as distribuições, todos os valores observados estão dentro dos limites adjacentes dos respectivos diagramas de box-plot."
+    },
+    {
+     "letra": "C",
+     "texto": "No diagrama de box-plot do setor A, são considerados pontos exteriores os valores que estão fora da caixa, isto é, os valores que não pertencem ao intervalo [66, 74]."
+    },
+    {
+     "letra": "D",
+     "texto": "O primeiro quartil da distribuição da produtividade do setor A é igual a 74."
+    },
+    {
+     "letra": "E",
+     "texto": "A distribuição da produtividade referente ao setor B apresenta assimetria negativa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "4751ec5eafae68d783a9813fb0bfae263375987ed51d544cb4aa80fdef7cacda",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Supondo-se, com base nos diagramas de box-plot apresentados no texto 4A8, que \u0002\u0003\u0002 e \u0002\u0003\u0003 denotem os intervalos interquartil das respectivas distribuições das produtividades dos setores A e B, é correto afirmar que a diferença \u0002\u0003\u0002 \u0004 \u0002\u0003\u0003 é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\u00048."
+    },
+    {
+     "letra": "B",
+     "texto": "\u00044."
+    },
+    {
+     "letra": "C",
+     "texto": "0."
+    },
+    {
+     "letra": "D",
+     "texto": "\u00074."
+    },
+    {
+     "letra": "E",
+     "texto": "\u00078."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "cda08d47324616a4176d4f7c05a4621af3fe160387d8d9fe294ce71eae80c915",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A quantidade diária X de processos gerados por um setor de determinada secretaria da fazenda segue uma distribuição de Poisson com taxa igual a 10 processos por dia. Diariamente, 20% dos processos são gerados por pessoas físicas e 80%, por pessoas jurídicas, independentemente do total de processos gerados no dia.\n\nTendo como base a situação proposta e considerando que Y denote a quantidade de processos diários gerados por pessoas físicas, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A diferença \b \u0004 segue uma distribuição de Poisson com taxa igual a 8 processos por dia."
+    },
+    {
+     "letra": "B",
+     "texto": "As variáveis aleatórias e \b \u0004 são dependentes."
+    },
+    {
+     "letra": "C",
+     "texto": "A variável aleatória segue uma distribuição binomial."
+    },
+    {
+     "letra": "D",
+     "texto": "Se, em determinado dia, forem gerados 10 processos, então a distribuição condicional |\b 10 seguirá uma distribuição de Poisson."
+    },
+    {
+     "letra": "E",
+     "texto": "Se, em determinado dia, forem gerados 5 processos por pessoas físicas, então a distribuição condicional \b| 5 seguirá uma distribuição de Poisson."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "5b5a4b25cbc1264931efd0875004250d31f01afc2a14db510262e8fbbc5b7ac9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "1 2 , se \u0011 ∈\u001a0, 2\u001b \u000f\u0004\u0010\u0011\u0012 \u0013 0, se \u0011 ∉\u001a0, 2\u001b\n\nSe a função de densidade de probabilidade para uma variável aleatória V for dada pela expressão precedente, o valor da probabilidade \u0010 1,5\u0012 será igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0."
+    },
+    {
+     "letra": "B",
+     "texto": "¼."
+    },
+    {
+     "letra": "C",
+     "texto": "½."
+    },
+    {
+     "letra": "D",
+     "texto": "¾."
+    },
+    {
+     "letra": "E",
+     "texto": "1."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "5bd42e777488b5c8c8b88af94a7168f59d1d6a47638f493b2f14a8f1a809daad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que \u0005, … , \u0006 represente uma amostra aleatória simples, de tamanho n, retirada de uma distribuição normal \u0005 \u0006 \b padrão. Nesse caso, à medida que ! aumenta, a média \u0006 ∑ \u0007 \u0007 \u0005 converge em probabilidade para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0."
+    },
+    {
+     "letra": "B",
+     "texto": "1."
+    },
+    {
+     "letra": "C",
+     "texto": "2."
+    },
+    {
+     "letra": "D",
+     "texto": "3."
+    },
+    {
+     "letra": "E",
+     "texto": "4."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "f587ce1ef3a35f8d6a36eb48335f1960751f40095d8c4893c738ce2d8ad97ab3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para se estimar o tempo médio de tramitação de determinado tipo de processo, avalia-se uma amostra aleatória simples de 25 processos, obtendo-se média amostral #̅ 12 dias e desvio padrão amostral ( 4 dias.\n\nA partir dessa situação hipotética, assinale a opção correta, considerando que os tempos de tramitação desse tipo de processo tenham distribuição normal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O intervalo de confiança para a média populacional deve ser tipicamente construído com base na distribuição normal padrão."
+    },
+    {
+     "letra": "B",
+     "texto": "Um intervalo de 95% de confiança para a média populacional pode ser representado como 12 ) 4."
+    },
+    {
+     "letra": "C",
+     "texto": "No que diz respeito a intervalos de confiança simétricos para a média populacional, quanto maior for o nível de confiança, maior será sua margem de erro."
+    },
+    {
+     "letra": "D",
+     "texto": "Se 12 ) * representar o intervalo de 90% de confiança para a média populacional +, então a probabilidade de ocorrer o evento + ∈ [12 \u0004 *, 12 \u0007 *\u001b será igual a 0,90."
+    },
+    {
+     "letra": "E",
+     "texto": "A margem de erro do intervalo de 95% de confiança simétrico para a média populacional é de 0,8 dia."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 117,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "b70ebb570d5d6ca0b7d9b1582bb8d39756db44080e5cc492b654f5cb195c7c35",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A fim de se efetuar o teste de hipóteses para certa média populacional especificado como , : + 10 versus ,\u0005: + . 10, tomou-se uma amostra aleatória simples de tamanho ! 16 de uma população normal. A média amostral foi igual a 11 e o desvio padrão amostral, igual a 2.\n\nA partir dessa situação hipotética, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O nível de significância do teste de hipóteses representa a probabilidade de se rejeitar indevidamente a hipótese alternativa (,\u0005)."
+    },
+    {
+     "letra": "B",
+     "texto": "A hipótese nula (, \u0012 deverá ser rejeitada quando a média amostral for superior a 10, de acordo com a hipótese alternativa (,\u0005)."
+    },
+    {
+     "letra": "C",
+     "texto": "O valor da estatística do teste 0 de Student é igual a \u00042."
+    },
+    {
+     "letra": "D",
+     "texto": "O nível descrito do teste é superior a 50%."
+    },
+    {
+     "letra": "E",
+     "texto": "A função poder do teste em questão tende a aumentar à medida que a média populacional aumenta."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 118,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e122e5b6f6bf4cbfa4b11fce88336c09c8c55dd3976c7e25234af1100c15c511",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um estudo está sendo realizado para investigar a relação entre o tempo de tramitação de processos (1) e o número de documentos fiscais por processo (#). A correlação linear entre ambas as variáveis é positiva, sendo o desvio padrão amostral de cada variável mostrado no quadro a seguir. Nesse estudo, utiliza-se o modelo de regressão linear simples na forma 1 2 \u0007 2\u0005# \u0007 *, em que * denota o erro aleatório com média zero e variância constante. O coeficiente de determinação desse modelo é igual a 64%.\n\nvariável desvio padrão amostral 1 10 # 8\n\nCom base nessas informações, é correto concluir que a estimativa do coeficiente 2\u0005 obtida pelo método de mínimos quadrados ordinários é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,512."
+    },
+    {
+     "letra": "B",
+     "texto": "0,640."
+    },
+    {
+     "letra": "C",
+     "texto": "0,800."
+    },
+    {
+     "letra": "D",
+     "texto": "0,810."
+    },
+    {
+     "letra": "E",
+     "texto": "1,000."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 119,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "6d5440de74854537422b81b840c3c88fcf09eb377245c1c0944e71a70e80c19a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Deseja-se realizar uma auditoria sobre o recolhimento de tributos em microempresas localizadas em diferentes municípios de determinado estado da Federação. Para se garantir representatividade territorial, uma amostra de 15 microempresas por amostragem aleatória simples será retirada de cada município. Dessa forma, havendo 75 municípios, o tamanho total da amostra será de 1.125 microempresas.\n\nO plano amostral descrito nessa situação hipotética é mais apropriadamente caracterizado como uma amostragem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aleatória simples."
+    },
+    {
+     "letra": "B",
+     "texto": "estratificada com alocação uniforme."
+    },
+    {
+     "letra": "C",
+     "texto": "estratificada com alocação ótima de Neyman."
+    },
+    {
+     "letra": "D",
+     "texto": "sistemática."
+    },
+    {
+     "letra": "E",
+     "texto": "por conglomerados."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/624881901E6864718BBE688CD40C2860CE6B13F1EE789221EFF7404DDB66E40C.pdf",
+     "numero": 120,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 1 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "1bfce902b84f66909ce7c9a05668bce6bb3685639007ce2a86c811c37711a8fe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme os princípios do ciclo PDCA aplicados à gestão de processos de negócio, assinale a opção que corresponde à etapa em que ocorre a definição de metas, indicadores e métodos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do"
+    },
+    {
+     "letra": "B",
+     "texto": "check"
+    },
+    {
+     "letra": "C",
+     "texto": "act"
+    },
+    {
+     "letra": "D",
+     "texto": "align"
+    },
+    {
+     "letra": "E",
+     "texto": "plan"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 91,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "29444f6a9fe5efdd6147b1ce916365edabd016aee5fa911fbdfb0aaa1cd0571e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o PMBOK 7.ª edição, assinale a opção que apresenta o princípio fundamental da gerência de projetos voltado diretamente a promover a colaboração entre os membros da equipe.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "foco em resultados mensuráveis"
+    },
+    {
+     "letra": "B",
+     "texto": "adaptação ao contexto organizacional"
+    },
+    {
+     "letra": "C",
+     "texto": "liderança eficaz"
+    },
+    {
+     "letra": "D",
+     "texto": "entrega de valor contínuo"
+    },
+    {
+     "letra": "E",
+     "texto": "construção de relacionamentos eficazes"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 92,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "84c16ab14e77d5283598a782794317ca51beade2ba67729df01a17edab524295",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem de processos com BPMN, o artefato que representa uma decisão baseada em regras de negócio é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tarefa de usuário."
+    },
+    {
+     "letra": "B",
+     "texto": "subprocesso incorporado."
+    },
+    {
+     "letra": "C",
+     "texto": "conector de sequência."
+    },
+    {
+     "letra": "D",
+     "texto": "gateway exclusivo."
+    },
+    {
+     "letra": "E",
+     "texto": "evento intermediário."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 93,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d1f3db1dddf3c8e01fe89fe09af0a68ed5dd73f09ca615dee56b39681ec837e6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base no COBIT 2019, assinale a opção que apresenta o objetivo de governança que busca garantir que a estratégia de TI esteja conectada às necessidades do negócio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alinhar, planejar e organizar"
+    },
+    {
+     "letra": "B",
+     "texto": "garantir conformidade regulatória"
+    },
+    {
+     "letra": "C",
+     "texto": "avaliar, direcionar e monitorar"
+    },
+    {
+     "letra": "D",
+     "texto": "gerenciar riscos de TI"
+    },
+    {
+     "letra": "E",
+     "texto": "otimizar custos de TI"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 94,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "d595e0b1035909d751f7298e194c8638670b474127ea5e8b6caed5046724ba0c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na notação DMN (decision model and notation), o elemento que representa uma lógica de decisão composta por múltiplas entradas e regras é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "decision requirement diagram."
+    },
+    {
+     "letra": "B",
+     "texto": "input data."
+    },
+    {
+     "letra": "C",
+     "texto": "decision table."
+    },
+    {
+     "letra": "D",
+     "texto": "business context."
+    },
+    {
+     "letra": "E",
+     "texto": "knowledge source."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 95,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "fe865bd73064eff3dd7524691e087b584cac7858469167e2b8280e2e7f17f1e4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em determinado projeto de software orientado a objetos, um desenvolvedor deve implementar um sistema que proteja partes do código de variações e mudanças frequentes em outros componentes, mantendo um baixo acoplamento entre as classes. Ao mesmo tempo, deseja-se que módulos de alto nível não dependam diretamente de módulos de baixo nível, mas que ambos dependam de abstrações.\n\nNessa situação, o princípio de SOLID e o princípio de GRASP que atendem adequadamente aos requisitos mencionados são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o princípio da substituição de Liskov e o princípio de indireção."
+    },
+    {
+     "letra": "B",
+     "texto": "o princípio aberto-fechado e o princípio de alta coesão."
+    },
+    {
+     "letra": "C",
+     "texto": "o princípio da inversão de dependência e o princípio de variações protegidas."
+    },
+    {
+     "letra": "D",
+     "texto": "o princípio da responsabilidade única e o princípio especialista."
+    },
+    {
+     "letra": "E",
+     "texto": "o princípio da segregação de interfaces e o princípio criador."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 96,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "29677dea9f7702cf18ded05fc847c0491a7e3ec999706af483035f2fd426f550",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a organização e a distribuição das áreas de prática no CMMI-DEV v2.0 e dos processos no MR-MPS-SW (Guia Geral MPS de Software 2021), assinale a opção correta a respeito da relação entre esses modelos no que se refere à implementação dos processos/áreas de prática nos diferentes níveis de maturidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os processos do MR-MPS-SW são introduzidos e evoluem progressivamente a cada nível de maturidade alcançado, com resultados esperados que se acumulam, ao passo que todas as áreas de prática do CMMI-DEV v2.0 já estão definidas na estrutura, com o conceito de nível incorporado em cada área de prática."
+    },
+    {
+     "letra": "B",
+     "texto": "Todos os processos do MR-MPS-SW são implementados de uma só vez em cada nível, ao passo que os processos do CMMI-DEV v2.0 evoluem gradualmente com o passar dos níveis."
+    },
+    {
+     "letra": "C",
+     "texto": "Ambos os modelos possuem todas as áreas de processo definidas desde o início, diferenciando-se apenas pelo nível de detalhamento exigido em cada nível de maturidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Ambos os modelos distribuem seus processos progressivamente por níveis de maturidade, incorporando novos processos a cada nível alcançado."
+    },
+    {
+     "letra": "E",
+     "texto": "Os processos do CMMI-DEV v2.0 são introduzidos progressivamente, ao passo que todas as áreas de processo do MR-MPS-SW já estão definidas desde o início."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "1f2736eb182b96a908fa775e70ca98fc7b7c62467b9139faf6b6e66587859401",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Por suas características e finalidades, o diagrama da UML adequado para a modelagem de requisitos é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diagrama de caso de uso em conjunto com o diagrama de estrutura composta, combinação que torna possível mapear as relações estruturais hierárquicas entre os componentes internos do sistema e identificar os pontos de interação com os atores para a definição dos requisitos de dados e persistência."
+    },
+    {
+     "letra": "B",
+     "texto": "diagrama de caso de uso, que permite definir especificidades do limite do sistema e validar, em alto nível, se o escopo funcional do sistema está coberto."
+    },
+    {
+     "letra": "C",
+     "texto": "diagrama de atividade, que estabelece os limites formais do sistema ao documentar as interações entre os atores externos e o sistema, criando uma representação visual das fronteiras e das responsabilidades que definem claramente onde termina o ambiente e onde começa o sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "diagrama de sequência em conjunto com o diagrama de perfil, combinação que possibilita a obtenção de uma representação formal dos limites do sistema e permite visualizar as fronteiras entre o sistema e seu contexto e as interações temporais entre os diferentes componentes e atores."
+    },
+    {
+     "letra": "E",
+     "texto": "diagrama de classe, que modela o contexto do sistema ao representar graficamente os atores externos e as interações entre eles, definindo os limites do sistema e seu ambiente."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "63b0716e51739e40b3ae6fe3270b8ef0273dc7eea0a02e742119fdc68ccfe546",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente citada a metodologia ou prática ágil que se destaca por enfatizar a criação de uma linguagem ubíqua entre desenvolvedores e especialistas do domínio, realizar a modelagem estratégica com contextos delimitados e utilizar agregados, entidades e objetos de valor como padrões para representar conceitos do negócio, caracterizando-se como uma abordagem segundo a qual a estrutura do código deve refletir o modelo mental do domínio do problema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "domain-driven design (DDD)"
+    },
+    {
+     "letra": "B",
+     "texto": "Kanban"
+    },
+    {
+     "letra": "C",
+     "texto": "especificação por exemplo"
+    },
+    {
+     "letra": "D",
+     "texto": "Scrum"
+    },
+    {
+     "letra": "E",
+     "texto": "XP"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "1baf7a755b0709f7070b65971e9b53ef2377a47c57eae9a75aab3264b7358c4d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tabela VENDAS tem a seguinte estrutura simplificada.\n\nVENDAS( ID_VENDA INT, ID_CLIENTE INT, VALOR DECIMAL(10,2), DATA_VENDA DATE );\n\nDessa tabela, deseja-se obter, para cada cliente, o total de vendas realizadas e, em seguida, apresentar o ranking desses clientes, ordenado do maior para o menor valor total.\n\nA partir das informações precedentes, assinale a opção na qual é apresentada a consulta SQL que atenderá ao desejado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT ID_CLIENTE, SUM(VALOR) AS TOTAL, RANK() OVER (ORDER BY SUM(VALOR) DESC) AS POSICAO FROM VENDAS ORDER BY ID_CLIENTE;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT ID_CLIENTE, SUM(VALOR) AS TOTAL FROM VENDAS ORDER BY SUM(VALOR) DESC;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT ID_CLIENTE, SUM(VALOR) AS TOTAL, RANK() OVER (ORDER BY SUM(VALOR) DESC) AS POSICAO FROM VENDAS GROUP BY ID_CLIENTE ORDER BY TOTAL DESC;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT ID_CLIENTE, RANK() OVER (ORDER BY SUM(VALOR) DESC) AS POSICAO FROM VENDAS ORDER BY POSICAO;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT ID_CLIENTE, SUM(VALOR) AS TOTAL, RANK() OVER (ORDER BY TOTAL DESC) AS POSICAO FROM VENDAS ORDER BY TOTAL DESC;"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 100,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "f7f86fce14e7412d2b5a3653b767fdc21adf6193c338a96f51cf0c8597e786ee",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinado banco de dados armazena registros em estruturas semiestruturadas, como JSON ou BSON, permitindo que cada registro possua atributos distintos e facilitando a recuperação de dados por meio de chaves ou índices sobre todos os seus campos.\n\nEsse tipo de banco de dados NoSQL é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "relacional."
+    },
+    {
+     "letra": "B",
+     "texto": "key/value."
+    },
+    {
+     "letra": "C",
+     "texto": "orientado a documentos."
+    },
+    {
+     "letra": "D",
+     "texto": "orientado a grafo."
+    },
+    {
+     "letra": "E",
+     "texto": "colunar."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 101,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "4dbb8a3053e588b0d73116889dec19426896279d023f5e81e1a27b60450999e7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Hadoop é um ecossistema para processamento distribuído de grandes volumes de dados, estruturados ou não. Sua arquitetura central é composta por módulos complementares. Considerando essas informações, assinale a opção em que são corretamente apresentados os três principais componentes do Hadoop.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "HDFS para armazenamento, MapReduce para consultas OLAP e Sqoop para integração com sistemas de gerenciamento de bancos de dados (SGBDs)"
+    },
+    {
+     "letra": "B",
+     "texto": "HDFS para armazenamento, Spark para processamento e Hive para consultas SQL"
+    },
+    {
+     "letra": "C",
+     "texto": "HDFS para armazenamento, MapReduce para processamento e YARN para gerenciamento de recursos"
+    },
+    {
+     "letra": "D",
+     "texto": "Cassandra para armazenamento, MapReduce para processamento e YARN para consultas"
+    },
+    {
+     "letra": "E",
+     "texto": "HDFS para armazenamento, Tez para processamento e Zookeeper para gerenciamento de recursos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 102,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "38fbc4fb497a7866bfe6c5c25dcf5a2ea6b1d06496a8e9baf9f332d6c750c08d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo ACID de transações em bancos de dados relacionais, o princípio de isolamento garante que transações concorrentes não interfiram de forma incorreta umas nas outras. Assinale a opção em que é indicado o mecanismo que implementa o princípio de isolamento por meio do uso de bloqueios que só são liberados depois da conclusão da fase de crescimento da transação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "snapshot isolation"
+    },
+    {
+     "letra": "B",
+     "texto": "timestamp ordering"
+    },
+    {
+     "letra": "C",
+     "texto": "2PL (two-phase locking)"
+    },
+    {
+     "letra": "D",
+     "texto": "controle de concorrência otimista"
+    },
+    {
+     "letra": "E",
+     "texto": "MVCC (multiversion concurrency control)"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 103,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a443f93202a01db89765bfbedd5356fa2ca513fe9ee593b666e3250b26f402e0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se o objetivo de um modelo de machine learning for identificar os clientes que possuem maior chance de cancelar o contrato no próximo mês, a partir de variáveis como tempo de permanência, valor gasto mensal e histórico de reclamações, então, nesse caso, a tarefa de mineração de dados adequada para atender ao objetivo previsto será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a detecção de anomalias."
+    },
+    {
+     "letra": "B",
+     "texto": "a regressão."
+    },
+    {
+     "letra": "C",
+     "texto": "a classificação."
+    },
+    {
+     "letra": "D",
+     "texto": "a clusterização."
+    },
+    {
+     "letra": "E",
+     "texto": "as regras de associação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 104,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "b5e1fef37e3f9313b3bf4a7497f25284e397559e648e592fe8fb80d9173cb209",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um modelo de machine learning foi treinado para prever se determinado email é spam ou não. Ao se avaliar o desempenho do modelo, observou-se que a métrica utilizada representava a proporção de exemplos positivos corretamente identificados em relação ao total de exemplos positivos existentes.\n\nA partir dessas informações, é correto afirmar que a métrica utilizada no referido modelo de machine learning é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "especificidade."
+    },
+    {
+     "letra": "B",
+     "texto": "revocação."
+    },
+    {
+     "letra": "C",
+     "texto": "F1-score."
+    },
+    {
+     "letra": "D",
+     "texto": "acurácia."
+    },
+    {
+     "letra": "E",
+     "texto": "precisão."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "58b1e429262e3625b1f3ad811cb41618029032c898e25f70afe77415dad53784",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta corretamente a tarefa de mineração de dados adequada a ser utilizada caso um banco deseje prever, a partir de variáveis como renda, idade e histórico de pagamentos, o valor do limite de crédito que deve conceder a um cliente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "clusterização"
+    },
+    {
+     "letra": "B",
+     "texto": "regras de associação"
+    },
+    {
+     "letra": "C",
+     "texto": "detecção de anomalias"
+    },
+    {
+     "letra": "D",
+     "texto": "regressão"
+    },
+    {
+     "letra": "E",
+     "texto": "classificação"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 106,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "db2a33a732958309ef00f83fb6fa68ef35d6618e55f07b2c6f0421d15cbee3e6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma rede neural do tipo MLP (multilayer perceptron), o elemento responsável por introduzir não linearidade e permitir que a rede aprenda representações complexas dos dados é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o conjunto de pesos sinápticos."
+    },
+    {
+     "letra": "B",
+     "texto": "a camada de entrada."
+    },
+    {
+     "letra": "C",
+     "texto": "a camada oculta."
+    },
+    {
+     "letra": "D",
+     "texto": "a função de ativação."
+    },
+    {
+     "letra": "E",
+     "texto": "o algoritmo de backpropagation."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 107,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "803d9f55091071ae8e39a91d96592088a3b15cd1708e1587ad01be0e403d96b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aplicados em conjunto com políticas de classificação da informação e normas como a ABNT NBR ISO/IEC 27001:2023, os princípios da confidencialidade, da integridade e da disponibilidade dos dados são fundamentais no contexto da segurança da informação. Uma aplicação desses três princípios no ambiente corporativo consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "configurar um firewall para bloquear todos os acessos externos, ainda que isso interfira na continuidade dos negócios."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir que todos os dados sejam acessíveis a qualquer funcionário da instituição, independentemente de sua função."
+    },
+    {
+     "letra": "C",
+     "texto": "priorizar a disponibilidade dos dados por meio de backups frequentes, mesmo que isso implique custos elevados e menor foco em controles de integridade."
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar criptografia para proteger dados confidenciais e garantir que apenas usuários autorizados possam acessá-los."
+    },
+    {
+     "letra": "E",
+     "texto": "implementar um sistema de controle de acesso baseado em funções, para restringir o acesso a informações sensíveis."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 108,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a574faf70c6ff2e944ac58d0e0415c3f85522dd5befb58cea79e59be0aa74cb1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que uma abordagem integrada de segurança da informação contempla a proteção de dados pessoais e dos ativos de informação da organização, julgue os itens a seguir, observando, no que couber, as disposições da Lei Geral de Proteção de Dados Pessoais (LGPD) e da ABNT NBR ISO/IEC 27002:2022.\n\nI O tratamento de dados pessoais deve ter propósito legítimo, limitar-se ao mínimo necessário e observar a garantia da prestação de informações claras ao titular.\nII A classificação dos ativos de informação de uma organização conforme seu nível de criticidade garante o controle adequado das informações.\nIII A gestão de riscos em segurança da informação deve considerar a identificação de ameaças, vulnerabilidades e impactos para a definição das medidas de proteção.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 109,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "aac54c73c8cd8d0e56b60d4a72c2c7682ae7f5c54b6b56e8e51a3b3a29ebfa1c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da segurança de redes de computadores, a prevenção contra ataques cibernéticos e malwares exige o uso de ferramentas como firewalls e sistemas de monitoramento de tráfego. Assinale a opção em que é apresentada uma abordagem integrada que possibilita tanto a proteção de redes contra ataques quanto a análise do tráfego de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "configuração de uma VPN para garantir a confidencialidade dos dados em trânsito"
+    },
+    {
+     "letra": "B",
+     "texto": "utilização de antivírus para detecção de malwares e realização de análises periódicas de tráfego para identificação de vulnerabilidades em redes corporativas"
+    },
+    {
+     "letra": "C",
+     "texto": "adoção de políticas de segurança que priorizem a proteção contra ataques cibernéticos como DDoS"
+    },
+    {
+     "letra": "D",
+     "texto": "configuração de um firewall para bloquear acessos externos e utilização de um sistema de detecção de intrusão (IDS) para monitorar atividades suspeitas"
+    },
+    {
+     "letra": "E",
+     "texto": "implementação de um sistema de monitoramento de tráfego que analise pacotes de dados e identifique padrões de ataques cibernéticos como phishing e ransomware"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 110,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "3d42386baf0d52cd2ae06174e93e51c3c434555ba0c53919f7b430ffb511cef0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE (sefaz_se_25_auditor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da gestão de tecnologia da informação, a adoção de práticas de DevSecOps, aliada ao uso de certificados digitais no padrão X.509 e à implementação de protocolos HTTPS, contribui para o fortalecimento da segurança em ambientes corporativos. Uma estratégia que integra esses três elementos de forma eficaz consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adotar certificados digitais no padrão X.509 apenas para autenticação de usuários, sem aplicá-los na proteção de serviços e APIs corporativas."
+    },
+    {
+     "letra": "B",
+     "texto": "automatizar a validação de certificados digitais em pipelines de integração contínua, de modo a garantir que os serviços web utilizem HTTPS com certificados válidos e confiáveis."
+    },
+    {
+     "letra": "C",
+     "texto": "utilizar certificados autoassinados em ambientes de produção, desde que estejam armazenados em repositórios seguros e protegidos por autenticação multifator."
+    },
+    {
+     "letra": "D",
+     "texto": "configurar o protocolo HTTPS apenas nas interfaces públicas da aplicação, mantendo-se as comunicações internas em HTTP para reduzir a sobrecarga de criptografia."
+    },
+    {
+     "letra": "E",
+     "texto": "implementar DevSecOps com foco exclusivo em testes de vulnerabilidade de código, sem considerar aspectos de criptografia ou autenticação digital."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFAZ_SE_25_AUDITOR/arquivos/F2DF078E18C57C4C205666B52B19C8FA823D2A4ACC43B1A0E31C0C05D6C7F3D0.pdf",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS II – ESPECIALIDADE 2 – TARDE",
+     "certame": "sefaz_se_25_auditor"
+    }
+   ]
+  }
+ ]
+}

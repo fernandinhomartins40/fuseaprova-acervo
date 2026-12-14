@@ -1,0 +1,1830 @@
+{
+ "lote": "lote-1737",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+   "ano": 2023,
+   "orgao": "FINEP 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+   "ano": 2023,
+   "orgao": "FINEP 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "6457bf8e95dc05b998c3b1bf4089d35f91c89f68c76857c0f377d04894e3d67d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na tabela SQL criada pela expressão a seguir, sessao corresponde a uma sessão e a variável duracao corresponde à duração da sessão de certo usuário.\n\ncreate table sessao ( id integer primary key, userid integer not null, duracao decimal not null )\n\nA partir dessas informações, assinale a opção que corresponde ao script utilizado para se obter o tempo médio de duração das sessões dos usuários que tenham mais de uma sessão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "select userid, avg(duracao) from sessao group by userid having count(*)>1"
+    },
+    {
+     "letra": "B",
+     "texto": "select id, userid, avg(duracao) from sessao where count(*)>1"
+    },
+    {
+     "letra": "C",
+     "texto": "select userid, avg(duracao) from sessao having count(id)>1"
+    },
+    {
+     "letra": "D",
+     "texto": "select id, userid, avg(duracao) from sessao where count(*)>1 group by id, userid"
+    },
+    {
+     "letra": "E",
+     "texto": "select id, avg(duracao) from sessao group by id having count(*)>1"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2ba530802eb7803f3fc1adaed01da51d13c313273111cc6d458211de2673163d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em tuning de banco de dados, para alterar expressões SQL sem implicar em alterações físicas do sistema gerenciador de banco dados e sem ajuste do esquema físico do servidor, é utilizado o processo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ajuste de planos de consulta."
+    },
+    {
+     "letra": "B",
+     "texto": "ajuste automatizado de design físico."
+    },
+    {
+     "letra": "C",
+     "texto": "ajuste do esquema físico."
+    },
+    {
+     "letra": "D",
+     "texto": "view materializada."
+    },
+    {
+     "letra": "E",
+     "texto": "particionamento horizontal de relações."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "6c706e1be9f5771598066d9ff5d4aaf592c058ae87b73e686ec5669e1cc84c29",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando uma restrição de integridade referencial em um sistema gerenciador de banco de dados relacional é violada, o procedimento adequado é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "continuar com o fluxo."
+    },
+    {
+     "letra": "B",
+     "texto": "aceitar a ação."
+    },
+    {
+     "letra": "C",
+     "texto": "armazenar os dados para avaliação posterior."
+    },
+    {
+     "letra": "D",
+     "texto": "excluir os dados inseridos."
+    },
+    {
+     "letra": "E",
+     "texto": "rejeitar a ação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "5c4acec3672df36fed65db1e857db1abf8290b0a4d4eb99362e80da98251181a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para combinar informações de duas relações quaisquer, é correto o uso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "produto cartesiano."
+    },
+    {
+     "letra": "B",
+     "texto": "diagrama de esquema."
+    },
+    {
+     "letra": "C",
+     "texto": "chave primária."
+    },
+    {
+     "letra": "D",
+     "texto": "chave estrangeira."
+    },
+    {
+     "letra": "E",
+     "texto": "superchave."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "30d485e212a4a35abfff2c9e4fbcfc22651880ca1492b1bcd4f358acf7bbc54c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O algoritmo AES (advanced encryption standard) aceita chaves criptográficas e blocos de dados no tamanho de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "64 bits."
+    },
+    {
+     "letra": "B",
+     "texto": "100 bits."
+    },
+    {
+     "letra": "C",
+     "texto": "128 bits."
+    },
+    {
+     "letra": "D",
+     "texto": "132 bits."
+    },
+    {
+     "letra": "E",
+     "texto": "164 bits."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 51,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "edeb0cacd84276e42661534b3d413883547ca643aba6cfc62b0b59c2478f63fa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde a um tipo de malware que bloqueia o acesso da vítima aos seus dados pessoais e exige pagamento de resgate para liberá-los.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "botnet"
+    },
+    {
+     "letra": "B",
+     "texto": "ransomware"
+    },
+    {
+     "letra": "C",
+     "texto": "adware"
+    },
+    {
+     "letra": "D",
+     "texto": "backdoor"
+    },
+    {
+     "letra": "E",
+     "texto": "cryptominer"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "e6b831e99242e83be0677765d57416115011c189ea0edb7cad114cbc02616729",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre os princípios orientadores da ITIL v4, encontra-se\n\nI manter os processos simples e práticos.\nII evitar concentrar-se no valor.\nIII pensar e trabalhar com foco em pequenas partes individuais.\nIV começar pelos itens mais difíceis de gerenciamento.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I, III e IV estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II, III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "b0658cfaf0476e34d700a3e2d8e0ce43a3ed129446b5b5f64db78523989ef0d3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à formatação IBM 3270, julgue os itens a seguir.\n\nI O layout dos campos na tela depende do programa de aplicativos.\nII Um programa de aplicativos pode utilizar somente um tipo de formato.\nIII Cada mensagem enviada para um terminal 3270 deve indicar um formato específico.\nIV Por padrão, quando o terminal 3270 recebe uma mensagem, sempre é colocado o cursor 3270 no final da primeira área de entrada.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "22a2c166e992dbb9c50bf03564c9d8ae8c5dcf1a0167a0a22eb1787b0bc22ac8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de directors fiber channel em redes SAN (storage area network), assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Directors fiber channel são incapazes de utilizar o protocolo SNMP para gerenciamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Directors fiber channel são projetados para escalabilidade e para fornecer alta largura de banda e alta disponibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Directors fiber channel escalam até o limite de 5 fiber channels em uma única unidade, devido à restrição técnica da última especificação da tecnologia."
+    },
+    {
+     "letra": "D",
+     "texto": "Directors fiber channel são limitados à velocidade de 8 Gbps."
+    },
+    {
+     "letra": "E",
+     "texto": "A combinação de inter-switch com directors fiber channel é possível e contribui para reduzir significativamente a latência da rede, independentemente da configuração."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "c6eb1752ac2414a98a2ab4642f8584e68e7608cbbfff61147dc59b64f895f95a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de sistemas de detecção de intrusão (IDS, na sigla em inglês) que funcionam em rede, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tecnicamente, há poucas diferenças entre um IDS passivo e um IDS ativo."
+    },
+    {
+     "letra": "B",
+     "texto": "A posição de um IDS na rede não interfere na sua capacidade de detecção de eventos maliciosos."
+    },
+    {
+     "letra": "C",
+     "texto": "Um IDS executa análises sobre os dados coletados dos usuários, mas é incapaz de fazer análise, em tempo real, de fluxo de rede para buscar evidências que comprovem uma ação maliciosa."
+    },
+    {
+     "letra": "D",
+     "texto": "Um IDS que se baseia em anomalia monitora as ações que ocorrem em uma rede sem a necessidade de aprender o comportamento padrão da rede."
+    },
+    {
+     "letra": "E",
+     "texto": "Um IDS que se baseia em assinaturas pode identificar o tráfego malicioso de alguns tipos de malware, desde que esteja assim configurado e a assinatura esteja na base do IDS."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 56,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "e3727563863c5dadd55da405a5bff7e7d8bf13eebb15a12cbae93e3e6503debf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na norma ISO/IEC 27001:2022, julgue os itens a seguir.\n\nI As organizações devem estabelecer e manter critérios de risco de segurança da informação que incluam critérios de aceitação de risco.\nII As organizações, qualquer que seja seu tamanho, devem utilizar um processo de avaliação de risco.\nIII O processo de identificar os proprietários de um risco deve ser separado do processo de avaliação de risco, com a finalidade de simplificar o entendimento do risco.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "ad3fd0a05f24801d903632544a5973618e8b002ebfe2bc1624b4370afad28798",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à certificação digital, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O uso de certificado digital público permite que terceiros enviem mensagens criptografadas com a chave pública, podendo qualquer pessoa descriptografá-las e verificar seu conteúdo."
+    },
+    {
+     "letra": "B",
+     "texto": "Cada certificado no padrão X.509 versão 3 inclui uma chave pública, a assinatura digital, informações sobre a identidade associada ao certificado e a autoridade certificadora que o emite."
+    },
+    {
+     "letra": "C",
+     "texto": "O certificado digital público inclui a chave privada utilizada para a criação do par de chaves públicas."
+    },
+    {
+     "letra": "D",
+     "texto": "O número de série de um certificado digital é um número fatorado da assinatura digital, identifica exclusivamente o certificado e é utilizado também para validar a data de emissão do certificado."
+    },
+    {
+     "letra": "E",
+     "texto": "As extensões de certificado, em particular o nome alternativo para a entidade, permitem que o certificado seja exclusivo da autoridade certificadora."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "0b3d03ef2e28a1c7123e0159955fa85b78a18d4ee44010439b58b7d09e65fd3e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que, durante operações normais em um ambiente fiber channel, os sistemas são definidos pelas regras de configuração e de zoneamento suportadas, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em uma rede SAN, o zoneamento busca evitar que os servidores montem todos os LUN (logical unit number) disponíveis na rede."
+    },
+    {
+     "letra": "B",
+     "texto": "Caminho é uma conexão física entre duas portas fiber channel que pode existir em qualquer zona."
+    },
+    {
+     "letra": "C",
+     "texto": "Soft zoning é um conceito que, por padrão, não utiliza filtros de acesso e garante acesso a usuários fora da zona."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso da técnica de mascaramento de porta do fiber channel afeta o host e o tráfego de armazenamento."
+    },
+    {
+     "letra": "E",
+     "texto": "A multiplexação por divisão de comprimento de onda densa (DWDM) e os extensores de fiber channel over IP (FCIP) são incompatíveis, por padrão do protocolo fiber channel, e não devem ser utilizados em conjunto."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "7f5015749df44d29b4a3e7f5bb438aeb4a0fe0e6818892830b38bd0a9ba57ef2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com os conceitos de RAID (redundant array of inexpensive disks) para armazenamento em disco, espelhamento e distribuição (striping) são combinados em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "RAID 0."
+    },
+    {
+     "letra": "B",
+     "texto": "RAID 1."
+    },
+    {
+     "letra": "C",
+     "texto": "RAID 5."
+    },
+    {
+     "letra": "D",
+     "texto": "RAID 6."
+    },
+    {
+     "letra": "E",
+     "texto": "RAID 10."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "45d0c286a45a66398373a939790936b0eb0a52e68f3765ca904942ccd5b3dfdd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a abordagem de virtualização de servidores adotada quando um hypervisor é capaz de traduzir chamadas privilegiadas feitas por um servidor com Windows, de maneira que esse sistema operacional, mesmo inalterado, assuma que estão sendo executados recursos físicos reais, podendo não perceber sua virtualização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "virtualização total"
+    },
+    {
+     "letra": "B",
+     "texto": "hypervision"
+    },
+    {
+     "letra": "C",
+     "texto": "paravirtualização"
+    },
+    {
+     "letra": "D",
+     "texto": "virtualização auxiliada por hardware"
+    },
+    {
+     "letra": "E",
+     "texto": "virtualização parcial"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "fd116de5fe96abaaa3e1036c5db39499ea3d9949ede37455ce75cb2fcf65b171",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para a correta implementação da consolidação de servidores no cenário de virtualização em datacenters, deve haver",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vários sistemas operacionais que compartilhem o gerenciamento de configuração de todas as máquinas virtuais do datacenter."
+    },
+    {
+     "letra": "B",
+     "texto": "um servidor físico por serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "várias máquinas físicas que compartilhem o gerenciamento de configuração de todas as máquinas virtuais do datacenter."
+    },
+    {
+     "letra": "D",
+     "texto": "várias máquinas virtuais, cada uma responsável por um serviço, sendo executada uma única máquina física."
+    },
+    {
+     "letra": "E",
+     "texto": "várias máquinas físicas, cada uma responsável por um serviço, sendo executadas várias máquinas virtuais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 62,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c26fd9cb1c775679637be4b443d4838a37e07eac5d4ced4fcb6a26e2962395bf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na consolidação de servidores, podem ser utilizadas heurísticas para realizar, com algoritmos, a otimização dos recursos computacionais. Assinale a opção correspondente à holística usada quando é escolhido um algoritmo para encontrar o host que, ao receber a requisição da máquina virtual, utilize a menor quantidade possível de seus recursos em relação aos demais hosts.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "XEN-Fit"
+    },
+    {
+     "letra": "B",
+     "texto": "Best-Fit"
+    },
+    {
+     "letra": "C",
+     "texto": "First-Fit"
+    },
+    {
+     "letra": "D",
+     "texto": "Worst-Fit"
+    },
+    {
+     "letra": "E",
+     "texto": "Random-Fit"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "fdb31077ee12a61a0127db719169e3511df6c57ab69e7b3d15b31a3f349aa97e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema de alta disponibilidade, o recurso de implementar um cluster no modelo failover (também denominado ativo/passivo) tem o objetivo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "impedir que um usuário tenha sua tarefa interrompida quando estiver trabalhando em uma sessão ativa no sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "recuperar, em tempo aceitável, os dados armazenados e os serviços e as aplicações mantidos em um sistema operacional."
+    },
+    {
+     "letra": "C",
+     "texto": "balancear serviços entre computadores, distribuindo o tráfego e as requisições entre os equipamentos que compõem o cluster."
+    },
+    {
+     "letra": "D",
+     "texto": "garantir o desempenho pela combinação de dois ou mais computadores que executam aplicativos em um único cluster virtual."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir a segurança pelo filtro de tráfego por protocolos e portas dividido entre as máquinas, permitindo que um usuário se conecte a apenas um nó do cluster disponível."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "a99412eace662b8aa45a976683a352d5f1b3a058ad7ac26472644c8223535042",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema que emprega mensageria, pode ocorrer, depois do envio da mensagem, alguma situação inesperada que impeça a entrega da mensagem ao seu destinatário. Mas isso pode ser contornado por uma forma de integração que use a mensageria em que se armazenaram as mensagens que não puderam ser processadas pelo destinatário pretendido. Essa forma de integração chama-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "modelo publish/subscribe."
+    },
+    {
+     "letra": "B",
+     "texto": "Dead Letter Queue."
+    },
+    {
+     "letra": "C",
+     "texto": "modelo one-to-one."
+    },
+    {
+     "letra": "D",
+     "texto": "modelo point-to-point."
+    },
+    {
+     "letra": "E",
+     "texto": "modelo one-to-many."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "f4b5a5a47b708ba513a1e6621a5115c02f032fe4d888f751cf496e7793acd77f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta acerca do funcionamento do servidor Tomcat em uma máquina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mesmo estando configurada a propriedade CATALINA_BASE, quaisquer aplicações que utilizam o Tomcat usarão, prioritariamente, as configurações especificadas no CATALINA_HOME."
+    },
+    {
+     "letra": "B",
+     "texto": "A propriedade CATALINA_HOME contém as especificações a serem utilizadas em uma configuração de tempo de execução para ser utilizada por uma instância específica do Tomcat."
+    },
+    {
+     "letra": "C",
+     "texto": "É obrigatória a configuração do ambiente CATALINA_BASE mesmo quando executada uma única instância do Tomcat no servidor."
+    },
+    {
+     "letra": "D",
+     "texto": "É recomendado que a propriedade CATALINA_BASE seja configurada manualmente quando necessárias várias instâncias do Tomcat em uma máquina."
+    },
+    {
+     "letra": "E",
+     "texto": "Caso não sejam criados manualmente todos os diretórios recomendados para o CATALINA_BASE, o Tomcat poderá não ser iniciado ou poderá não funcionar corretamente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 66,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "0ad90e80734eed46abc790c20b50bec30d0a9fa1d583c5f87e742b15a2d24a34",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que, no ambiente de desenvolvimento na intranet de uma empresa, seja importante que usuários não administradores realizem atualizações regulares no IIS (serviços de informações da Internet) para contínuo suporte aos aplicativos web, com o uso da IIS Web Deployment Tool. Nesse cenário, para colocar aplicativos web empacotados em um servidor web, é correto o uso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Web Deploy sob demanda."
+    },
+    {
+     "letra": "B",
+     "texto": "agente temporário."
+    },
+    {
+     "letra": "C",
+     "texto": "mecanismo de implantação off-line."
+    },
+    {
+     "letra": "D",
+     "texto": "serviço de agente remoto."
+    },
+    {
+     "letra": "E",
+     "texto": "manipulador de implantação da Web."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 67,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "70226148c4c71b75e3be23c5945a150a6158671a14cd293b36a558a2d9003903",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ocorreu um desastre em uma empresa e seu sistema foi interrompido durante 4 minutos. O tempo necessário para retornar o sistema ao seu estado operacional foi de 18 minutos — no caso, 6 minutos abaixo do tempo limite máximo de recuperação definido na política de backup da empresa. O desastre ocorreu 12 minutos depois que a organização tinha terminado seu último backup, por isso houve a perda de todos os dados que tinham sido gerados depois do último backup. No entanto, essa perda coincidiu com o limite aceitável de perda de dados, de acordo com a referida política.\n\nCom base nessa situação hipotética, assinale a opção que apresenta corretamente a medida da métrica RPO (recovery point objective) no caso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4 minutos"
+    },
+    {
+     "letra": "B",
+     "texto": "6 minutos"
+    },
+    {
+     "letra": "C",
+     "texto": "12 minutos"
+    },
+    {
+     "letra": "D",
+     "texto": "18 minutos"
+    },
+    {
+     "letra": "E",
+     "texto": "24 minutos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 68,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "892cf0f7fa4669b32e65516709f8250ee26603bb71ff01888ecc8722c1ac500e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relações às licitações e aos contratos celebrados por empresas públicas, sociedades de economia mista e suas subsidiárias no âmbito da União, dos estados, do Distrito Federal e dos municípios, a Lei n.º 13.303/2016 veda",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o uso do sistema de registro de preços como procedimento auxiliar nas licitações."
+    },
+    {
+     "letra": "B",
+     "texto": "a celebração de contrato por prazo indeterminado."
+    },
+    {
+     "letra": "C",
+     "texto": "o estabelecimento de remuneração variável vinculada ao desempenho do contratado para obras de engenharia."
+    },
+    {
+     "letra": "D",
+     "texto": "a contratação direta de serviços técnicos especializados de fiscalização ou gerenciamento de obras ou serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "a padronização dos instrumentos convocatórios e das minutas de contratos de acordo com normas internas específicas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "8c911fe52fe730dec3a7b6d98d12accd85245053f6a1f983ab296402e7ced043",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 5 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre os critérios de julgamento que poderão ser utilizados nas licitações de que trata a Lei n.º 13.303/2016, encontram-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "menor preço, menor desconto e melhor técnica."
+    },
+    {
+     "letra": "B",
+     "texto": "maior retorno econômico, melhor combinação de técnica e preço e inovação técnica."
+    },
+    {
+     "letra": "C",
+     "texto": "menor oferta de preço, maior desconto e maior retorno econômico."
+    },
+    {
+     "letra": "D",
+     "texto": "maior desconto, melhor conteúdo artístico e melhor destinação de bens alienados."
+    },
+    {
+     "letra": "E",
+     "texto": "menor preço, melhor técnica e menor prazo de entrega."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_005_01.PDF",
+     "numero": 70,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 5",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "530f817e860ba30772b73fa93d08dd25be41b73439c9e129dbd11c74c11e3994",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ciclo de vida do desenvolvimento de sistemas, a fase que envolve o entendimento dos requisitos de negócio é a de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementação."
+    },
+    {
+     "letra": "B",
+     "texto": "projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "planejamento."
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolvimento."
+    },
+    {
+     "letra": "E",
+     "texto": "análise."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "fa8fe8d1820e6735b376d1c7aad29f921c6118cf0cdc476b576b526b0a5a3734",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na engenharia de software, o princípio que rege o atendimento aos modelos e normas de qualidade de software é o da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "generalização."
+    },
+    {
+     "letra": "B",
+     "texto": "flexibilização."
+    },
+    {
+     "letra": "C",
+     "texto": "formalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "abstração."
+    },
+    {
+     "letra": "E",
+     "texto": "decomposição."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "78555efe3fd282796ff7f713d36f6c0019920df4a66f0ef2fdc055baf61679d6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em determinado modelo de ciclo de vida de desenvolvimento de software, as fases são executadas de forma sequencial, ou seja, uma nova fase se inicia apenas quando a anterior tiver sido finalizada. Trata-se do modelo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "iterativo."
+    },
+    {
+     "letra": "B",
+     "texto": "incremental."
+    },
+    {
+     "letra": "C",
+     "texto": "protótipo."
+    },
+    {
+     "letra": "D",
+     "texto": "em cascata."
+    },
+    {
+     "letra": "E",
+     "texto": "em espiral."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2c16c0df381a94be77fe76630dc1cac86d61f24fe51be077ecdcc93df44ee011",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na especificação de caso de uso, o relacionamento que ocorre quando um caso de uso A for executado, e o caso de uso B também o será é do tipo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "generalization."
+    },
+    {
+     "letra": "B",
+     "texto": "intend."
+    },
+    {
+     "letra": "C",
+     "texto": "include."
+    },
+    {
+     "letra": "D",
+     "texto": "exclude."
+    },
+    {
+     "letra": "E",
+     "texto": "extend."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "99ce7d9a96a28c7bd47ecf79fe61563a64f32f50f68f90416e7dfb09f843dbb0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em engenharia de software, a busca de conformidade aos requisitos funcionais explicitamente declarados, por meio de padrões de desenvolvimento documentados para atender as características implícitas esperadas do software, é objeto da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "viabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "governança."
+    },
+    {
+     "letra": "C",
+     "texto": "usabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "qualidade."
+    },
+    {
+     "letra": "E",
+     "texto": "manutenibilidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "cbf80408f69a0245061dd659274b3ad186c208f9f142e8a176e19f5052eb7364",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a norma ABNT ISO/IEC12207, os processos fundamentais do ciclo de vida de software são",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aquisição, fornecimento, desenvolvimento, operação e manutenção."
+    },
+    {
+     "letra": "B",
+     "texto": "gerência de configuração, qualidade, verificação, validação."
+    },
+    {
+     "letra": "C",
+     "texto": "gerência, melhoria, infraestrutura, recursos humanos."
+    },
+    {
+     "letra": "D",
+     "texto": "gerência de risco, qualidade, gestão do conhecimento, avaliação do produto."
+    },
+    {
+     "letra": "E",
+     "texto": "usabilidade, auditoria, resolução de problema, revisão conjunta."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "661527b31b0d8b6e5a28c89fd0793fe3d9282b3e203c46767fb7a18ecc44b2ae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a norma ISO/IEC 12207, as atividades de projeto de software, construção do software, integração do software e manutenção do software fazem parte do processo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualidade."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolvimento."
+    },
+    {
+     "letra": "C",
+     "texto": "gerência."
+    },
+    {
+     "letra": "D",
+     "texto": "melhoria de processo."
+    },
+    {
+     "letra": "E",
+     "texto": "aquisição."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "37a187401b7c5f763091b05d6f3441fb5407a06894b54de8f29ec0ddb9f59e98",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o MPS-BR, para determinado modelo, o processo é executado e gerenciado, os seus produtos de trabalho são gerenciados, e o nível de maturidade é composto pelos processos de desenvolvimento para reutilização, gerência de decisões e gerência de riscos. Assinale a opção que apresenta o nível de maturidade desse modelo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nível B (gerenciado quantitativamente)."
+    },
+    {
+     "letra": "B",
+     "texto": "nível A (em otimização)."
+    },
+    {
+     "letra": "C",
+     "texto": "nível E (parcialmente definido)."
+    },
+    {
+     "letra": "D",
+     "texto": "nível C (definido)."
+    },
+    {
+     "letra": "E",
+     "texto": "nível G (parcialmente gerenciado)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "6da4aecd736e95567f16483f727d0e6f083b5645558ac2332e2f1779cbe64feb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O diagrama em UML que representa as relações entre atores e as funcionalidades incorporadas ao sistema é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diagrama de estados."
+    },
+    {
+     "letra": "B",
+     "texto": "diagrama de casos de uso."
+    },
+    {
+     "letra": "C",
+     "texto": "diagrama de sequência."
+    },
+    {
+     "letra": "D",
+     "texto": "diagrama de classes."
+    },
+    {
+     "letra": "E",
+     "texto": "diagrama de componente."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 39,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "54fe3432f0bd860539d3595e3eb15340085ec0907655a348d5428f71c9b15e72",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em orientação a objetos, o mecanismo de se criar novas classes a partir de uma classe existente é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "herança."
+    },
+    {
+     "letra": "B",
+     "texto": "domínio."
+    },
+    {
+     "letra": "C",
+     "texto": "polimorfismo."
+    },
+    {
+     "letra": "D",
+     "texto": "encapsulamento."
+    },
+    {
+     "letra": "E",
+     "texto": "abstração."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "e37ef8945d08eb8777489a438c881188fbefc0178753d068323c4b773f8fcfe6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se que determinada empresa possui vários tipos de banco de dados para armazenamentos de dados estruturais, é correto afirmar que a linguagem SQL, nesse caso, tem a finalidade de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desenvolver aplicações baseadas na linguagem Java."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar cálculos matemáticos simples e complexos."
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciar sistemas operacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolver aplicativos para dispositivos móveis."
+    },
+    {
+     "letra": "E",
+     "texto": "manipular dados em banco de dados."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 41,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "e27f09f90146fe1e2ff6b558000a9deb1ed926a1010165f3c4ed29909ae65d7c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a SQL, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma função agregada serve para verificar a integridade de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "uma instrução compreende uma série de comandos de programação."
+    },
+    {
+     "letra": "C",
+     "texto": "uma subquery é uma consulta aninhada dentro de outra consulta."
+    },
+    {
+     "letra": "D",
+     "texto": "uma subquery é uma consulta usada para verificar a integridade de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "o comando CASE é usado para transformar texto em números."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "0d7f226d4d5cf9b3afae8f65c4d333f1746ad6efe4d241983ecfa358463c20eb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às formas normais, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para a maioria dos efeitos práticos, considera-se que um banco de dados está normalizado e livre de redundâncias e inconsistências quando adequado à primeira, à segunda e à terceira formas normais."
+    },
+    {
+     "letra": "B",
+     "texto": "A tabela tb_produto, com os atributos cod_cliente, cod_produto, nome_produto, preco e quantidade, e com chave primária composta de cod_cliente e cod_produto, está na segunda forma normal, pois não possui grupos repetitivos."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma tabela está na terceira forma normal se e somente se ela estiver na primeira forma normal e na segunda forma normal e se todos os atributos contiverem apenas dados atômicos."
+    },
+    {
+     "letra": "D",
+     "texto": "Na primeira forma normal, é permitida a dependência transitiva."
+    },
+    {
+     "letra": "E",
+     "texto": "As formas normais não são sequenciais, ou seja, se um banco de dados se encontra na terceira forma normal, não necessariamente está na segunda forma normal."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 43,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0bf4a947b52cd589ce0cf4e1418e7737164da7a3414db2bd963d1c2ab92d6b21",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a modelos de dados, manipulação de dados e linguagem SQL, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O comando FIND em SQL é usado para recuperar dados específicos em uma tabela."
+    },
+    {
+     "letra": "B",
+     "texto": "A linguagem SQL é usada para definição de estrutura de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Um relacionamento muitos-para-muitos em um banco de dados existe quando um ou mais itens de uma tabela podem ter uma relação com um ou mais itens de outra tabela."
+    },
+    {
+     "letra": "D",
+     "texto": "Otimização de consultas em SQL é um processo para reduzir a capacidade de resposta do banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "Na linguagem SQL, a cláusula WHERE filtra registros após a agregação, enquanto a cláusula HAVING os filtra antes da agregação."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 44,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "8e28ffb24ce26a2705c81604b27a0bdaa886fc32b80ff2c5773f40dfdb9edf11",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da linguagem SQL e da manipulação de dados em um banco de dados relacional Oracle, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A cláusula MODIFY é usada para atualizar registros em uma consulta."
+    },
+    {
+     "letra": "B",
+     "texto": "O operador IN é usado para verificar se um valor está em um subconjunto de valores."
+    },
+    {
+     "letra": "C",
+     "texto": "A finalidade do comando CREATE TABLE é criar um banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "A cláusula REMOVE é usada para excluir registros de uma tabela."
+    },
+    {
+     "letra": "E",
+     "texto": "A finalidade do comando ALTER TABLE é criar uma nova tabela."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-finep-23-conhecimentos-especificos-area-6-931-finep-006-01-pdf-q45.png",
+    "figuras/cebraspe/cebraspe-finep-23-conhecimentos-especificos-area-6-931-finep-006-01-pdf-q45-2.png",
+    "figuras/cebraspe/cebraspe-finep-23-conhecimentos-especificos-area-6-931-finep-006-01-pdf-q45-3.png",
+    "figuras/cebraspe/cebraspe-finep-23-conhecimentos-especificos-area-6-931-finep-006-01-pdf-q45-4.png",
+    "figuras/cebraspe/cebraspe-finep-23-conhecimentos-especificos-area-6-931-finep-006-01-pdf-q45-5.png"
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "ab5148df9f58e67ee5f65739b8ac41fb94bc1d3404471e6337e8107d74900cd8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - ÁREA 6 (finep_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à modelagem de dados, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na especialização parcial, toda a entidade na superclasse deve ser um membro de pelo menos uma das subclasses na especialização."
+    },
+    {
+     "letra": "B",
+     "texto": "O modelo relacional representa os dados em um banco de dados apenas como uma coleção de relações (tabelas)."
+    },
+    {
+     "letra": "C",
+     "texto": "Generalização e especialização na modelagem conceitual em banco de dados são conceitos usados para representar objetos do mundo real que possuem diferentes atributos."
+    },
+    {
+     "letra": "D",
+     "texto": "Atributos representam todos os valores possíveis que um domínio pode receber."
+    },
+    {
+     "letra": "E",
+     "texto": "Na modelagem de dados relacional, diferentes tabelas de dados se unem ou se vinculam a partir de chaves que representam a relação de entidades do mundo real."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FINEP_23/arquivos/931_FINEP_006_01.PDF",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - ÁREA 6",
+     "certame": "finep_23"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1345 @@
+{
+ "lote": "lote-645",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+   "ano": 2025,
+   "orgao": "TCE RN 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "af5fc6bdca540105ef665c3a72bb31d69f4ec97ca7f983503e0d773a39b36a93",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da integridade referencial, da linguagem de manipulação de dados (DML) e da otimização de performance em larga escala, julgue os itens subsequentes.\n\nO particionamento de tabelas elimina a necessidade de índices secundários, pois a divisão física dos dados já garante acesso eficiente em qualquer tipo de consulta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "ac7e3f9eb4d1545adde1ce9cf68de921010aabcb8134ab4cd53fd265a9ad9c59",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da integridade referencial, da linguagem de manipulação de dados (DML) e da otimização de performance em larga escala, julgue os itens subsequentes.\n\nEm ambientes de alta concorrência, a definição de restrições de chave estrangeira garante que operações de inserção e de atualização ocorram com menor custo computacional, pois o SGBD utiliza essas restrições para simplificar as verificações de consistência.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "267167c114675d079c8cfad23c6fc77f2200bb024eeaee580cae58ea27fc819c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da integridade referencial, da linguagem de manipulação de dados (DML) e da otimização de performance em larga escala, julgue os itens subsequentes.\n\nA integridade referencial garante que valores de chave estrangeira em uma tabela correspondam a valores válidos de chave primária em outra tabela, evitando a existência de registros órfãos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "fe8ff737fb55f624e76133b25ba42c62b7ee8354f8fbfa2c0cfc1437a55de730",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da integridade referencial, da linguagem de manipulação de dados (DML) e da otimização de performance em larga escala, julgue os itens subsequentes.\n\nA execução de comandos DML, como UPDATE e DELETE, sem cláusula WHERE pode resultar em operações em massa que afetam toda a tabela, podendo comprometer a integridade lógica dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "ccd09b1cc4cb699bd1914f8774896cf9a71073e8038eab0fba32366aa3893912",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a projetos e processos de software, julgue os itens a seguir.\n\nNo catálogo GoF, o padrão de criação Singleton garante que haja somente uma instância para cada classe, com um único ponto de acesso a ela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "1673a7aa4c6b7fe561db54fd3e4f22e616208be3c469fba1e15b049d2df6c75f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a projetos e processos de software, julgue os itens a seguir.\n\nEnquanto o foco do processo incremental é aprimorar o que já foi entregue, o objetivo do processo iterativo é entregar nova funcionalidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "0bf82c1cf2eb3a5210b21e03fdc6e7193463b9846c44592cfa6801ef1cb09d1c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a projetos e processos de software, julgue os itens a seguir.\n\nA primeira etapa de um projeto de software consiste na definição do time que irá trabalhar no desenvolvimento técnico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "a6ea45fd7cfb86d16e2cf3d0d7f376331c2291c7472e932ea2bb758819f47af7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a projetos e processos de software, julgue os itens a seguir.\n\nNa fase de levantamento de requisitos de um projeto, as motivações informais da organização devem ser consideradas pelo gerente do projeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "b5d27ca12a415e07a1b35044f9770bc585a68554515ccd586b15613b4708629b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a práticas ágeis e a licitação e gerenciamento de requisitos de desenvolvimento, julgue os próximos itens.\n\nUm dos objetivos do método Kanban é colocar a maior quantidade possível de itens em andamento, aumentando a capacidade de entrega do time de desenvolvimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "e72b0c9fdd5c855c6e223ff53197f617c824fa66288aac95972d64d90722478a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a práticas ágeis e a licitação e gerenciamento de requisitos de desenvolvimento, julgue os próximos itens.\n\nA metodologia Scrum determina que a duração de uma sprint é inalterável, mesmo que todos os itens previstos ainda não estejam finalizados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "958433580ca821f574b7d10aa5a5d506b52f91720a5aa9ac899b06c938daa30e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a práticas ágeis e a licitação e gerenciamento de requisitos de desenvolvimento, julgue os próximos itens.\n\nDe acordo com o conceito INVEST, as histórias de usuário devem ser independentes, negociáveis, pequenas e testáveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "0932f2a3e8c7b4fc489a251226622b008cea12c048246803ceff0efc3959460a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a práticas ágeis e a licitação e gerenciamento de requisitos de desenvolvimento, julgue os próximos itens.\n\nNa estrutura de um storytelling, o clímax e o desfecho ocorrem no mesmo momento, ao final da narrativa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "de73a7f4a6f93caa9a3760a8a1bac34a1bbd8c6c27b9a0288fdf8afe36349d86",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de testes e métricas de software e de DevOps, julgue os itens subsequentes.\n\nO uso de mocks é recomendado para testes de unidade, mas deve ser evitado para testes de integração, para garantir a comunicação com todos os serviços acessados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 71,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "04a7cfced7c5f941f2fa09e61b292a02d20a92fb2297cb581567d622af1d2cc0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de testes e métricas de software e de DevOps, julgue os itens subsequentes.\n\nThroughput e Velocity são duas métricas de software que identificam a quantidade absoluta de itens entregues em determinado período de tempo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "5da32ce835dcc1eb4388deca7785c791d04c03af20b946925e3a258b083ba9e5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de testes e métricas de software e de DevOps, julgue os itens subsequentes.\n\nO processo de deployment blue/green utiliza dois ambientes de produção com as mesmas configurações, o que permite um método de implantação de baixo risco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "dea5ea08fa6224a00e9df3dbfb8b8e28aa7cd8278a08671b3eaf5a1d33b55d3f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de testes e métricas de software e de DevOps, julgue os itens subsequentes.\n\nSob o mesmo namespace, diversos contêineres Docker podem ser executados e interagir entre si, com compartilhamento local de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "3e13bae0230d67d1fe408a2b8e1f21951753487de09084722b9106b064ab1550",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de bancos de dados relacionais, modelagem dimensional e análise de dados.\n\nEm um data warehouse, o armazenamento orientado à transação não necessita de múltiplas operações de entrada e saída para carregar dados no banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "67b6cac5ef03752b49e1053814ad84822794d9597387be696de1afb5491f9e6d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de bancos de dados relacionais, modelagem dimensional e análise de dados.\n\nÉ chamado de esquema estrela o conjunto formado por uma tabela de fatos, várias tabelas de dimensão e chaves estrangeiras que relacionam dados da tabela de fatos aos dados das tabelas de dimensão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "9d79542da429b77262a47919d24f991573f44328159c5e1a10d25a27e3d12549",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas para pré-processamento de dados, CRISP-DM, análise de grupamento, detecção de anomalias e regras de associação, julgue os próximos itens.\n\nNo contexto de regras de associação, o conceito de confiança refere-se à expectativa de que um dado, grupo ou banco de dados atue da maneira esperada em dada situação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "deb5f557c0a8c8f0bdfc1f9268facd0a22f72b3a9f840ae8f60ed6db896510c6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas para pré-processamento de dados, CRISP-DM, análise de grupamento, detecção de anomalias e regras de associação, julgue os próximos itens.\n\nO k-means é um algoritmo iterativo de agrupamento baseado em centroides, isto é, ele divide um conjunto de dados em grupos semelhantes com base na distância entre seus centroides.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "c9a71112b5d56d4e16ae2ef34e9fbe16c022d59f48a835a150f9b943f3cd2402",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas para pré-processamento de dados, CRISP-DM, análise de grupamento, detecção de anomalias e regras de associação, julgue os próximos itens.\n\nEm mineração de dados, dado ruidoso é aquele cujo valor está fora do domínio do atributo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "c676bec2235f026b4344df463cd734e4a87bb4ec3451789bd8ead482981a7aa3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas para pré-processamento de dados, CRISP-DM, análise de grupamento, detecção de anomalias e regras de associação, julgue os próximos itens.\n\nNa metodologia CRISP-DM, a preparação dos dados serve para limpá-los, tratando valores ausentes, outliers e inconsistências.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "84f9bf4998919bf5b2df2d6902be809dff2e40cb38d47e4dfe804a92dbddf78f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas para pré-processamento de dados, CRISP-DM, análise de grupamento, detecção de anomalias e regras de associação, julgue os próximos itens.\n\nUma anomalia é um valor discrepante, ou seja, um valor que se localiza significativamente distante dos valores considerados normais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "134411851070df55106e0f0c6e765ce62ae8f9b9f2b7e30bc11ed051841105b0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à classificação da mineração de dados, à mineração de texto, à modelagem preditiva e à visualização e análise exploratória de dados, julgue os itens subsecutivos.\n\nHistograma é uma representação da distribuição dos dados de certa base, conforme um ou mais atributos desses dados, por meio de um gráfico de barras.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "8835c9b91735ef5e468516b8086e7c7777c0bfcc89a9446b7943a5dfd0a413dc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à classificação da mineração de dados, à mineração de texto, à modelagem preditiva e à visualização e análise exploratória de dados, julgue os itens subsecutivos.\n\nEnquanto um falso positivo é um erro do tipo 2, um falso negativo é um erro do tipo 1.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "ddcd54b77890ac26389902b03da0efc290fab1aa076b3ac7232c43162bbe4765",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à classificação da mineração de dados, à mineração de texto, à modelagem preditiva e à visualização e análise exploratória de dados, julgue os itens subsecutivos.\n\nEm um processo de mineração de texto, a tokenização é o processo de dividir textos longos em palavras individuais, removendo-se espaços e pontuação, para fins de identificação da frequência de termos ou da estrutura de uma frase em um grande volume de documentos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "c6bac4e1ca1c0700d6174e0a6089892dffe7c83405aee570004be1cfb9c2b3ae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à classificação da mineração de dados, à mineração de texto, à modelagem preditiva e à visualização e análise exploratória de dados, julgue os itens subsecutivos.\n\nModelos de regressão linear são métodos estocásticos para modelagem da relação entre variáveis aleatórias e uma função polinomial.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2ce62d931fa79dd657a75eb1996abedc89f221613c60c5d00e64b32ddd170fef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de ferramentas de apoio à análise de dados.\n\nConsidere o seguinte código em Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "06d68baa100da7978d29194e2835ea06dda620a267c46c08a551d3e172caa27d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": "1 import numpy as np 2 S = np.array([45, 55]) 3 U = np.array([[12, 22, 33], [45, 55, 66]]) 4 print((U.T + S).T)\n\nA execução desse código resultará no erro a seguir.",
+   "enunciado": "NameError: name 'T' is not defined\n\nO PROC SQL integra o software Base SAS e pode ser usado com qualquer conjunto de dados SAS.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "a3b854d44427d90144eefeafa8656e98d829d2986f572c3061d86b0626ac1146",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": "1 import numpy as np 2 S = np.array([45, 55]) 3 U = np.array([[12, 22, 33], [45, 55, 66]]) 4 print((U.T + S).T)\n\nA execução desse código resultará no erro a seguir.",
+   "enunciado": "NameError: name 'T' is not defined\n\nConsidere o trecho de código a seguir, em linguagem R.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "cdec0fea5ce0d97dbdf8c56f9b611179ea4bd2e460d35d682d1758aaab06a847",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": "1 m <- matrix(1:9, nrow = 3, ncol = 3, byrow = TRUE) 2 result <- rowMeans( m)+colMeans( m) 3 print(result)\n\nA execução desse trecho de código terá o seguinte resultado.",
+   "enunciado": "[1] 6 10 14\n\nEm tabelas dinâmicas de planilhas eletrônicas, a área de valores corresponde à área em que se devem colocar os campos em que se pretende efetuar cálculos como soma, contagem de valores, média aritmética, entre outros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 89,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "f7a4072bbf39b44c0424a926cbb8003970e27552822f38cfecce451bb73886de",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao aprendizado de máquina, à IA generativa e às redes neurais e deep learning, julgue os próximos itens.\n\nModelos de IA generativa, como os baseados em arquiteturas transformer, são capazes de produzir novos dados a partir de padrões aprendidos durante o treinamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "9bdc25fff95a49c4a66ef58697bc82e151c4a91df16d8782019245e5cde5fcc8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao aprendizado de máquina, à IA generativa e às redes neurais e deep learning, julgue os próximos itens.\n\nEm modelos de deep learning, o overfitting ocorre quando o modelo possui baixa capacidade de representação, sendo raro em redes neurais profundas com muitos parâmetros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e587c0dbbcd6a3a912335ba72e521c37d03c8a87101d3e43aaf590fc3692458f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao aprendizado de máquina, à IA generativa e às redes neurais e deep learning, julgue os próximos itens.\n\nRedes neurais profundas diferenciam-se das redes neurais rasas principalmente pela presença de múltiplas camadas ocultas, permitindo maior capacidade de representação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "242f578954f60f59ddc738aaad8c9d6333f11722eb8ff4b7410d186f9989b98f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao aprendizado de máquina, à IA generativa e às redes neurais e deep learning, julgue os próximos itens.\n\nEm algoritmos de aprendizado de máquina, a validação cruzada (cross-validation) é utilizada para aumentar o conjunto de treinamento ao duplicar os dados disponíveis, elevando assim a capacidade de generalização do modelo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 93,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "390fb10b1591fcd8b1e2cedfe380abd29762464c7c48cfec75446c53eed17586",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos às MLOps, à interpretabilidade de modelos e ao viés algorítmico.\n\nEm pipelines de MLOps, a automação de testes, de monitoramento e de re-treinamento contínuo contribui para a confiabilidade e para a escalabilidade dos sistemas de ML.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "b8fa8eeaf92d6c90f2c0fb6ff346eaccdf15fcbd509c4478030462cc679d1eda",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos às MLOps, à interpretabilidade de modelos e ao viés algorítmico.\n\nA mitigação de viés em modelos de IA pode envolver técnicas como balanceamento de dados, regularização e avaliação de métricas de equidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0bd050715811291ae4ba2cda24ac02ced35c3f722b6f37e69cd67a5dbcd3daf5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos às MLOps, à interpretabilidade de modelos e ao viés algorítmico.\n\nModelos altamente interpretáveis, como árvores de decisão simples, tendem a apresentar menor transparência em comparação a modelos complexos, como redes neurais profundas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "d66ed9055a3ae02d5c1a7ee9770afde3d68d6b4659855d82570bb4592117a908",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a padrões arquiteturais e padrões de projeto.\n\nDiferentemente das arquiteturas tradicionais de N camadas, a arquitetura de microsserviços se baseia na descentralização da gestão de dados, em que cada serviço deve, idealmente, possuir sua própria base de dados, de forma a garantir a independência de implantação e o baixo acoplamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "a829044153c1ef75413d660302522fa79c7e7c28c55c53ecd3fa0278a990b0e0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 4 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a padrões arquiteturais e padrões de projeto.\n\nA adoção de uma estratégia de camadas fechadas (closed layers) permite que a camada de apresentação acesse diretamente os serviços da camada de dados quando houver necessidade de otimização de performance, desde que a camada de negócio permaneça inalterada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/D794D51B24F49D57884C4BACA10D545C9D56B8CBBB3ACBE82A0CA2B6B3DBE3E3.pdf",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 4",
+     "certame": "tce_rn_25"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1843 @@
+{
+ "lote": "lote-1779",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+   "ano": 2023,
+   "orgao": "ITAIPU 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "660c0f30323e756fb823d0bc742569ffc7f7059bbf340717d290ce6e469a9b53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a denominação de uma área de aplicação tradicional, na qual são empregados sistemas tolerantes a falhas e que possui os seguintes requisitos: tempo máximo em falha não maior que 2 h em 30 anos; detecção e localização automática de erros tanto de software como de hardware; tratamento automático de erros por reconfiguração do sistema; e isolamento e substituição de componentes faltosos durante o período de operação normal do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sistemas de computação de tempo real"
+    },
+    {
+     "letra": "B",
+     "texto": "sistemas seguros"
+    },
+    {
+     "letra": "C",
+     "texto": "sistemas de processamento de transações"
+    },
+    {
+     "letra": "D",
+     "texto": "redes de serviço locais"
+    },
+    {
+     "letra": "E",
+     "texto": "sistemas digitais de telefonia"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "b9919f6c04cff89dfbcd4e42a38935d5c412dbec461e8d504556a9ee1ccb8c86",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema gerenciador de banco de dados relacional",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é utilizado na análise de dados em múltiplas dimensões."
+    },
+    {
+     "letra": "B",
+     "texto": "organiza os dados em uma estrutura de árvore, em que cada nó pode ter vários filhos, mas apenas um pai."
+    },
+    {
+     "letra": "C",
+     "texto": "permite que se organizem dados em tabelas, que podem ser vinculadas entre si por meio de chaves primárias e estrangeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "representa os dados por objetos, com suas propriedades e métodos."
+    },
+    {
+     "letra": "E",
+     "texto": "permite que cada registro seja acessado por diferentes caminhos, por meio de um sistema de nós interligados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "822a4b9e10b039ab82fe84f5437b48f29137dc1ea97894317a64e0e8657eb93c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura precedente ilustra o arranjo físico dos discos de um tipo de RAID que apresenta as seguintes características:\n\n• acréscimo de dupla paridade às informações gravadas, ou seja, um disco a mais para agir como contingência;\n• o sistema de gerenciamento necessita de capacidade proporcional de dois hard disks para armazenamento de bites de paridade;\n• os bites de paridade têm o objetivo de prover segurança ao sistema, possibilitando a correção de eventuais erros na gravação de informações em qualquer hard disk do RAID.\n\nA descrição anterior corresponde a um",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "RAID 0."
+    },
+    {
+     "letra": "B",
+     "texto": "RAID 1."
+    },
+    {
+     "letra": "C",
+     "texto": "RAID 5."
+    },
+    {
+     "letra": "D",
+     "texto": "RAID 6."
+    },
+    {
+     "letra": "E",
+     "texto": "RAID 10."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ],
+   "figuras": [
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-4-924-itaipu-004-01-pdf-q33.png",
+    "figuras/cebraspe/cebraspe-itaipu-23-conhecimentos-especificos-cargo-4-924-itaipu-004-01-pdf-q33-2.png"
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "fbdeea4f39ebad51eff412589ea4c4d48b1ed5d4afb6fc4ed68b5a5b4bbe7102",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O procedimento de becape que salva os arquivos alterados desde o último becape completo, e que ocorre de acordo com o último becape completo e com sua alteração mais recente é o becape",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "híbrido."
+    },
+    {
+     "letra": "B",
+     "texto": "diferencial."
+    },
+    {
+     "letra": "C",
+     "texto": "de imagem do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "incremental."
+    },
+    {
+     "letra": "E",
+     "texto": "em tempo real."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "2bb1cc06c89263a07f8395781aa4922a59c12a82513a77861b098c9a42bd808a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nos conceitos de técnicas de criptografia, julgue os itens a seguir.\n\nI A criptografia simétrica usa somente uma chave tanto para encriptar quanto para decriptar uma mensagem.\nII A criptografia de chave pública, também conhecida como criptografia assimétrica, é aquela em que duas chaves diferentes são usadas no processo, uma para encriptar e outra para decriptar.\nIII A técnica hashing envolve uma chave única; ela define um tamanho e valor fixos independentemente de mudanças na mensagem.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "f7825625f954059e808530025cd727b4fb949739e5ff3099531b8d11767219fa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O primeiro algoritmo de criptografia assimétrica disponibilizado ao público e utilizado amplamente para a transmissão segura de dados foi o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DES."
+    },
+    {
+     "letra": "B",
+     "texto": "3DES."
+    },
+    {
+     "letra": "C",
+     "texto": "AES."
+    },
+    {
+     "letra": "D",
+     "texto": "RC4."
+    },
+    {
+     "letra": "E",
+     "texto": "RSA."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "e3c9bcb4192e98a8235a6e4fe8af2f9a9a31390a38fbf5b30d72c347b9d6e17c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência o PMBOK, 7.ª edição, é correto afirmar que o domínio de desempenho\n\nI da entrega trata das atividades e funções associadas às fases de cadência e do ciclo de vida do projeto.\nII da equipe pressupõe que cada equipe de projeto desenvolva, formalmente ou deliberadamente, sua própria cultura.\nIII de trabalho do projeto pressupõe que o gerente do projeto e sua equipe promovam adaptações nos processos do projeto, objetivando otimizá-los para as necessidades do projeto.\nIV do planejamento possui diferentes maneiras de realizar e ajustar as estimativas do projeto; as estimativas baseadas em fluxo são desenvolvidas pela determinação do tempo de ciclo e produtividade.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "6cd9b738e5f64235f82f2afefb36b9de71dcd72615bb344cf9c8512283a57c0e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do framework COBIT 2019, julgue os itens a seguir.\n\nI A governança da informação e da tecnologia é exercida pelas gerências de negócio e de TI, as quais são responsáveis pela definição e implementação de processos, estruturas e mecanismos relacionados.\nII O modelo de referência de governança apresenta 35 objetivos de governança e cinco objetivos de gestão, agrupados em cinco domínios.\nIII A estratégia corporativa é realizada por meio dos objetivos corporativos, que estão agrupados em cinco dimensões.\nIV A cascata de objetivos direciona as necessidades das partes interessadas para os objetivos empresariais, que, por meio dos objetivos de alinhamento, permitem a definição dos objetivos de governança e gestão.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "4bc9cc72c6d62af1fc73c27395ab67745af053b23fe5032b50a4161cda26ec62",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os conceitos de gerenciamento de serviços do ITIL 4, julgue os itens subsequentes.\n\nI Os princípios orientadores de ITIL fornecem uma abordagem holística, que permite a integração com os frameworks lean, Agile e DevOps.\nII Os serviços são configurações de recursos da organização projetadas para oferecer valor para o cliente.\nIII Em uma relação de serviço, a organização pode assumir o papel de provedor ou de consumidor de serviço, sendo os dois papeis mutuamente exclusivos.\nIV O risco é um possível evento capaz de causar dados ou perdas, bem como dificultar o alcance dos objetivos da organização; o risco pode, também, ser utilizado para medir a probabilidade de resultados positivos.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 39,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ed18346da27ace7acccec1b9a1c2162cab2374f6427198a3031362fa441dcf23",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos ao gerenciamento de infraestrutura de data center (DCIM).\n\nI O DCIM é um conjunto de softwares e hardwares que permite o monitoramento e gerenciamento, em tempo real, de toda a infraestrutura de um data center.\nII O DCIM permite a gestão do fluxo de trabalho associado aos ativos físicos do data center, fornecendo métricas que ajudam a identificar e controlar ineficiências.\nIII Muitas organizações usam métricas propostas pelo green grid para determinar a eficácia na utilização de energia no data center.\nIV O data center possui um conjunto de fatores físicos que define a sua capacidade; com o DCIM, é possível realizar a análise desses fatores e prever a substituição de recursos críticos.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I e IV estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens III e IV estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "fbd3b1661a87199bf5896a8355e82a709c72f9eff0927d07ce71e71045e2dbfa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Text 3A4\n\nDuring the last century water infrastructure projects involving large dams played a major role in the socio-economic transformation of many countries. At the same time, in a significant number of cases the benefits were not shared equitably, and the negative impacts on the environmental and sociocultural structures were excessive. In some cases their economic performance was questionable. Diverging views have arisen on the merits and demerits of dams, the roles they play, and their alternatives in providing water and energy services. However, recognition that such roles are complementary rather than mutually exclusive has been growing as the dam debate has moved forward. It is envisaged that, as part of the global effort to improve water and energy supplies, more dams will be constructed, especially in developing countries, alongside other diverse alternatives. There will, consequently, be a need to enhance the benefits of dams and avoid many of their drawbacks by applying better decision-making processes within the overall framework of sustainability. There are complex issues around the planning and management of dams in the context of sustainable development which will need to be adequately considered and addressed to achieve sustainable outcomes. Dealing with the environmental and social challenges within the context of meeting water and energy needs is at the heart of the sustainability of projects involving dams. Dams are one of the options, structural or non-structural, available to meet specific water or energy needs. In many cases water and energy services are best provided through a mix of options. Each case is different. A decision to build a dam should emerge after a comprehensive assessment of the full range of available options, giving appropriate consideration to all aspects of sustainability.\n\nUnited Nations Environmental Programme. Dams and Development: Relevant Practices for Improved Decision-making. Nairobi: The Secretariat of the Dams and Development Project, 2007. p. 10-1 (adapted).",
+   "enunciado": "Maintaining the meaning and correction of text 3A4, the excerpt “It is envisaged that” could be replaced with",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "It is projected that."
+    },
+    {
+     "letra": "B",
+     "texto": "I have been seen that."
+    },
+    {
+     "letra": "C",
+     "texto": "They should indicate that."
+    },
+    {
+     "letra": "D",
+     "texto": "It must be envisaged that."
+    },
+    {
+     "letra": "E",
+     "texto": "They knew for a fact that."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "30a6679683c3745ce0a4df91cedc5219528e1f55dff47dc65660de04aea51e51",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "In the last sentence of the first paragraph of text 3A4, the word “However”",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "is a synonym of the word then."
+    },
+    {
+     "letra": "B",
+     "texto": "could be replaced by Although."
+    },
+    {
+     "letra": "C",
+     "texto": "introduces a contrast to what has been stated before."
+    },
+    {
+     "letra": "D",
+     "texto": "means the same as “Consequently”."
+    },
+    {
+     "letra": "E",
+     "texto": "indicates a condition for something to happen."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "ec7fb3a9cead26320aae2fd2bc2fcb04ae8af9e2ce8684cc214670cfc94151eb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "In the second sentence of the second paragraph of text 3A4, the word “drawbacks” has a similar meaning to and can be correctly replaced with",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "accomplishments."
+    },
+    {
+     "letra": "B",
+     "texto": "weaknesses."
+    },
+    {
+     "letra": "C",
+     "texto": "blessings."
+    },
+    {
+     "letra": "D",
+     "texto": "tricks."
+    },
+    {
+     "letra": "E",
+     "texto": "benefits."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2b0dfe2167226d07ea62b3af170d5e7f7af5e3dcf1264c3cb8cc0a78f66bd7d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 22 (itaipu_23)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (itaipu_23)"
+   ],
+   "textoApoio": "Texto 3A5\n\nEl cifrado de datos en la vida diaria de las personas\n\nEl cifrado es el proceso de codificación de datos, de modo que solo alguien con la clave puede leerlos o acceder a ellos. 07:46 – Vas a tu trabajo y el tren está lleno de gente, pero te las arreglas para tomar un asiento. Tomas un sorbo del café que compraste, con tu tarjeta, en el puesto del andén. Cuando usaste tu tarjeta de crédito, usaste tres puntos que involucran el cifrado: el chip de tu tarjeta, el lector de tarjetas y la transmisión de la información de la tarjeta para autorizar la compra. 16:39 – Al final de tu día de trabajo, miras hacia abajo en tu rastreador de ejercicio y ves que has caminado 8.000 pasos. ¡Buen trabajo! Casi hace que el almuerzo valga la pena. Debido a que existe una comunicación segura entre tu rastreador y su aplicación, sabes que tu información de salud se mantendrá a salvo de cualquier persona que piratee el Wi-Fi público gratuito que usas en la estación de tren. Usas tu pase de prepago para acceder a la estación de tren para regresar a casa. Te acuerdas de que hace unos meses te molestaste cuando la autoridad de tránsito actualizó su sistema de pases, pero el nuevo sistema usa criptografía para ayudar a garantizar que nadie pueda pasar su tarjeta como si fuera tuya. 18:00 – Vas a comprar la cena. Como no llevas efectivo, utilizas una aplicación de tu móvil para pagar. Cada vez que realizas un pago de esta manera, los datos de la transacción se protegen mediante cifrado. Tan pronto como llegues a casa, enciendes tu televisor inteligente para ver tu serie favorita. Debido a que tu Wi-Fi está cifrada, tu vecino que presume saber mucho de cine nunca se enterará de tus gustos.\n\nInternet: <tecnopymes.com.ar> (con adaptaciones).",
+   "enunciado": "De acuerdo con el texto 3A5, después del trabajo, el pasajero compra algo de comer y lo paga con",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dinero, porque se olvidó la tarjeta."
+    },
+    {
+     "letra": "B",
+     "texto": "la tarjeta, porque no tiene cambio."
+    },
+    {
+     "letra": "C",
+     "texto": "tarjeta de crédito, porque no lleva dinero."
+    },
+    {
+     "letra": "D",
+     "texto": "una aplicación del teléfono, porque no lleva dinero."
+    },
+    {
+     "letra": "E",
+     "texto": "una llamada telefónica, porque está sin tarjetas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_004_01.PDF",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "itaipu_23"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_022_01.PDF",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 22",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "da8e6e08ccd11c239ebbb8a343ad43e6413789ef2df889693ddb89cb1d323bc7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Estatuto da Cidade (Lei n.o 10.257/2001) estabelece diretrizes gerais da política urbana, cujo objetivo é ordenar o pleno desenvolvimento das funções sociais da cidade e da propriedade urbana. A NBR 16636/2020, por sua vez, define o instrumento básico de um processo de planejamento municipal ou local para a implantação da política de desenvolvimento urbano, norteando a ação dos agentes públicos e privados. Esse instrumento é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Plano Diretor."
+    },
+    {
+     "letra": "B",
+     "texto": "Plano de Regularização Fundiária."
+    },
+    {
+     "letra": "C",
+     "texto": "Plano de Manejo."
+    },
+    {
+     "letra": "D",
+     "texto": "Plano de Recuperação de Área Degradada."
+    },
+    {
+     "letra": "E",
+     "texto": "Plano de Cidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "019ff34c9d1ce3311e3307561c723e5d228ea553905e557db548bb19927650c9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Passaram 10 anos desde que a demolição do Elevado da Perimetral teve início, em 24 de novembro de 2013, primeira etapa do projeto Porto Maravilha, que se estendeu até abril do ano seguinte. Desde então, muita coisa mudou. Um amplo espaço de passeio público, museus e até a volta da mobilidade sobre trilhos transformaram a região.\n\nIn: O Globo. Rio de Janeiro. 24/11/2023.\n\nA respeito do assunto abordado no texto precedente, a intervenção decorrente de projeto urbanístico que considera a situação urbana preexistente como parte do projeto é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "requalificação."
+    },
+    {
+     "letra": "B",
+     "texto": "reurbanização."
+    },
+    {
+     "letra": "C",
+     "texto": "urbanização."
+    },
+    {
+     "letra": "D",
+     "texto": "renovação urbana."
+    },
+    {
+     "letra": "E",
+     "texto": "recuperação paisagística."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 22,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "603460e18bbb23bc80ac419d9a36bea3908a43cca1bad2c8485d753f4650cfb2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As etapas do projeto arquitetônico, compostas por variados produtos, devem ser bem definidas a fim de articular as diversas atividades envolvidas. Nesse contexto, os documentos técnicos a serem apresentados na etapa do estudo preliminar arquitetônico incluem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o relatório com dados necessários à concepção arquitetônica da edificação e aos serviços de obra, como nome, número e dimensões dos ambientes."
+    },
+    {
+     "letra": "B",
+     "texto": "o relatório contendo requisitos ambientais e níveis de desempenho."
+    },
+    {
+     "letra": "C",
+     "texto": "a cartilha com características funcionais ou das atividades em cada ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "a planta geral de implantação e cortes gerais longitudinais para ambientes internos e externos."
+    },
+    {
+     "letra": "E",
+     "texto": "a planilha com características, dimensões e serviços dos equipamentos e mobiliário."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "5b61b72f8ba168029283a45766450525591d2b242b02808743c9691555f4e42c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A fase de elaboração e desenvolvimento de projetos técnicos de arquitetura contém diferentes etapas, as quais incluem o:\n\nI projeto executivo arquitetônico;\nII levantamento de dados para arquitetura;\nIII anteprojeto arquitetônico;\nIV programa de necessidades para arquitetura;\nV estudo preliminar arquitetônico.\n\nAssinale a opção que apresenta a sequência correta de ocorrência dessas etapas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II, IV, V, III e I"
+    },
+    {
+     "letra": "B",
+     "texto": "II, V, IV, III e I"
+    },
+    {
+     "letra": "C",
+     "texto": "III, IV, V, II e I"
+    },
+    {
+     "letra": "D",
+     "texto": "V, II, IV, I e III"
+    },
+    {
+     "letra": "E",
+     "texto": "V, II, IV, III e I"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "de5412120b132a9d884ae4fe5c465ed2a6437324c9310271a4fab5c401e09c85",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao projeto urbanístico, a atividade técnica que identifica, em determinada área, os aspectos físicos, ambientais e legais que consistem em condicionantes, impedimentos e(ou) limitações em relação ao empreendimento é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estudo de viabilidade ambiental."
+    },
+    {
+     "letra": "B",
+     "texto": "plano de desenvolvimento integrado do turismo sustentável."
+    },
+    {
+     "letra": "C",
+     "texto": "estudo de impacto de vizinhança."
+    },
+    {
+     "letra": "D",
+     "texto": "direção de atividades técnicas."
+    },
+    {
+     "letra": "E",
+     "texto": "estudo de viabilidade econômico-financeira."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "b25c9370cccd77dd8bafc4d143897baea24c64076acf945f25217f451b91b934",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em canteiros de obras, são obrigatórias a elaboração e a implementação do programa de gerenciamento de riscos (PGR), contemplando os riscos ocupacionais e suas respectivas medidas de prevenção. Acerca do PGR, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As frentes de trabalho devem ser desconsideradas na elaboração e implementação do PGR."
+    },
+    {
+     "letra": "B",
+     "texto": "O PGR deve conter o projeto elétrico das instalações definitivas, elaborado por profissional legalmente habilitado."
+    },
+    {
+     "letra": "C",
+     "texto": "O PGR deve estar atualizado de acordo com a etapa imediatamente anterior à qual se encontre o canteiro de obras."
+    },
+    {
+     "letra": "D",
+     "texto": "É facultado à empresa contratada fornecer ao contratante o inventário de riscos ocupacionais específicos de suas atividades, já que sua inclusão no PGR do canteiro de obras é opcional."
+    },
+    {
+     "letra": "E",
+     "texto": "O PGR deve ser elaborado por profissional legalmente habilitado em segurança do trabalho e implementado sob a responsabilidade da organização."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "0741740b916ddbc17a546a0bb76ae75f75f2d4f07e1dabc2817e005a0be11375",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A etapa da obra denominada demolição prevê a elaboração e a implementação de um plano de demolição, contemplando os riscos ocupacionais potencialmente existentes em todas as etapas da demolição e as medidas de prevenção a serem adotadas para preservar a segurança e a saúde dos trabalhadores. Esse plano deve considerar, entre outros aspectos, a\n\nI adequabilidade de local para refeição da equipe de execução do projeto;\nII existência de alojamento para agentes de segurança do canteiro;\nIII propagação e o controle de poeira.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas os itens I e II estão certos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas os itens I e III estão certos."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas os itens II e III estão certos."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "35f74eafeac961253bf3b6267af8e50b2094e78286c1d85fea2e2a2e52ef3139",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a escavação, fundação e desmonte de rochas, que compõem uma das etapas da obra, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O projeto das escavações deve levar em conta a característica do solo, as cargas atuantes, os riscos a que estarão expostos os trabalhadores e as medidas de prevenção."
+    },
+    {
+     "letra": "B",
+     "texto": "Nos locais onde são realizadas as atividades de escavação, fundação e desmonte de rochas, exige-se apenas sinalização diurna de advertência."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando utilizados como medida de prevenção, os escoramentos devem ser inspecionados semanalmente."
+    },
+    {
+     "letra": "D",
+     "texto": "Toda escavação com profundidade superior a 1,00 m somente pode ser iniciada com a liberação e autorização de profissional legalmente habilitado."
+    },
+    {
+     "letra": "E",
+     "texto": "As escavações do canteiro de obras próximas de edificações devem ser monitoradas; entretanto, dispensa-se a documentação do resultado em favor da agilidade do empreendimento."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "94535193ce4fdf3dd69d11ae1b4379c50883aabfa7b5131a5b75a3fbf9eb6f39",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No parcelamento do solo urbano, o loteamento deve atender, entre outros, o seguinte requisito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser composto por vias articuladas com as vias adjacentes oficiais, existentes ou projetadas, e harmonizar-se com a topografia local."
+    },
+    {
+     "letra": "B",
+     "texto": "ser implantado em terrenos com declividade igual ou inferior a 40%."
+    },
+    {
+     "letra": "C",
+     "texto": "ocupar no máximo 30% de áreas de preservação ecológica."
+    },
+    {
+     "letra": "D",
+     "texto": "reservar obrigatoriamente uma faixa não edificável de, no mínimo, 5 m de cada lado, quando ao longo da faixa de domínio de ferrovias."
+    },
+    {
+     "letra": "E",
+     "texto": "ter lotes com área mínima de 125 m² e frente mínima de 10 m, destinados ou não a habitações de interesse social."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "874bc98a2902b3902a5cfd019c60813d890af4fd56ad0549aa27b4b158d9a163",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os diferentes estilos arquitetônicos permitem situar as edificações no tempo e no espaço por meio de suas características, do seu tipo construtivo e dos materiais empregados na sua construção. A esse respeito, é correto afirmar que a arquitetura",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "brutalista é marcada por regras estritas que determinam cada parte da edificação, como os ornamentos dos capitéis e os detalhes de entablamento."
+    },
+    {
+     "letra": "B",
+     "texto": "barroca é caracterizada pelo estilo simples e despojado, com ornamentação geométrica e planta livre."
+    },
+    {
+     "letra": "C",
+     "texto": "neoclássica é caracterizada pelo uso de arcos semicirculares e paredes grossas e por uma ornamentação pesada de matriz geométrica."
+    },
+    {
+     "letra": "D",
+     "texto": "gótica é caracterizada pelo uso do arco ogival e de estruturas mais altas, o que permite uma maior fenestração."
+    },
+    {
+     "letra": "E",
+     "texto": "renascentista é marcada por espaços grandiosos e ornamentação rebuscada, conferindo um aspecto dramático ao espaço."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "7e76f81a72fcdd85dc6ee19a437c1219ee4cfd11f2395200c3ef140db3b24d80",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da adequação do edifício ao sítio físico e a suas condições geoclimáticas, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para melhor o conforto térmico em regiões de trópico úmido, recomenda-se que os dormitórios sejam virados para a fachada oeste."
+    },
+    {
+     "letra": "B",
+     "texto": "Projetos arquitetônicos apresentam problemas de implantação, funcionamento e manutenção quando se ignoram as condições físicas do local."
+    },
+    {
+     "letra": "C",
+     "texto": "Terrenos com declives ou aclives devem ser aterrados ou nivelados para que os custos de implantação do projeto arquitetônico sejam menores."
+    },
+    {
+     "letra": "D",
+     "texto": "Malha urbana e ruas adjacentes ao terreno são informações secundárias, uma vez que pouco influenciam no projeto de arquitetura."
+    },
+    {
+     "letra": "E",
+     "texto": "A topografia do terreno interfere muito pouco em projetos secundários, como, por exemplo, no sistema de esgoto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "426a626412dc2cd66b08ba444c516c024ddcffafee431136f7cd119f3bb9f64a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao sistema construtivo em arquitetura, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A alvenaria estrutural exige tempo maior de construção, mas não requer mão de obra especializada."
+    },
+    {
+     "letra": "B",
+     "texto": "Na alvenaria convencional, paredes são vedações, enquanto lajes, vigas e pilares trabalham na distribuição de cargas."
+    },
+    {
+     "letra": "C",
+     "texto": "Sistema com paredes de concreto demanda maior quantidade de mão de obra para sua execução."
+    },
+    {
+     "letra": "D",
+     "texto": "O sistema que utiliza o concreto pré-moldado, por não requerer mão de obra treinada, exige produção no local da obra."
+    },
+    {
+     "letra": "E",
+     "texto": "Steel frame, um sistema muito aplicado no Brasil, consiste em estruturas pesadas, entretanto não requer mão de obra especializada."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "68545e3f0a5296f15505fe5ee59fe40638ed8d2476d6205907d18c7056682b27",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de orçamento e especificação de materiais, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Materiais compostos por alumínio, latão e bronze são suscetíveis à oxidação e a ferrugens futuras."
+    },
+    {
+     "letra": "B",
+     "texto": "Antes da construção de um edifício, os arquitetos podem avaliar e testar o desempenho dos materiais especificados em circunstâncias particulares."
+    },
+    {
+     "letra": "C",
+     "texto": "No ato do projeto, o arquiteto tem controle e responsabilidade sobre as especificações de materiais, o que dispensa a assessoria de outros profissionais e usuários do espaço."
+    },
+    {
+     "letra": "D",
+     "texto": "Especificações de materiais no projeto arquitetônico devem ser precisas a ponto de dispensar manutenção futura."
+    },
+    {
+     "letra": "E",
+     "texto": "Orçamentos têm comunicação direta com fornecedores e o mercado, o que torna menos exigente o detalhamento dos desenhos de arquitetura."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "4df2ea2462bfe1f86736e0a7d71704f12ca80fc5540a3ab329b9e65b68638920",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos sistemas de instalação em redes prediais, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manutenções futuras são dispensáveis quando sistemas prediais de água, energia, esgoto e Internet são bem projetados e implantados."
+    },
+    {
+     "letra": "B",
+     "texto": "um sistema predial, quando se considera a eficiência, deve priorizar o usuário permanente do edifício."
+    },
+    {
+     "letra": "C",
+     "texto": "sistemas prediais de energia, água e esgoto são sistemas físicos e integrados ao edifício para dar suporte às atividades dos usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "medidores, disjuntores e fusíveis dizem respeito ao cabeamento em instalações elétricas."
+    },
+    {
+     "letra": "E",
+     "texto": "as instalações de baixa tensão operam com tensão superior a 1.500 V em corrente contínua e superior a 1.000 V em corrente alternada."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "19f68c2febd05b8e492762314377ebdd921775845a78c950e68c664bc4a4d800",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à acessibilidade universal aos ambientes construídos, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Desenho universal identifica o conjunto de documentos que estabelecem normas e diretrizes que favoreçam a eficiente acessibilidade aos espaços."
+    },
+    {
+     "letra": "B",
+     "texto": "Sinalizações são elementos visuais, táteis ou sonoros que orientam o usuário do ambiente e tornam esse ambiente mais acessível."
+    },
+    {
+     "letra": "C",
+     "texto": "Rampa de acesso é um tipo de pavimento horizontal com texturas diferenciadas que auxiliam na acessibilidade universal."
+    },
+    {
+     "letra": "D",
+     "texto": "Placas de sinalização e informações visuais beneficiam especificamente os usuários com deficiência visual."
+    },
+    {
+     "letra": "E",
+     "texto": "A acessibilidade arquitetônica estuda as dificuldades à acessibilidade provocadas por montanhas, árvores e obstáculos naturais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "4fcc0bcf9b388aa268e07d0167cffc2c70b3ad310129790cebce76e609f06a16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito do desenho das cidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A malha xadrez é uma configuração regular em forma de teia de aranha, composta de linhas retas divergentes a partir de um ponto gerador."
+    },
+    {
+     "letra": "B",
+     "texto": "Caminhos urbanos são bordas que distinguem duas regiões da cidade."
+    },
+    {
+     "letra": "C",
+     "texto": "A morfologia urbana estuda essencialmente os aspectos da cidade e suas relações recíprocas."
+    },
+    {
+     "letra": "D",
+     "texto": "Distritos urbanos são elementos pontuais que podem ser vistos a grandes distâncias por um observador posicionado em altura suficiente."
+    },
+    {
+     "letra": "E",
+     "texto": "Quarteirões ou macroparcelas são frações resultantes de um parcelamento."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "a53ac1afd42c878e3b033ed235dfc8e56c3bb1117d780bfabce4c9c351b6b0e2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta com relação a redes de infraestrutura urbana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O sistema viário é composto de uma ou mais redes de circulação, de acordo com o tipo de espaço urbano, entre elas, carros, bicicletas, barcos e pedestres."
+    },
+    {
+     "letra": "B",
+     "texto": "As redes de infraestrutura urbana encontradas no nível aéreo englobam sistemas de esgoto, água e gás."
+    },
+    {
+     "letra": "C",
+     "texto": "O sistema viário nas cidades é o mais barato dos sistemas, representando 10% do custo total."
+    },
+    {
+     "letra": "D",
+     "texto": "O sistema de drenagem pluvial é encarregado de afastar para um destino adequado as massas líquidas servidas, repulsivas e imprestáveis ao consumo."
+    },
+    {
+     "letra": "E",
+     "texto": "O sistema energético urbano é o que mais se desenvolve na contemporaneidade, pois trata da troca de informações e comunicação por celulares e Internet."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2132a4db573c9b6db73fcbf5fe92cd59faba80543b1bca90170a70f827f2e550",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do projeto paisagístico nas cidades, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na fase do estudo preliminar do projeto paisagístico, é importante o processo de adubagem, iluminação e irrigação."
+    },
+    {
+     "letra": "B",
+     "texto": "É no projeto executivo paisagístico o momento de se perceberem as necessidades e características do cliente."
+    },
+    {
+     "letra": "C",
+     "texto": "O paisagismo urbano cuida basicamente do cultivo de espécies de vegetação e da manutenção de jardins."
+    },
+    {
+     "letra": "D",
+     "texto": "Trilhas e caminhos no paisagismo urbano são planos de vegetação implantados na maioria das vezes em muros e paredes cegas."
+    },
+    {
+     "letra": "E",
+     "texto": "O projeto de paisagismo nas cidades deve estabelecer uma relação harmoniosa entre o homem e a natureza, gerando um efeito tranquilizante e de bem-estar."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "df692513bbca44d9bac40eccf48993c7b9b90134580654c5489a691d6e7efbaa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito da arborização urbana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O espaçamento no plantio de árvores de grande porte gira em torno de 5 m a 7 m."
+    },
+    {
+     "letra": "B",
+     "texto": "A necessidade de sombreamento em passeios e vias justifica a liberdade no plantio de árvores urbanas."
+    },
+    {
+     "letra": "C",
+     "texto": "As espécies entre 8 m e 10 m de altura são consideradas árvores de pequeno porte."
+    },
+    {
+     "letra": "D",
+     "texto": "Árvores plantadas inadequadamente geram conflitos nos sistemas elétrico, de esgoto e de água, bem como em calhas, muros, fiação e passeios."
+    },
+    {
+     "letra": "E",
+     "texto": "É de responsabilidade dos moradores a poda em árvores da calçada, por questão de vitalidade, segurança e estética."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "9cdc7b9a3886c03a793a4c5fb9cc491c6d01c879f191abf24f223cb800a5ef87",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito de projetos de reforma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A preexistência de cálculo estrutural torna obsoleta nova avalição da estrutura antes da reforma ou ampliação de um edifício."
+    },
+    {
+     "letra": "B",
+     "texto": "Antes de uma reforma ou ampliação, é importante a consulta aos profissionais envolvidos no projeto e na execução originais."
+    },
+    {
+     "letra": "C",
+     "texto": "Na representação de um projeto de reforma e(ou) ampliação, é dispensável diferenciar aquilo que existe do que será demolido e construído."
+    },
+    {
+     "letra": "D",
+     "texto": "Reforma executada em uma edificação diz respeito a acréscimos na sua área total."
+    },
+    {
+     "letra": "E",
+     "texto": "Durante a reforma ou ampliação de um edifício, o descarte de resíduos, insumos de obra e material de demolição são de responsabilidade do serviço de limpeza pública."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "5cb6b9d91fe04eb685b189d05832609104ce6b19f1751250d6a1643b9b1bf61b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processo de acompanhamento permanente de uma obra provê ao construtor informações relevantes para o aferimento do progresso das atividades previamente definidas da obra, auxiliando, inclusive, quanto à tomada de medidas corretivas e(ou) preventivas no planejamento e no cronograma iniciais.\n\nAcerca desse tema, tem-se que o processo de acompanhamento de uma obra\n\nI assegura a manutenção do planejamento inicial proposto, mesmo que alterações de projeto impactem na execução das tarefas.\nII é capaz de evitar alterações no cronograma de entregas, pois mantém a ordem de execução das atividades conforme previsto no cronograma inicial.\nIII permite alterar o planejamento inicial previsto quando se verifica que faltaram atividades no planejamento inicial ou que há a necessidade de execução de atividades adicionais.\n\nAssinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nenhum item está certo."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o item I está certo."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas o item II está certo."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas o item III está certo."
+    },
+    {
+     "letra": "E",
+     "texto": "Todos os itens estão certos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 41,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "2992671b07862e0ceb5a51b712f4fc154e622ef61d07c5b13d1f2e6bc4e0cbe5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos processos fundamentais na administração de contratos de execução de projetos e obras está relacionado com o monitoramento e o controle do trabalho pelo contratante do projeto e(ou) obra, a fim de verificar o desempenho do executado pelo contratado. Nesse contexto, e seguindo as diretrizes do PMI apresentadas no PMBOK, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Solicitações de mudança no projeto executivo podem ser emitidas após comparação entre os resultados reais e os planejados, desde que não sejam modificados o cronograma e o custo originalmente previstos."
+    },
+    {
+     "letra": "B",
+     "texto": "O monitoramento é a etapa final do processo de administração do contrato que, finalizadas as outras etapas, foca no executado ao fim do projeto e(ou) obra, com o objetivo de demonstrar a concretização, ou não, do projeto e(ou) obra dentro do prazo previsto."
+    },
+    {
+     "letra": "C",
+     "texto": "O controle avalia as ações previamente definidas no anteprojeto a fim de evitar reformulações dessas ações e garantir a operacionalidade e o desempenho do produto, serviço ou obra conforme planejado."
+    },
+    {
+     "letra": "D",
+     "texto": "Os dados de desempenho de um trabalho, ao serem coletados durante a sua execução e comparados com componentes do plano de gerenciamento, documentos e variáveis do projeto, permitem que processos de controle, com as informações obtidas, indiquem o desempenho do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "As informações sobre o desempenho de um trabalho devem ser necessariamente combinadas, impressas e registradas em cartório para serem arquivadas pelo contratado."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d6f765eee2b224cfe35cd8dc7e647318a5af8d25c809acf875e90c8a008aa825",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à confecção de um caderno de encargos, assinale a opção correta tendo como base a norma NBR 12219.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A norma em questão fixa as condições exigíveis para a elaboração de cadernos de encargos aplicáveis para a aquisição de equipamentos e a contratação de obras e de serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "As condições especiais para a execução dos trabalhos devem ser definidas em documento próprio, elaborado conjuntamente por contratado e contratante."
+    },
+    {
+     "letra": "C",
+     "texto": "No caso de edificações, o caderno de encargos deve ser organizado sob a responsabilidade do contratado e deverá conter as condições gerais a serem contratadas."
+    },
+    {
+     "letra": "D",
+     "texto": "A comissão de recebimento de serviços e obras deve ser formada por técnicos designados pela contratada com a finalidade de entregar formalmente ao contratante a obra ou serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "As condições gerais de um caderno de encargos constituem o conjunto de prescrições para a execução de edificações, que, de acordo com a legislação aplicável, traduzem, de modo genérico, obrigações, direitos e deveres do executante e do contratante."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "8b7693d28cd60889c5dd94b4f9c50ec54d087d51c0697ec20a29b6bd5c3c623a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Estimativas de custos de obras de construção para a incorporação imobiliária de condomínios e edifícios estão normatizadas na NBR 12721. Tendo como referência essa norma, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A estimativa dos custos de construção, que deve ser arquivada no ofício de registro de imóveis pelo incorporador, é determinada a partir dos custos unitários básicos."
+    },
+    {
+     "letra": "B",
+     "texto": "Os custos unitários básicos devem ser calculados semestralmente pelo construtor e(ou) empreendedor, de acordo com metodologia estabelecida na norma em apreço."
+    },
+    {
+     "letra": "C",
+     "texto": "O custo global da construção deve desconsiderar as remunerações do construtor e do incorporador."
+    },
+    {
+     "letra": "D",
+     "texto": "Sempre que os valores dos custos unitários básicos forem atualizados, os novos valores devem ser divulgados até o décimo dia útil do mês subsequente ao mês da atualização."
+    },
+    {
+     "letra": "E",
+     "texto": "As revisões da estimativa de custo nas construções por administração devem ser feitas anualmente, a contar da data da assinatura do primeiro contrato de construção por administração atinente à incorporação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 44,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "9a27226a29e1a2b6687990d8b612f011e097f1aafd5352f899af647ae6b342a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do processo de orçamentação de preços para licitações de obras de infraestruturas públicas, assinale a opção correta, tendo como base a legislação vigente, as orientações normativas cabíveis e os sistemas em operação, entre os quais cita-se o Sistema Nacional de Pesquisas de Custos e Índices da Construção Civil (SINAPI).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O orçamento de referência de qualquer obra pública federal deverá ser elaborado com base nos custos unitários de referência do SINAPI, que é mantido e atualizado pela Caixa Econômica Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "Os custos com mobilização correspondem aos gastos com transporte de equipamentos, ferramentas, utensílios e pessoal para o canteiro de obras, enquanto os gastos com desmobilização são feitos na retirada do pessoal, do maquinário e das instalações do canteiro de obras, ao final do contrato ou em eventual interrupção dos trabalhos, devendo o custo da desmobilização ser necessariamente o mesmo do custo da mobilização."
+    },
+    {
+     "letra": "C",
+     "texto": "O orçamento de referência é o detalhamento do preço global de referência que expressa a descrição, a quantidade e o custo unitário de todos os serviços, incluídas as respectivas composições de custos unitários, necessários à execução da obra e compatíveis com o projeto que integra o edital de licitação."
+    },
+    {
+     "letra": "D",
+     "texto": "No caso de os insumos de uma obra de infraestrutura pública a serem orçados não estarem precificados pelo sistema SINAPI, o orçamento de referência deverá necessariamente ser elaborado por meio de pesquisa de mercado e conter, no mínimo, três cotações."
+    },
+    {
+     "letra": "E",
+     "texto": "Como regra geral, é permitida a inclusão, no orçamento de referência de uma licitação, de insumos e serviços sem a previsão de quantidades, tendo em vista que a grande dificuldade de obtenção dessas informações poderia acabar inviabilizando a execução do projeto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "bbbe82301f9e49265c23dae4b370f48d8242c3f7ebe9d5bbc9f40defb8dbf510",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (itaipu_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O PMBOK é um guia de gerenciamento de projetos publicado e editado pelo PMI (Project Management Institute), que propõe um conjunto de melhores práticas a serem empregadas no gerenciamento de projetos. Apesar de ser um guia e não uma metodologia, as orientações ali expressas são rotineiramente utilizadas para se tentar garantir o melhor gerenciamento possível de projetos. Em relação às práticas apresentadas no PMBOK quanto ao gerenciamento do cronograma do projeto, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O gerenciamento do cronograma de um projeto deve incluir os processos necessários, entre os quais encontra-se o processo de controlar, que permite monitorar o status do processo a fim de atualizar o cronograma e gerenciar mudanças na linha de base do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "Os processos, ou etapas, de gerenciamento do cronograma de um projeto são tratados no PMBOK como eventos discretos, com interfaces rígidas e bem definidas, de forma a ocorrerem sequencialmente."
+    },
+    {
+     "letra": "C",
+     "texto": "O cronograma de um projeto deve sempre ser estabelecido no início do planejamento desse projeto, de maneira a deixar determinado, de forma fixa e imutável, quando se vai entregar produtos, serviços e resultados definidos no projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Em um projeto, a abordagem de elaboração do cronograma deve ser independente da abordagem de desenvolvimento do produto."
+    },
+    {
+     "letra": "E",
+     "texto": "A estimativa paramétrica é uma técnica utilizada como base para estimar a duração e(ou) o custo das atividades previstas no projeto e faz uso de dados históricos e parâmetros de projetos anteriores semelhantes, tais como duração, orçamento, tamanho e complexidade, para atingir seus objetivos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ITAIPU_23/arquivos/924_ITAIPU_005_01.PDF",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "itaipu_23"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1866 @@
+{
+ "lote": "lote-037",
+ "provas": {
+  "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf": {
+   "cargo": "Analista de Sistemas de Informação",
+   "ano": 2022,
+   "orgao": "Colombo"
+  },
+  "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf": {
+   "cargo": "Bibliotecário",
+   "ano": 2022,
+   "orgao": "Colombo"
+  },
+  "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf": {
+   "cargo": "Biólogo",
+   "ano": 2022,
+   "orgao": "Colombo"
+  },
+  "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf": {
+   "cargo": "Engenheiro Cartógrafo",
+   "ano": 2022,
+   "orgao": "Colombo"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "eecf5afe6815fafeab8d643279159812a6f3ee0d336df88a977ebf8d4a535a66",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da arquitetura de Microsserviços, considere as seguintes afirmativas:\n\n1. Possibilita o aumento de escala horizontal e vertical do sistema via decomposição. 2. Favorece a diminuição do acoplamento entre os serviços que compõem o sistema. 3. Mantendo-se dados distribuídos há melhoria da consistência do sistema com transações ACID.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 2 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente a afirmativa 3 é verdadeira."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 1 e 2 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2 e 3 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "b79458dfac6aeb2a1a5351a8a9a994caeb753e45f39877a1ecc01c9a667e7bdc",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ITIL é uma biblioteca de boas práticas de gestão de serviços de TI. O processo da fase de Estratégia de Serviço, que tem como objetivo prever capacidades de serviços de TI para atender as atividades de negócio, é o gerenciamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Financeiro."
+    },
+    {
+     "letra": "B",
+     "texto": "de Risco."
+    },
+    {
+     "letra": "C",
+     "texto": "de Demanda."
+    },
+    {
+     "letra": "D",
+     "texto": "de Disponibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "de Capacidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-analista-de-sistemas-de-informacao-403-pdf-q22.png"
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "35b23ccaf551bf3cc4ef4e9f7bd6c08b7fb4df273e044b7ce32f7b68e9729298",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Num projeto de sistema de ensino a distância, a empresa responsável encontrou um problema difícil de modelar: cada professor poderá criar um curso contendo várias seções, cada uma delas pode conter arquivos de vídeo ou outras subseções; dessa forma, não há limite para a quantidade de subseções que cada professor poderá criar. Ao analisar o problema, descobriu-se que o sistema pode ser modelado por um padrão de projeto do GoF (tradicional). Assinale a alternativa que apresenta esse padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Composite."
+    },
+    {
+     "letra": "B",
+     "texto": "Façade."
+    },
+    {
+     "letra": "C",
+     "texto": "Abstract Factory."
+    },
+    {
+     "letra": "D",
+     "texto": "Mediator."
+    },
+    {
+     "letra": "E",
+     "texto": "Strategy."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "41b4fbdb71974bdc4f8ba1fe7bd60720d641c94bea84b3a692a4ba1913c54681",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código em Java:\n\nint i; for (i=0; i<3; i++) { System.out.print(i); switch (i) { case 0: i++; case 1: i--; default: i = 5; } } System.out.print(i);\n\nEm caso de execução, o que será mostrado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0125."
+    },
+    {
+     "letra": "B",
+     "texto": "026."
+    },
+    {
+     "letra": "C",
+     "texto": "025."
+    },
+    {
+     "letra": "D",
+     "texto": "06."
+    },
+    {
+     "letra": "E",
+     "texto": "05."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "fd4d5fa658168ed938c0a879596bb72d8c658747d956ab99ea0b8b798bf43ffe",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em BMPN uma tarefa é uma atividade que ocorre no processo e é modelada como um retângulo com cantos arredondados. Para melhorar a legibilidade dos diagramas, as tarefas possuem tipos que são designados com ícones no canto superior esquerdo, como no exemplo a seguir, desenvolvido usando o software Lucidchart.\n\nAssinale a alternativa que apresenta corretamente os tipos de tarefas, na ordem em que foram mostrados nos diagramas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gateway, Serviço, Regra de negócio."
+    },
+    {
+     "letra": "B",
+     "texto": "Serviço, Tarefa de Roteiro/Script, Tarefa de usuário com a ajuda de software."
+    },
+    {
+     "letra": "C",
+     "texto": "Tarefa de Roteiro/Script, Tarefa de usuário com a ajuda de software, Regra de negócio."
+    },
+    {
+     "letra": "D",
+     "texto": "Serviço, Regra de negócio, Tarefa de usuário com a ajuda de software."
+    },
+    {
+     "letra": "E",
+     "texto": "Tarefa de Roteiro/Script, Tarefa de recebimento, Tarefa manual sem a ajuda de software."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 25,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-analista-de-sistemas-de-informacao-403-pdf-q25.png"
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "4ed31d532734da52c6b488fa6e3798b0728f189e3a3bbbdcc431e28392471b91",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes afirmações sobre redirecionamentos em Java com Servlets.\n\n1. Um sendRedirect() é invocado a partir de um RequestDispatcher obtido do ServletContext. 2. Ao ser efetuado o forward(), o navegador recebe uma solicitação de redirecionamento e executa uma requisição para o recurso destino. 3. Para passar parâmetros em uma invocação de include(), pode-se usar o escopo da requisição. Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 1 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente a afirmativa 3 é verdadeira."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 1 e 2 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2 e 3 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "4b02ea2632905bbd7eaa2afe789c8f54ca0c13487dea12b6517e99cba80381ff",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentro do Scrum, um dos artefatos é o backlog do produto. Sobre esse backlog, considere as seguintes afirmativas:\n\n1. É uma das fontes de requisitos do produto, sendo o seu responsável o Scrum Master. 2. É uma lista de tudo o que é necessário para o produto. 3. Faz parte da Sprint, apresentando os itens que serão desenvolvidos durante a Sprint corrente.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 1 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente a afirmativa 2 é verdadeira."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 1 e 3 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2 e 3 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "dfd7d19135ef7dfbbb7bd29ca5065da9f26e793865bc7849958bec0d3843c25c",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os aspectos orçamentários e financeiros da administração pública, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Poder Executivo publicará, a cada quadrimestre, relatório resumido da execução orçamentária."
+    },
+    {
+     "letra": "B",
+     "texto": "Emendas ao projeto de lei de diretrizes orçamentárias poderão ser aprovadas quando incompatíveis com o plano plurianual."
+    },
+    {
+     "letra": "C",
+     "texto": "É permitida a abertura de crédito sem prévia autorização legislativa, neste caso sendo categorizado como crédito suplementar ou especial."
+    },
+    {
+     "letra": "D",
+     "texto": "Os projetos de lei do plano plurianual serão apreciados pelo Senado Federal, na forma do regimento comum, e as emendas pela Câmara dos Deputados, que deve emitir parecer."
+    },
+    {
+     "letra": "E",
+     "texto": "Os projetos de lei do plano plurianual serão enviados pelo Presidente da República ao Congresso Nacional."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "7d72e5079a0b9d229e3fcda8dbb7fa52cfdf0ac03c8cbb8255f1c3bec85161df",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes classes escritas em Java:\n\nabstract class Equipamento { abstract void testar(); }\n\nclass Notebook extends Equipamento { void testar() { System.out.println(\"Testar Notebook\"); } }\n\nclass Celular extends Equipamento { void testar() { System.out.println(\"Testar Celular\"); } }\n\nConsidere também o seguinte trecho de código:\n\nvoid testeGenerico(Equipamento e) { e.testar(); }\n\nEquipamento equip1 = new Notebook(); Equipamento equip2 = new Celular();\n\ntesteGenerico(equip1); testeGenerico(equip2);\n\nO mecanismo que permite à invocação do método testar() de Equipamento, dentro do método testeGenerico(), se comportar de maneira diferente para cada objeto é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "herança múltipla."
+    },
+    {
+     "letra": "B",
+     "texto": "polimorfismo."
+    },
+    {
+     "letra": "C",
+     "texto": "abstração."
+    },
+    {
+     "letra": "D",
+     "texto": "ocultamento de informações."
+    },
+    {
+     "letra": "E",
+     "texto": "programação reativa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b821eb6fb2eccf35b9e366cd03637eb01d038b94556bd9e2d1b3a86e9adeeac2",
+   "cargos": [
+    "Analista de Sistemas de Informação (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os comandos DDL a seguir definem uma base de dados de gestão de assinatura de documentos, contendo a definição de funcionários, documentos, tipos de documentos e assinaturas.\n\nCREATE TABLE tb_funcionario ( id_func INTEGER NOT NULL, nm_func VARCHAR(50) NOT NULL, email_func VARCHAR(100) NOT NULL,\n\nexterno_func BOOLEAN NOT NULL, CONSTRAINT funcionario_pk PRIMARY KEY (id_func));\n\nCREATE TABLE tb_tipo_documento(\n\nid_tipo INTEGER NOT NULL,\n\ndsc_tipo VARCHAR(50) NOT NULL, CONSTRAINT tipo_pk PRIMARY KEY (id_tipo) );\n\nCREATE TABLE tb_documento ( id_doc INTEGER NOT NULL, nome_doc VARCHAR(50) NOT NULL, tipo_doc INTEGER NOT NULL, texto_doc CLOB NOT NULL, CONSTRAINT tipo_fk FOREIGN KEY (tipo_doc) REFERENCES tb_tipo_documento(id_tipo), CONSTRAINT documento_pk PRIMARY KEY(id_doc));\n\nCREATE TABLE tb_assinatura ( id_doc INTEGER NOT NULL, id_func INTEGER NOT NULL, data_assinatura DATE NOT NULL, CONSTRAINT doc_fk FOREIGN KEY (id_doc) REFERENCES tb_documento(id_doc), CONSTRAINT func_fk FOREIGN KEY (id_func) REFERENCES tb_funcionario(id_func), CONSTRAINT assinatura_pk PRIMARY KEY (id_doc, id_func));\n\nDeseja-se fazer uma consulta que retorne a quantidade de assinaturas de funcionários externos (tb_funcionario.externo_func com valor verdadeiro) feitas em documentos do tipo 'Relatório' e do tipo 'Solicitação' (campo tb_documento.tipo_doc), agrupados pelo tipo de documento, por exemplo:\n\nRelatório 250 Solicitação 33\n\nQual das consultas a seguir retorna essas informações da maneira exemplificada?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "select t.dsc_tipo, count(*) from tb_assinatura a join tb_funcionario f on a.id_func = f.id_func join tb_documento d on a.id_doc = d.id_doc join tb_tipo_documento t on d.tipo_doc = t.id_tipo where f.externo_func = true group by t.dsc_tipo having t.dsc_tipo = 'Relatório' or t.dsc_tipo = 'Solicitação'"
+    },
+    {
+     "letra": "B",
+     "texto": "select t.dsc_tipo, count(*) from tb_assinatura a join tb_funcionario f on a.id_func = f.id_func join tb_documento d on a.id_doc = d.id_doc join tb_tipo_documento t on d.tipo_doc = t.id_tipo where f.externo_func = true having t.dsc_tipo = 'Relatório' or t.dsc_tipo = 'Solicitação'"
+    },
+    {
+     "letra": "C",
+     "texto": "select t.dsc_tipo, count(*) from tb_assinatura a join tb_funcionario f on a.id_func = f.id_func join tb_documento d on a.id_doc = d.id_doc join tb_tipo_documento t on d.tipo_doc = t.id_tipo where f.externo_func = true and t.dsc_tipo = 'Relatório' and t.dsc_tipo = 'Solicitação' group by t.dsc_tipo"
+    },
+    {
+     "letra": "D",
+     "texto": "select count(t.dsc_tipo) from tb_assinatura a join tb_funcionario f on a.id_func = f.id_func join tb_documento d on a.id_doc = d.id_doc join tb_tipo_documento t on d.tipo_doc = t.id_tipo where f.externo_func = true and (t.dsc_tipo = 'Relatório' or t.dsc_tipo = 'Solicitação')"
+    },
+    {
+     "letra": "E",
+     "texto": "select t.dsc_tipo, count(*) from tb_assinatura a join tb_funcionario f on a.id_func = f.id_func join tb_tipo_documento t on d.tipo_doc = t.id_tipo where f.externo_func = true and (t.dsc_tipo = 'Relatório' or t.dsc_tipo = 'Solicitação')"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/403.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas de Informação",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "9d5af9505076d64b21e0cf968e4fea3168526ac5bb7368352bea3d1a2b813fbe",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nA sua notação corresponde a uma linguagem artificial da qual foram eliminadas muitas das ambiguidades da linguagem natural; abrange praticamente todos os assuntos e pode ser utilizada em acervos que lidem com qualquer tipo de suporte documental; a maioria das suas tabelas auxiliares independentes tem símbolos que encerram o número, delimitando-o, assim, em relação aos números adjacentes; esses símbolos são os chamados sinais biterminais, isto é, sinais que abrangem simultaneamente um elemento de abertura e outro de encerramento.\n\nO texto apresenta algumas características de uma importante ferramenta utilizada pelos bibliotecários. Trata-se da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "JSC."
+    },
+    {
+     "letra": "B",
+     "texto": "ABNT NBR 2433/2012."
+    },
+    {
+     "letra": "C",
+     "texto": "PHA."
+    },
+    {
+     "letra": "D",
+     "texto": "CDU."
+    },
+    {
+     "letra": "E",
+     "texto": "ISO 2702."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-bibliotecario-406-pdf-q21.png"
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "cc31d6ddd77ef4b0347969767b7fa6c96d71ab47a86147643d565c1d42bf5990",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Tabela de Cutter foi elaborada por Charles Ammi Cutter no século XIX e continua sendo utilizada em muitas bibliotecas do mundo até hoje. Considerando as informações apresentadas, assinale a alternativa correta que mostra para que serve esta tabela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Vocabulário Controlado."
+    },
+    {
+     "letra": "B",
+     "texto": "Estabelecimento de pontos de busca."
+    },
+    {
+     "letra": "C",
+     "texto": "Notação de autores."
+    },
+    {
+     "letra": "D",
+     "texto": "Disseminação Seletiva da Informação."
+    },
+    {
+     "letra": "E",
+     "texto": "Atribuição de autoridade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d1fa77d270fcd2845a3095a510c29a1b78c53b888cc24aa69fa7e4377963c24a",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nBiblioteca criada em janeiro de 2005 para abrigar e integrar a coleção brasiliana reunida ao longo de mais de oitenta anos por um bibliófilo e sua esposa. Com o seu expressivo conjunto de livros e manuscritos, essa brasiliana é considerada a mais importante coleção do gênero formada por particulares. São cerca de 32 mil títulos que correspondem a 60 mil volumes aproximadamente. Parte desse acervo está sendo digitalizado e disponibilizado na Biblioteca Digital de mesmo nome. Nela os usuários podem realizar buscas online, visualizar as obras digitalizadas e também fazer downloads. Disponibiliza de forma ampla e gratuita um dos mais importantes acervos de documentos sobre o Brasil. São particularmente significativas as coleções de livros de literatura brasileira, história do Brasil e relatos de viajantes, que contam com publicações que vão do século XVI ao início do século XX. Completam o acervo digital mapas, iconografias, obras de referência, folhetos e periódicos. Atualmente, mais de 3.500 títulos estão disponíveis em acesso aberto nesta biblioteca digital.\n\nO texto acima apresenta algumas características de uma biblioteca brasiliana, importante fonte de pesquisa utilizada pelos bibliotecários no atendimento aos usuários, especialmente em bibliotecas públicas. Considerando as informações apresentadas, assinale a alternativa correta quanto ao nome dessa biblioteca.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Carlos e Mariana Muller."
+    },
+    {
+     "letra": "B",
+     "texto": "Guita e José Mindlin."
+    },
+    {
+     "letra": "C",
+     "texto": "Renata e Gustavo Magalhães."
+    },
+    {
+     "letra": "D",
+     "texto": "Frederik e Anna Schultz."
+    },
+    {
+     "letra": "E",
+     "texto": "Jorge e Carmem Montanaro."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "3d4e017d9bf8ccb32aa59f969b155d78b7c00c45e6f9d1d2c3ba589b47672e32",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto às normas técnicas da ABNT para a área de documentação, a norma para Referências é a NBR:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "14724."
+    },
+    {
+     "letra": "B",
+     "texto": "10520."
+    },
+    {
+     "letra": "C",
+     "texto": "6028."
+    },
+    {
+     "letra": "D",
+     "texto": "6027."
+    },
+    {
+     "letra": "E",
+     "texto": "6023."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "a44d464da47389e6103296194bfea9fb67a2fa6c106232e1462b0da0cd7685a8",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a CDD, o número de classificação para o assunto Metafísica é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "110."
+    },
+    {
+     "letra": "B",
+     "texto": "140."
+    },
+    {
+     "letra": "C",
+     "texto": "150.3."
+    },
+    {
+     "letra": "D",
+     "texto": "177.5."
+    },
+    {
+     "letra": "E",
+     "texto": "180."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "8c4e1747e6efdf652cc78de7bb1a8b8635ad6d17509c77bc1a35da187636b34d",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ainda de acordo com a CDD, qual é a classe geral para classificar o assunto Religião?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "900."
+    },
+    {
+     "letra": "B",
+     "texto": "800."
+    },
+    {
+     "letra": "C",
+     "texto": "700."
+    },
+    {
+     "letra": "D",
+     "texto": "400."
+    },
+    {
+     "letra": "E",
+     "texto": "200."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c32509ea415a9cb043d3a612642483e9a66846e9cdfc1f8ac36bb6b22da92096",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nÉ uma biblioteca digital e online, considerada a primeira a disponibilizar livros eletrônicos, ou eBooks, gratuitos. Conta com mais de 60 mil títulos de literatura mundial, com foco em obras mais antigas, cujos direitos autorais nos Estados Unidos estão expirados. Milhares de voluntários contribuem para ampliação do acervo digitalizando os eBooks para disponibilizá-los aos usuários. Os eBooks dessa biblioteca não requerem aplicações especiais; podem ser lidos nos navegadores da web normais ou em leitores de eBooks incluídos nos computadores e dispositivos móveis.\n\nEssa importante fonte de pesquisa é o/a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Projeto Gutenberg."
+    },
+    {
+     "letra": "B",
+     "texto": "Biblioteca Charles Dickens."
+    },
+    {
+     "letra": "C",
+     "texto": "Iniciativa Steinbeck."
+    },
+    {
+     "letra": "D",
+     "texto": "Biblioteca Mundial de eBooks."
+    },
+    {
+     "letra": "E",
+     "texto": "Projeto eBooks."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "15b220d0c1e8dda4f4a8c27d7d26be77e3f368d45275f08404a3af76e1ae8d60",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta um dos softwares disponíveis no mercado para gerenciamento de catálogo e dados bibliográficos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "BiBlious."
+    },
+    {
+     "letra": "B",
+     "texto": "SophiA."
+    },
+    {
+     "letra": "C",
+     "texto": "Artemis."
+    },
+    {
+     "letra": "D",
+     "texto": "Ágatha."
+    },
+    {
+     "letra": "E",
+     "texto": "LibriAurus."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "b0fcad08280fe4f01960dd9a2c0ec8ab95355d756ed33cc3b8553440ffeafa96",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nA Biblioteca do Congresso (Library of Congress) serve como depositária oficial das publicações dos Estados Unidos e é a principal fonte de registros de catalogação para publicações desse país. Quando a Biblioteca do Congresso começou a usar computadores na década de 1960, criou um formato, um sistema de uso de números, letras e símbolos breves dentro do próprio registro de catalogação para marcar diferentes tipos de informação. Esse formato original evoluiu e tornou-se o padrão usado pela maioria dos programas de computador de bibliotecas.\n\nQual é o nome desse formato?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CATLC2."
+    },
+    {
+     "letra": "B",
+     "texto": "Delphis19."
+    },
+    {
+     "letra": "C",
+     "texto": "IS02705."
+    },
+    {
+     "letra": "D",
+     "texto": "MARC21."
+    },
+    {
+     "letra": "E",
+     "texto": "LC1450."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "868a5335f0be24e646554a05f0e68ae87680f9a98469fb3934e28deda05ff5a2",
+   "cargos": [
+    "Bibliotecário (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No AACR2, a regra 1.0E1. das Regras Gerais para Descrição diz: “nas áreas seguintes, registre informações transcritas do próprio item, sempre que possível, na língua e alfabeto em que aparecem no item”. As áreas de que trata essa regra são título e indicação de responsabilidade; edição; publicação, distribuição etc.; e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "detalhes específicos do material (ou do tipo de publicação)."
+    },
+    {
+     "letra": "B",
+     "texto": "descrição física."
+    },
+    {
+     "letra": "C",
+     "texto": "série."
+    },
+    {
+     "letra": "D",
+     "texto": "notas."
+    },
+    {
+     "letra": "E",
+     "texto": "número normalizado e modalidades de aquisição."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/406.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Bibliotecário",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "429c7d110a71493b37e44bd2483ff02b85dff0b2b33b4c0e4c6da3522879b7c4",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando áreas urbanas com circulação de variante do vírus rábico de morcego, algumas medidas devem ser tomadas no caso de contato de morcegos com cães e gatos não vacinados previamente contra a raiva. Nesse caso, avalie as medidas propostas:\n\n1. Aplicar 3 doses de vacina antirrábica canina. 2. Orientar que o animal (cão ou gato) seja submetido a eutanásia. 3. Enviar biópsia do sistema nervoso central do animal para laboratório de diagnóstico. 4. Isolar o animal por 180 dias em ambiente domiciliar e com acompanhamento médico veterinário.\n\nÉ/São correta(s) somente a(s) medida(s):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2."
+    },
+    {
+     "letra": "B",
+     "texto": "1 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "1, 2 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "1, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-biologo-407-pdf-q21.png"
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "3c38cb63570f50b40fa1f62a4e06c60b3464bc1ac68d0e9bec3fa6dd3e869d8b",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dendrocronologia é a ciência de analisar os anéis de crescimento das árvores para correlacionar esta informação com possíveis mudanças climáticas. Pesquisadores analisaram crescimento de anéis de coníferas da Mongólia a partir de árvores vivas e mortas (incluindo madeira usada em construções). A escolha do local se deveu ao fato de que há mínima influência de condições climáticas litorâneas nesse ambiente. Após comparar, alinhar e calcular a média de muitas amostras, puderam construir o gráfico a seguir, que resume os índices de largura de anel entre os anos 1550 a 1993.\n\nPela análise do gráfico, é possível afirmar que, em relação ao clima do local em que as amostras foram coletadas, as temperaturas mais altas ocorreram, aproximadamente, entre os anos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1520 a 1590."
+    },
+    {
+     "letra": "B",
+     "texto": "1670 a 1710."
+    },
+    {
+     "letra": "C",
+     "texto": "1760 a 1780."
+    },
+    {
+     "letra": "D",
+     "texto": "1870 a 1880."
+    },
+    {
+     "letra": "E",
+     "texto": "1970 a 2000."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-biologo-407-pdf-q22.png"
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "c9c4f7bd5f1712de1c0d56238f4bddfb658047facb788f6486d80c5e626da0d4",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A lei de crimes ambientais (Lei Federal n.º 9.605/1998) prevê a aplicação de penas que podem ser agravadas quando o agente infrator:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comete o ato durante dias úteis."
+    },
+    {
+     "letra": "B",
+     "texto": "possui baixo grau de instrução ou escolaridade."
+    },
+    {
+     "letra": "C",
+     "texto": "coage outrem para a execução material da infração."
+    },
+    {
+     "letra": "D",
+     "texto": "comunica previamente o perigo iminente de degradação ambiental."
+    },
+    {
+     "letra": "E",
+     "texto": "é parente de autoridade ligada à administração ou fiscalização sobre crimes ambientais."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "84ac6e968be7981ead2a4a00d03e8ae1573f969d8ddf375f2e134f17ad624769",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Resolução n.º 384/2015 do Conselho Federal de Biologia, que versa sobre a atuação do Biólogo no controle de vetores e pragas sinantrópicas, indica que o profissional pode:\n\nAtuar na capina mecânica e química, entendida como atividade para o controle de plantas consideradas pragas, que possam oferecer prejuízos em áreas urbanas e periurbanas, através da utilização de herbicidas não agrícolas e do uso de equipamentos manuais ou mecanizados – atividade importante como ação coadjuvante no controle de espécies exóticas que oferecem além de abrigo, alimentação permanente para roedores silvestres [...].\n\nEsta ação está relacionada à prevenção de doenças como a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dengue."
+    },
+    {
+     "letra": "B",
+     "texto": "cinomose"
+    },
+    {
+     "letra": "C",
+     "texto": "mixomatose."
+    },
+    {
+     "letra": "D",
+     "texto": "hantavirose."
+    },
+    {
+     "letra": "E",
+     "texto": "doença de Chagas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c2d5c81e9c72eccffc7d2002a69ca76a5b527b3b307fe327d21b5af7c56cc9c8",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O biomonitoramento de corpos hídricos por meio de macroinvertebrados bentônicos é cada vez mais usado e aceito como uma importante ferramenta na avaliação da qualidade da água. Dos procedimentos de separação, preparo e conservação de amostras de macroinvertebrados bentônicos em riachos, uma etapa importante é a de colocá-los em uma solução supersaturada de sal ou de açúcar, que tem por objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fazer os macroinvertebrados mais leves flutuarem."
+    },
+    {
+     "letra": "B",
+     "texto": "desidratar os macroinvertebrados maiores."
+    },
+    {
+     "letra": "C",
+     "texto": "clarificar o corpo dos macroinvertebrados."
+    },
+    {
+     "letra": "D",
+     "texto": "promover a fixação rápida dos macroinvertebrados."
+    },
+    {
+     "letra": "E",
+     "texto": "preservar os macroinvertebrados de contaminação por bactérias e fungos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "6ac7d51816dcc539b5ccf4ffb8c2fb27252b44d90be2995b9968f6d218d7fca4",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um avião que saia do Rio de Janeiro (RJ) em voo reto e direto até Manaus (AM) terá sobrevoado quantos biomas brasileiros?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2."
+    },
+    {
+     "letra": "B",
+     "texto": "3."
+    },
+    {
+     "letra": "C",
+     "texto": "4."
+    },
+    {
+     "letra": "D",
+     "texto": "5."
+    },
+    {
+     "letra": "E",
+     "texto": "6."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "b2979ff8425e7f84de355f9f95212edfa70c5198af34e59c411e7467db884111",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Brasil, a principal doença a que o caramujo da família Planorbidae, do gênero Biomphalaria, está relacionado é a esquistossomose mansoni. Duas características biológicas fundamentais para a expansão das populações desses caramujos, e que dificultam seu controle em ambientes sujeitos às perturbações ambientais, são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resistência a parasitas naturais e respiração cutânea."
+    },
+    {
+     "letra": "B",
+     "texto": "hermafroditismo simultâneo e dessecação em situação de seca."
+    },
+    {
+     "letra": "C",
+     "texto": "reprodução sexuada e assexuada e ausência de predadores naturais."
+    },
+    {
+     "letra": "D",
+     "texto": "produção de espuma protetora da concha e velocidade de reprodução."
+    },
+    {
+     "letra": "E",
+     "texto": "deslocamento rápido entre regiões de reprodução e resistência a moluscicidas químicos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "9085fae82f959c01f9c58bfc495cd66690ec20b48ae41a14b8c12ae7c19e3198",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um estudo com uma espécie de salamandras (Desmognathus ochrophaeus), pesquisadores trouxeram indivíduos de diferentes populações para o laboratório e testaram sua capacidade de produzir descendentes férteis e viáveis. Eles observaram pouco isolamento reprodutivo em salamandras de populações vizinhas. Em contraste, as salamandras de populações amplamente separadas muitas vezes não conseguiram se reproduzir. Este resultado é consistente com o conceito evolutivo de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adaptação."
+    },
+    {
+     "letra": "B",
+     "texto": "catastrofismo."
+    },
+    {
+     "letra": "C",
+     "texto": "evolução convergente."
+    },
+    {
+     "letra": "D",
+     "texto": "especiação simpátrica."
+    },
+    {
+     "letra": "E",
+     "texto": "especiação alopátrica."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "b6382ff79f8fe208236b62b4d779613f22812f3a08a2a803075f71655032b8c8",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Convenção sobre Diversidade Biológica (CDB) é um tratado da Organização das Nações Unidas e um dos mais importantes instrumentos internacionais relacionados ao meio ambiente. Ela foi estabelecida durante a notória ECO-92 – a Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento (CNUMAD), realizada no Rio de Janeiro em junho de 1992 – e é hoje o principal fórum mundial para questões relacionadas ao tema. A Convenção está estruturada sobre três bases principais, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A conservação da diversidade biológica, o uso sustentável da biodiversidade e a repartição justa e equitativa dos benefícios provenientes da utilização dos recursos genéticos."
+    },
+    {
+     "letra": "B",
+     "texto": "A manutenção saudável dos recursos hídricos e terrestres, o monitoramento local e continental de espécies ameaçadas de extinção e a construção de uma educação para a biodiversidade."
+    },
+    {
+     "letra": "C",
+     "texto": "O compromisso dos países em estabelecer estudos sobre os efeitos da emissão de gases na atmosfera, a ampliação da conscientização pública e o incentivo ao desenvolvimento de tecnologias que aumentem a produção de energias renováveis."
+    },
+    {
+     "letra": "D",
+     "texto": "O incentivo ao treinamento para formação e capacitação de recursos humanos para atuarem na conservação do meio ambiente, a socialização entre os países de tecnologias limpas de produção e a manutenção das iniciativas para a conservação dos ambientes não degradados."
+    },
+    {
+     "letra": "E",
+     "texto": "A avaliação dos impactos causados pelas atividades humanas em ambientes naturais, o esforço de cada país para a recuperação de ambientes degradados e a ampliação da divulgação de alternativas para a preservação da biodiversidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "3ab0981564f103503766d6f60ea1de4e56eeaad291404a2d10d754c3e6648e4e",
+   "cargos": [
+    "Biólogo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Parasitas nematoides têm um arsenal molecular bastante diverso que é usado para redirecionar algumas funções celulares ou escapar do sistema imune. Trichinella spiralis, um parasita animal, controla a expressão de genes de células musculares que codificam proteínas que tornam essas células mais elásticas. Esse controle faz com que o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "parasita invada outras células próximas."
+    },
+    {
+     "letra": "B",
+     "texto": "hospedeiro fique mais lento nos movimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "parasita se enciste mais facilmente no interior das células."
+    },
+    {
+     "letra": "D",
+     "texto": "hospedeiro permaneça mais tempo em contato com o solo."
+    },
+    {
+     "letra": "E",
+     "texto": "hospedeiro apresente maior dificuldade para mobilizar as células de defesa nos vasos sanguíneos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/407.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Biólogo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "7916cbb46100d802344bf04b35cfb28468d9cc6cb736e064c0d6d09850fee6ec",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nA generalização cartográfica é realizada de acordo com dois aspectos, semântica ou de atributos, e a gráfica. A generalização semântica trata dos elementos que devem compor os mapas em cada escala e suas classificações, enquanto a generalização gráfica ocorre na própria representação geométrica desses elementos.\n\nSobre a generalização cartográfica e as normas do mapeamento sistemático brasileiro, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A única determinação das normas do mapeamento sistemático terrestre brasileiro é a definição das escalas, sendo estas 1:25.000 e menores."
+    },
+    {
+     "letra": "B",
+     "texto": "As normas do mapeamento sistemático terrestre brasileiro determinam as escalas e o PEC (Padrão de Exatidão Cartográfico)."
+    },
+    {
+     "letra": "C",
+     "texto": "As normas do mapeamento sistemático terrestre brasileiro determinam as escalas, o PEC (Padrão de Exatidão Cartográfico) e a generalização semântica, uma vez que o manual T34-700 publicado pela DSG (Diretoria do Serviço Geográfico do Exército) apresenta as diferentes classificações das feições em cada escala."
+    },
+    {
+     "letra": "D",
+     "texto": "As normas do mapeamento sistemático terrestre brasileiro determinam as escalas, o PEC (Padrão de Exatidão Cartográfico) e a generalização semântica, uma vez que o manual T34-700 publicado pela DSG (Diretoria do Serviço Geográfico do Exército) apresenta para cada escala as diferentes representações geométricas."
+    },
+    {
+     "letra": "E",
+     "texto": "As normas do mapeamento sistemático terrestre brasileiro determinam as escalas, o PEC (Padrão de Exatidão Cartográfico) e o conceito de símbolo mínimo, como determina o manual T34-700 publicado pela DSG (Diretoria do Serviço Geográfico do Exército)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 21,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-engenheiro-cartografo-413-pdf-q21.png"
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c0dbffefbb6ae03d2dddc97630ed465350b5cf8e39e39c4f903249e21c99d157",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nO artigo 21 do Decreto nº 89.817 de 1984 afirma que: “Os referenciais planimétrico e altimétrico para a Cartografia Brasileira são aqueles que definem o Sistema Geodésico Brasileiro [SGB], conforme estabelecido nas ‘Especificações e Normas Gerais para Levantamentos Geodésicos – IBGE – 1983’”. E em seu §1º determina que o referencial planimétrico coincide com o Sistema Geodésico Sul-americano de 1969 (SAD-69). A resolução do IBGE denominada R.PR – 1/2005 altera a caracterização do SGB e define que “fica estabelecido como novo sistema de referência geodésico para o SGB e para o Sistema Cartográfico Nacional (SCN) o Sistema de Referência Geocêntrico para as Américas (SIRGAS), em sua realização do ano de 2000 (SIRGAS2000)”.\n\nConsiderando o texto sobre o SGB e as datas dos decretos e resoluções, para os mapas do cadastro de imóveis construídos por levantamentos terrestres dos limites dos lotes e das edificações, e os demais elementos dos mapas obtidos de mapeamentos realizados anteriormente a 2005, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em relação ao SGB, é necessário transformar o referenciamento realizado em SAD-69 para o SIRGAS2000, uma vez que os levantamentos terrestres são atuais."
+    },
+    {
+     "letra": "B",
+     "texto": "Em relação ao SGB, pode-se construir os mapas cadastrais com dados cartográficos obtidos tanto com o referenciamento com o SIRGAS2000 quanto com o SAD-69, sem necessidade de se aplicar as transformações de referenciais geodésicos."
+    },
+    {
+     "letra": "C",
+     "texto": "Em relação ao SGB, deve-se construir os mapas cadastrais com todos os dados cartográficos referenciados ao SAD-69."
+    },
+    {
+     "letra": "D",
+     "texto": "Para mapas cadastrais de imóveis não há necessidade de seguir os decretos e resoluções que estabelecem o SGB, pois são construídos com levantamentos topográficos locais."
+    },
+    {
+     "letra": "E",
+     "texto": "O SGB pode ser definido diretamente com os parâmetros default do software para Sistema de Informações Geográficas com o qual os mapas cadastrais serão construídos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "2eebd098c467499382eb49c9a3dfbc43a2eb41c9a6da676ea59eb62112e5d808",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A classificação dos mapas em mapas de referência geral e mapas temáticos é inexata de acordo com o conceito de comunicação cartográfica porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a melhor classificação é a que categoriza os mapas em mapas topográficos e mapas temáticos."
+    },
+    {
+     "letra": "B",
+     "texto": "os mapas temáticos são sempre uma categoria dos mapas topográficos."
+    },
+    {
+     "letra": "C",
+     "texto": "não é correto estabelecer uma finalidade para os mapas."
+    },
+    {
+     "letra": "D",
+     "texto": "não existem mapas temáticos."
+    },
+    {
+     "letra": "E",
+     "texto": "a finalidade dos mapas é determinada pelo uso dado pelo seu usuário."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "50227e668ee94c2c7afc6041a98b51a6ccd93474ff687b9a8a18b6b57d4d652c",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em Cartografia, os produtos do mapeamento sistemático terrestre são as cartas topográficas. Essas cartas são assim denominadas porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nelas está representado o relevo terrestre e este é o principal elemento nas cartas topográficas."
+    },
+    {
+     "letra": "B",
+     "texto": "são versões modernas das cartas portulanas."
+    },
+    {
+     "letra": "C",
+     "texto": "devem ser diferenciadas dos mapas topográficos."
+    },
+    {
+     "letra": "D",
+     "texto": "representam todos os elementos visíveis da paisagem terrestre dos quais se conhece a posição geográfica."
+    },
+    {
+     "letra": "E",
+     "texto": "o mapeamento topográfico deve ser produzido em diferentes escalas e por generalização cartográfica."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "20d1df9c18449c2e3f35dd56f4cb48949a5012e8ba3bee3527aada38084d7a3a",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A determinação da acurácia (exatidão) e precisão de um mapeamento cadastral de imóveis é importante porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o mapeamento cadastral também deve seguir o Padrão de Exatidão Cartográfico (PEC) do mapeamento sistemático terrestre brasileiro."
+    },
+    {
+     "letra": "B",
+     "texto": "o mapeamento cadastral de imóveis é parte do mapeamento sistemático terrestre brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "é essencial como resultado do georreferenciamento dos limites dos imóveis."
+    },
+    {
+     "letra": "D",
+     "texto": "possibilita a representação na planta cadastral."
+    },
+    {
+     "letra": "E",
+     "texto": "precisam ser indicadas na planta topográfica do imóvel."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "cd09a7c5b48fdb2fb23506896f7f82c2c6ddb579dc8a69d6f261cc7d075103e2",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O principal problema das projeções cartográficas é transformar uma superfície aproximadamente esférica ou elipsoidal em uma superfície plana, a superfície do mapa. Para que se possa alcançar a acurácia (exatidão) e a precisão determinadas para as cartas topográficas do mapeamento sistemático terrestre brasileiro, são adequados às construções das representações cartográficas bidimensionais os sistemas de coordenadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cartesianas retangulares planas."
+    },
+    {
+     "letra": "B",
+     "texto": "polares e cartesianas retangulares planas."
+    },
+    {
+     "letra": "C",
+     "texto": "bidimensionais e tridimensionais."
+    },
+    {
+     "letra": "D",
+     "texto": "geográficas e os sistemas de coordenadas planas."
+    },
+    {
+     "letra": "E",
+     "texto": "geográficas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "90c585f18ad830b52a2daa6b2d558f1729be91144c0fa4542a3de9cc98a4c472",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das diferenças entre mapa cadastral de cadastro imobiliário e carta topográfica em escala grande é que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a carta topográfica representa a topografia e o mapa cadastral de imóveis representa somente a planimetria."
+    },
+    {
+     "letra": "B",
+     "texto": "a finalidade do mapa cadastral é a representação cartográfica dos elementos que compõem o cadastro de imóveis e os elementos da infraestrutura urbana diretamente relacionados aos imóveis."
+    },
+    {
+     "letra": "C",
+     "texto": "a carta topográfica deve ter a exatidão posicional determinada e no mapa cadastral a exatidão posicional não precisa ser conhecida."
+    },
+    {
+     "letra": "D",
+     "texto": "o mapa cadastral de imóveis é apenas um tipo de carta topográfica."
+    },
+    {
+     "letra": "E",
+     "texto": "o cadastro de imóveis é um dos elementos representados na carta topográfica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "36d6bddbb18df9a6142d0df909b55744729130a3fd1145751802fef842f8d480",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sabendo-se que o fator de escala no Meridiano Central (MC) do fuso UTM é 0,9996, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma linha de 1 km sobre o terreno será representada por 100 cm porque não há alteração da escala nominal no MC e esta é 1:1.000."
+    },
+    {
+     "letra": "B",
+     "texto": "Para a escala nominal 1:1.000 uma linha de 1 km sobre o terreno será representada por 100,04 cm porque a escala no MC é 1:999,6."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma linha de 1 km sobre o terreno será representada por 10 cm porque a escala no MC é reduzida pelo fator de escala."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma linha de 1 km sobre o terreno no MC será representada por uma linha de 99,96 cm no MC se a escala nominal do mapa for 1:1000."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma linha de 1 km sobre o terreno será representada por 100 cm porque não há escala no MC."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "91e879fa6ea0d030b53857f3b7a6d185e4d5c13f5becbd7aad2183af6f62db3f",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nCadastro é um inventário público de dados metodicamente organizados concernente a parcelas territoriais, dentro de um certo país ou município, baseado no levantamento de seus limites. No Brasil, o cadastro imobiliário é construído para o registro dos imóveis, incluindo a planta cadastral do imóvel.\n\nCom base nas definições apresentadas e considerando que o mapeamento planimétrico para um cadastro técnico imobiliário urbano seja realizado por levantamentos terrestres, e que estes levantamentos sejam referenciados ao Sistema Geodésico Brasileiro (SGB), os métodos de levantamento que podem ser utilizados no mapeamento são rastreamento GNSS, levantamento topográfico pelo método da poligonação, poligonação complementada por irradiação, método da irradiação simples e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "levantamento topográfico simples."
+    },
+    {
+     "letra": "B",
+     "texto": "método de alinhamento utilizando medição de distância à trena."
+    },
+    {
+     "letra": "C",
+     "texto": "digitalização sobre imagens de satélite."
+    },
+    {
+     "letra": "D",
+     "texto": "levantamento fotogramétrico."
+    },
+    {
+     "letra": "E",
+     "texto": "reambulação fotogramétrica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "c8458f98258ae91849940fa4172d76a92bdeeb851976ef42b77f1d409e35e14e",
+   "cargos": [
+    "Engenheiro Cartógrafo (ncufpr-colombo2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo apresenta a representação do relevo de uma região geográfica mapeada com cartas topográficas na escala 1:10.000. Sobre esta carta foram traçadas duas linhas indicadas pelos pontos A, B, C e D. As altitudes das curvas de nível estão indicadas na própria figura em metros. Pela interpretação do relevo ilustrado na figura, assinale a alternativa que apresenta, correta e respectivamente, as declividades entre os pontos A-B e C-D.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "14,0% e 20,5%."
+    },
+    {
+     "letra": "B",
+     "texto": "14,0% e 20,0%."
+    },
+    {
+     "letra": "C",
+     "texto": "15,5% e 19,7%."
+    },
+    {
+     "letra": "D",
+     "texto": "16,5% e 20,5%."
+    },
+    {
+     "letra": "E",
+     "texto": "16,5% e 20,0%."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmcol2022/provas/definitivo/413.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Cartógrafo",
+     "certame": "ncufpr-colombo2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-colombo2022-engenheiro-cartografo-413-pdf-q30.png"
+   ]
+  }
+ ]
+}

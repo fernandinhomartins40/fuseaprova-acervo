@@ -1,0 +1,1401 @@
+{
+ "lote": "lote-2461",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+   "ano": 2021,
+   "orgao": "PETROBRAS 21",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+   "ano": 2021,
+   "orgao": "PETROBRAS 21",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "773038b842726cc17951a121273e9b97760a84e740fa24105c4ee3d02469eb1b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a gatilhos (triggers), procedimentos armazenados (stored procedures) e gerência de bloqueios, julgue os itens subsecutivos.\n\nBloqueio de um banco de dados é gerado para contornar o conflito de consulta simultânea de tabelas por um usuário do aplicativo desenvolvido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "83e7a104b879fc7a5304e494d76c9293554ced36a8b8181ae824fc4ccdb2a8df",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a gatilhos (triggers), procedimentos armazenados (stored procedures) e gerência de bloqueios, julgue os itens subsecutivos.\n\nTrigger é um tipo especial de procedimento armazenado que é executado em resposta a determinado evento na tabela, como inserção, exclusão ou atualização de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 112,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "312f6b7120add7f83807f91f1c06c750a9e74e490ea08878932176cfd760e40a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "package cadastroUsuario;\n\nimport java.io.IOException; import java.io.PrintWriter; import javax.servlet.*; import javax.servlet.http.HttpServlet; import javax.servlet.http.HttpServletRequest; import javax.servlet.http.HttpServletResponse;\n\npublic class CadastroServlet extends HttpServlet { protected void doPost(HttpServletRequest request,HttpServletResponse response) throws ServletException, IOException { String nome = request.getParameter(“nome”); String endereco = request.getParameter(“endereco”); String telefone = request.getParameter(“telefone”); response.setContentType(“text/html”);",
+   "enunciado": "PrintWriter out = response.getWriter( ); out.println(“<HTML>“); out.println(“<HEAD>“); out.println(“<STYLE>“); out.println(“background-color: green;”); out.println(“</STYLE>“); out.println(“</HEAD>“); out.println(“<BODY>“); out.println(“<P>Prezado(a) “, “ + nome + “ </P>“); out.println(“<P>Obrigado por se cadastrar.</P>“); out.println(“<P>Entraremos em contato através do telefone”, “ + telefone+ “ em breve.</P>“); out.println(“</BODY>“); out.println(“</HTML>“); out.close( ); } } Tendo como referência o código precedente, julgue os itens que se seguem.\n\nUma variável do tipo string pode ser descrita como um vetor (array) cujos elementos são caracteres.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "702fdc7f3148e3d5c92af1c97dbe5107ec3b81d55a75fd2168a011b32e04bbd2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "package cadastroUsuario;\n\nimport java.io.IOException; import java.io.PrintWriter; import javax.servlet.*; import javax.servlet.http.HttpServlet; import javax.servlet.http.HttpServletRequest; import javax.servlet.http.HttpServletResponse;\n\npublic class CadastroServlet extends HttpServlet { protected void doPost(HttpServletRequest request,HttpServletResponse response) throws ServletException, IOException { String nome = request.getParameter(“nome”); String endereco = request.getParameter(“endereco”); String telefone = request.getParameter(“telefone”); response.setContentType(“text/html”);",
+   "enunciado": "PrintWriter out = response.getWriter( ); out.println(“<HTML>“); out.println(“<HEAD>“); out.println(“<STYLE>“); out.println(“background-color: green;”); out.println(“</STYLE>“); out.println(“</HEAD>“); out.println(“<BODY>“); out.println(“<P>Prezado(a) “, “ + nome + “ </P>“); out.println(“<P>Obrigado por se cadastrar.</P>“); out.println(“<P>Entraremos em contato através do telefone”, “ + telefone+ “ em breve.</P>“); out.println(“</BODY>“); out.println(“</HTML>“); out.close( ); } } Tendo como referência o código precedente, julgue os itens que se seguem.\n\nO comando out.println(“background-color: green;”); altera a cor de fundo da página HTML e a deixa na cor verde.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 114,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "6b5d352df39e3705c87505075106fa9cfa2dd1b543a3062f829f7e9708c4d477",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "package cadastroUsuario;\n\nimport java.io.IOException; import java.io.PrintWriter; import javax.servlet.*; import javax.servlet.http.HttpServlet; import javax.servlet.http.HttpServletRequest; import javax.servlet.http.HttpServletResponse;\n\npublic class CadastroServlet extends HttpServlet { protected void doPost(HttpServletRequest request,HttpServletResponse response) throws ServletException, IOException { String nome = request.getParameter(“nome”); String endereco = request.getParameter(“endereco”); String telefone = request.getParameter(“telefone”); response.setContentType(“text/html”);",
+   "enunciado": "PrintWriter out = response.getWriter( ); out.println(“<HTML>“); out.println(“<HEAD>“); out.println(“<STYLE>“); out.println(“background-color: green;”); out.println(“</STYLE>“); out.println(“</HEAD>“); out.println(“<BODY>“); out.println(“<P>Prezado(a) “, “ + nome + “ </P>“); out.println(“<P>Obrigado por se cadastrar.</P>“); out.println(“<P>Entraremos em contato através do telefone”, “ + telefone+ “ em breve.</P>“); out.println(“</BODY>“); out.println(“</HTML>“); out.close( ); } } Tendo como referência o código precedente, julgue os itens que se seguem.\n\nA linha String nome = request.getParameter(“nome”);",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "7bf895ce97c6892aaed795a731380bbad7523359f36ceaa74af3762ce06620cd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "pode ser alterada para String nome = request.getAttribute(“nome”); sem perda de funcionalidade no código.",
+   "enunciado": "Julgue os itens seguintes, considerando a proposição P: “Como nossas reservas de matéria prima se esgotaram e não encontramos um novo nicho de mercado, entramos em falência”.\n\nO número de linhas da tabela-verdade associada à proposição P é inferior a dez.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "4bba0ff0766953b6613aaec2faa169da33e114997e769f56b6fb4a196ec07776",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "pode ser alterada para String nome = request.getAttribute(“nome”); sem perda de funcionalidade no código.",
+   "enunciado": "Julgue os itens seguintes, considerando a proposição P: “Como nossas reservas de matéria prima se esgotaram e não encontramos um novo nicho de mercado, entramos em falência”.\n\nCaso a afirmação tivesse sido dita antes dos acontecimentos, a proposição P poderia, sem prejuízo à sua estrutura lógica, ser substituída por: “Se nossas reservas de matéria prima se esgotarem e não encontrarmos um novo nicho de mercado, então entraremos em falência”.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 117,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "afe871797d95a46774c9861ad3814ca2663f1279f18f78799e84088c706adb75",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "pode ser alterada para String nome = request.getAttribute(“nome”); sem perda de funcionalidade no código.",
+   "enunciado": "Julgue os itens seguintes, considerando a proposição P: “Como nossas reservas de matéria prima se esgotaram e não encontramos um novo nicho de mercado, entramos em falência”.\n\nCaso a proposição “entramos em falência” seja falsa, a proposição P também será falsa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 118,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "1131794a0da7900828457dce3fc52abe50cc211b1952202ca235ddcdff1eee41",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "pode ser alterada para String nome = request.getAttribute(“nome”); sem perda de funcionalidade no código.",
+   "enunciado": "Julgue os itens seguintes, considerando a proposição P: “Como nossas reservas de matéria prima se esgotaram e não encontramos um novo nicho de mercado, entramos em falência”.\n\nÉ válido o argumento que, além da proposição P, tem também como premissa a proposição Q: “nossas reservas de matéria prima se esgotaram” e como conclusão a proposição C: “entramos em falência”.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "8d35afaacdb77e3f20bbd360a37e1df3df82e4cd9fc8e8b7fc84a50d1b78d1f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 5 (petrobras_21_ns)"
+   ],
+   "textoApoio": "pode ser alterada para String nome = request.getAttribute(“nome”); sem perda de funcionalidade no código.",
+   "enunciado": "Julgue os itens seguintes, considerando a proposição P: “Como nossas reservas de matéria prima se esgotaram e não encontramos um novo nicho de mercado, entramos em falência”.\n\nCaso a proposição “não encontramos um novo nicho de mercado” seja falsa, a proposição P será verdadeira independentemente dos valores lógicos de suas demais proposições simples constituintes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_005_01.PDF",
+     "numero": 120,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 5",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "f693efdd48a219c62f9b90571cacdc01b065520801dd10c07568d0478164d16c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nO desenvolvimento de soluções inicia pela modelagem de dados conceitual, que é feita geralmente pelo gestor de dados de negócio ou outro profissional acompanhado de sua supervisão e(ou) orientação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "97e8b450b341d91b1f320d1612f2089ad5fd02c8fa93a0ed5b54827da889e194",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nNo modelo físico de dados, todas as informações coletadas são convertidas em modelos relacionais e modelos de negócios. Durante a modelagem física, os objetos são definidos no denominado nível de esquema, logo, não depende do software que já está sendo usado na organização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "176380c8c27ab89576a4738430fc976086380f71a5ec2856efe1368705bac342",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nEm normalização de banco de dados, na terceira forma normal os valores em um registro que não fazem parte da chave desse registro não pertencem à tabela; em geral, sempre que o conteúdo de um grupo de campos se aplica a mais de um único registro na tabela, recomenda-se colocar esses campos em uma tabela separada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "90fd73a9e16d1987c0ba583e9ebe77b1135bda0a31a4f2f81ef1761ced11eb2e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nIntegridade referencial ocorre quando se liga duas tabelas por suas chaves primarias de forma íntegra.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e031ff75ce2e11601a235c700b672c5c4d508fc9846fb246303199c2874821c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nModelagem multidimensional de banco de dados é uma técnica usada para o auxílio às consultas do data warehouse, nas mais diferentes perspectivas. A visão multidimensional permite o uso mais intuitivo para o processamento analítico pelas ferramentas OLAP (on-line analytical processing).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "f9c5dfaf02118d8a033764a140e76312565808fe7ec00f4ec870d4407d641dbc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nA abordagem relacional e entidade-relacionamento permitem modelar os dados em diferentes níveis de abstração; a engenharia reversa de arquivos é um processo que permite a obtenção de um modelo lógico não relacional a partir de um modelo lógico relacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "df0f36d5f396d4c3a09f873caff55798e1a39dad1268ff541767a922fb3a9bb0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto aos conceitos relativos à arquitetura de dados, julgue os itens a seguir.\n\nO comando a seguir, em SQL, está sintaticamente correto e permite criar uma tabela de nome turma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "d3245ad8e8ae1277b6cb17771a9b7c10b1fa67b2ab243790d76a4f91e301445f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nO principal objetivo de um sistema de gerenciamento de banco de dados (SGDB) é retirar da aplicação cliente a responsabilidade de gerenciar o acesso, a persistência, a manipulação e a organização dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "59f5a29c180c83054eefe0cb28b8e7c2f4cd115a1122da5b83aecd0b16580edd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nEm transações de bancos de dados, ACID (Atomicity, Consistency, Isolation, Durability) é um conjunto de propriedades importantes para garantir a integridade e a segurança dos dados, além de ser responsável pelo armazenamento em plataformas de cloud computing.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "5ee750de1da5d48e5efb21a4a7a93c1eb6c9346c1ae6854b3cc8a646c55d21c4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nEntre outras funcionalidades, uma stored procedure pode melhorar o desempenho de um banco de dados e criar tarefas agendadas; procedimentos de sistema são armazenados no banco de dados padrão do SQL Server e executam as tarefas administrativas, a partir de qualquer banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8d14bbb56800e9bb6facc11094f11d3e9be56ad3ed27f44f06a8fd7eac0d3582",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nA principal diferença entre bancos de dados relacionais e bancos de dados NoSQL está na questão da segurança dos dados e das transações; os bancos de dados NoSql são imunes a ataques de injeção SQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "8e186586f4a0466f690186f323a513a60b8c19c68e747a17ac9530c4fba3a2c6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nO ETL (Extract Transform Load) possui uma área de preparação de dados localizada entre as fontes de dados e os destinos de dados, que geralmente são data warehouses, data marts ou outros repositórios de dados; uma staging area é usada para o processamento de dados durante o processo de ETL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "278e9349137881814a17895c7084c3a1375cd9d5cba4246b320abb3d47e2e9c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nData lakes são grandes armazenadores de informações, vindas de diversas fontes, na qual diversos usuários podem ter acesso para fazer a análise e coletar insights importantes para o negócio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ab33f464bfb89846f7a74f50827714f26ef7b4087849983cbe98e0d69865de22",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CREATE TABLE turma ( idturma INTEGER(4) NOT NULL AUTO_INCREMENT, capacidade INTEGER(2) NOT NULL, idProfessor INTEGER(4) NOT NULL, PRIMARY KEY (idturma), FOREIGN KEY (idProfessor) REFERENCES professor(idProfessor), UNIQUE KEY idturma (idturma) )\n\nOs modelos multidimensionais de banco de dados usualmente possuem esquemas mais complexos que os dos modelos relacionais utilizados nos sistemas que processam transações on-line.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "82dd7ba5d7cd83c7163f228ae2ecedf304506aed5cee91739bc80e8b9a746d86",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gestão de portfólio e Scrum, julgue os itens subsequentes.\n\nA gestão de portfólio envolve desde o nível estratégico até as gerências da organização, mapeando as oportunidades mais relevantes, alocando recursos e priorizando projetos em detrimento de outros.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "c67316fe6b7c440221f3d94c5d90a090c365f2322c915f982be52e9f1d690303",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gestão de portfólio e Scrum, julgue os itens subsequentes.\n\nA escolha das ferramentas e métodos utilizados na metodologia de gestão de portfólio é etapa importante e conta com forte participação dos stakeholders envolvidos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "ab48f3ead36b3c8abac0e49be1fc2787f479f856497821991aac8d013c72bc5a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gestão de portfólio e Scrum, julgue os itens subsequentes.\n\nO scrum master tem a responsabilidade de avaliar, após cada sprint, a necessidade de mudar algo no rumo do projeto ou reorganizar as prioridades para as próximas sprints.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "a9fabb440b4b3d6da40339abf94735937a2d7cd3339831aaa5266c46db5e15f2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gestão de portfólio e Scrum, julgue os itens subsequentes.\n\nScrum é uma metodologia ou um conjunto práticas de engenharia de software para criar produtos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "a8478ee0ba8c4e19277e0773758aa0f9987923e0009541b24644ee046b7b9076",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de gestão de portfólio e Scrum, julgue os itens subsequentes.\n\nO backlog do produto é uma lista priorizada cujos itens de maior importância ficam no topo e, portanto, devem ser mais detalhados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "c2d89524fe4eaa0d8c94e5902a57b88a500e201b93f5e7ca1e5460bd695e9ab2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nEm ambientes voláteis, o escopo do projeto pode mudar com frequência, o que leva a adoção de sprints menores; em ambientes estáveis, adota-se sprints maiores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "b7e5746bc9bebe8dca9adb813d1f5b686e6864a589f5fb076a2afa491f6e527d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nNo Scrum, para cada sprint o time de desenvolvimento realiza uma reunião de curta duração, na qual se faz necessária a presença do product owner e do scrum master.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b51ee5ed854e3e44bf8ef37dfaf1b1c83e3e10ca72d66d5b1fe9345c4efc9544",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nTransparência, inspeção e adaptação são pilares do Scrum que provêm do controle empírico de processos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "35ec4c6d0ea75b5cd1cbcccf47b610b14b433531a8d031670a1acc5cefcfe27e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nOs gargalos podem surgir em uma ou mais etapas do fluxo, por isso, uma das práticas do Kanban é o constante gerenciamento do fluxo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "47d25c25bb2599fc10c81ed8d97cfc65800d2ea82f78f54eec4cfb7360680747",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nO evento timeboxed (sprint), em Scrum, é executado em sala fechada e tem duração indeterminada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "fc90728f582391fed5daa1f9facba02ae06c672ce61b5e88859dffe49d7f2f08",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de escopo em projetos ágeis, Scrum e Kanban, julgue os próximos itens.\n\nKanban é uma metodologia ágil para desenvolvimento de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "7c682751cb0e530293657a1033f68db451cf1ac22dff23594a6682e1214141c7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à gestão de projetos, julgue os itens a seguir, considerando o PMBOK 6.a edição.\n\nEm gerenciamento de projetos, uma EAP tem o intuito de subdividir as principais entregas, criando componentes menores e de fácil gerência.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "3451eab100a7b41682b32304baf0dc5475f3ae35b6199ecaa45bda38d3d56b0e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à gestão de projetos, julgue os itens a seguir, considerando o PMBOK 6.a edição.\n\nO processo de realizar o controle integrado de mudanças é conduzido do início ao término do projeto e é de responsabilidade do patrocinador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "1320000345de5e340882f2f95e6e7f1a4e4ed864ce31f983c1e2bc93be857ba3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à gestão de projetos, julgue os itens a seguir, considerando o PMBOK 6.a edição.\n\nEm um escritório de projetos do tipo de suporte, assume-se o controle dos projetos pelo seu gerenciamento direto; os gerentes designados subordinam-se a esse escritório.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "bd5657f3ae9a8867e835bb0cf9ca2de7b90da0e9b113c68040a29ea7280a7eca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos à gestão e governança em TI.\n\nA governança e gestão de TIC são importantes instrumentos para o sucesso da organização: a primeira define a direção por meio de priorizações, monitorando o desempenho e a conformidade; a segunda é responsável pelo planejamento, desenvolvimento e execução das atividades definidas na governança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "a108151d193b2704d658daa47376f94a7210021446f0463863f96a21b9b973ae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (petrobras_21_ns)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos à gestão e governança em TI.\n\nO serviço de TIC possui dois conceitos intrínsecos: a garantia, que está afeta à capacidade de atender as necessidades dos clientes; e a utilidade, relacionada à disponibilidade e desempenho de acordo com os requisitos dos clientes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PETROBRAS_21_NS/arquivos/658_PETROBRAS_006_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "petrobras_21_ns"
+    }
+   ]
+  }
+ ]
+}

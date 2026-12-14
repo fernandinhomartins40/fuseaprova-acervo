@@ -1,0 +1,1466 @@
+{
+ "lote": "lote-1464",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+   "ano": 2024,
+   "orgao": "TCE_AC_24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+   "ano": 2024,
+   "orgao": "TCE_AC_24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+   "ano": 2024,
+   "orgao": "TCE_AC_24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "230bb906a0c61e08996a0524ada7eee6f91ae4b7b6726baeea14d228ea292f7e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<message name=“getTermRequest”> <part name=“term” type=“xs:string”/> </message> <message name=“getTermResponse”> <part name=“value” type=“xs:string”/> </message> <portType name=“glossaryTerms”> <operation name=“getTerm”> <input message=“getTermRequest”/> <output message=“getTermResponse”/> </operation> </portType> <binding type=“glossaryTerms” name=“b1”> <soap:binding style=“document” transport=“http://schemas.xmlsoap.org/soap/http” /> <operation> <soap:operation soapAction=“http://example.com/getTerm”/> <input><soap:body use=“literal”/></input> <output><soap:body use=“literal”/></output> </operation> </binding> Com base no código XML precedente, julgue os próximos itens.\n\nNo referido código, o termo transport indica que o ESB será acessado por meio da URL a seguir. http://schemas.xmlsoap.org/soap/http",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 107,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "dffa7df6ac9a3d6f97ecad201091f1dcde4914153e7a663afbd53b2420be892f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens conforme o Scrum (nov./2020).\n\nO sprint backlog é composto tanto meta da sprint quanto pelo plano de ação para entregar o incremento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "01a08ae633b2ba25058910f71431bb20ef6064d4e9654245d29382e3b23543e3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens conforme o Scrum (nov./2020).\n\nNa sprint planning, fica a critério exclusivo dos developers o planejamento necessário para se criar um incremento que atenda à definição de pronto, o que pode ser realizado decompondo-se os itens do product backlog.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "081eaca8eebf44c255cb6848f9a05a998f6adca900553dbdd57f8c6f84b7ef3f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens conforme o Scrum (nov./2020).\n\nDurante a sprint review, o scrum team e os stakeholders revisam o que foi realizado na sprint, sendo possível ajustar o product backlog a fim de atender a novas oportunidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "f3d007ec0f3d722e746156f3b5d4d5348333b7f5f4b64eb349819d225e47ce73",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens conforme o Scrum (nov./2020).\n\nDesde que o daily scrum se concentre no progresso em direção à meta da sprint e produza um plano de ação para o próximo dia de trabalho, os developers podem selecionar a estrutura e as técnicas que quiserem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 111,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "d452ebe3757c23a358649ad2b662f177d2fed24b9da094c5eb4bbc2834300bd7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura cliente‐servidor, julgue os itens subsecutivos.\n\nNa arquitetura cliente-servidor para aplicações móveis, a comunicação entre o cliente (aplicativo móvel) e o servidor é sempre realizada de forma que todos os dados necessários são armazenados localmente no dispositivo móvel, o que elimina a necessidade de consultas ao banco de dados do servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "d6ac4d73322eca7588250abdd8149468eac8d36c0df4e6667ba120be46c63a53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura cliente‐servidor, julgue os itens subsecutivos.\n\nCom a criação da arquitetura cliente-servidor em três camadas, a arquitetura em duas camadas deixou de ser usada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 113,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "98a17dcb03c59ebdac36d3d7ef576888b8fcad22fbb28719352cac72fc288f8f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura cliente‐servidor, julgue os itens subsecutivos.\n\nEm uma aplicação web baseada na arquitetura cliente-servidor de três camadas, a lógica de negócios, que inclui validações, processamento de dados e regras de aplicação, fica totalmente na camada intermediária, sem qualquer distribuição para as camadas de apresentação ou de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 114,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "46406dbd033b6360714ed21ddc80dd819d675ecb72cd0c2407fc7c2db9e0fb72",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura cliente‐servidor, julgue os itens subsecutivos.\n\nNa arquitetura cliente-servidor aplicada à computação em nuvem, a escalabilidade horizontal permite que mais servidores sejam adicionados, a fim de melhorar a capacidade de processamento, a resiliência e o desempenho do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "29d477fa19d68a48e872c134244ba639434102cd8f6b24e45a0403856e11afa5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao desenvolvimento de sistemas web, julgue os próximos itens.\n\nNas aplicações SPA (single page application) que utilizam AJAX, cada interação do usuário resulta em um recarregamento completo da página, o que garante que todas as partes da interface sejam atualizadas simultaneamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 116,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "309412992ec5b40622f9e3fcd3bb73efbcf7dd4da2c3397d6b41b5982822506f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao desenvolvimento de sistemas web, julgue os próximos itens.\n\nO uso extensivo de pseudoelementos no CSS3 pode melhorar a estrutura semântica de um documento HTML.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "7930117ffff0ae715caba4ba07d51b38fb10c68a5d47e86b402de1f1e594a315",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao desenvolvimento de sistemas web, julgue os próximos itens.\n\nA utilização do HTML 5 impacta significativamente a adaptabilidade responsiva de documentos web, pois os novos elementos e recursos introduzidos nessa versão têm relação direta com a responsividade das páginas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "c882fbedad41b8feff80e14337552c907766d9c98a338b4463a5ca1a897e71e7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos às ferramentas de automação de tarefas Microsoft Power Automate e Microsoft Power Virtual Agents.\n\nOs chatbots podem ser utilizados para melhorar o atendimento ao público por meio da automatização de respostas para perguntas frequentes, sendo o Power Virtual Agents um tipo de ferramenta que pode ser usada na implementação desse tipo de solução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 119,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "238b3c19bf76ae0878da2c78eb98073f3fb965ddad9bf936e649310e62762124",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 11 (tce_ac_24)",
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 9 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos às ferramentas de automação de tarefas Microsoft Power Automate e Microsoft Power Virtual Agents.\n\nCom uso do Microsoft Power Automate, uma repartição pública pode, por exemplo, automatizar a coleta de dados financeiros de diversas fontes, o que lhe possibilita melhorar a eficiência e a precisão das auditorias realizadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_009_01.PDF",
+     "numero": 120,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 9",
+     "certame": "tce_ac_24"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_011_01.PDF",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 11",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e9880915be90e67ee687f2dc7eadeee457d1de8ee67368949ea4df10797f3708",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de conceitos relativos à segurança da informação, julgue os itens a seguir.\n\nA criptografia de dados é um instrumento eficaz para a aplicação dos conceitos de confidencialidade, integridade, disponibilidade e autenticidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 51,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "fc6402f3ad295a9848a4e0e63bb3e9f2aee64435f2a1336bccdab16b5592b3d9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de conceitos relativos à segurança da informação, julgue os itens a seguir.\n\nA validação de entrada de dados, quando eles são inseridos na base de dados por fontes e usuários desconhecidos, é uma prática que atende ao conceito de integridade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "459f8ae5737f799043090d04ed085cc853de8273db890b8ed5398a2dc8b2129d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de conceitos relativos à segurança da informação, julgue os itens a seguir.\n\nA criptografia ajuda a determinar se os dados obtidos são provenientes de uma fonte confiável e não foram alterados durante a transmissão, obedecendo, assim, ao princípio da confidencialidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "93010e2868b6e637b4b4d46c623b4f5bd4c77ed364d12670038d37c5e47b1a8a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, que tratam de gestão da segurança da informação.\n\nSegundo a NBR ISO/IEC 27002:2022, são dois os tipos de controle nas políticas de segurança da informação: #Preventivo e #Corretivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "5fb8556075a7b75a6f0f083a33140a4d356c2618945f22c83c7130487dd56c01",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, que tratam de gestão da segurança da informação.\n\nNa NBR ISO/IEC 27002:2022, no atributo propriedades de segurança da informação incluem-se as visões de controle #Confidencialidade, #Integridade, #Disponibilidade e #Autenticidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "604eab1c8418529c8f726afcee20109cea91d0beff7c45a5ec915d47a9e75613",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, que tratam de gestão da segurança da informação.\n\nConforme a NBR ISO/IEC 27001:2022, as ações para abordar riscos e oportunidades devem conter um planejamento do sistema de gestão da segurança da informação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "583ef5e0ea204f1d7f6cb5f02ce205649db8ed5f26fb9295f17600518a8835f5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao framework do NIST e aos controles do CIS, julgue os itens que se seguem.\n\nNos controles CIS, empresas que geralmente armazenam e processam informações confidenciais de clientes são classificadas como IG2 ou IG3.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "af439d5f537d9877838828383865a0e31f1d505ccda0be6be57ac44822f518da",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao framework do NIST e aos controles do CIS, julgue os itens que se seguem.\n\nNo framework do NIST, a função proteção desenvolve e implementa as atividades adequadas para manter os planos de resiliência contra um evento de segurança cibernética.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "bc67e4e4d1493b7f3f34889011993ddf88a9e8f084f2c757b084e06361cf5d7a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos métodos de autenticação e seus principais protocolos, julgue os próximos itens.\n\nO OAuth é um protocolo que fornece aos aplicativos a capacidade de acesso designado seguro por transmitir dados de autenticação entre consumidores e provedores de serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "765f92f54980948c5c62722372adafce087a00f03ad2068486aa3ec58deac323",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos métodos de autenticação e seus principais protocolos, julgue os próximos itens.\n\nA especificação do OpenID Connect determina que a autenticação pode ocorrer, entre outras formas, em fluxo implícito, no qual tokens são devolvidos diretamente para a parte confiável, em um URI (Uniform Resource Identifier) de redirecionamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "fed274edb1b74b32371f4461df54ce05bc358a5101ff2fa95f1009dad1771ac3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos métodos de autenticação e seus principais protocolos, julgue os próximos itens.\n\nO MFA pode utilizar o fator de inerência, conhecido como autenticação por biometria, por ser uma das opções mais seguras disponíveis, considerando a sua dificuldade de ser contornada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a5898e3e30ebc9929af19bea50a07f324608d69f8d351622979e0e02378fc346",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nSão exemplos de armazenamento criptográfico inseguro: imprudência no armazenamento de chaves e utilização de um hash para proteção de senhas sem o salt.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "4ca2ff92426315e6c50e00def8be1b99373637145f7d07f2b155faff341025af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nSQL injection, LDAP injection e XSS (cross‐site scripting) são ataques do tipo injeção de código que podem ser explorados por hackers ou criminosos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "27442351a6c92f720e0d75fff20d02c644b24535fe8d1e34e7ddea6c4b0eaaa8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nCross-site request forgery é um vetor de ataque que faz que o navegador web execute uma ação indesejada na aplicação web alvo onde a vítima está logada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "5327ba8c31e295f9a0b981198507c0fa9a92641fcfa15fcd75937eb74b0d65b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nAo contrário do LDAP injection, em que o invasor pode inserir ou manipular consultas criadas pela aplicação, no SQL injection o invasor pode apenas inserir consultas na aplicação, que são enviadas diretamente para o banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "6aa3fe511113d3adf36000c7974f5398737601ae1b67149758acd00bdf5c9716",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nO SQL injection e o cross‐site scripting utilizam a linguagem JavaScript.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "1fa4fb0796d75ab362bcb2e5432b742d8b691447a57133acb60fa3ea5f02ab9d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nA quebra de autenticação é uma falha no mecanismo de controle de acesso, permitindo que usuários acessem recursos ou realizem ações fora de suas permissões; caso ocorra, o limite para o dano pode ser superior, inclusive, aos privilégios concedidos ao perfil de usuário da aplicação que sofreu o ataque.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b91b7e37ad87d6db686d8d6be0bf42c7d9bd46a11c14d48d34ddc75bfab14d54",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a ameaças e vulnerabilidades em aplicações, julgue os itens subsequentes.\n\nA adulteração de URL é a forma mais simples de ataque de referência insegura a objetos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "1be3e72e7baad9107aa2b61a4161fc388e316224e01604546c8eb51dc68b0d1d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Um servidor web de uma empresa de e-commerce foi alvo de um ataque DDoS. Durante o ataque, o servidor começou a apresentar lentidão extrema, tornando-se incapaz de atender às requisições legítimas dos clientes. A equipe de segurança detectou um tráfego anormal proveniente de diversos endereços IP, todos de dispositivos comprometidos em diferentes partes do mundo, que inundavam o servidor com solicitações massivas e simultâneas, visando interromper ou degradar significativamente a disponibilidade do serviço de e-commerce.",
+   "enunciado": "Tendo como referência a situação hipotética precedente, julgue os itens a seguir.\n\nEnvenenamento de cache DNS pode ser uma técnica associada a ataques DDoS.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "01492f2cf6ff1f4c9a749a9b659b6b2a12b132c0c4a3c4bd71c3bb55a7d9fae4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Um servidor web de uma empresa de e-commerce foi alvo de um ataque DDoS. Durante o ataque, o servidor começou a apresentar lentidão extrema, tornando-se incapaz de atender às requisições legítimas dos clientes. A equipe de segurança detectou um tráfego anormal proveniente de diversos endereços IP, todos de dispositivos comprometidos em diferentes partes do mundo, que inundavam o servidor com solicitações massivas e simultâneas, visando interromper ou degradar significativamente a disponibilidade do serviço de e-commerce.",
+   "enunciado": "Tendo como referência a situação hipotética precedente, julgue os itens a seguir.\n\nA principal consequência de um ataque DDoS é a perda de integralidade dos dados armazenados no servidor atacado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "b05a9dcff16b7e022c18dd867a951570d32d277c8844516ecb1f18ac740177af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Um servidor web de uma empresa de e-commerce foi alvo de um ataque DDoS. Durante o ataque, o servidor começou a apresentar lentidão extrema, tornando-se incapaz de atender às requisições legítimas dos clientes. A equipe de segurança detectou um tráfego anormal proveniente de diversos endereços IP, todos de dispositivos comprometidos em diferentes partes do mundo, que inundavam o servidor com solicitações massivas e simultâneas, visando interromper ou degradar significativamente a disponibilidade do serviço de e-commerce.",
+   "enunciado": "Tendo como referência a situação hipotética precedente, julgue os itens a seguir.\n\nInfere-se da situação que o ataque DDoS afeta a disponibilidade do serviço web da empresa de e-commerce.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "c9973dae4c4186aee60fd1f0faa24db739846fdc70f73a3792a1ac6af4b79a38",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Um servidor web de uma empresa de e-commerce foi alvo de um ataque DDoS. Durante o ataque, o servidor começou a apresentar lentidão extrema, tornando-se incapaz de atender às requisições legítimas dos clientes. A equipe de segurança detectou um tráfego anormal proveniente de diversos endereços IP, todos de dispositivos comprometidos em diferentes partes do mundo, que inundavam o servidor com solicitações massivas e simultâneas, visando interromper ou degradar significativamente a disponibilidade do serviço de e-commerce.",
+   "enunciado": "Tendo como referência a situação hipotética precedente, julgue os itens a seguir.\n\nA técnica utilizada no ataque descrito envolve a modificação de mensagens para causar um efeito de acesso não autorizado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "f24bc58ea4c95ca25bd15761976fbfa25adfd175855b2e2cf590e3825b454a37",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Uma grande empresa que recentemente migrou suas operações para um ambiente de nuvem está preocupada com a integridade, confidencialidade e disponibilidade dos seus dados, especialmente devido a incidentes recentes de segurança que ocorreram em outras organizações do mesmo setor de negócios. Essa empresa utiliza serviços de IaaS (Infrastructure as a Service) e está sob constante ameaça de ataques como modificação de dados, espionagem na rede, phishing, DDoS, ransomware, entre outros. Com isso, a área de segurança digital solicitou uma análise detalhada das possíveis vulnerabilidades e das medidas necessárias para mitigá-las.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os seguintes itens, em relação à segurança da informação.\n\nPhishing é um ataque que compromete apenas a confidencialidade das informações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 73,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "70254436ee153f869e1cd4c2f46d1c26d0185a5d09d752abcabef37a975b4c01",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Uma grande empresa que recentemente migrou suas operações para um ambiente de nuvem está preocupada com a integridade, confidencialidade e disponibilidade dos seus dados, especialmente devido a incidentes recentes de segurança que ocorreram em outras organizações do mesmo setor de negócios. Essa empresa utiliza serviços de IaaS (Infrastructure as a Service) e está sob constante ameaça de ataques como modificação de dados, espionagem na rede, phishing, DDoS, ransomware, entre outros. Com isso, a área de segurança digital solicitou uma análise detalhada das possíveis vulnerabilidades e das medidas necessárias para mitigá-las.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os seguintes itens, em relação à segurança da informação.\n\nO uso de SSL/TLS ajuda a prevenir ataques de negação de serviço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "d3d7302eff3c0b52c7310a98385aa9e26be15910f3f1e729234200b62cb1b44c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 10 (tce_ac_24)"
+   ],
+   "textoApoio": "Uma grande empresa que recentemente migrou suas operações para um ambiente de nuvem está preocupada com a integridade, confidencialidade e disponibilidade dos seus dados, especialmente devido a incidentes recentes de segurança que ocorreram em outras organizações do mesmo setor de negócios. Essa empresa utiliza serviços de IaaS (Infrastructure as a Service) e está sob constante ameaça de ataques como modificação de dados, espionagem na rede, phishing, DDoS, ransomware, entre outros. Com isso, a área de segurança digital solicitou uma análise detalhada das possíveis vulnerabilidades e das medidas necessárias para mitigá-las.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os seguintes itens, em relação à segurança da informação.\n\nUtilizar funções de hash como MD5 ou SHA1 para verificação de integridade é uma ação eficaz contra modificação não autorizada durante a transmissão de arquivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_AC_24/arquivos/993_TCE_AC_010_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 10",
+     "certame": "tce_ac_24"
+    }
+   ]
+  }
+ ]
+}

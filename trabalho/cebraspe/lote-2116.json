@@ -1,0 +1,1389 @@
+{
+ "lote": "lote-2116",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+   "ano": 2022,
+   "orgao": "FUB 2022",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+   "ano": 2022,
+   "orgao": "FUB 2022",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "2f3c89f6d224d9a91b5ea50fe1e1ab365e5a54c8fd84c7993bce2b155e90c1b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um usuário inicie uma sessão R escrevendo um código na janela R Console conforme mostra a figura apresentada, julgue os itens subsequentes.\n\nO código write_csv(dados, “D:/dados.csv”) permite salvar o data frame dados em “D:/dados.csv”.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "7a32b945460bdd0465412b088ef48de75b0b6be41b315f57a6cb89deb94ce770",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um usuário inicie uma sessão R escrevendo um código na janela R Console conforme mostra a figura apresentada, julgue os itens subsequentes.\n\nOs códigos dados %>% na.omit() e dados %>% drop_na() proporcionam o mesmo resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "23e87d699ac2d2964c656d6807cadcb22d048ea897a934a76844802dcad415ea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um usuário inicie uma sessão R escrevendo um código na janela R Console conforme mostra a figura apresentada, julgue os itens subsequentes.\n\nO código dados %>% mutate(alt = altura*100) retorna um data frame conforme mostra a figura que se segue.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "9690766f02771b087979827c6a5dedf1a4db6d7640476c58a935be8d5d1c292a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um usuário inicie uma sessão R escrevendo um código na janela R Console conforme mostra a figura apresentada, julgue os itens subsequentes.\n\nOs códigos dados %>% arrange(desc(altura)) e dados %>% order(altura, decreasing = TRUE) retornam o mesmo resultado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a5c1403860da3b8174aa824fbb3ff47246d6e0405651229b4fb69dea9c78d9c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com respeito aos comandos de repetição da linguagem R, julgue os itens que se seguem.\n\nAo final do loop while mostrado na figura a seguir, o valor da variável x será igual a 4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "1aadb515e54febf00f3d96f4f785a5e0c02aafde3b70cc7818c2ea1a4dca46f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com respeito aos comandos de repetição da linguagem R, julgue os itens que se seguem.\n\nA variável x, que resulta da aplicação do loop for mostrado na figura que se segue, é igual à variável y obtida mediante aplicação do seguinte código: y <- 1:5.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 103,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a43d2b0a654c0a514cf922d623c710fc27f5810918f8920ef873ead41949d119",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com respeito aos comandos de repetição da linguagem R, julgue os itens que se seguem.\n\nCom respeito ao código mostrado na figura a seguir, é correto afirmar que a variável x resultante da aplicação do loop repeat é igual ao vetor c(4,3,2,1,0).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "4aac769b6ab430a16e44649ad6e597ceb8b3858c1c91160849bbacb2a38bb34c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o código mostrado na figura apresentada, julgue os próximos itens.\n\nA figura a seguir é obtida mediante aplicação do seguinte código R:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "711e31d4634fcab83d777f2122b16a437efa85224225e4eda02b7617f695a854",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ggplot(data=graf,mapping=aes(x=x, y=y))+ geom_line()+ geom_point()+ xlab(“x”)+ ylab(“y”)\n\nA figura subsequente é obtida mediante aplicação do seguinte código R:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b803eeed811caaab3ce9b657208805a11a7315a9839fafe1cc7884c51a670114",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ggplot(data=graf, mapping=aes(x=x,y=y))+ geom_point(shape = factor(z),size=4) + geom_smooth(aes(group=z))+ xlab(“x”)+ ylab(“y”)\n\nA figura que se segue é obtida mediante aplicação do seguinte código R:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 107,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "b1f08aee65c708c978074316993b97a006fdd6b8c47ade3e8f91a3a0db3d7cec",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "ggplot(data=graf,mapping=aes(factor(z)))+ geom_bar(aes(fill=factor(z)))+ scale_fill_manual(“legenda”, values= c(“a” = “black”, “b” = “gray”))+ xlab(“z”)+ ylab(“contagem”)\n\nA figura subsecutiva é obtida mediante aplicação do seguinte código R:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 108,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "e24bd8c803369f13d6c5c6b40df4105fda88a001331daa0aac6a2d5268864267",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": "ggplot(data=graf,mapping=aes(factor(z)))+ geom_piechart(aes(fill=factor(z)))+ scale_fill_manual(“legenda”, values= c(“a” = “black”, “b” = “gray”))",
+   "enunciado": "Com respeito a dados abertos, julgue os seguintes itens.\n\nDiz-se que os dados são abertos se qualquer pessoa tiver acesso a eles livremente, podendo utilizá-los, modificá-los e compartilhá-los sem necessidade de uma licença formal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "a4b06817e8b287ba8d0d775fe8f29e5e561f3f5f4d8556f798cd430d89f99aa9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": "ggplot(data=graf,mapping=aes(factor(z)))+ geom_piechart(aes(fill=factor(z)))+ scale_fill_manual(“legenda”, values= c(“a” = “black”, “b” = “gray”))",
+   "enunciado": "Com respeito a dados abertos, julgue os seguintes itens.\n\nOs dados devem ser disponibilizados em um formato de arquivo não proprietário, como txt, csv e ods.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2747155c0bf9aa3c0a8418187a44b8759eee3998c24114701935098e28128e04",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": "ggplot(data=graf,mapping=aes(factor(z)))+ geom_piechart(aes(fill=factor(z)))+ scale_fill_manual(“legenda”, values= c(“a” = “black”, “b” = “gray”))",
+   "enunciado": "Com respeito a dados abertos, julgue os seguintes itens.\n\nEntre os princípios que regem os dados abertos governamentais, encontra-se aquele que estabelece que os dados devem ser publicados conforme foram coletados da fonte e, preferencialmente, na forma não estruturada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "63527588ef092befac801867306a2ecd09ddd82cbce8948710b0ab20816e1ee7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um levantamento estatístico foi realizado entre os estudantes de graduação de três diferentes cursos no país para se estimar o percentual populacional P desses alunos que estavam otimistas quanto ao seu futuro profissional. Para isso, considerou-se que havia 12.000 estudantes matriculados nesses cursos no país na ocasião do levantamento. O quadro a seguir mostra a distribuição desses alunos conforme o curso de graduação. curso de graduação total de alunos A 4.000 B 6.000 C 2.000 As quantidades de estudantes dos cursos A, B e C que participaram do levantamento bem como os respectivos percentuais de alunos otimistas observados nessas amostras e suas estimativas dos erros padrão encontram-se no seguinte quadro. estimativa do percentual de curso de tamanho da alunos que estão otimistas erro graduação amostra quanto ao seu futuro padrão profissional A 200 80% 2,5% B 100 65% 4,7% C 100 95% 2,0% A respeito dessa situação hipotética, julgue os itens subsecutivos.\n\nA técnica descrita no texto para a estimação do percentual populacional P refere-se à amostragem aleatória simples.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "e925e2df6f61a983ae0bd631bb68ea3919e7d0b2ba85825666f7daf889eda4c7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um levantamento estatístico foi realizado entre os estudantes de graduação de três diferentes cursos no país para se estimar o percentual populacional P desses alunos que estavam otimistas quanto ao seu futuro profissional. Para isso, considerou-se que havia 12.000 estudantes matriculados nesses cursos no país na ocasião do levantamento. O quadro a seguir mostra a distribuição desses alunos conforme o curso de graduação. curso de graduação total de alunos A 4.000 B 6.000 C 2.000 As quantidades de estudantes dos cursos A, B e C que participaram do levantamento bem como os respectivos percentuais de alunos otimistas observados nessas amostras e suas estimativas dos erros padrão encontram-se no seguinte quadro. estimativa do percentual de curso de tamanho da alunos que estão otimistas erro graduação amostra quanto ao seu futuro padrão profissional A 200 80% 2,5% B 100 65% 4,7% C 100 95% 2,0% A respeito dessa situação hipotética, julgue os itens subsecutivos.\n\nNesse levantamento, cada estudante representa uma unidade amostral.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "a5205c4e7b8136f39c8ced170ca7384a28a44ba530c500a206ffd552547b7d1a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um levantamento estatístico foi realizado entre os estudantes de graduação de três diferentes cursos no país para se estimar o percentual populacional P desses alunos que estavam otimistas quanto ao seu futuro profissional. Para isso, considerou-se que havia 12.000 estudantes matriculados nesses cursos no país na ocasião do levantamento. O quadro a seguir mostra a distribuição desses alunos conforme o curso de graduação. curso de graduação total de alunos A 4.000 B 6.000 C 2.000 As quantidades de estudantes dos cursos A, B e C que participaram do levantamento bem como os respectivos percentuais de alunos otimistas observados nessas amostras e suas estimativas dos erros padrão encontram-se no seguinte quadro. estimativa do percentual de curso de tamanho da alunos que estão otimistas erro graduação amostra quanto ao seu futuro padrão profissional A 200 80% 2,5% B 100 65% 4,7% C 100 95% 2,0% A respeito dessa situação hipotética, julgue os itens subsecutivos.\n\nO erro padrão da estimativa do percentual populacional foi superior a 2% e inferior a 4,7%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "7085c62c159909b3e548cc053d04e6370ceb225417713f398b9be546b5dd3065",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um levantamento estatístico foi realizado entre os estudantes de graduação de três diferentes cursos no país para se estimar o percentual populacional P desses alunos que estavam otimistas quanto ao seu futuro profissional. Para isso, considerou-se que havia 12.000 estudantes matriculados nesses cursos no país na ocasião do levantamento. O quadro a seguir mostra a distribuição desses alunos conforme o curso de graduação. curso de graduação total de alunos A 4.000 B 6.000 C 2.000 As quantidades de estudantes dos cursos A, B e C que participaram do levantamento bem como os respectivos percentuais de alunos otimistas observados nessas amostras e suas estimativas dos erros padrão encontram-se no seguinte quadro. estimativa do percentual de curso de tamanho da alunos que estão otimistas erro graduação amostra quanto ao seu futuro padrão profissional A 200 80% 2,5% B 100 65% 4,7% C 100 95% 2,0% A respeito dessa situação hipotética, julgue os itens subsecutivos.\n\nA estimativa do percentual populacional P foi igual a 75%.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "e930cea2a4bf44e74f77530da13bb11130edca827c3abddcf6f9e8f0a129b68a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha que uma população de tamanho \u0003 seja constituída pelos elementos \u0004\u0002, … , \u0004\u0003, de modo que a média populacional é representada como \u0003 \u0005 = 1 \u0003 \u0006 \u0004\u0004 \u0004\u0005\u0002 e a variância populacional é definida como \u0003 1 \u0007\u0006 = \u0003 −1 \u0006\b\u0004\u0004 −\u0005 \u0006 , \u0004\u0005\u0002 tal que \u0007 > 0. Denotando-se uma amostra aleatória simples de tamanho retirada dessa população como \u0002, … , \u0007, e considerando que a média amostral possa ser escrita como \u0007 \u0003 = 1 = 1 \u0006 \b \u0006 \u0004\u0004\u0004 , \b\u0005\u0002 \u0004\u0005\u0002 \u0002 \u0003 em que \u0004~Binomial \u000e , \u0003\u000f e ∑ \u0004 = , julgue os itens \u0004\u0005\u0002 seguintes.\n\nSe \u0011 ≠\u0012, a covariância entre \u0004 e é negativa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c92f67e665b83fc4f065eade2e14c04b735c3d6663d92904f47bfa2f0af810a7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha que uma população de tamanho \u0003 seja constituída pelos elementos \u0004\u0002, … , \u0004\u0003, de modo que a média populacional é representada como \u0003 \u0005 = 1 \u0003 \u0006 \u0004\u0004 \u0004\u0005\u0002 e a variância populacional é definida como \u0003 1 \u0007\u0006 = \u0003 −1 \u0006\b\u0004\u0004 −\u0005 \u0006 , \u0004\u0005\u0002 tal que \u0007 > 0. Denotando-se uma amostra aleatória simples de tamanho retirada dessa população como \u0002, … , \u0007, e considerando que a média amostral possa ser escrita como \u0007 \u0003 = 1 = 1 \u0006 \b \u0006 \u0004\u0004\u0004 , \b\u0005\u0002 \u0004\u0005\u0002 \u0002 \u0003 em que \u0004~Binomial \u000e , \u0003\u000f e ∑ \u0004 = , julgue os itens \u0004\u0005\u0002 seguintes.\n\nO valor esperado de é igual a \u0005.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 117,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "e9fb0c2e8ba3957741fb6ee81f72cd569e920786e52c4d55276578702891bae5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "\u0002 \u0007\n\nA variância de é igual a \u0007 × \u000e1 − \u0003\u000f.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 118,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "c921a4901b94235d694d2381410e11a3bfc245e0835c48ebf817a3f6298fefc8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": null,
+   "enunciado": "\u0002 \u0007\n\nSe o estimador da variância populacional for \u0013\u0006 =",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "0d4d78fe06e1d59e9f5fe0c3a70940b92ed4416ceb2d525a497f29f037622403",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (fub_22)"
+   ],
+   "textoApoio": "\u0002 \u0007 \b \b − \u0006 \u0007 \u0002 ∑ , então o valor esperado de \u0013 é igual a \u0007. \b\u0005\u0002",
+   "enunciado": "\u0007 \u0002\n\nVar\b \u0004 = \u0003 × \u000e1 − \u0003\u000f.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_007_01.PDF",
+     "numero": 120,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "27dbc9a075bb7f2943214efd543f199ba6d113fdb01d6dda762ac3f64b90dec4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nOs excipientes da nova formulação podem ser escolhidos de forma a modificar a liberação do princípio ativo nos fluidos digestivos, aumentando os intervalos entre as administrações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "f50e8e55581b2128984bb109322758feea312896b8737bbb97c11a074778bb06",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nComprimidos sublinguais não seriam uma forma farmacêutica aceitável, já que se trata de um fármaco pouco potente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "d07178029b578772a79ac0150d6aa0e3fc40b915b59477a6808fb57ce48a325e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nCaso o intuito da nova forma farmacêutica seja aumentar o intervalo entre administrações, cápsulas moles podem ser uma opção, conforme a formulação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "24cee9afface10a0c76ecacf84d18deb4ce67c313f5b0ac59fa180557e4452d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nCápsulas duras seriam uma alternativa viável e mais conveniente, pois seu invólucro de gelatina protege o fármaco da degradação estomacal, aumentando seu tempo de meia-vida.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "5e6ffb13ecb789fec3c9aa80eb5bb4fd99629d2b40f8e7fee2f66597dd3c5669",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nUma boa proposta seria apenas modificar o sabor da solução, já que se trata da forma farmacêutica mais estável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "67660fe9bf2c4f28d6d54f9765bc0eeda9f4442cb1813ed6fa3082a08f695d09",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Uma indústria farmacêutica planeja o desenvolvimento de uma nova forma farmacêutica para o fármaco Z, atualmente comercializado como solução, com posologia de 30 gotas a cada 2 horas para adultos.",
+   "enunciado": "Considerando essa situação hipotética, julgue os itens a seguir.\n\nUm comprimido revestido de liberação prolongada poderia ser proposto e assim apresentado caso possibilite pelo menos uma redução na frequência de dose quando comparado com o medicamento apresentado na forma de liberação convencional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5e5cf8a47446d293b555a2b26dc86862573326ef88e2d6b23bd44172c02e1763",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Para controle de qualidade e doseamento do princípio ativo constituinte de uma pomada contendo 2% (m/V) do princípio ativo, foi validado um método de quantificação espectrofotométrico que apresentou linearidade na faixa de concentrações entre 5 μg/mL e 100 μg/mL e equação da regressão linear média y = 0,15 x + 0,2, em que y representa a absorvância e x, a concentração, em μg/mL. O limite de detecção foi de 1,6 μg/mL. A menor amostra que pode ser quantificada com exatidão aceitável possui absorvância de 0,95.",
+   "enunciado": "Acerca dessa situação hipotética, julgue os itens que se seguem.\n\nA maior absorvância que pode ser obtida dentro dos limites da linearidade da metodologia é 15,2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "8bef5e3880bc70be5bbafb355f83e192c015023dc363539fa900ba99cbaeb625",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Para controle de qualidade e doseamento do princípio ativo constituinte de uma pomada contendo 2% (m/V) do princípio ativo, foi validado um método de quantificação espectrofotométrico que apresentou linearidade na faixa de concentrações entre 5 μg/mL e 100 μg/mL e equação da regressão linear média y = 0,15 x + 0,2, em que y representa a absorvância e x, a concentração, em μg/mL. O limite de detecção foi de 1,6 μg/mL. A menor amostra que pode ser quantificada com exatidão aceitável possui absorvância de 0,95.",
+   "enunciado": "Acerca dessa situação hipotética, julgue os itens que se seguem.\n\nO limite de quantificação da metodologia citada é de 5,0 μg/mL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "17c1676e252559ae7287a40b1f62f17fdfc1a24ac1ffb7a1c6da5a9a2718ba9f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Para controle de qualidade e doseamento do princípio ativo constituinte de uma pomada contendo 2% (m/V) do princípio ativo, foi validado um método de quantificação espectrofotométrico que apresentou linearidade na faixa de concentrações entre 5 μg/mL e 100 μg/mL e equação da regressão linear média y = 0,15 x + 0,2, em que y representa a absorvância e x, a concentração, em μg/mL. O limite de detecção foi de 1,6 μg/mL. A menor amostra que pode ser quantificada com exatidão aceitável possui absorvância de 0,95.",
+   "enunciado": "Acerca dessa situação hipotética, julgue os itens que se seguem.\n\nO medicamento de 30 mL possui 600 mg de ativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "ee6252363dcab560a42adfb137e5439bc0ff8b86e6b5531d9834c706140f1866",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Para controle de qualidade e doseamento do princípio ativo constituinte de uma pomada contendo 2% (m/V) do princípio ativo, foi validado um método de quantificação espectrofotométrico que apresentou linearidade na faixa de concentrações entre 5 μg/mL e 100 μg/mL e equação da regressão linear média y = 0,15 x + 0,2, em que y representa a absorvância e x, a concentração, em μg/mL. O limite de detecção foi de 1,6 μg/mL. A menor amostra que pode ser quantificada com exatidão aceitável possui absorvância de 0,95.",
+   "enunciado": "Acerca dessa situação hipotética, julgue os itens que se seguem.\n\nUma amostra para doseamento pode ser preparada, fazendo- se duas diluições sequenciais de 1:10 em solvente apropriado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7b8eb6493a69847f887c4e2d178f7a13661175ce5a967b3b8dc54b6486b13079",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Para controle de qualidade e doseamento do princípio ativo constituinte de uma pomada contendo 2% (m/V) do princípio ativo, foi validado um método de quantificação espectrofotométrico que apresentou linearidade na faixa de concentrações entre 5 μg/mL e 100 μg/mL e equação da regressão linear média y = 0,15 x + 0,2, em que y representa a absorvância e x, a concentração, em μg/mL. O limite de detecção foi de 1,6 μg/mL. A menor amostra que pode ser quantificada com exatidão aceitável possui absorvância de 0,95.",
+   "enunciado": "Acerca dessa situação hipotética, julgue os itens que se seguem.\n\nUma amostra submetida à diluição prévia de 400 vezes com valor de absorvância de 7,7 possui 100% do teor esperado do ativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "236d2e287d27b6d10df52404d9e815adfdf8b6ace50d739870b8d6b9b337db2d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nA letra A representa os fármacos antiarrítmicos da classe I, que bloqueiam os canais de sódio; o efeito característico sobre o potencial de ação é reduzir a velocidade máxima de despolarização durante a fase 0.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "253f16ba94856580c143218abd104b91946668b25352a1b10599ec3e2eaac23d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nA letra B representa os antagonistas dos receptores ß-adrenérgicos, ou seja, fármacos de classe II.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "468b7a55d18ac35ef8566d1a0ecb7efb077fd4fb98b926f397bc1618afdd78ef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nA letra D representa os bloqueadores de canais de cálcio sensíveis à voltagem, ou seja, a classe IV.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4308207c98541701af38b8a7ad485d1b29aa479ba95960c1c974a9867c863950",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nFármacos da classe representada pela letra B podem ser usados clinicamente para impedir a recorrência de taquiarritmias provocadas por aumento da atividade simpática.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "e9e8c256084f5e94191c669246bf349cdb64a3b94179abf6a23fac5da284c254",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nA letra C representa antiarrítmicos de classe III, que prolongam substancialmente o potencial de ação cardíaco, deixando canais de potássio desbloqueados no momento em que o potencial atinge o platô.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "519e1a210d7c4542d45f89499dbfa84a3767fae695b2e9d33b58d29642c4e6e7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (fub_22)"
+   ],
+   "textoApoio": "Na imagem, encontra-se uma representação esquemática dos efeitos dos antiarrítmicos sobre as diferentes fases do potencial de ação cardíaco, sendo as classes desses medicamentos representadas pelas letras A, B, C e D.",
+   "enunciado": "Considerando esse tema e os dados apresentados, julgue os itens seguintes.\n\nA lidocaína é um exemplo de fármaco da classe representada pela letra C, abortando batimentos prematuros pelo fato de os canais de sódio estarem desbloqueados na fase 2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/FUB_22/arquivos/678_FUB_008_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "fub_22"
+    }
+   ]
+  }
+ ]
+}

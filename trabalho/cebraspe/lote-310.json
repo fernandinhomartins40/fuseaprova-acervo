@@ -1,0 +1,1849 @@
+{
+ "lote": "lote-310",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+   "ano": 2025,
+   "orgao": "BANRISUL 25",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+   "ano": 2025,
+   "orgao": "BANRISUL 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "ba62fae0ff6b0eead84a79bcc61929bbda9e84b312d1f8e7d5dd040d025ee6b3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que a modelagem conceitual com o modelo entidade-relacionamento é uma etapa essencial no projeto de bancos de dados relacionais, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A modelagem conceitual descreve como os dados serão fisicamente armazenados em disco."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma entidade fraca é aquela que possui chave primária composta por mais de um atributo."
+    },
+    {
+     "letra": "C",
+     "texto": "A generalização permite que se abstraiam características comuns de entidades em uma entidade-pai mais genérica."
+    },
+    {
+     "letra": "D",
+     "texto": "Um relacionamento binário ocorre entre três ou mais entidades ao mesmo tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "A agregação é usada para representar atributos multivalorados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 51,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "ac0dfb02808706f1ebe274e194afd91993b903682edcc8ad2aadcf44731c1700",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas de gerenciamento de banco de dados, o controle de concorrência tem como objetivo garantir que múltiplas transações executadas simultaneamente não comprometam a integridade dos dados. Um dos principais protocolos utilizados nesses sistemas é o 2PL (two-phase locking). Acerca desse protocolo, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O protocolo 2PL estrito exige que todos os bloqueios sejam liberados após a fase de crescimento, antes do commit."
+    },
+    {
+     "letra": "B",
+     "texto": "O protocolo 2PL estrito garante serializabilidade ao manter os bloqueios até o final da transação."
+    },
+    {
+     "letra": "C",
+     "texto": "O 2PL básico impede completamente a ocorrência de interbloqueios (deadlocks)."
+    },
+    {
+     "letra": "D",
+     "texto": "O protocolo 2PL não se aplica a bancos de dados que utilizam transações distribuídas."
+    },
+    {
+     "letra": "E",
+     "texto": "O uso de bloqueios pessimistas elimina a necessidade de controle de concorrência."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "65a303dee54db49dbab4f230bcade644e02a3a355a346635763e7bf0932c8207",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta acerca do protocolo 2PC (two-phase commit).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O protocolo 2PC garante a atomicidade em transações distribuídas ao coordenar commit ou abort entre participantes."
+    },
+    {
+     "letra": "B",
+     "texto": "O referido protocolo elimina totalmente o risco de bloqueio em caso de falha do coordenador."
+    },
+    {
+     "letra": "C",
+     "texto": "Esse protocolo é utilizado apenas em sistemas baseados em bancos de dados relacionais centralizados."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso desse protocolo impede a necessidade de logs nos participantes das transações."
+    },
+    {
+     "letra": "E",
+     "texto": "O protocolo 2PC exige que todos os participantes liberem seus bloqueios antes da fase de commit."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e42804a3ba0984b1a2bb9612b42c007bc6664110cda5a04075ecec79f35455c5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para a garantia da consistência e da confiabilidade dos dados em um sistema de gerenciamento de banco de dados, as transações devem atender às propriedades ACID. Assim, na situação em que uma única transação envolva, simultaneamente, o débito de R$ 100 na conta corrente e o crédito do mesmo valor na conta poupança de um mesmo correntista, caso ocorra falha de sistema antes da confirmação (commit) da transação, a garantia de que nenhum débito/crédito será efetivado é assegurada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelos bloqueios."
+    },
+    {
+     "letra": "B",
+     "texto": "pela atomicidade."
+    },
+    {
+     "letra": "C",
+     "texto": "pela consistência."
+    },
+    {
+     "letra": "D",
+     "texto": "pela durabilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo isolamento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "278bb6a6f94324b5abd0071924c62cd03bcd61641dee87f8c9be83a522fa829f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um ambiente de banco de dados de um sistema bancário, duas transações são executadas simultaneamente: uma delas adquire bloqueio exclusivo em A e, em seguida, em B; a outra adquire bloqueio exclusivo em B e, em seguida, em A. Ambas só liberam todos os bloqueios ao término da execução.\n\nNesse cenário, é mais provável que ocorra",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "starvation da transação mais lenta, sendo a melhor prevenção a implementação de um escalonador baseado em prioridades."
+    },
+    {
+     "letra": "B",
+     "texto": "violação de isolamento, sendo a melhor prevenção a elevação do nível de isolamento para serializable."
+    },
+    {
+     "letra": "C",
+     "texto": "detecção de deadlock por timeout, sendo a melhor prevenção a imposição de limites de tempo para a aquisição de bloqueios."
+    },
+    {
+     "letra": "D",
+     "texto": "deadlock, sendo a melhor prevenção a imposição de uma ordenação total aos recursos, exigindo-se que todas as transações adquiram bloqueios em uma mesma sequência predefinida."
+    },
+    {
+     "letra": "E",
+     "texto": "condição de corrida (race condition), sendo a melhor prevenção a utilização de bloqueios compartilhados em vez de exclusivos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "358629aab0a4d01d0cac0ab3ed92e8e35714092f133388d95a359878752c12d4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que são corretamente apresentados os comandos necessários para a criação, em um banco de dados relacional, da tabela de nome funcionários, contendo as colunas: id de inteiros e chave primária; nome com VARCHAR(100), obrigatório; salario com DECIMAL(10,2); e data_admissao de DATE.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CREATE funcionarios (id INTEGER PRIMARY KEY, nome VARCHAR(100) NOT NULL, salario DECIMAL(10,2), data_admissao DATE);"
+    },
+    {
+     "letra": "B",
+     "texto": "INSERT TABLE funcionarios (id INTEGER PRIMARY KEY, nome VARCHAR(100) NOT NULL, salario DECIMAL(10,2), data_admissao DATE);"
+    },
+    {
+     "letra": "C",
+     "texto": "CREATE TABLE funcionarios (id INTEGER PRIMARY KEY, nome VARCHAR(100) NOT NULL, salario DECIMAL(10,2), data_admissao DATE);"
+    },
+    {
+     "letra": "D",
+     "texto": "DEFINE TABLE funcionarios (id INTEGER PRIMARY KEY, nome VARCHAR(100) NOT NULL, salario DECIMAL(10,2), data_admissao DATE);"
+    },
+    {
+     "letra": "E",
+     "texto": "CREATE TABLE funcionarios (id INTEGER KEY, nome VARCHAR(100) REQUIRED, salario DECIMAL(10,2), data_admissao DATE);"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "f6501cdf11abb808ac155ea4f7ca0504beb016c6b877bbcc3233eafb5602415d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é corretamente apresentado o comando DDL que permite criar a tabela de nome itens_pedido e relacionar cada pedido a seus produtos, de modo que: pedido_id e produto_id sejam chaves estrangeiras que referenciem a tabela; quantidade seja um inteiro maior que zero; preco_unitario seja um decimal maior que zero; e a combinação (pedido_id, produto_id) seja a chave primária, garantindo unicidade e não null.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CREATE TABLE itens_pedido ( pedido_id INTEGER REFERENCES pedidos(id), produto_id INTEGER REFERENCES produtos(id), quantidade INTEGER CHECK (quantidade > 0), preco_unitario DECIMAL(10,2) CHECK (preco_unitario > 0), UNIQUE (pedido_id, produto_id) );"
+    },
+    {
+     "letra": "B",
+     "texto": "CREATE itens_pedido ( pedido_id INTEGER REFERENCES pedidos(id), produto_id INTEGER REFERENCES produtos(id), quantidade INTEGER CHECK quantidade > 0, preco_unitario DECIMAL(10,2) CHECK preco_unitario > 0, PRIMARY KEY (pedido_id, produto_id) );"
+    },
+    {
+     "letra": "C",
+     "texto": "CREATE TABLE itens_pedido ( pedido_id INTEGER, produto_id INTEGER, quantidade INTEGER CHECK (quantidade > 0), preco_unitario DECIMAL(10,2) CHECK (preco_unitario > 0), FOREIGN KEY (pedido_id) pedidos(id), FOREIGN KEY (produto_id) produtos(id), PRIMARY KEY (pedido_id, produto_id) );"
+    },
+    {
+     "letra": "D",
+     "texto": "CREATE TABLE itens_pedido ( pedido_id INTEGER REFERENCES pedidos(id), produto_id INTEGER REFERENCES produtos(id), quantidade INTEGER CHECK (quantidade > 0), preco_unitario DECIMAL(10,2) CHECK (preco_unitario > 0), PRIMARY KEY (pedido_id, produto_id) );"
+    },
+    {
+     "letra": "E",
+     "texto": "CREATE TABLE itens_pedido ( item_id INTEGER PRIMARY KEY, pedido_id INTEGER REFERENCES pedidos(id), produto_id INTEGER REFERENCES produtos(id), quantidade INTEGER CHECK (quantidade > 0), preco_unitario DECIMAL(10,2) CHECK (preco_unitario > 0), UNIQUE (pedido_id, produto_id) );"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ffccf70716ba842641d1e7d424f31ee6a5a42a092ee738432f1e1138af76f7ce",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema de biblioteca, existem três tabelas com as seguintes colunas.\n\n• livros: com um identificador único (id) para cada livro, o título do livro, um campo autor_id, que indica o autor que cadastrou o livro, um campo categoria_id, que indica a que categoria o livro pertence, e um campo booleano disponível para indicar se o livro está disponível para empréstimo (TRUE) ou não (FALSE).\n• autores: com um identificador único (id) para cada autor, e o nome do autor.\n• categorias: com um identificador único (id) para cada categoria, e o nome da categoria.\n\nHá uma relação implícita entre livros.autor_id e autores.id e entre livros.categoria_id e categorias.id, de modo que, para um livro válido, deve existir um autor correspondente e uma categoria correspondente.\n\nA partir das informações precedentes, assinale a opção em que é corretamente apresentada a consulta SQL que permite a obtenção apenas dos livros cujo campo disponivel seja TRUE, desde que já existam registros correspondentes em autores e categorias, e, além disso, filtre somente os livros cuja categoria tenha o nome Ficção Científica, e apresente como resultado exatamente três colunas: título do livro, nome do autor e nome da categoria.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT titulo, nome, nome FROM livros l INNER JOIN autores a ON l.autor_id = a.id INNER JOIN categorias c ON l.categoria_id = c.id WHERE disponivel = TRUE AND c.nome = 'Ficção Científica';"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT l.titulo, a.nome, c.nome FROM livros l LEFT JOIN autores a ON l.autor_id = a.id LEFT JOIN categorias c ON l.categoria_id = c.id WHERE l.disponivel = TRUE AND c.nome = 'Ficção Científica';"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT l.titulo, a.nome, c.nome FROM livros l, autores a, categorias c WHERE l.autor_id = a.id AND l.categoria_id = c.id AND l.disponivel = TRUE AND c.nome LIKE '%Ficção Científica%';"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT l.titulo, a.nome, c.nome FROM livros AS l INNER JOIN autores AS a ON l.autor_id = a.id INNER JOIN categorias AS c ON l.categoria_id = c.id WHERE l.disponivel = 'S' AND c.nome = 'Ficção Científica';"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT l.titulo, a.nome AS autor, c.nome AS categoria FROM livros AS l INNER JOIN autores AS a ON l.autor_id = a.id INNER JOIN categorias AS c ON l.categoria_id = c.id WHERE l.disponivel = TRUE AND c.nome = 'Ficção Científica';"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "5e9c34062165fb565a5ae505c8ca40f5f6ea3ef7251fb588a90cee3eb648daf5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, em um sistema de vendas, haja a tabela de nome vendas_completo(vendedor, regiao, valor), em que cada linha registre uma venda feita por determinado vendedor em sua região, assinale a opção em que é corretamente apresentada a consulta SQL que, sem usar JOIN, apresenta como resultado exatamente as seguintes quatro colunas: vendedor; regiao; total_vendas, correspondente à soma de valor por vendedor; e ranking_regiao, de modo que empates estejam na mesma posição e “pulem” postos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT DISTINCT vendedor, regiao, SUM(valor) OVER (PARTITION BY vendedor, regiao) AS total_vendas, RANK() OVER ( PARTITION BY regiao ORDER BY SUM(valor) OVER (PARTITION BY vendedor, regiao) DESC ) AS ranking_regiao FROM vendas_completo;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT vendedor, regiao, SUM(valor) AS total_vendas, RANK() OVER ( PARTITION BY regiao ORDER BY SUM(valor) DESC ) AS ranking_regiao FROM vendas_completo GROUP BY vendedor, regiao;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT vendedor, regiao, SUM(valor) OVER (PARTITION BY vendedor) AS total_vendas, DENSE_RANK() OVER ( PARTITION BY regiao ORDER BY SUM(valor) OVER (PARTITION BY vendedor) DESC ) AS ranking_regiao FROM vendas_completo GROUP BY vendedor, regiao;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT DISTINCT vendedor, regiao, SUM(valor) OVER (PARTITION BY vendedor) AS total_vendas, ROW_NUMBER() OVER ( PARTITION BY regiao ORDER BY SUM(valor) OVER (PARTITION BY vendedor) DESC ) AS ranking_regiao FROM vendas_completo;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT vendedor, regiao, SUM(valor) OVER (PARTITION BY vendedor, regiao) AS total_vendas, ROW_NUMBER() OVER ( PARTITION BY regiao ORDER BY SUM(valor) OVER (PARTITION BY vendedor, regiao) DESC ) AS ranking_regiao FROM vendas_completo;"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "25528fa3f8dd4e4c87040b741776e0f85afa4d6b96d85594c47712e196455e06",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados relacionais, stored procedures\n\nI podem ter parâmetros de entrada (IN), saída (OUT) e de entrada/saída (INOUT).\nII permitem agrupar múltiplas instruções DML (INSERT, UPDATE, DELETE) e controle de fluxo (IF, LOOP, EXCEPTION).\nIII apresentam diretamente conjuntos de resultados (tabelas) sempre que são executados.\nIV podem ser chamados dentro de uma cláusula SELECT como se fossem funções escalares.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "201c85c0ac9e88f3380ebf73dbba4f0322198536c8a350d07b0360a5309a18a4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas de gerenciamento de banco de dados relacionais, uma view",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "continuará executando e retornando os resultados calculados previamente, ainda que a tabela-base seja dela removida."
+    },
+    {
+     "letra": "B",
+     "texto": "pode receber privilégios de SELECT independentes da(s) tabela(s)-base, permitindo que usuários consultem apenas colunas específicas sem ter acesso pleno às tabelas originais."
+    },
+    {
+     "letra": "C",
+     "texto": "não armazena dados fisicamente e só reflete alterações nos dados das tabelas-base quando for redefinida."
+    },
+    {
+     "letra": "D",
+     "texto": "impede a exposição de colunas de uma tabela, mas não impede a exposição de linhas específicas que atendam a algum critério."
+    },
+    {
+     "letra": "E",
+     "texto": "é definida por meio de consulta simples em uma única tabela, sem poder incluir junções ou subconsultas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "79f26ac2df23682bcdeef9a64678aa029eb9e4df9164010fed7a98a35ed9a43b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas de gerenciamento de banco de dados relacionais, triggers",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "BEFORE TRUNCATE são executados antes de apagar as linhas e permitem cancelar a operação lançando erro."
+    },
+    {
+     "letra": "B",
+     "texto": "AFTER DELETE são acionados antes de remover fisicamente a linha, de modo que, durante seu processamento, a linha ainda permanece na tabela."
+    },
+    {
+     "letra": "C",
+     "texto": "BEFORE INSERT disparam antes de alocar espaço para a nova linha e podem ajustar valores usando NEW, ao passo que triggers AFTER INSERT disparam somente depois de todas as restrições terem sido verificadas e a linha ter sido gravada permanentemente."
+    },
+    {
+     "letra": "D",
+     "texto": "BEFORE UPDATE são executados depois de atualizar os valores, porém antes de reindexar a tabela, permitindo reverter a operação caso alguma condição falhe."
+    },
+    {
+     "letra": "E",
+     "texto": "AFTER TRUNCATE permitem o acesso a dados antigos das linhas por meio de uma pseudotabela OLD, possibilitando registrar o que foi apagado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "5965b09a829b1d0851b8747e111bf0d8dbc56d55c475a524b403237cac0a80d4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": "ADMINISTRAÇÃO DE BANCO DE DADOS RELACIONAIS",
+   "enunciado": "Em bancos de dados relacionais, o comando GRANT permite a definição de colunas específicas para as instruções de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CREATE, DELETE e INSERT."
+    },
+    {
+     "letra": "B",
+     "texto": "DELETE, SELECT e UPDATE."
+    },
+    {
+     "letra": "C",
+     "texto": "DELETE, INSERT e SELECT."
+    },
+    {
+     "letra": "D",
+     "texto": "INSERT, SELECT e UPDATE."
+    },
+    {
+     "letra": "E",
+     "texto": "CREATE, INSERT e UPDATE."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "967dee7391d68bfba47c89e8cc6ff3a423ebb2803bbc978bf9e7faf23d9dc482",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No projeto de um SGBD relacional, devem ser implementadas diversas funcionalidades, como a independência de dados, que consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não permitir acesso não autorizado."
+    },
+    {
+     "letra": "B",
+     "texto": "permitir que usuários simultâneos operem os dados."
+    },
+    {
+     "letra": "C",
+     "texto": "não precisar de alguma aplicação para entender os dados."
+    },
+    {
+     "letra": "D",
+     "texto": "fornecer código para acessar e estruturar os dados."
+    },
+    {
+     "letra": "E",
+     "texto": "impedir um identificador duplicado ou um valor fora da lista."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "9cdd413a6995b4c8ba9ff6980f67469653d931554e4bd279e04a5a03a987b362",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na política de backup, o procedimento que permite recuperar o banco de dados em um ponto específico do tempo é conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "log recovery."
+    },
+    {
+     "letra": "B",
+     "texto": "full restore."
+    },
+    {
+     "letra": "C",
+     "texto": "incremental backup."
+    },
+    {
+     "letra": "D",
+     "texto": "automatic backup."
+    },
+    {
+     "letra": "E",
+     "texto": "point-in-time recovery."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 65,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "d705f0791dc47da44bbd8d46762de51a6d03b99aca6db6adf360ebe19f2f7f75",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os três principais elementos de um banco de dados relacional são",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tabelas, colunas e linhas."
+    },
+    {
+     "letra": "B",
+     "texto": "tabelas, índices e colunas."
+    },
+    {
+     "letra": "C",
+     "texto": "colunas, índices e views."
+    },
+    {
+     "letra": "D",
+     "texto": "colunas, linhas e índices."
+    },
+    {
+     "letra": "E",
+     "texto": "índices, tabelas e linhas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "ed8ae313aed94e89984a5a0c056eeff4bd3c30ceb9eb16d88abc53f12dc71646",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a técnica de duas fases para controle de concorrência, o bloqueio que possui os estados de read_lock, write_lock e unlock é o bloqueio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de protocolo."
+    },
+    {
+     "letra": "B",
+     "texto": "binário."
+    },
+    {
+     "letra": "C",
+     "texto": "de conversão."
+    },
+    {
+     "letra": "D",
+     "texto": "compartilhado."
+    },
+    {
+     "letra": "E",
+     "texto": "unitário."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 67,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e1f33bd2b404277fd393f380c279270cab455e9012cbebecbb31f5695265d72e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No processo de backup, a etapa que consiste em copiar e transferir grandes volumes de informações de um sistema para outro é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "export."
+    },
+    {
+     "letra": "B",
+     "texto": "create."
+    },
+    {
+     "letra": "C",
+     "texto": "dump."
+    },
+    {
+     "letra": "D",
+     "texto": "log."
+    },
+    {
+     "letra": "E",
+     "texto": "copy."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 68,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "07fe315975425ccc63bc393ff66aabcf1728cbc264c4d33648d429a627493d34",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos bancos de dados relacionais, a estrutura que armazena objetos, tais como tabelas e índices, é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "file."
+    },
+    {
+     "letra": "B",
+     "texto": "site."
+    },
+    {
+     "letra": "C",
+     "texto": "metadata."
+    },
+    {
+     "letra": "D",
+     "texto": "tablespace."
+    },
+    {
+     "letra": "E",
+     "texto": "directory."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 69,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "4ab4177234ad5f59bbfded045ba660d0bfbedd5e3c19af95652cad6680a2b17a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": "BANCO DE DADOS",
+   "enunciado": "Por padrão, a replicação do MySQL v8 é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por evento."
+    },
+    {
+     "letra": "B",
+     "texto": "síncrona."
+    },
+    {
+     "letra": "C",
+     "texto": "semissíncrona."
+    },
+    {
+     "letra": "D",
+     "texto": "assíncrona."
+    },
+    {
+     "letra": "E",
+     "texto": "por trigger."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 70,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "b438b95bb822c55a5f0197beae41a3b69bb4d2095d723a43c1845a084f960325",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para um banco de dados MySQL com oito bases, sendo uma máster e as demais réplicas, o sucesso de uma replicação semissíncrona é garantido quando o número de réplicas atualizadas é, pelo menos, igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sete."
+    },
+    {
+     "letra": "B",
+     "texto": "um."
+    },
+    {
+     "letra": "C",
+     "texto": "seis."
+    },
+    {
+     "letra": "D",
+     "texto": "dois."
+    },
+    {
+     "letra": "E",
+     "texto": "quatro."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "2b05e996501353107b2040aed59452fdd467dd53844326d8cf80bbbdbf2e5d6a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Oracle 19c, uma das vantagens da utilização de mais tablespaces consiste",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na separação dos dados de aplicativos diferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "na garantia da atomicidade dos dados na base."
+    },
+    {
+     "letra": "C",
+     "texto": "na redução do uso de espaço em disco."
+    },
+    {
+     "letra": "D",
+     "texto": "no aumento da disponibilidade dos dados em cada tablespace."
+    },
+    {
+     "letra": "E",
+     "texto": "na diminuição da necessidade de controle."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "bb2791c99e42cd7e9d60500d1a5089c1ea55051f62aa6b48d1ba3209f16e4476",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No banco de dados Oracle, a ferramenta que permite a modelagem compatível objeto/relacional denomina-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "XML Parser."
+    },
+    {
+     "letra": "B",
+     "texto": "Multimodel Design."
+    },
+    {
+     "letra": "C",
+     "texto": "Object/Relational Model Tool."
+    },
+    {
+     "letra": "D",
+     "texto": "Extended Modeler."
+    },
+    {
+     "letra": "E",
+     "texto": "JSON Relational Duality."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 73,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "804562e764967d458cdf0c158a63392495eb2fb59cd34c588176350aa0a57b10",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O MS SQL Server possui diversos componentes embutidos, entre eles, o MSL, que é responsável por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "distribuir dados de um banco de dados para outro e sincronizá-los entre os bancos de dados para manter a consistência."
+    },
+    {
+     "letra": "B",
+     "texto": "fornecer acesso controlado e processamento de transações para atender aos requisitos dos aplicativos de consumo de dados mais exigentes."
+    },
+    {
+     "letra": "C",
+     "texto": "oferecer a funcionalidade de relatórios corporativos habilitados para a Web."
+    },
+    {
+     "letra": "D",
+     "texto": "oferecer suporte à integração de aprendizado de máquina em fluxos de trabalho corporativos."
+    },
+    {
+     "letra": "E",
+     "texto": "criar soluções de integração de dados de alto desempenho."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 74,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "9d44406294662b8de39b3868dafba4e1a06464f7898e3e54de4f35277956d801",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": "PERFORMANCE E TUNING",
+   "enunciado": "Com base nos conceitos relacionados a índices do tipo B-tree, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O índice B-tree não se adapta bem a operações de inserção ou atualização, sendo mais indicado para bases de dados estáticas, nas quais a estrutura da tabela não sofre alterações frequentes."
+    },
+    {
+     "letra": "B",
+     "texto": "O uso do índice B-tree é vantajoso principalmente porque evita a utilização de memória adicional, pois esse índice não mantém ponteiros para os registros das tabelas."
+    },
+    {
+     "letra": "C",
+     "texto": "O índice B-tree possui estrutura de árvore desbalanceada, o que facilita inserções em tabelas de grande volume de dados e permite acelerar buscas sequenciais."
+    },
+    {
+     "letra": "D",
+     "texto": "Recomenda-se o uso de índices B-tree principalmente quando se pretende recuperar um grande volume de registros, equivalente a mais de 50% do total da tabela, pois eles melhoram a performance nesses casos."
+    },
+    {
+     "letra": "E",
+     "texto": "Um índice B-tree permite que, em determinadas consultas, os dados sejam recuperados diretamente do índice, sem necessidade de se acessar a tabela, quando todas as colunas requeridas estão presentes no índice."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 75,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "38d5057877702f60ccd748b4b7fc3284cf3f2b468b8d9da21bcfd054927a9022",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema bancário, existem duas tabelas: clientes (id_cliente, nome); e contas (id_conta, id_cliente, saldo). Pretende-se obter uma lista que contenha o id_conta e o nome dos clientes que possuem conta associada, incluídos somente os registros em que haja saldo informado na conta (ou seja, saldo não nulo).\n\nCom base nessa situação hipotética, assinale a opção que corresponde à consulta correta para exibir os dados solicitados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT c.nome, ct.id_conta FROM clientes c LEFT JOIN contas ct ON ct.id_cliente = c.id_cliente WHERE ct.saldo IS NOT NULL"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT ct.id_conta FROM contas ct LEFT JOIN clientes c ON c.id_cliente = ct.id_cliente"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT ct.id_conta, c.nome FROM contas ct LEFT JOIN clientes c ON ct.id_cliente = c.id_cliente WHERE ct.saldo IS NOT NULL"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT c.nome, ct.id_conta FROM contas ct LEFT JOIN clientes c ON ct.id_cliente = c.id_cliente WHERE ct.saldo IS NOT NULL"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT c.nome, ct.id_conta FROM contas ct LEFT JOIN clientes c ON ct.id_cliente = c.id_cliente WHERE ct.saldo IS NULL"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 76,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "ba90ebeb0f2b2a5709fe7422b3cace260f0f46a127b1370aba6a4536ba60142b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em certo banco, há as tabelas clientes e conta. Os dados a seguir foram salvos nessas tabelas no banco de dados.\n\nTabela cliente id_cliente | nome\n\n1 | Maria Souza 2 | João Lima 3 | Ana Torres\n\nTabela conta id_conta | id_cliente | saldo\n\n1 | 1 | 1500 2 | 1 | 500 3 | 2 | 900 4 | 3 | 2000\n\nA partir dos dados informados na situação hipotética precedente, assinale a opção em que é apresentada a consulta SQL que exibirá os nomes dos clientes que possuem pelo menos uma conta com saldo superior a R$ 1.000.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT nome FROM clientes c WHERE EXISTS ( SELECT 1 FROM contas ct WHERE ct.id_cliente = c.id_cliente AND ct.saldo > 1000)"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT nome FROM clientes c WHERE NOT EXISTS ( SELECT * FROM contas ct WHERE ct.id_cliente = c.id_cliente AND ct.saldo < 1000)"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ct.saldo > 1000"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT DISTINCT nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ct.saldo >= 1000"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT nome FROM clientes c WHERE EXISTS ( SELECT 1 FROM contas ct WHERE ct.id_cliente = c.id_cliente AND ct.saldo >= 1000)"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "e52f9c72cd270fbc40cd4acacd2ef633b351cfddd1c1dc7e94265bad23a32541",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema de gestão bancária, pretende-se identificar os clientes que possuem saldo total (somadas todas as suas contas) superior à média dos saldos das contas da agência em que cada conta está vinculada. Nesse sistema, as tabelas clientes e contas foram criadas pelos comandos a seguir.\n\nCREATE TABLE clientes ( id_cliente INT PRIMARY KEY, nome VARCHAR(50));\n\nCREATE TABLE contas ( id_conta INT PRIMARY KEY, id_cliente INT, id_agencia INT, saldo NUMERIC(10,2), FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente))\n\nConsiderando o uso de subconsulta correlacionada para o atendimento da demanda, assinale a opção que corresponde à consulta SQL que retornará o que se pretende na situação hipotética precedente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT DISTINCT c.nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ( SELECT SUM(ct2.saldo) FROM contas ct2 WHERE ct2.id_cliente = ct.id_cliente ) > ( SELECT AVG(ct3.saldo) FROM contas ct3 WHERE ct3.id_agencia = ct.id_agencia)"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT c.nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ct.saldo > ( SELECT AVG(saldo) FROM contas WHERE id_agencia = ct.id_agencia)"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT nome FROM clientes WHERE id_cliente IN ( SELECT id_cliente FROM contas GROUP BY id_cliente HAVING SUM(saldo) > ( SELECT AVG(saldo) FROM contas ))"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT c.nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ct.saldo > ALL ( SELECT saldo FROM contas WHERE id_agencia = ct.id_agencia)"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT c.nome FROM clientes c JOIN contas ct ON c.id_cliente = ct.id_cliente WHERE ( SELECT SUM(saldo) FROM contas WHERE id_cliente = c.id_cliente ) > ( SELECT MAX(saldo) FROM contas WHERE id_agencia = ct.id_agencia)"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "4239fbbcb31793dd20e94f45f9708789cc4d5193011263f5243216ef8a02160e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta acerca das variáveis bind em sistemas gerenciadores de bancos de dados relacionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Variáveis bind são utilizadas apenas em instruções DDL, como CREATE e ALTER, para parametrizar a criação de objetos no banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "Variáveis bind são utilizadas exclusivamente dentro de triggers, para armazenar o valor antigo e o novo de uma coluna afetada por uma atualização."
+    },
+    {
+     "letra": "C",
+     "texto": "Variáveis bind permitem que comandos SQL sejam escritos com parâmetros genéricos, o que evita a necessidade de se reescrever a instrução sempre que o valor do parâmetro mudar."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso de variáveis bind reduz o desempenho das consultas SQL, pois impede que o SGBD reutilize planos de execução previamente gerados."
+    },
+    {
+     "letra": "E",
+     "texto": "As variáveis bind substituem valores literais diretamente na string SQL antes de sua execução, realizando a interpolação de valores de forma automática."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 79,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "d6b2245ee2eaa09f899cd470ba4234cd0f473aca984ccd77d9326a40152eb38f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 1 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a planos de execução (explain plan) em bancos de dados relacionais, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A geração de um plano de execução é um processo manual e demorado, que requer que o analista defina explicitamente os índices que serão utilizados."
+    },
+    {
+     "letra": "B",
+     "texto": "O plano de execução inclui informações sobre métodos de junção entre tabelas, mas não sobre filtros, ordenações ou agrupamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "O plano de execução descreve a sequência de passos definida pelo otimizador, incluindo métodos de acesso, junção e operações de dados, o que permite ao analista identificar oportunidades de otimização."
+    },
+    {
+     "letra": "D",
+     "texto": "O plano de execução é utilizado apenas em consultas que envolvem múltiplas tabelas, não se aplicando a instruções simples com apenas uma tabela."
+    },
+    {
+     "letra": "E",
+     "texto": "O otimizador de consultas executa sempre todas as alternativas de plano, selecionando a que apresentar o menor tempo de execução real."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_001_01.pdf",
+     "numero": 80,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 1",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "a2e5f9b07849a89759d6a554039b5b0d701af3d040bce49fd2266cf56e3df6b5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de desenvolvimento de software, uma equipe que busca entregar incrementos contínuos e se adaptar rapidamente às mudanças do mercado deve priorizar a utilização de um modelo que possibilite",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um ciclo iterativo e incremental, no qual pequenas entregas são realizadas regularmente e podem ser ajustadas de acordo com o feedback do cliente."
+    },
+    {
+     "letra": "B",
+     "texto": "uma documentação detalhada e completa antes do início da codificação, evitando alterações ao longo do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "um planejamento rígido e sequencial, no qual cada fase depende da conclusão total da anterior."
+    },
+    {
+     "letra": "D",
+     "texto": "uma abordagem estruturada, com requisitos bem definidos desde o início do projeto e mínima interação entre desenvolvimento e cliente."
+    },
+    {
+     "letra": "E",
+     "texto": "um fluxo de trabalho dividido em etapas fixas, com revisão de código apenas ao final do processo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b7a3cb619407909800fa9e482d8eba58f7c1213f67b6ca1b6829b4f78a713a32",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No framework Scrum, entre os papéis bem definidos para a execução do projeto, o profissional responsável por garantir que a equipe esteja aplicando corretamente os princípios e práticas do Scrum, ajudando a remover impedimentos e promovendo a colaboração, é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerente de projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "analista de negócios."
+    },
+    {
+     "letra": "C",
+     "texto": "product owner."
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolvedor."
+    },
+    {
+     "letra": "E",
+     "texto": "scrum master."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "0dd011a8747305ac8349f45e8718730335b3e5fe3bef667c66424d4ae60c13eb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de software, a prática de TDD (Test-Driven Development) tem como característica principal um fluxo estruturado de criação de código baseado em testes. Se uma equipe adotar os princípios do TDD, então ela deverá iniciar o desenvolvimento de um novo recurso, por meio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da execução manual de testes exploratórios antes da implementação do código."
+    },
+    {
+     "letra": "B",
+     "texto": "da criação de um conjunto de testes automatizados antes da implementação do código, para garantir que ele atenda aos requisitos desejados."
+    },
+    {
+     "letra": "C",
+     "texto": "da escrita do código-fonte e, após sua implementação, da criação dos testes para verificar sua funcionalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "da definição de requisitos detalhados e de um planejamento extensivo antes da escrita dos testes."
+    },
+    {
+     "letra": "E",
+     "texto": "da validação do código mediante revisões de pares antes da criação de qualquer teste automatizado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e27dee9aac378e55de1ec1dee145906cedc894d6ea774fde62ac2216c89c5c2f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos principais objetivos de uma equipe que utiliza o Kanban como abordagem ágil de desenvolvimento é otimizar o fluxo de trabalho e reduzir gargalos no processo. Nesse caso, para atingir essa meta, a equipe poderá utilizar como estratégia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a revisão periódica de código como método principal de otimização do fluxo de desenvolvimento."
+    },
+    {
+     "letra": "B",
+     "texto": "a organização das tarefas de acordo com uma hierarquia fixa, em que cada atividade precisa seguir um fluxo predefinido sem desvios."
+    },
+    {
+     "letra": "C",
+     "texto": "a limitação do trabalho em progresso (WIP), para evitar sobrecarga e garantir que as tarefas fluam de forma eficiente."
+    },
+    {
+     "letra": "D",
+     "texto": "a definição rígida de requisitos antes do início do projeto, de forma a minimizar alterações ao longo do desenvolvimento."
+    },
+    {
+     "letra": "E",
+     "texto": "a adoção de sprints com duração fixa, que permite entregas incrementais e constantes ao final de cada ciclo."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "621ba3edeee87bdea9a4806745d342b4f9489d65cba59baf9a5c07a93c1e4afe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": "BANCO DE DADOS",
+   "enunciado": "Sabendo que as funções de agregação em SQL são aplicadas em um grupo de valores e um único valor retorna para cada grupo, assinale a opção em que é apresentada a função de agrupação que leva em consideração os valores nulos existentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SUM()"
+    },
+    {
+     "letra": "B",
+     "texto": "AVG()"
+    },
+    {
+     "letra": "C",
+     "texto": "MIN()"
+    },
+    {
+     "letra": "D",
+     "texto": "MAX()"
+    },
+    {
+     "letra": "E",
+     "texto": "COUNT()"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 35,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "289fa301e7207aea302072fbe0c961c19a7baaa8622a8e3ec266bc94cb93ba11",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tabela I Clientes IdCliente Nome Endereco Cidade CEP Av Rio Rio de 1 Jose Silva 21200 Branco 200 Janeiro Maria Av Contorno São 2 11901 Silveira 100 Paulo Rita Rua Sao 3 Brasilia 71000 Castro Joao 132\n\nTabela II Pedidos IdOrdem IdCliente IdVendedor Data 101 3 55 2025-03-01 102 23 23 2025-05-02 103 1 67 2025-01-23 104 24 37 2024-12-11 105 2 23 2024-11-10 106 3 21 2025-05-10\n\nTabela III Resultado Jose Silva Rio de Janeiro 2025-01-23 Maria Silveira São Paulo 2024-11-10 Rita Castro Brasilia 2025-03-01 Rita Castro Brasilia 2025-05-10\n\nCom base nas informações nas tabelas I e II, precedentes, assinale a opção em que são apresentados comandos SQL que permitem a obtenção do resultado demonstrado na tabela III.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT Clientes.Nome, Clientes.Cidade, Pedidos.Data FROM Pedidos LEFT JOIN Clientes ON Pedidos.IdCliente=Clientes.IdCliente;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT Clientes.Nome, Clientes.Cidade, Pedidos.Data FROM Pedidos, Clientes INNER JOIN Clientes ON Pedidos.IdCliente=Clientes.IdCliente;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT Clientes.Nome, Clientes.Cidade, Pedidos.Data FROM Pedidos AND Clientes INNER JOIN Clientes ON Pedidos.IdCliente=Clientes.IdCliente;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT Clientes.Nome, Clientes.Cidade, Pedidos.Data FROM Pedidos INNER JOIN Clientes ON Pedidos.IdCliente=Clientes.IdCliente;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT Clientes.Nome, Clientes.Cidade, Pedidos.Data FROM Pedidos, Clientes LEFT JOIN Clientes ON Pedidos.IdCliente=Clientes.IdCliente;"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "597e287f16f61bbc29d83531f98c03f29a07f23d9761d31da433e4383835a6eb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha a existência de uma tabela de um banco de dados relacional no qual esteja armazenado um volume muito grande de dados, em muitas linhas de registros. Nessa situação, considerada a otimização do acesso aos dados dessa tabela,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a criação de um novo índice pode piorar o desempenho das operações feitas na tabela."
+    },
+    {
+     "letra": "B",
+     "texto": "a criação de índices não seria a solução adequada, dado o tamanho da tabela."
+    },
+    {
+     "letra": "C",
+     "texto": "recomenda-se a criação de vários índices, já que o volume de dados é muito grande."
+    },
+    {
+     "letra": "D",
+     "texto": "um novo índice sempre vai implicar ganho de desempenho para as operações feitas na tabela."
+    },
+    {
+     "letra": "E",
+     "texto": "a criação de um índice para cada coluna da tabela seria uma boa estratégia."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "5dcd46eb919082277745cc42436d1b33abc250858ebc8296b688ca9ba5e319a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados com suporte à indexação funcional,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser criado um índice a partir do resultado de uma função aplicada à coluna."
+    },
+    {
+     "letra": "B",
+     "texto": "é impossível implementar um índice funcional em uma coluna que contenha valores NULL."
+    },
+    {
+     "letra": "C",
+     "texto": "somente é possível indexar colunas numéricas."
+    },
+    {
+     "letra": "D",
+     "texto": "qualquer índice funcional tem de ser criado com algum procedimento armazenado."
+    },
+    {
+     "letra": "E",
+     "texto": "o índice funcional pode duplicar os dados da tabela original."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 38,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "0c819fb557877aee740c07d6d0aea90db4b5a31697bb9ba07af4c09329c2c0b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura de banco de dados relacional, a camada de abstração de dados tem como principal objetivo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "disponibilizar uma interface amigável ao administrador de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o balanceamento de carga entre os servidores que são usados pelo banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "facilitar a automatização de backups dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "tornar transparente a camada física, de modo que os usuários possam trabalhar com uma visão lógica dos dados."
+    },
+    {
+     "letra": "E",
+     "texto": "disponibilizar dados de consultas frequentes, armazenando-as de forma temporária."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "a689acf60d9c179e2457c6ef4bbab06d8d1d348aa9a259a5e484385a8a90f29f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – ÁREA 2 (banrisul_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura de banco de dados relacional, composta por vários elementos dispostos em camadas, a camada lógica tem como função",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definir tabelas, relacionamentos e restrições de integridade, que são estruturas do banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "manter o bom nível de desempenho do banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "disponibilizar visões específicas de dados para os usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "gerenciar o armazenamento físico dos dados nas unidades de disco."
+    },
+    {
+     "letra": "E",
+     "texto": "efetuar o controle para que transações concorrentes sejam corretamente executadas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/BANRISUL_25/arquivos/077_BANRISUL_002_01.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – ÁREA 2",
+     "certame": "banrisul_25"
+    }
+   ]
+  }
+ ]
+}

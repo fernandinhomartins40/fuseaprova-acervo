@@ -1,0 +1,1821 @@
+{
+ "lote": "lote-2374",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+   "ano": 2021,
+   "orgao": "DPE RO 21 SERVIDOR",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+   "ano": 2021,
+   "orgao": "DPE RO 21 SERVIDOR",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "8a34486ddbd867de645feeb832a300a5def61d138460fb04ee67ece3762177f9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O utilitário Explain Plan",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é criado pegando-se uma string de qualquer comprimento e codificando-a em uma impressão digital de 128 bits."
+    },
+    {
+     "letra": "B",
+     "texto": "serve para criar uma expressão da álgebra relacional."
+    },
+    {
+     "letra": "C",
+     "texto": "relata a maneira como uma consulta usa os índices do banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "deve executar o SQL para determinar o tamanho do resultado."
+    },
+    {
+     "letra": "E",
+     "texto": "cria os índices necessários para executar uma consulta."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0994491719dab216f0d12886f9070398cd4cce2362d14d374bb41347f4a98e17",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Vários problemas podem ocorrer quando as transações simultâneas são executadas de maneira não controlada. Como exemplo, quando duas transações que acessam os mesmos itens do banco de dados têm suas operações intercaladas de uma forma que torna incorreto o valor de alguns itens do banco de dados ocorre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "problema da atualização perdida."
+    },
+    {
+     "letra": "B",
+     "texto": "problema da atualização temporária."
+    },
+    {
+     "letra": "C",
+     "texto": "problema de resumo incorreto."
+    },
+    {
+     "letra": "D",
+     "texto": "problemas físicos e catástrofes."
+    },
+    {
+     "letra": "E",
+     "texto": "problema da leitura irrepetível."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "62b93c6e2767e5ceb44e90e7c732a7ee6b40be7f7ccd05ffab0f7e1021945523",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito dos sistemas NoSQL, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No sistema NoSQL, um registro é uma coleção de campos, cada qual contendo apenas um valor de dados; e uma ligação é uma associação entre exatamente dois registros."
+    },
+    {
+     "letra": "B",
+     "texto": "NoSQL são bancos de dados distribuídos ou sistemas de armazenamento distribuídos, com foco no armazenamento de dados semiestruturados, alto desempenho, disponibilidade, replicação de dados e escalabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Um sistema NoSQL armazena dados em tabelas, que são organizadas em colunas, e cada coluna armazena um tipo de dados (inteiro, números reais, strings de caracteres e data)."
+    },
+    {
+     "letra": "D",
+     "texto": "No sistema NoSQL, cada informação é armazenada na forma de objetos e é utilizada a estrutura de dados denominada orientação a objetos."
+    },
+    {
+     "letra": "E",
+     "texto": "Arquivos de um sistema NoSQL são comumente chamados de delineados por vírgula."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "699b100e385625c50e5a408b523ac9a6d1159927e956f6ff3d588438a4f33a3e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se os elementos X, Y, W, Z, nessa ordem, forem colocados em uma pilha e excluídos um de cada vez, eles serão removidos na ordem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "X, Y, W, Z."
+    },
+    {
+     "letra": "B",
+     "texto": "Y, Z, X, W."
+    },
+    {
+     "letra": "C",
+     "texto": "Z, W, Y, X."
+    },
+    {
+     "letra": "D",
+     "texto": "Z, X, Y, W."
+    },
+    {
+     "letra": "E",
+     "texto": "W, Y, X, Z."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a44b26b888adfc13ca7575db5cbaf8ed31e21a0c78c8575f9dee7e6d5213e45d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta um tipo de dado abstrato.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "caracter (char)"
+    },
+    {
+     "letra": "B",
+     "texto": "inteiro (integer)"
+    },
+    {
+     "letra": "C",
+     "texto": "lógico (boolean)"
+    },
+    {
+     "letra": "D",
+     "texto": "real (float)"
+    },
+    {
+     "letra": "E",
+     "texto": "pilhas (stacks)"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "7505425c623c343f09fce007d754e27940f69a818f9044edf0804dc89b2b4e8e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na classificação de algoritmos por meio de seu método de design, aquele que reduz a complexidade exponencial para a complexidade polinomial para muitos problemas e mantém uma tabela para subproblemas já resolvidos é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "programação dinâmica."
+    },
+    {
+     "letra": "B",
+     "texto": "método ganancioso (greedy method)."
+    },
+    {
+     "letra": "C",
+     "texto": "dividir e conquistar."
+    },
+    {
+     "letra": "D",
+     "texto": "programação linear."
+    },
+    {
+     "letra": "E",
+     "texto": "redução (transformar e conquistar)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "4cde3eac08439670d47ab11af9642b7c0e66ed0d11468b2b7c925b3e628fecd0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "função algoritmo1() 0: inicio 1: se n = 0 então 2: retorne 0 3: senão 4: se n = 1 então 5: retorne 1 6: senão 7: retorne algoritmo1(n−1)+algoritmo1(n−2) 8: fim se 9: fim se 10:fim\n\nfunção algortimo2(n) 0: inicio 1: se n = 0 então 2: retorne 0 3: senão 4: se n = 1 então 5: retorne 1 6: senão 7: penultimo = 0 8: ultimo =1 9: para i =2 até n faça 10: atual = penultimo + ultimo 11: penultimo = ultimo 12: ultimo = atual 13: fim para 14: retorne atual 15: fim se 16: fim se 17: fim\n\nAs complexidades dos algoritmo1 e algoritmo2 precedentes são, respectivamente, iguais a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O(2^n) e O(n)."
+    },
+    {
+     "letra": "B",
+     "texto": "O(2^n) e O(2^n)."
+    },
+    {
+     "letra": "C",
+     "texto": "O(n) e O(n)."
+    },
+    {
+     "letra": "D",
+     "texto": "O(log(n)) e O(n)."
+    },
+    {
+     "letra": "E",
+     "texto": "O(2^n) e O(log(n))."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "323f9366eb429ceadf6f23230b6b8473e83b8e21e668b14eb5b8c9476ab53f06",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O algoritmo de ordenação que requer uma quantidade constante de O(1) espaço de memória adicional é o algoritmo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ordenação por seleção."
+    },
+    {
+     "letra": "B",
+     "texto": "ordenação por mistura."
+    },
+    {
+     "letra": "C",
+     "texto": "ordenação por inserção."
+    },
+    {
+     "letra": "D",
+     "texto": "ordenação por flutuação."
+    },
+    {
+     "letra": "E",
+     "texto": "ordenação heapsort."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 61,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "446613321ea4aa0e2dc874efd6059d9246a60651f71776ff8c055edaab7666b8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma árvore binária completa com 15 nós tem altura igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1."
+    },
+    {
+     "letra": "B",
+     "texto": "2."
+    },
+    {
+     "letra": "C",
+     "texto": "3."
+    },
+    {
+     "letra": "D",
+     "texto": "4."
+    },
+    {
+     "letra": "E",
+     "texto": "5."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "df17f04dedc15889938208305daf36d1f462dec480af5743ce216d5d1f0da78a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "função a( n) { se (n = 4) então retorne n; senão retorne (4*a(n+1)); fim se; } escreva(a(2));\n\nPara o algoritmo anterior, o resultado apresentado é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4."
+    },
+    {
+     "letra": "B",
+     "texto": "8."
+    },
+    {
+     "letra": "C",
+     "texto": "64."
+    },
+    {
+     "letra": "D",
+     "texto": "16."
+    },
+    {
+     "letra": "E",
+     "texto": "32."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "1793c916b25bf753305d70a41323c803c13d48d64b009a04d9c62af5ede51f17",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei Geral de Proteção de Dados Pessoais, assinale a opção que indica quem deve comunicar à autoridade nacional a ocorrência de incidente de segurança relacionado a dados pessoais que possa acarretar risco ou dano relevante.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "titular"
+    },
+    {
+     "letra": "B",
+     "texto": "segurança de TI"
+    },
+    {
+     "letra": "C",
+     "texto": "operador"
+    },
+    {
+     "letra": "D",
+     "texto": "controlador"
+    },
+    {
+     "letra": "E",
+     "texto": "encarregado"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 64,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "d429aad85418b46034508ad1c367ad2125c01da74a15091872fcf0ab5cf56ff2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para o estabelecimento dos controles de acesso a um sistema de informação desenvolvido numa organização, o administrador de segurança sugeriu que, para cada objeto ou recurso do sistema, fossem atribuídas autorizações de acesso bem definidas a indivíduos, funções ou grupos.\n\nNessa situação hipotética, a técnica de controle de acesso lógico indicada pelo administrador denomina-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "controle de acesso baseado em regras."
+    },
+    {
+     "letra": "B",
+     "texto": "controle de acesso dependente de conteúdo."
+    },
+    {
+     "letra": "C",
+     "texto": "interfaces de usuários restritas."
+    },
+    {
+     "letra": "D",
+     "texto": "lista de controle de acesso (ACL)."
+    },
+    {
+     "letra": "E",
+     "texto": "tabelas de capacidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b21a8fda2bd4d63afe20a04e60c63445a2513cff4bdc1860223fda42a6728a38",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que um documento assinado digitalmente com a chave privada do emissor e posteriormente criptografado com a chave pública do destinatário tenha sido recebido, visualizado e lido pelo destinatário. Nessa situação, a autoria desse documento ainda poderia ser questionada caso o suposto emissor alegasse",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a não validade da chave pública usada para a criptografia."
+    },
+    {
+     "letra": "B",
+     "texto": "a indevida distribuição de sua chave pública."
+    },
+    {
+     "letra": "C",
+     "texto": "a necessidade de que a assinatura fosse feita com sua chave pública."
+    },
+    {
+     "letra": "D",
+     "texto": "a inversão de ordem no processo de assinatura e criptografia."
+    },
+    {
+     "letra": "E",
+     "texto": "o comprometimento de sua chave privada anteriormente à assinatura."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a94577f1870c0826e5372bdaea8caa897d17daa24418eefd70cca688357824af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Vários pacotes de dados que chegaram a um sistema de firewall foram bloqueados ao terem sido verificados, por não haver, no firewall, informações de estado de conexão para os endereços referidos nos pacotes e os serviços relacionados. Nessa situação hipotética, a atividade que permitiu verificar e invalidar os pacotes de dados no firewall é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "filtragem de pacotes stateless."
+    },
+    {
+     "letra": "B",
+     "texto": "inspeção de pacotes stateful."
+    },
+    {
+     "letra": "C",
+     "texto": "filtragem de pacotes fragmentados."
+    },
+    {
+     "letra": "D",
+     "texto": "inspeção profunda de protocolo."
+    },
+    {
+     "letra": "E",
+     "texto": "filtragem de proxy de aplicação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e7ccf62f167de6a4f00f5fbae6edccd16dd7c3ecfa76ade474a1fd6ef35fc6f1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma significativa parte da prevenção contra determinado ataque cibernético pode ser realizada por meio da minimização dos privilégios de acesso das aplicações, bem como pela sanitização de códigos relacionados aos acessos a bancos de dados. Trata-se de prevenção contra ataques",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DDoS."
+    },
+    {
+     "letra": "B",
+     "texto": "de SQL injection."
+    },
+    {
+     "letra": "C",
+     "texto": "do tipo phishing."
+    },
+    {
+     "letra": "D",
+     "texto": "do tipo ransomware."
+    },
+    {
+     "letra": "E",
+     "texto": "de vírus."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "cd5a9755cd283ece85e9602c8d707c95ec185cee4951f9df921d57f4df752c1f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se a usabilidade em uma aplicação que requeira autenticação de dois fatores (MFA), a exigência de MFA pode ser minimizada e, ainda assim, haver um equilíbrio razoável entre segurança e usabilidade da aplicação na situação de uso que consiste na",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mudança do nível de acesso de usuário de comum para administrativo em uma sessão da aplicação."
+    },
+    {
+     "letra": "B",
+     "texto": "execução de funcionalidade de alteração de senha de usuário para acesso à aplicação."
+    },
+    {
+     "letra": "C",
+     "texto": "realização de alteração do endereço de email associado à conta de usuário que dá acesso à aplicação."
+    },
+    {
+     "letra": "D",
+     "texto": "autenticação de usuário com endereço IP verificado como pertencente à faixa de endereços específica da organização."
+    },
+    {
+     "letra": "E",
+     "texto": "desativação da configuração que habilita a exigência de autenticação de dois fatores na aplicação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 69,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "795594fca782592b2eae1757bd6a22cd63fbfe0c77720ff39d6a579fb52caef0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um ataque contra o OAuth 2, um usuário malicioso tentou interceptar as solicitações e os tokens de atualização, por meio da disponibilização de um servidor de autorização falso. Para mitigar um ataque dessa natureza, é correto",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adotar as melhores práticas de proteção para o armazenamento de credenciais do servidor de autorização."
+    },
+    {
+     "letra": "B",
+     "texto": "proteger os servidores que mantêm as configurações sensíveis e as bases de dados de autorizações."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicar criptografia para as credenciais e tokens armazenados pela máquina cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "implementar criptografia sobre o tráfego das requisições enviadas ao servidor de autorização."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar um servidor de autenticação para certificar a identidade do servidor de autorização."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_007_01.PDF",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "21a3e0d931ac35e5811fbffa9ac8976bd722c576e725a09fdbeddec2b6018e91",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Levando em consideração o caso clínico 8A01-I, o Manual Diagnóstico e Estatístico dos Transtornos Mentais (DSM-5), a Classificação Internacional das Doenças (CID-10) e as contribuições da psicopatologia, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cabe ao profissional responsável pelo acompanhamento psicológico o encaminhamento de Francisco para avaliação médica a fim de descartar causas físicas da incontinência fecal."
+    },
+    {
+     "letra": "B",
+     "texto": "Francisco apresenta quadro de transtorno de ansiedade generalizada."
+    },
+    {
+     "letra": "C",
+     "texto": "Francisco sofre de transtorno de ansiedade social, haja vista a forma como interage com outras crianças."
+    },
+    {
+     "letra": "D",
+     "texto": "A criança em questão apresenta traços de inquietação e tensão muscular, característicos do transtorno fóbico social."
+    },
+    {
+     "letra": "E",
+     "texto": "O diagnóstico de encoprese apresentado por Francisco pode ser feito a qualquer tempo, mesmo na presença de doença clínica, considerando-se a previsão de que o controle esfincteriano da criança já deveria ter sido adquirido nessa faixa etária."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "3b64f88f4aff4271d64311986297e7f4283315b6fd7feb3e7fd59f02aaf3b34b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Levando em consideração o caso clínico 8A01-I, o DSM-5, a CID-10, o papel do psicólogo e as contribuições da psicopatologia, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Francisco apresenta uma alteração psicopatológica na linguagem que o prejudica na interação social."
+    },
+    {
+     "letra": "B",
+     "texto": "A criança em questão apresenta critérios diagnósticos para transtorno de personalidade evitativa."
+    },
+    {
+     "letra": "C",
+     "texto": "Francisco apresenta transtorno disruptivo da regulação de humor comórbido a transtorno bipolar, haja vista que as manifestações ocorrem de maneiras distintas na escola e em casa."
+    },
+    {
+     "letra": "D",
+     "texto": "Na avaliação do psicólogo, devem ser levadas em consideração as manifestações de raiva, assim como intensidade, duração e fatores desencadeadores para fins de diagnóstico diferencial."
+    },
+    {
+     "letra": "E",
+     "texto": "A criança apresenta transtorno disruptivo da desregulação do humor, o que ocorre com mais frequência em meninos e não pode ser comórbido a um quadro de fobia específica."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "452398a4e2de1140086c23d66d50961d1de1b47d215dce8f2cd5a5359572f36b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere às estruturas clínicas do caso clínico 8A01-I, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enquanto defesa frente à castração, Francisco apresenta o mecanismo da recusa, haja vista suas dificuldades em acatar e respeitar o limite e a lei."
+    },
+    {
+     "letra": "B",
+     "texto": "Francisco apresenta um quadro de perversão, tendo em vista a aparente ausência de arrependimento pelo que causa ao outro."
+    },
+    {
+     "letra": "C",
+     "texto": "Francisco apresenta um quadro de neurose, que pode ser mais bem caracterizada pelo reconhecimento da castração e do limite, apesar da dificuldade em lidar com os afetos e com a agressividade."
+    },
+    {
+     "letra": "D",
+     "texto": "A criança apresenta uma irritabilidade crônica grave condizente com o quadro de neurose traumática."
+    },
+    {
+     "letra": "E",
+     "texto": "Francisco apresenta um quadro psicótico caracterizado por alteração de humor e explosões de raiva."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "11a5cd32dd4472504442005d687e00b32b52feb275ba58984a1039632aed3d9d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Lúcio, de 40 anos de idade, relata, em avaliação psiquiátrica, características condizentes com quadro de concentração prejudicada, anedonia, retardo psicomotor e ideação suicida há mais de três semanas. Comenta perda de energia, além de alteração no sono. Nega delírios e alucinações.\n\nLevando-se em consideração as contribuições da psicopatologia, é correto afirmar que Lúcio apresenta características do transtorno",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de personalidade"
+    },
+    {
+     "letra": "B",
+     "texto": "esquizoafetivo."
+    },
+    {
+     "letra": "C",
+     "texto": "depressivo persistente."
+    },
+    {
+     "letra": "D",
+     "texto": "de ansiedade."
+    },
+    {
+     "letra": "E",
+     "texto": "depressivo maior."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "79cd5fb26015d0ab3984996d77583418e5cacd60bf3b8ad34052b6986e1867bb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o DSM-5, são critérios diagnósticos para esquizofrenia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comportamento grosseiramente desorganizado e avolia."
+    },
+    {
+     "letra": "B",
+     "texto": "nistagmo e comprometimento da atenção."
+    },
+    {
+     "letra": "C",
+     "texto": "tremor aumentado nas mãos e alucinações auditivas transitórias."
+    },
+    {
+     "letra": "D",
+     "texto": "insônia e perda de peso."
+    },
+    {
+     "letra": "E",
+     "texto": "fluxo errático do pensamento e agitação psicomotora."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "2b1ad8446d4244f53d47324b862abaf1c97d2e11216158ee75a85da691a960f1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Levando em consideração o DSM-5, no que se refere ao transtorno bipolar e a transtornos relacionados, julgue os itens a seguir.\n\nI Para fins diagnósticos de transtorno bipolar tipo I, é necessário ao menos um episódio maníaco ao longo da vida do indivíduo.\nII O episódio hipomaníaco pode apresentar características psicóticas e ser grave a ponto de causar prejuízo no funcionamento social.\nIII Ao menos um episódio hipomaníaco é necessário para fins diagnósticos de transtorno bipolar tipo I.\nIV Fuga de ideias é um sintoma possível do episódio maníaco.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II e IV."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "0964b2839f7c26d0a8a29e45fddc674e000e5cd31b5c9b2f72866cb857b0444b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere ao psicodiagnóstico, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A fim de evitar vieses, o processo psicodiagnóstico visa uma classificação descritiva, não devendo estar fundamentado em qualquer orientação teórica."
+    },
+    {
+     "letra": "B",
+     "texto": "O psicodiagnóstico é um processo de intervenção clínica que utiliza técnicas específicas, não sendo limitado no tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma avaliação psicodiagnóstica apenas poderá ser considerada um procedimento científico se utilizar em seu processo, necessariamente, técnicas e testes psicológicos."
+    },
+    {
+     "letra": "D",
+     "texto": "O psicodiagnóstico só poderá ser utilizado em âmbito individual, não sendo recomendada a investigação em grupos."
+    },
+    {
+     "letra": "E",
+     "texto": "A avaliação psicodiagnóstica parte de um levantamento inicial de hipóteses que serão investigadas a partir de etapas predeterminadas, com objetivos bem marcados e precisos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "dc2b326a61e4e6b37828608ee6d68afb3603d4d5917a4a2c2f9657b90e73ce57",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em referência ao psicodiagnóstico, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No psicodiagnóstico, sugere-se a não vinculação entre o profissional e o avaliando, tendo em vista que o objetivo da avaliação difere muito de um acompanhamento psicológico ou contexto terapêutico."
+    },
+    {
+     "letra": "B",
+     "texto": "Testes gráficos são pouco recomendados em processos de avaliação psicodiagnósticas por trazerem poucas informações quanto à dinâmica do paciente."
+    },
+    {
+     "letra": "C",
+     "texto": "A devolução das informações da avaliação pode ocorrer antes mesmo do final do processo psicodiagnóstico."
+    },
+    {
+     "letra": "D",
+     "texto": "No ato do contrato, deve ser esclarecido que o processo diverge de um tratamento e que, apesar de possuir uma estimativa de duração, não poderá ser explicitado o número de sessões nem o tempo de duração de cada uma, tendo em vista a característica dinâmica e subjetiva do indivíduo."
+    },
+    {
+     "letra": "E",
+     "texto": "O objetivo do psicodiagnóstico é investigar e alcançar um diagnóstico psicológico, não sendo recomendados causas explicativas ou mesmo prognósticos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "e60b78b1d6296de94ea53798c4bda2b7a2ebb919d1cc3b4da3160a4b91d77561",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere ao psicodiagnóstico, às técnicas de entrevista e aos instrumentos de avaliação, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No psicodiagnóstico, a entrevista inicial deve ser livre haja vista a importância de minimizar um possível contexto ansiogênico que poderá comprometer todo o processo avaliativo."
+    },
+    {
+     "letra": "B",
+     "texto": "É possível utilizar a entrevista inicial como um momento de coleta de informações a fim de definir o plano de avaliação."
+    },
+    {
+     "letra": "C",
+     "texto": "Por se tratar de um procedimento estritamente psicológico, é vedada ao profissional que realiza a avaliação a coleta de informações de outras fontes, como escola ou mesmo familiares."
+    },
+    {
+     "letra": "D",
+     "texto": "Por ser um processo objetivo, pontual e com etapas bem definidas, não cabe a avaliação de reações não verbais do avaliando, assim como reações transferenciais ou mesmo contratransferenciais que possam comparecer ao longo do processo avaliativo."
+    },
+    {
+     "letra": "E",
+     "texto": "A anamnese é um tipo de entrevista clínica, exclusiva do psicólogo, utilizada para o levantamento de informações da história do avaliando e seus aspectos da vida."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "aa7d68754f513fb30a1704927c00be9cc75ba36e125bb8cb69dabecb9c93ae52",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos documentos psicológicos, julgue os itens a seguir.\n\nI O documento psicológico é um instrumento de comunicação escrita, elaborado mediante solicitação do usuário do serviço de psicologia, não sendo aplicado a grupo ou instituição.\nII A declaração consiste em um documento psicológico que pode apresentar, em sua estrutura, a finalidade do documento assim como condições psicológicas do usuário que o solicita.\nIII O indivíduo envolvido no acompanhamento psicológico tem o direito de receber informações não apenas dos resultados, mas também dos objetivos dos serviços prestados.\nIV O atestado psicológico consiste em um documento resultante de avaliação psicológica.\n\nEstão certos apenas os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III."
+    },
+    {
+     "letra": "D",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "III e IV."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "82dbe4e98fe42dddd617fc264924e17e151d75241bf63fcdfaf15698dd15be33",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os fatores reconhecidos como facilitadores da adesão ao tratamento incluem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apoio familiar."
+    },
+    {
+     "letra": "B",
+     "texto": "idade entre 30 e 40 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "atendimento feito por médicos diferentes a cada consulta."
+    },
+    {
+     "letra": "D",
+     "texto": "nível superior de educação."
+    },
+    {
+     "letra": "E",
+     "texto": "gênero feminino."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "3af92d5a6ed1e4fbb4d4fb89d1abcc155dec821c583e142f70a4078693ef22d7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após ter sido diagnosticada com diabetes melito, Maria, mulher obesa de 40 anos de idade, recebeu de uma equipe composta por médico, nutricionista, psicólogo e educador físico orientações para uso de determinada medicação, modificação do comportamento alimentar, manejo de situações ansiogênicas e realização de atividades físicas. Maria aderiu imediatamente às orientações recebidas; porém, quatro meses depois, passou a comparecer apenas às consultas médicas e manteve somente o uso da medicação, deixando de seguir todas as outras orientações. Depois disso, seu quadro clínico agravou-se significativamente.\n\nCom relação a essa situação hipotética, é correto concluir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Maria pode não ter assimilado todas as orientações recebidas em razão de impacto emocional do diagnóstico."
+    },
+    {
+     "letra": "B",
+     "texto": "o comportamento de Maria é decorrente da não aceitação da doença."
+    },
+    {
+     "letra": "C",
+     "texto": "a resposta de Maria foi inesperada e atípica, pois pacientes diagnosticados com doença crônica, quando começam a seguir as orientações de nutricionistas, psicólogos e educadores físicos logo no início do tratamento, tendem a continuar seguindo as prescrições ao longo de todo o tratamento."
+    },
+    {
+     "letra": "D",
+     "texto": "o fato de Maria ter continuado o uso da medicação caracteriza, por si só, adesão ao tratamento."
+    },
+    {
+     "letra": "E",
+     "texto": "a qualidade de vida de Maria teria sido favorecida se ela tivesse seguido as outras orientações até o fim do tratamento, mas isso não teria minimizado o agravamento da doença."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "17796cc777e77ff71bb190594cb8398679c446a7b5df2afb480a4c417a41cc58",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma pessoa recém-diagnosticada com doença cardiovascular leve foi orientada a adotar nova rotina com o objetivo de preservar ao máximo sua saúde. As orientações recebidas incluíam visitas periódicas ao médico e uso adequado da medicação prescrita.\n\nCom referência a essa situação hipotética, é correto afirmar que, em termos de prevenção e promoção da saúde, as orientações recebidas por essa pessoa",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "caracterizam prevenção primária, porque a paciente se encontra no estágio inicial no tratamento."
+    },
+    {
+     "letra": "B",
+     "texto": "caracterizam prevenção primária, porque esse estágio se refere a doenças que são prioridade, como é o caso das doenças cardiovasculares."
+    },
+    {
+     "letra": "C",
+     "texto": "não caracterizam nenhum tipo de prevenção, porque o diagnóstico foi confirmado e o tratamento já foi iniciado."
+    },
+    {
+     "letra": "D",
+     "texto": "caracterizam prevenção secundária, que consiste no tratamento de doença diagnosticada em seu início."
+    },
+    {
+     "letra": "E",
+     "texto": "caracterizam prevenção terciária, porque o uso de medicação é a terceira etapa do tratamento, após a consulta médica e a realização de exames."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "0a899d3ff90b4f4e3ce311669293a24a0cd4d6bb4004e3edd0b1fd677fa50c84",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ana fumava de oito a dez cigarros por dia e se considerava saudável. Em determinado momento, porém, apresentou problemas de saúde e procurou um médico, que concluiu que o cigarro era um dos fatores relevantes causadores do adoecimento. Ana relutou em parar de fumar, mas depois se convenceu de que isso era realmente necessário. Em razão disso, ela entrou em um grupo de cessação do tabagismo, leu bastante a respeito do assunto, decidiu não comprar mais cigarros e parou de fumar por três dias; no entanto, ela voltou a fumar diversas vezes depois disso. Atualmente, Ana está decidida a não retomar o hábito e não fuma há cinco dias.\n\nCom base no modelo transteórico, que descreve os estágios percorridos pela pessoa que busca adotar comportamentos mais saudáveis, é correto afirmar que, nessa situação hipotética, atualmente Ana se encontra no estágio de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manutenção."
+    },
+    {
+     "letra": "B",
+     "texto": "pré-contemplação."
+    },
+    {
+     "letra": "C",
+     "texto": "contemplação."
+    },
+    {
+     "letra": "D",
+     "texto": "preparação."
+    },
+    {
+     "letra": "E",
+     "texto": "ação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "a918947b4acb6ef9dd0372f32efd2ab0857c7621c310ccb2799386c7294829f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "João era casado, tinha dois filhos pequenos e seu emprego era a única fonte de renda da família. Inesperadamente, ele foi despedido, por limitações da empresa em que trabalhava, e ficou muito abalado e estressado com esse fato, inusitado em sua história. Durante o cumprimento do aviso prévio, João começou a fumar e a ingerir bebidas alcoólicas em quantidade maior do que o considerado social e planejou festas e viagens para descansar, nas quais utilizaria sua reserva financeira.\n\nNessa situação hipotética, as respostas apresentadas por João nesse contexto estressante caracterizam estratégia de enfrentamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "focada na emoção."
+    },
+    {
+     "letra": "B",
+     "texto": "focada no problema."
+    },
+    {
+     "letra": "C",
+     "texto": "típica de desamparo aprendido."
+    },
+    {
+     "letra": "D",
+     "texto": "decorrente de um alto nível de resiliência."
+    },
+    {
+     "letra": "E",
+     "texto": "típica de pessoas com fortes traços de hardness."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "6528bd4de90aa1e1d304d4be8fd5c7988ae1f86bad68842ff57f131a0a6c83b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em determinada empresa, um novo chefe implementou mudanças no setor em que trabalhava e foi, em razão disso, muito elogiado por grande parte dos funcionários. No entanto, na primeira semana da nova rotina, um dos funcionários desse setor apresentou sintomas de taquicardia, sudorese e insônia. Há suspeita de que essas condições sejam respostas de estresse em decorrência das mudanças no trabalho.\n\nConsiderando essa situação hipotética, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os sintomas apresentados pelo referido funcionário provavelmente têm outra etiologia, pois as mudanças foram elogiadas por grande parte dos funcionários do setor."
+    },
+    {
+     "letra": "B",
+     "texto": "De acordo com o modelo transacional, para avaliar o estresse do funcionário que apresentou os sintomas, será necessário analisar, de forma separada e independente, suas condições pessoais e os detalhes das mudanças implementadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Se os referidos sintomas forem, realmente, de estresse, eles desaparecerão em breve, porque o estresse é uma condição aguda, de curta duração."
+    },
+    {
+     "letra": "D",
+     "texto": "É possível que algum outro funcionário, que tenha elogiado as mudanças implementadas pelo chefe, apresente, em determinado momento, respostas de estresse a esse mesmo contexto."
+    },
+    {
+     "letra": "E",
+     "texto": "Respostas ao estresse podem ser fisiológicas ou psicológicas, conforme a subjetividade de cada pessoa, mas esses dois tipos de resposta não ocorrem simultaneamente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e2f37f15ef1f56419c5b57444ed788556f673b0c7b24955563deee543f377c06",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao desenvolvimento de doenças crônicas não transmissíveis pela população geral, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Homens são mais propensos ao adoecimento do que mulheres, em função de variáveis genéticas e socioculturais."
+    },
+    {
+     "letra": "B",
+     "texto": "Em cidades grandes, as doenças crônicas incidem igualmente entre habitantes de diferentes bairros e setores, independentemente de fatores socioculturais."
+    },
+    {
+     "letra": "C",
+     "texto": "O transtorno depressivo não afeta os sistemas imune e endócrino no caso dessas doenças, o que é explicado pela teoria sistêmica."
+    },
+    {
+     "letra": "D",
+     "texto": "A demora em buscar assistência médica por medo ou ansiedade em relação a um possível diagnóstico pouco afeta a evolução de doenças crônicas, porque elas não são controláveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Embora doenças crônicas não tenham cura, os índices oficiais de óbito entre portadores dessas doenças são baixos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "66b0af7c2789b1f3b5a587b7331db0689761c1f59af2399fe28cf3abf660f88e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma pessoa tropeçou em um degrau de uma escadaria, torceu o pé e referiu dor com intensidade muito forte que a impedia de caminhar. No dia seguinte, ela avaliou a intensidade dessa dor como baixa; no terceiro dia, não referiu dor e já caminhava bem.\n\nNessa situação hipotética, a dor referida é classificada como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recorrente."
+    },
+    {
+     "letra": "B",
+     "texto": "crônica."
+    },
+    {
+     "letra": "C",
+     "texto": "fantasma."
+    },
+    {
+     "letra": "D",
+     "texto": "neuropática."
+    },
+    {
+     "letra": "E",
+     "texto": "aguda."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "185fe7f27c7e02c43c2b72a793f5c2f85ea8fd712ebe809a207cc4a95f829288",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um digitador pediu licença do trabalho por ter referido dor muito intensa nos pulsos e no antebraço, considerada decorrente de lesão por esforços repetitivos (LER).\n\nNessa situação hipotética, para avaliar a intensidade da dor referida, o procedimento mais adequado é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "avaliar a lesão física causadora da dor, que é o procedimento mais objetivo e fidedigno."
+    },
+    {
+     "letra": "B",
+     "texto": "medir as alterações fisiológicas associadas à queixa, que são as respostas específicas e diferenciadas do organismo frente à percepção álgica."
+    },
+    {
+     "letra": "C",
+     "texto": "utilizar estratégias que empreguem meios diferentes do relato da própria pessoa, porque esse tipo de relato é pouco fidedigno, além de ser subjetivo e passível de erros."
+    },
+    {
+     "letra": "D",
+     "texto": "registrar quantas vezes ocorrem comportamentos simultâneos à queixa de dor, como contração facial, verbalizações, queixas e gemidos, bem como postura e movimentos atípicos."
+    },
+    {
+     "letra": "E",
+     "texto": "fazer o digitador realizar atividades que envolvam a área da dor referida, observando os seus movimentos e verificando que tipo de atividade ele consegue realizar."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "9c41a51fd82d4cbfe0e96aaf413872b1eeafc20471e09664e440a70cd4fcf288",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a técnicas psicológicas e outras alternativas utilizadas na psicologia da saúde, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A meditação tem sido eficaz na redução de sintomas de fadiga decorrentes da quimioterapia, mesmo entre pacientes oncológicos com alto nível de ansiedade."
+    },
+    {
+     "letra": "B",
+     "texto": "Técnicas de relaxamento autógeno são inadequadas para pacientes recém-operados e com movimentos musculares limitados."
+    },
+    {
+     "letra": "C",
+     "texto": "Apesar de favorecer o relaxamento em diferentes situações clínicas, a hipnose é ineficaz no manejo da dor."
+    },
+    {
+     "letra": "D",
+     "texto": "O objetivo da visualização guiada é evitar que o paciente olhe para equipamentos temidos utilizados durante procedimentos como coleta de sangue ou ressonância magnética."
+    },
+    {
+     "letra": "E",
+     "texto": "A dessensibilização sistemática só pode ser conduzida por psicólogos, devido aos procedimentos nela utilizados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "ead52a07c65c4b155ffcf4c8d4ac34149f92463ef74a85ee8a2d25c823c8f5a8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Supondo que o líder de uma equipe tenha de negociar com um membro muito exigente e pouco tolerante, para que este utilize, no ambiente fechado do escritório, máscara de proteção contra a covid-19, assinale a opção que apresenta a melhor atitude do líder nessa negociação, segundo o princípio pessoas do método de negociação de Harvard, de William Ury e Roger Fisher.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Embora não seja a conduta recomendada pelas autoridades sanitárias, o posicionamento pessoal do funcionário deve ser respeitado pelo líder."
+    },
+    {
+     "letra": "B",
+     "texto": "Sabendo do perfil intolerante do funcionário, o líder deve começar essa negociação chamando atenção para os malefícios desse tipo de perfil; antes de resolver o problema, é preciso que o gestor diga o que ele pensa sobre esse comportamento exigente do funcionário."
+    },
+    {
+     "letra": "C",
+     "texto": "O funcionário de perfil intolerante busca apenas o atendimento das próprias necessidades, por isso é inútil o líder argumentar sobre a necessidade de usar máscara naquele ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "Independentemente do perfil do funcionário, o líder deve-lhe explicar sobre a necessidade de usar máscara, para atendimento da lei e para a garantia da segurança de todos no ambiente."
+    },
+    {
+     "letra": "E",
+     "texto": "Tendo em vista que o funcionário é intolerante, o líder deve, de início, desculpar-se por conversar sobre o assunto e dizer que o uso de máscara segue ordens superiores."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 41,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "3745870c92e0c27fbda286fa3c49f66ce8cd091ee23158ea86c9e9b634f970e6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação às inteligências múltiplas, de acordo com Howard Gardner, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A teoria das inteligências múltiplas rompe com a ideia do quociente intelectual (QI), que atribuía uma herança genética à inteligência dos indivíduos."
+    },
+    {
+     "letra": "B",
+     "texto": "Ao definir os tipos específicos de inteligência, Gardner ressalta a importância de o indivíduo conhecer a inteligência preponderante em si, para que ele possa verticalizar seu desenvolvimento utilizando seu ponto forte em detrimento de outras inteligências."
+    },
+    {
+     "letra": "C",
+     "texto": "A inteligência linguística, segundo Gardner, consiste na capacidade de manipular a gramática de uma língua tanto na modalidade oral quanto na escrita, contudo isso não se aplica às línguas de sinais, que, por serem gestuais, enquadram-se na inteligência corporal-cinestésica."
+    },
+    {
+     "letra": "D",
+     "texto": "A inteligência corporal-cinestésica é a capacidade de visualizar e representar graficamente ideias visuais ou espaciais e de orientar-se apropriadamente em uma matriz espacial."
+    },
+    {
+     "letra": "E",
+     "texto": "A inteligência interpessoal consiste no autoconhecimento e na capacidade de agir, adaptavelmente, com base nesse conhecimento; apresenta-se na consciência dos estados de intenções, motivações, temperamento e desejos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "3f04d20f9ca3edc070e082ec6895d4a5c6538d8669b789bb4504dc5177ff5832",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 8 (dpe_ro_21_servidor)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A inovação nunca é isenta de riscos. Mas, se for baseada na exploração daquilo que já aconteceu na própria empresa, ela será muito menos arriscada do que não inovar pela exploração dessas oportunidades.\n\nPeter Drucker. Desafios gerenciais para o século XXI. Traduzido por Nivaldo Montigelli Jr. São Paulo: Cengage Learning, 1999 (com adaptações).\n\nAcerca de uma postura apropriada do líder de mudanças para implantar uma inovação, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O líder de mudança deve incentivar projetos de inovação, ainda que essa inovação não esteja sintonizada com a realidade estratégica da organização."
+    },
+    {
+     "letra": "B",
+     "texto": "Qualquer projeto que traga algo novo já pode ser considerado uma inovação, pois novidades também são inovações, mesmo que utilizadas somente para diversão."
+    },
+    {
+     "letra": "C",
+     "texto": "Nos projetos de inovação, para gerir a inovação, o movimento precede a ação."
+    },
+    {
+     "letra": "D",
+     "texto": "Fazer testes-piloto no projeto de inovação não gera os efeitos de controle sobre os riscos advindos do novo produto, pois não é possível determinar as consequências mercadológicas de uma inovação."
+    },
+    {
+     "letra": "E",
+     "texto": "Apesar de seu papel protagonista na condução da mudança, o líder pode optar pela continuidade de alguns processos que possam conviver com a inovação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/DPE_RO_21_SERVIDOR/arquivos/641_DPE_RO_008_01.PDF",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 8",
+     "certame": "dpe_ro_21_servidor"
+    }
+   ]
+  }
+ ]
+}

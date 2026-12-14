@@ -1,0 +1,1365 @@
+{
+ "lote": "lote-478",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+   "ano": 2025,
+   "orgao": "PF 25 ADM",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+   "ano": 2025,
+   "orgao": "PF 25 ADM",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "ad6aa1332e4485c10421506de59a999f360ea66e4f7c63a9c0201898835e4a3c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "lista = [1, 2, 3, 4] resultado = 0 x = 1 while x < len(lista)  1: resultado += lista[x] x += 1 print(f\"O Resultado é: {resultado}\")\n\nAo ser executado, esse código apresentará o seguinte resultado.",
+   "enunciado": "O Resultado é: 6\n\nConsidere o código a seguir, desenvolvido em Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 111,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 115,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "9cd7e95dc13e5107de16d942b725ab35390e133d300caebc90c1edeecc6de031",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "lista = [1, 2, 3, 4] resultado = 1 for x in lista: if x % 2 == 0: resultado *= x print(f\"O Resultado é: {resultado}\")\n\nAo ser executado, esse código apresentará o seguinte resultado.",
+   "enunciado": "O Resultado é: 8\n\nConsidere o código a seguir, desenvolvido em Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 112,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "73c629ea5094ed34f7025ae701e79e25bba6314aa659897ee459aac98a6024a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "def calculo(lista): for n in lista: for x in range(2, n): if n % x == 0: n=n//x break else: print(f\"O Resultado é: {n}\") lista = [2, 4, 6] calculo(lista)\n\nAo ser executado, esse código apresentará o seguinte resultado.",
+   "enunciado": "O Resultado é: 2\n\nConsidere o código a seguir, desenvolvido em Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "0e10a51eee2fc8ba2c42cec1f69ffe978bfd5cbc46a7cc19bd8173efed82b125",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "prisao = { \"p1\": {\"inquerito\": \"INQ123\", \"anos_prisao\": 5}, \"p2\": {\"inquerito\": \"INQ567\", \"anos_prisao\": 3}, \"p3\": {\"inquerito\": \"INQ789\", \"anos_prisao\": 6} } del prisao[\"p1\"] for pessoa, dados in prisao.items(): dados[\"anos_prisao\"] += 2 resultado = sum(dados[\"anos_prisao\"] for dados in prisao.values()) print(f\"O Resultado é: {resultado}\")\n\nAo ser executado, esse código apresentará o seguinte resultado.",
+   "enunciado": "O Resultado é: 13\n\nConsidere o código a seguir, desenvolvido em Python.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "61f0c559b7bd6f25d678c054cfbe04a5daaa1e6fdac79ef2f1b95883ce7cc5cf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "conjunto = ((2,7), (4,9), (6,4), (4,6)) resultado = 0 x = 0 while x < len(conjunto): numeros = conjunto[x] y = numeros[1] if y == 4: pass else: resultado += y x += 1 print(f\"O Resultado é: {resultado}\")\n\nAo ser executado, esse código apresentará o seguinte resultado.\n\nO Resultado é: 22 A seguir, são apresentados um modelo de banco de dados, consistindo de quatro tabelas, bem como os comandos SQL utilizados para a criação e a inserção de dados nessas tabelas.\n\ncriação das tabelas\n\nCREATE TABLE Envolvido ( idEnvolvido INT NOT NULL, Alcunha VARCHAR(45) NULL DEFAULT NULL, PRIMARY KEY (idEnvolvido));\n\nCREATE TABLE TipoInquerito ( idTipoInquerito INT NOT NULL, TipoInquerito VARCHAR(45) NOT NULL, PRIMARY KEY (idTipoInquerito));\n\nCREATE TABLE Inquerito ( idInquerito INT NOT NULL, NumeroInquerito INT NOT NULL, idTipoInquerito INT NOT NULL, PRIMARY KEY (idInquerito), FOREIGN KEY (idTipoInquerito) REFERENCES TipoInquerito (idTipoInquerito));\n\nCREATE TABLE EnvolvidoInquerito ( idEnvolvido INT NOT NULL, idInquerito INT NOT NULL, PRIMARY KEY (idEnvolvido, idInquerito), FOREIGN KEY (idEnvolvido) REFERENCES Envolvido (idEnvolvido), FOREIGN KEY (idInquerito) REFERENCES Inquerito (idInquerito));\n\ninserção de dados nas tabelas\n\nINSERT INTO Envolvido (idEnvolvido, Alcunha) VALUES (10, 'Gargamel'); INSERT INTO Envolvido (idEnvolvido, Alcunha) VALUES (20, 'Vingador'); INSERT INTO Envolvido (idEnvolvido, Alcunha) VALUES (30, 'Esqueleto');\n\nINSERT INTO TipoInquerito (idTipoInquerito, TipoInquerito) VALUES (11, 'Inquérito Policial'); INSERT INTO TipoInquerito (idTipoInquerito, TipoInquerito) VALUES (12, 'Inquérito Civil'); INSERT INTO TipoInquerito (idTipoInquerito, TipoInquerito) VALUES (13, 'Notícia-Crime'); INSERT INTO Inquerito (idInquerito, NumeroInquerito, idTipoInquerito) VALUES (1,111, 13); INSERT INTO Inquerito (idInquerito, NumeroInquerito, idTipoInquerito) VALUES(2,121, 12); INSERT INTO Inquerito (idInquerito, NumeroInquerito, idTipoInquerito) VALUES(3,131, 13); INSERT INTO Inquerito (idInquerito, NumeroInquerito, idTipoInquerito) VALUES (4,444, 11); INSERT INTO Inquerito (idInquerito, NumeroInquerito, idTipoInquerito) VALUES(5,555, 13);\n\nINSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (10, 1); INSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (20, 1); INSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (20, 4); INSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (30, 1); INSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (30, 3); INSERT INTO EnvolvidoInquerito (idEnvolvido, idInquerito) VALUES (30, 5);",
+   "enunciado": "Considerando as informações precedentes, julgue os próximos itens, relativos à SQL.\n\nConsidere o comando SQL a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 116,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "fc2a98ab585aa1119b1ceff3da5d488773504aaff7817c7509a40103d777ea0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "SELECT TI.TipoInquerito, COUNT(I.idTipoInquerito) AS quantidade FROM Envolvido AS E INNER JOIN EnvolvidoInquerito AS EI ON E.idEnvolvido = EI.idEnvolvido INNER JOIN Inquerito AS I ON EI.idInquerito = I.idInquerito INNER JOIN TipoInquerito AS TI ON I.idTipoInquerito = TI.idTipoInquerito GROUP BY TI.TipoInquerito;\n\nAo ser executado, esse comando apresentará o resultado seguinte.\n\nTipoInquerito quantidade",
+   "enunciado": "Inquérito Policial 1 Inquérito Civil 1 Notícia-Crime 3\n\nConsidere o comando SQL que se segue.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "37e0f925810d3d766684d7bd6a9fec7f56b2abd012a470e716c71b5f01a37d3c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "SELECT DISTINCT E.Alcunha, COUNT(I.idInquerito) AS Quantidade FROM Envolvido AS E INNER JOIN EnvolvidoInquerito AS EI ON E.idEnvolvido = EI.idEnvolvido INNER JOIN Inquerito AS I ON EI.idInquerito = I.idInquerito GROUP BY E.Alcunha;\n\nEsse comando, ao ser executado, apresentará o resultado a seguir.\n\nAlcunha Quantidade",
+   "enunciado": "Gargamel 1 Vingador 1 Esqueleto 1\n\nConsidere o comando SQL a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "86faaa5db3a778e34afaf3f5654c60867cc6c63e73c05a5f5d057413c47cad15",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "SELECT DISTINCT I.NumeroInquerito FROM Envolvido AS E INNER JOIN EnvolvidoInquerito AS EI ON E.idEnvolvido = EI.idEnvolvido INNER JOIN Inquerito AS I ON EI.idInquerito = I.idInquerito GROUP BY I.NumeroInquerito HAVING COUNT(I.idInquerito) > 1;\n\nAo ser executado, esse comando apresentará o resultado seguinte.",
+   "enunciado": "NumeroInquerito 111\n\nConsidere o comando SQL que se segue.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "b26cf32d2b634ef8ccc720a4c85b54c4d5351dbac9609a73ea3cdafaee4183fc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 5 (pf_25_adm)"
+   ],
+   "textoApoio": "SELECT DISTINCT COUNT(E.Alcunha) as Quantidade FROM Envolvido AS E INNER JOIN EnvolvidoInquerito AS EI ON E.idEnvolvido = EI.idEnvolvido WHERE ALCUNHA LIKE '%E%';\n\nAo ser executado, esse comando apresentará o resultado a seguir.",
+   "enunciado": "Quantidade 1\n\nConsidere o comando SQL a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_005_01.pdf",
+     "numero": 120,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 5",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "550dc50cc022ec798a888326de36a041149c2a6525fc7de434c9c734d09255ef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nA estrutura do propranolol apresenta um grupamento éter.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "77425f43cfe582ffd24e7b452c7a396088a8fc3f95202632d589d2c43f34cbc3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nA presença do grupo isopropílico no propranolol favorece a solubilidade em água desse fármaco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "68568731c776b161e51f044b75671fad80ad54698fd8e3ff5589aac7797e01b0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nO anel betalactâmico presente na molécula de benzilpenicilina mantém-se inalterado em ambientes ácidos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "8278d33acdffc5cf8ad36021ff2d441c5b218ab0fa46b8b424585b3a1e7d4b20",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nAs estruturas de ambos os fármacos apresentam quiralidade, o que influencia a atividade biológica destes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "3cd51057731d129c942099cdc6fa58f6ce18edf7710a91b6c7d00ac9971b84c6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nOs grupos amida presentes em ambas as moléculas são essenciais para a sua atividade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "704d1d77e3e034445124b1a6c744d8f8752c9a39fe67506830d5ec4d99a5fc71",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "-- CONHECIMENTOS ESPECÍFICOS – benzilpenicilina propranolol Considerando a estrutura molecular da benzilpenicilina e a do propranolol, anteriormente apresentadas, julgue os itens a seguir.\n\nO propranolol pode sofrer oxidação do grupo hidroxila secundário, formando a cetona correspondente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "a6a7e7d737bf5893838932b3c9c2dd6dc0071046a920fc2b11b4a2321b1e754f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um farmacêutico está realizando a dispensação de dois medicamentos: uma suspensão oral de amoxicilina para tratamento de infecção respiratória; e comprimidos de liberação prolongada de nifedipino para controle da hipertensão arterial.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os itens que se seguem.\n\nPor reduzirem o número de administrações diárias, as formas farmacêuticas de liberação prolongada são adequadas para tratamentos crônicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "03e5afa320a3c7245a3ebf24c2e1191e95f4a32b2efb4b281b1ab7afff05edbf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um farmacêutico está realizando a dispensação de dois medicamentos: uma suspensão oral de amoxicilina para tratamento de infecção respiratória; e comprimidos de liberação prolongada de nifedipino para controle da hipertensão arterial.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os itens que se seguem.\n\nO nifedipino pertence à classe dos bloqueadores dos canais de cálcio tipo L dihidropiridínicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "3bcce81cc73c9663e62269415c77dd5e8d5763a622cb5c8bf8005c1524893ec3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um farmacêutico está realizando a dispensação de dois medicamentos: uma suspensão oral de amoxicilina para tratamento de infecção respiratória; e comprimidos de liberação prolongada de nifedipino para controle da hipertensão arterial.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os itens que se seguem.\n\nAmbas as formas farmacêuticas mencionadas são constituídas por sistemas matriciais hidrofílicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "7326c06e6320a28d84229040dbdc98230fbab4cf66afb0f9ec9187018f95d60c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um farmacêutico está realizando a dispensação de dois medicamentos: uma suspensão oral de amoxicilina para tratamento de infecção respiratória; e comprimidos de liberação prolongada de nifedipino para controle da hipertensão arterial.",
+   "enunciado": "A partir da situação hipotética precedente, julgue os itens que se seguem.\n\nA suspensão, por ser uma forma farmacêutica líquida, oferece maior flexibilidade posológica que o comprimido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "66104e4e578c746981e0cf566bdd6da09a1a348910a15b811bb891239ac2f53f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nO teste t-student é mais adequado que a análise da variância na avaliação da significância dos parâmetros farmacológicos obtidos e na determinação do parâmetro e da molécula mais relevante do grupo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "1f0dbb32262bc8414cc33725e73c48c49978c7f6e3f33694a8a6ba090798d072",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nO ensaio em íleo isolado representa uma abordagem in vitro, que elimina variáveis farmacocinéticas que estariam presentes em sistema in vivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "a3aa2bb245f56b525be445bbc85b8ed1d660ed3ae63e89a4f39b624ed2ea7225",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nReceptores M2-muscarínicos acoplam-se à proteína Gs, ativando a adenilil ciclase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ab8e6d46ab4386dc8adc1d0e0621b7562c925f55227e9f01f53342897325cc53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nA atropina desloca a curva dose-resposta da acetilcolina para a direita, sem alterar o efeito máximo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "f31c3bf6d8766b875957e8eae1ba96e004f7093041bde01838a979e40a4f9235",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nEnsaios de motilidade intestinal quantificam diretamente a ocupação dos receptores pelo referido fármaco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "cbe9e374e3ead08559af2c60aa66e1291d2d07ba3e95c06d8c9fac8bc8cc1916",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Um pesquisador está investigando os efeitos da atropina, um antagonista competitivo dos receptores muscarínicos, em preparações de íleo isolado de cobaia. Nesse estudo, a atropina é comparada a outras três moléculas e um controle negativo (n = 3 por tratamento).",
+   "enunciado": "Considerando as informações presentes na situação hipotética precedente, julgue os itens a seguir.\n\nO AMPc e o GMP atuam como mensageiros secundários na cascata de sinalização β-adrenérgica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4c6acc09fb4d6070c2aae4e946becc3746df58b4ee6a5f9103d95b670666ba9d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nA dose inicial do propranolol deve ser aumentada para 80 mg em pacientes com problemas no fígado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "42e565d017057a1092a15dc3e9c080295d210581942fade69c4a928cc2b4b725",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nA principal ação do propranolol é estimular a resposta da adrenalina e da noradrenalina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "8fb49bd936563fe17896767cb82c949c11f1a3310846f13f3f06f5d8bec3b4c3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nO propranolol é um antagonista β-adrenérgico não seletivo que bloqueia receptores β1 e β2.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "9f46c4bc632bcb69c20af65e1dc82005fe3fea2220d59270748d7fbb91589d38",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nA administração do medicamento em tela ocorre por via oral.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "258217baa80cae1a652c7d718c9df9369b0da1e30bb5c99a4e9369d002774116",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nA meia-vida plasmática do propranolol é prolongada devido ao fato de o metabolismo hepático de primeira passagem ser mínimo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "23b273bf45b69e06f12fa197349d61c906b44a9a81438bde2b87760bb2f19e4e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cloridrato de propranolol é um fármaco amplamente utilizado em comprimidos revestidos, na dose de 40 mg, para o tratamento de distúrbios cardiovasculares; em pacientes com insuficiência hepática, a biodisponibilidade é aumentada. A respeito desse fármaco, julgue os itens a seguir.\n\nUm dos efeitos esperados do propranolol é a redução da frequência cardíaca, da pressão arterial e da contratilidade miocárdica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "ff5b5737cce2898070e070f7a59bc54f073aa854f6255fb9952851c92913bceb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Uma senhora com 60 anos de idade, com neuralgia pós-herpética, foi tratada com aplicação tópica diária de pomada de lidocaína 5%, a cada 12 horas, inicialmente por 30 dias, tendo sido o tratamento prolongado por mais 60 dias. A paciente relatou melhora significativa da dor, mas questionou a não indicação do fármaco durante a fase aguda do herpes-zóster. Também informou que sentiu tremores ao prolongar o tratamento.",
+   "enunciado": "A partir da situação hipotética apresentada, julgue os itens que se seguem.\n\nA lidocaína é um éster, podendo ser usada na fase ativa do herpes-zóster.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 73,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "3ba3d37a16e505787375051fcc0a814a6cfa2ae46683ed7c3131c798c8411c84",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Uma senhora com 60 anos de idade, com neuralgia pós-herpética, foi tratada com aplicação tópica diária de pomada de lidocaína 5%, a cada 12 horas, inicialmente por 30 dias, tendo sido o tratamento prolongado por mais 60 dias. A paciente relatou melhora significativa da dor, mas questionou a não indicação do fármaco durante a fase aguda do herpes-zóster. Também informou que sentiu tremores ao prolongar o tratamento.",
+   "enunciado": "A partir da situação hipotética apresentada, julgue os itens que se seguem.\n\nA melhora significativa da dor neuropática relatada pela paciente deve-se ao bloqueio dos canais de sódio nos nervos periféricos, em decorrência da aplicação da lidocaína.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e6c4e9d781c3b82c26a0701ef8f1ba54030387db9facd2a3a3cbf3f6616c8ec7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Uma senhora com 60 anos de idade, com neuralgia pós-herpética, foi tratada com aplicação tópica diária de pomada de lidocaína 5%, a cada 12 horas, inicialmente por 30 dias, tendo sido o tratamento prolongado por mais 60 dias. A paciente relatou melhora significativa da dor, mas questionou a não indicação do fármaco durante a fase aguda do herpes-zóster. Também informou que sentiu tremores ao prolongar o tratamento.",
+   "enunciado": "A partir da situação hipotética apresentada, julgue os itens que se seguem.\n\nA absorção sistêmica da lidocaína tópica é geralmente baixa, mas pode aumentar em caso de uso excessivo ou se a pele da paciente estiver lesada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "c18e4cbdcf1d900aa99f48c0f766856d35c0d3bc955fa9c1d6a8a0be4de97c57",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Uma senhora com 60 anos de idade, com neuralgia pós-herpética, foi tratada com aplicação tópica diária de pomada de lidocaína 5%, a cada 12 horas, inicialmente por 30 dias, tendo sido o tratamento prolongado por mais 60 dias. A paciente relatou melhora significativa da dor, mas questionou a não indicação do fármaco durante a fase aguda do herpes-zóster. Também informou que sentiu tremores ao prolongar o tratamento.",
+   "enunciado": "A partir da situação hipotética apresentada, julgue os itens que se seguem.\n\nA forma tópica da lidocaína possibilita analgesia localizada sem causar bloqueio motor significativo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "dc46ad4cdd0afc17eedfc2018d4bd5a11329e6d035b454054bfbb77f5e0f36d1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Uma senhora com 60 anos de idade, com neuralgia pós-herpética, foi tratada com aplicação tópica diária de pomada de lidocaína 5%, a cada 12 horas, inicialmente por 30 dias, tendo sido o tratamento prolongado por mais 60 dias. A paciente relatou melhora significativa da dor, mas questionou a não indicação do fármaco durante a fase aguda do herpes-zóster. Também informou que sentiu tremores ao prolongar o tratamento.",
+   "enunciado": "A partir da situação hipotética apresentada, julgue os itens que se seguem.\n\nO uso prolongado da lidocaína ou em áreas extensas pode elevar o risco de toxicidade sistêmica, incluindo-se efeitos neurológicos como tremores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "5c7d2455627c6ffefe004aaa0b9fd4dc7769a7c1a54153fc878d998af2169057",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Durante procedimento cirúrgico realizado em paciente obeso, com tratamento profilático de gentamicina, a equipe anestésica realizou intubação orotraqueal com indução venosa e administração de atracúrio. Ao final do procedimento, a equipe administrou neostigmina e atropina ao paciente, tendo sua recuperação durado mais tempo que o esperado.",
+   "enunciado": "Considerando o caso hipotético descrito, julgue os próximos itens.\n\nO atracúrio é um bloqueador neuromuscular despolarizante, tal como a succinilcolina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "e29fd61c6a69e69090e378b87ac579959cee0b80b394818273a3632abab16291",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Durante procedimento cirúrgico realizado em paciente obeso, com tratamento profilático de gentamicina, a equipe anestésica realizou intubação orotraqueal com indução venosa e administração de atracúrio. Ao final do procedimento, a equipe administrou neostigmina e atropina ao paciente, tendo sua recuperação durado mais tempo que o esperado.",
+   "enunciado": "Considerando o caso hipotético descrito, julgue os próximos itens.\n\nO atracúrio é um bloqueador neuromuscular e atua como antagonista competitivo da acetilcolina nos receptores muscarínicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "3e0b123805f0cb2abfb6005463c26403bae40fe0a25847a9bf8ea468ba06dee3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Durante procedimento cirúrgico realizado em paciente obeso, com tratamento profilático de gentamicina, a equipe anestésica realizou intubação orotraqueal com indução venosa e administração de atracúrio. Ao final do procedimento, a equipe administrou neostigmina e atropina ao paciente, tendo sua recuperação durado mais tempo que o esperado.",
+   "enunciado": "Considerando o caso hipotético descrito, julgue os próximos itens.\n\nA recuperação do paciente pode ter durado mais tempo que o esperado devido à ação antagônica do aminoglicosídeo profilático.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "e12f19cf83bf00cc07c807504a94525a236b39aa5a47d7a717715afb5d170835",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (pf_25_adm)"
+   ],
+   "textoApoio": "Durante procedimento cirúrgico realizado em paciente obeso, com tratamento profilático de gentamicina, a equipe anestésica realizou intubação orotraqueal com indução venosa e administração de atracúrio. Ao final do procedimento, a equipe administrou neostigmina e atropina ao paciente, tendo sua recuperação durado mais tempo que o esperado.",
+   "enunciado": "Considerando o caso hipotético descrito, julgue os próximos itens.\n\nA administração de neostigmina associada à atropina é inapropriada, pois, sendo fármacos antagonistas do atracúrio, eles atuam no mesmo receptor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/PF_25_ADM/arquivos/094_PF_006_01.pdf",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "pf_25_adm"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1824 @@
+{
+ "lote": "lote-1808",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+   "ano": 2023,
+   "orgao": "MPE/RO 23",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+   "ano": 2023,
+   "orgao": "MPE/RO 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "400958d42e764fcc7ed25f274bad0a7ea3520463ad2ab9b8deaa8424e51a9999",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto do NIST Cybersecurity Framework, o elemento responsável por organizar as atividades básicas de segurança cibernética em alto nível é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "categories."
+    },
+    {
+     "letra": "B",
+     "texto": "profile."
+    },
+    {
+     "letra": "C",
+     "texto": "subcategories."
+    },
+    {
+     "letra": "D",
+     "texto": "informative references."
+    },
+    {
+     "letra": "E",
+     "texto": "functions."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2e375f92516eb5570e8140ee69c9382186acd3304127d8dbd804293d39576b24",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do conjunto de protocolos TCP/IP, que estabelece a comunicação confiável entre dispositivos em redes de computadores, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A camada de transporte do modelo TCP/IP realiza o endereçamento lógico dos pacotes a serem transmitidos."
+    },
+    {
+     "letra": "B",
+     "texto": "O IP é responsável por estabelecer e gerenciar a conexão entre dois dispositivos, garantindo a entrega confiável e ordenada de pacotes de dados; ele divide os dados em pacotes e os reagrupa no destino, verificando se todos os pacotes foram entregues corretamente."
+    },
+    {
+     "letra": "C",
+     "texto": "O TCP é responsável pelo roteamento e endereçamento dos pacotes de dados na rede; ele fornece a possibilidade de enviar pacotes de dados entre diferentes redes e determinar o melhor caminho para a entrega."
+    },
+    {
+     "letra": "D",
+     "texto": "O TCP/IP possui sete camadas: física, de enlace, de rede, de transporte, de sessão, de apresentação e de aplicação."
+    },
+    {
+     "letra": "E",
+     "texto": "A camada de transporte do modelo TCP/IP utiliza três protocolos: TCP, UDP e SCTP."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "705e1bff118d575c1329cbf20dd23975a326c84e3320ebe50f7e9485173f023a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de virtualização, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todas as máquinas virtuais que compartilham os recursos físicos de um computador devem possuir o mesmo sistema operacional instalado, pois a separação lógica ocorre apenas no nível de hardware."
+    },
+    {
+     "letra": "B",
+     "texto": "O Hyper-V cria uma virtualização do tipo bare metal, ou seja, faz o controle diretamente do hardware do computador e independe do sistema operacional do hospedeiro para compartilhar os recursos físicos com as máquinas virtuais."
+    },
+    {
+     "letra": "C",
+     "texto": "Na virtualização do tipo hosted, eventual falha no sistema operacional (SO) nativo não afetará as máquinas virtuais, uma vez que estas possuem SO próprios e independentes."
+    },
+    {
+     "letra": "D",
+     "texto": "A virtualização trata apenas da separação lógica de recursos físicos de um computador e do seu compartilhamento entre máquinas virtuais, não sendo possível a virtualização de aplicações."
+    },
+    {
+     "letra": "E",
+     "texto": "A placa de interface de rede é o único hardware de um servidor hospedeiro que não pode ser virtualizado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "7c25eee0fdafa679bdbb87983c979d55ac9bfc1e37ae626198c7bc87f90619dc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da computação em nuvem, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para ser considerada implementação em nuvem, uma implementação deve atender a cinco requisitos: amplo acesso à rede; autoatendimento sob demanda; agrupamento de recursos; rápida elasticidade; e serviço medido."
+    },
+    {
+     "letra": "B",
+     "texto": "O provedor de uma nuvem pública deve ter toda a infraestrutura física instalada em uma mesma edificação; a infraestrutura computacional distribuída em regiões distintas é uma característica de nuvem híbrida."
+    },
+    {
+     "letra": "C",
+     "texto": "Nuvem comunitária é uma derivação da nuvem pública criada pela comunidade de software livre para o compartilhamento de recursos computacionais, não sendo prevista no modelo de computação em nuvem do NIST."
+    },
+    {
+     "letra": "D",
+     "texto": "Para ser considerada uma nuvem privada, toda a infraestrutura deve estar instalada dentro da organização e ser gerenciada por pessoal próprio."
+    },
+    {
+     "letra": "E",
+     "texto": "Plataforma como serviço (PaaS) é um dos quatro modelos de implantação de nuvem definidos pelo NIST (National Institute of Standards and Technology)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "35085829548b9db417521b10a5f06f6db2f6234f52ac047f0f7d091ae4ceab36",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sabendo que, no servidor de LDAP, ldapmodrdn é uma interface da linha de comandos destinada à API ldap_rename, assinale a opção que apresenta o comando que permite acessar a ajuda para a sintaxe da ldapmodrdn.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ldapmodrdn -h"
+    },
+    {
+     "letra": "B",
+     "texto": "ldapmodrdn #help"
+    },
+    {
+     "letra": "C",
+     "texto": "ldapmodrdn #?"
+    },
+    {
+     "letra": "D",
+     "texto": "ldapmodrdn -?"
+    },
+    {
+     "letra": "E",
+     "texto": "ldapmodrdn <help>"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "8b8bd20fd35cc5d9dfd921f4f7f71af42ef49ec3b98ee750bd1732ec0f2150cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A seguir, é apresentado o resultado obtido ao se executar o comando crontab –l em um terminal Linux. 25 12-18/2 * * * /u01/backup/mpe.sh A partir dessas informações, é correto afirmar que o arquivo mpe.sh será executado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas nas quartas-feiras às 12 h 25 min."
+    },
+    {
+     "letra": "B",
+     "texto": "todos os dias às 3 h 25 min, entre outros horários."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas aos sábados às 20 h 25 min."
+    },
+    {
+     "letra": "D",
+     "texto": "todos os dias às 15 h 25 min, entre outros horários."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os dias às 14 h 25 min, entre outros horários."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "9a44b2d399b960ef2577b24b01f1192b68d5edd6a9f0055cc4f62d5d2c6761b3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "#!/bin/bash\n\n# Diretório que será verificado dir_mpe_ro=\"/backup/mpe/arquivos\"\n\n# Rotina a ser executada find \"$dir_mpe_ro \" -type f -mtime +15 -exec rm {} \\;\n\nA partir do Shell script precedente, considerando-se que todos os arquivos estejam localizados no diretório /backup/mpe/arquivos, é correto afirmar que a finalidade desse script é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exibir na tela todos os arquivos baixados nas últimas 15 horas."
+    },
+    {
+     "letra": "B",
+     "texto": "excluir todos os arquivos cuja última modificação tenha sido feita há 15 dias."
+    },
+    {
+     "letra": "C",
+     "texto": "excluir apenas os arquivos que tenham sido criados há 15 dias."
+    },
+    {
+     "letra": "D",
+     "texto": "excluir somente os arquivos que tenham sido acessados há 15 dias."
+    },
+    {
+     "letra": "E",
+     "texto": "exibir na tela todos os arquivos baixados nos últimos 15 meses."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "c678f27d00c721344010267641649f841df341d52f354c3dd0a1c9ebd9c2f249",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito do BPMN.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Embora amplamente utilizada para modelagem de processos de negócio, a versatilidade do BPMN o torna ferramenta adequada para modelar a estrutura organizacional de uma empresa."
+    },
+    {
+     "letra": "B",
+     "texto": "Na notação BPMN, evento é um elemento representado por um círculo e tem por finalidade controlar como a sequência do fluxo interage no processo, ou seja, sinaliza as decisões a serem tomadas direcionando o fluxo do processo de negócio."
+    },
+    {
+     "letra": "C",
+     "texto": "No BPMP, uma sequência de fluxo é representada por uma linha contínua com uma seta que deve estar conectada a apenas um elemento de origem e um elemento de destino."
+    },
+    {
+     "letra": "D",
+     "texto": "A notação BPMN não pode ser utilizada para modelar processos públicos, pois foi projetada apenas para a modelação de processos privados."
+    },
+    {
+     "letra": "E",
+     "texto": "Na notação BPMN, uma pool deve conter, no mínimo, uma tarefa ou subprocesso."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "4a7cc5972803364f182a226aa543ac883ea8d7cb8ebebca7494f0b94ba5d359c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O COBIT 2019, um framework de referência para governança e gestão de TI, é composto por 40 objetivos e 112 práticas de gestão organizadas em cinco domínios. Os objetivos de governança corporativa da TI estão contemplados no domínio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "APO: alinhar, planejar e organizar."
+    },
+    {
+     "letra": "B",
+     "texto": "MEA: monitorar, avaliar e adquirir."
+    },
+    {
+     "letra": "C",
+     "texto": "BAI: construir, adquirir e implementar."
+    },
+    {
+     "letra": "D",
+     "texto": "DSS: entregar, serviços e suporte."
+    },
+    {
+     "letra": "E",
+     "texto": "EDM: avaliar, direcionar e monitorar."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "b1c366298303f070aa7acae4c5701d6a57a64f203f248d280db9dc494ffa6eb5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do ITIL v4, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No ITIL v4, otimizar e automatizar é uma prática de gerenciamento de serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "O sistema de valor do serviço é um componente chave do ITIL v4."
+    },
+    {
+     "letra": "C",
+     "texto": "As quatro dimensões do gerenciamento de serviços de TI são: organização e pessoas; informação e tecnologia; fluxo de valor e processos; e governança."
+    },
+    {
+     "letra": "D",
+     "texto": "O ITIL v4 agrupa as práticas de gerenciamento em três categorias: desenho de serviço; transição de serviço; e operação de serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "No ITIL v4, a função central de serviço é um modelo para criação, entrega e melhoria de produtos e serviços."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "8859d01df6d6bbdf3e4c6f1ec4ba04d62083e2c06a2ddc433b2e044d0aa9f270",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O PMBOK 7.ª edição substituiu o conceito de áreas de conhecimento por domínios de desempenho, que são grupos de atividades e funções relacionadas e críticas para uma entrega eficaz do projeto. Assinale a opção que apresenta um dos resultados do domínio de desempenho da incerteza.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "avanço organizado, coordenado e deliberado do projeto"
+    },
+    {
+     "letra": "B",
+     "texto": "conscientização do ambiente em que ocorrem os projetos, incluindo-se os ambientes técnico, social, político, de mercado e econômico"
+    },
+    {
+     "letra": "C",
+     "texto": "abordagens de desenvolvimento consistentes com os resultados do projeto"
+    },
+    {
+     "letra": "D",
+     "texto": "alcance de metas e geração de valor de negócio após a tomada de decisões oportunas com base em previsões e avaliações confiáveis"
+    },
+    {
+     "letra": "E",
+     "texto": "realização do projeto e dos resultados que foram iniciados para serem entregues"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "983e3e9eb6fffa4dfb3047e47c876969878756389189e8d382610bb6358c0e32",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei n.º 13.303/2016, experiência profissional de pelo menos dez anos na área de atuação da empresa pública ou da sociedade de economia mista é um dos requisitos exigíveis para o cargo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "membro do comitê de auditoria estatutário."
+    },
+    {
+     "letra": "B",
+     "texto": "membro do conselho fiscal."
+    },
+    {
+     "letra": "C",
+     "texto": "diretor-presidente."
+    },
+    {
+     "letra": "D",
+     "texto": "membro do conselho financeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "acionista controlador."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d980d066997128513500247e52b6183bd5e84b841ed33095a4dd8c1a811c7985",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme definição estabelecida na Instrução Normativa n.º 1/2019 do Ministério da Economia, solução de TIC é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um documento que descreve as análises realizadas em relação às condições da contratação em termos de necessidades, requisitos, alternativas, escolhas e resultados pretendidos."
+    },
+    {
+     "letra": "B",
+     "texto": "um processo para identificar, avaliar, administrar e controlar potenciais eventos ou situações, para fornecer razoável certeza quanto ao alcance dos objetivos da organização pertinentes com a contratação."
+    },
+    {
+     "letra": "C",
+     "texto": "um conjunto de bens e(ou) serviços que apoiam processos de negócio, mediante a conjugação de recursos, processos e técnicas utilizados para obter, processar, armazenar, disseminar e fazer uso de informações."
+    },
+    {
+     "letra": "D",
+     "texto": "um instrumento de diagnóstico, planejamento e gestão dos recursos e processos de TIC, com o objetivo de atender às necessidades finalísticas e de informação de um órgão ou entidade para determinado período."
+    },
+    {
+     "letra": "E",
+     "texto": "uma agregação de atividades e comportamentos executados por pessoas ou máquinas que entrega valor para o cidadão ou apoia outros processos de suporte ou de gerenciamento do órgão ou da entidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "493058886c924d47d132582244c8b673ab154ae45bc680817b441383c05f716d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica o artefato, no modelo da gestão contratual, que contém a definição dos procedimentos necessários e suficientes ao adequado fornecimento da solução de tecnologia da informação, por meio da definição dos principais procedimentos de execução contratual.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "histórico de gestão do contrato"
+    },
+    {
+     "letra": "B",
+     "texto": "modelo de gestão"
+    },
+    {
+     "letra": "C",
+     "texto": "plano de inserção"
+    },
+    {
+     "letra": "D",
+     "texto": "modelo de execução"
+    },
+    {
+     "letra": "E",
+     "texto": "plano de fiscalização"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "6b66280791c333c61456ee0acdb340b5ab0e276e2acccc23653a417897fc6b7d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 3 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo da gestão contratual, o fiscal do contrato é responsável por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "coordenar e comandar o processo de gestão e fiscalização da execução contratual."
+    },
+    {
+     "letra": "B",
+     "texto": "registrar todas as ocorrências relacionadas com a execução do contrato."
+    },
+    {
+     "letra": "C",
+     "texto": "adjudicar o objeto do contrato, designar o gestor do contrato e aplicar sanções."
+    },
+    {
+     "letra": "D",
+     "texto": "atuar como interlocutor principal junto à contratante, incumbido de receber, diligenciar, encaminhar e responder as questões técnicas, legais e administrativas referentes ao andamento contratual."
+    },
+    {
+     "letra": "E",
+     "texto": "acompanhar e fiscalizar a execução do contrato, fazendo o recebimento provisório, tratando das faltas e dos defeitos de execução e encaminhando situações extraordinárias a seu superior."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_003_01.PDF",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 3",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "39709f648c8c31962f49f81d3337edc031ed87b610a2fe0e046d251de6531a9f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em computadores,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a memória virtual é o espaço de armazenamento disponível na Internet."
+    },
+    {
+     "letra": "B",
+     "texto": "a memória principal controla os equipamentos convencionais."
+    },
+    {
+     "letra": "C",
+     "texto": "a memória cache armazena os elementos estatisticamente mais solicitados, o que, por consequência, agiliza o processamento."
+    },
+    {
+     "letra": "D",
+     "texto": "a memória auxiliar armazena temporariamente os dados a serem processados."
+    },
+    {
+     "letra": "E",
+     "texto": "a memória virtual guarda as instruções e os dados a serem processados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "0a48eb6ec7905e029398eda9bbe1d2d14beffd112b3f9bcc7953f4bd62f15aff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos sistemas operacionais modernos, como o Windows e o GNU/Linux, múltiplos processos podem ser executados simultaneamente, por meio de compartilhamento de tempo de uso do processador. Nesse caso, os sistemas utilizam o conceito de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "multitarefa."
+    },
+    {
+     "letra": "B",
+     "texto": "multiusuário."
+    },
+    {
+     "letra": "C",
+     "texto": "monousuário."
+    },
+    {
+     "letra": "D",
+     "texto": "monoprogramação."
+    },
+    {
+     "letra": "E",
+     "texto": "processamento em batch."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e482bd2bb019e67cb4b0d93f115558f8cd30f2ba2d3d10810b549044b8f53ed6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Microsoft Active Directory",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é um gerenciador de arquivos que, por meio de uma interface gráfica do usuário (GUI), permite aos usuários interagir com o sistema de arquivos em ambientes Windows."
+    },
+    {
+     "letra": "B",
+     "texto": "é um diretório com estrutura hierárquica que armazena informações relativas aos objetos do computador local."
+    },
+    {
+     "letra": "C",
+     "texto": "armazena informações relativas a objetos locais e torna essas informações fáceis de serem encontradas e usadas por administradores e usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "é utilizado em ambientes corporativos para fornecer autenticação descentralizada, gerenciamento de identidade do usuário local e serviços de diretório."
+    },
+    {
+     "letra": "E",
+     "texto": "é um serviço de diretório utilizado em ambientes Windows Server para gerenciar e controlar o acesso a recursos de rede, como usuários, grupos, computadores e permissões."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 33,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "374ff65f42c4054b1e10e32d46e57b7544b68a9531638f4cd8bbe7a064c3fb15",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta em relação à arquitetura cliente-servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O modelo cliente-servidor é largamente utilizado em redes locais, porque, nelas, não são importantes questões como desempenho e administração centralizada."
+    },
+    {
+     "letra": "B",
+     "texto": "Em redes cliente-servidor, os clientes sempre terão acesso aos serviços oferecidos pelo servidor, mesmo que este apresente problemas."
+    },
+    {
+     "letra": "C",
+     "texto": "Para garantir a disponibilidade efetiva, um servidor só pode ser responsável por um único serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "O cliente é o dispositivo que solicita um serviço, enquanto o servidor recebe, processa e responde às solicitações do cliente."
+    },
+    {
+     "letra": "E",
+     "texto": "Na arquitetura cliente-servidor, disponibilidade e desempenho independem das características do hardware."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "d25c1aa74d3cf0882775832b029f3deab223d9fcb1d82acb6d79ca8d60cf31d3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à manutenção de equipamentos de informática, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A desmontagem do computador pode ser realizada em qualquer tipo de mesa, desde que o analista tome os cuidados necessários."
+    },
+    {
+     "letra": "B",
+     "texto": "Ao iniciar a manutenção, o analista deverá desconectar todos os periféricos externos ligados ao computador, exceto o cabo de sinal do monitor de vídeo."
+    },
+    {
+     "letra": "C",
+     "texto": "Para evitar descargas estáticas, é suficiente desligar o computador por 30 minutos antes de iniciar a manutenção."
+    },
+    {
+     "letra": "D",
+     "texto": "A principal função do estabilizador de tensão é manter a tensão de saída em níveis corretos, desde que não tenham variações em sua entrada."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma forma de verificar problemas no computador é ligar e desligar várias vezes até que o problema seja resolvido."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "d99f3e973b0655f51f58f83b49587a3e8f534b61698972886e0552e498bd582d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de Internet e intranet, assinale a opção correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O dynamic HTML permite interatividade rápida, mas não permite modificação do conteúdo na página sem precisar recarregá-la."
+    },
+    {
+     "letra": "B",
+     "texto": "Navegadores web permitem, nativamente, a leitura de vários tipos de arquivo; em alguns casos, por meio de plug-ins, permitem também a leitura de arquivos que não são suportados nativamente."
+    },
+    {
+     "letra": "C",
+     "texto": "Os navegadores web se comunicam, geralmente, com servidores web usando o FTP."
+    },
+    {
+     "letra": "D",
+     "texto": "A principal diferença entre páginas da Internet e da intranet é o protocolo de acesso aos dados."
+    },
+    {
+     "letra": "E",
+     "texto": "A maioria dos navegadores web necessita de plug-ins para que o HTTPS seja suportado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "ab6ee159e89de59bc961679a2860b530e5ff451b727d57c98d14d36229281cc0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção correta a respeito dos procedimentos de instalação e configuração de drivers de dispositivos em sistemas operacionais de servidores Windows Server 2016 e GNU/Linux.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nos sistemas Windows Server 2016, há universalidade de drivers, ou seja, caso um hardware seja trocado, não há necessidade de se instalar um novo driver."
+    },
+    {
+     "letra": "B",
+     "texto": "A instalação de drivers em servidores Windows Server 2016 e servidores GNU/Linux utilizam a mesma terminologia e forma."
+    },
+    {
+     "letra": "C",
+     "texto": "A instalação de drivers inadequados ou incompatíveis pode causar instabilidade ou problemas de funcionamento no servidor."
+    },
+    {
+     "letra": "D",
+     "texto": "Os drivers dos servidores Windows Server 2016 são compatíveis aos dos servidores GNU/Linux."
+    },
+    {
+     "letra": "E",
+     "texto": "A instalação de drivers no Windows Server 2016 não requer configuração."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d76a4f641d757249f6318023f50df9e0296e3001fb8d57b6480110a451c19a58",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinada tecnologia de rede de comunicação é implementada para disponibilizar acesso a serviços web a usuários localizados em cidades geograficamente distantes. Os equipamentos utilizados na rede são conectados por meio de cabos de fibras ópticas, o que torna privado o formato das conexões entre os usuários.\n\nNessa situação, o modelo da rede adotada é do tipo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "LAN."
+    },
+    {
+     "letra": "B",
+     "texto": "VPN."
+    },
+    {
+     "letra": "C",
+     "texto": "MAN."
+    },
+    {
+     "letra": "D",
+     "texto": "WAN."
+    },
+    {
+     "letra": "E",
+     "texto": "ISP."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2e6291c1bf2322e2897986a80d4f769d491336c47aaa8c81e378ca0a574dafdd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma rede local padrão Ethernet, para se atingir velocidade de transmissão de dados de até 20 Gbps para distância de até 50 metros, é correto utilizar o cabo de categoria",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5."
+    },
+    {
+     "letra": "B",
+     "texto": "5E."
+    },
+    {
+     "letra": "C",
+     "texto": "6."
+    },
+    {
+     "letra": "D",
+     "texto": "6A."
+    },
+    {
+     "letra": "E",
+     "texto": "7."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "78988bc846cd4f1a3e8cc8a46d394278d6cada6bc811d166a596b85ef559ff55",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo de referência OSI (Open System Interconnection), a camada capaz de controlar o diálogo entre diferentes computadores conectados em rede, controlando qual máquina deve transmitir em cada momento, é a camada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de sessão."
+    },
+    {
+     "letra": "B",
+     "texto": "de apresentação."
+    },
+    {
+     "letra": "C",
+     "texto": "de aplicação."
+    },
+    {
+     "letra": "D",
+     "texto": "física."
+    },
+    {
+     "letra": "E",
+     "texto": "de enlace de dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "db5c01f34825ba79a337aae5a355f60bbe28c9f1eac10c5829ae7feca4861cf3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O padrão adotado em uma rede de comunicação sem fio que utiliza frequências 2,4 GHz e 5 GHz, com taxas de transferência de dados que variam entre 54 Mbps e 600 Mbps, é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IEEE 802.11a."
+    },
+    {
+     "letra": "B",
+     "texto": "IEEE 802.11b."
+    },
+    {
+     "letra": "C",
+     "texto": "IEEE 802.11c."
+    },
+    {
+     "letra": "D",
+     "texto": "IEEE 802.11g."
+    },
+    {
+     "letra": "E",
+     "texto": "IEEE 802.11n."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 41,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9e97d28880a4d6dd4ac1b086b70a1bbaa7b6d5d494be5f4906c19ffb41b283b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se, para permitir a criação de outras sub-redes no futuro, uma rede de comunicação deve suportar pelo menos 60.000 endereços, a sua máscara de rede, nesse caso, deverá ter",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "24 bits."
+    },
+    {
+     "letra": "B",
+     "texto": "22 bits."
+    },
+    {
+     "letra": "C",
+     "texto": "20 bits."
+    },
+    {
+     "letra": "D",
+     "texto": "18 bits."
+    },
+    {
+     "letra": "E",
+     "texto": "16 bits."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "7df589d124545297bd4a436d722fe3c64a2f7a8c1b76e603040a08c5f36131c7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção em que é apresentado o comando usado pelo gerenciador SNMP para instruir um agente a executar uma ação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GET"
+    },
+    {
+     "letra": "B",
+     "texto": "SET"
+    },
+    {
+     "letra": "C",
+     "texto": "TRAP"
+    },
+    {
+     "letra": "D",
+     "texto": "GET RESPONSE"
+    },
+    {
+     "letra": "E",
+     "texto": "GET NEXT"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "7e150b3299263ba5ed566d849b6adc9a17624cb45e8b8620d05f6743b493eb0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta a diretiva utilizada, em um servidor web Apache, para desativar a indexação automática de diretórios.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<Directory /path/to/directory> AllowOverride AuthConfig Indexes </Directory>"
+    },
+    {
+     "letra": "B",
+     "texto": "<Directory /path/to/directory> ModMimeUsePathInfo On </Directory>"
+    },
+    {
+     "letra": "C",
+     "texto": "<Directory /path/to/directory> Options -Indexes </Directory>"
+    },
+    {
+     "letra": "D",
+     "texto": "<Directory /path/to/directory> EnableMMAP On </Directory>"
+    },
+    {
+     "letra": "E",
+     "texto": "<Directory /path/to/directory>"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ecf320907b80ee2f75fbb429b3b8e507e3deb0b2b00a71f2269e52c7803f8eb8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": "DefaultType All </Directory>",
+   "enunciado": "Assinale a opção correspondente ao comando, em Docker, que permite ao usuário fazer o download de uma imagem específica ou um conjunto de imagens do Docker Hub.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "docker attach"
+    },
+    {
+     "letra": "B",
+     "texto": "docker node ls"
+    },
+    {
+     "letra": "C",
+     "texto": "docker pull"
+    },
+    {
+     "letra": "D",
+     "texto": "docker rmi"
+    },
+    {
+     "letra": "E",
+     "texto": "docker rm /redis"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "17187a2aecba00220be6057d1e2bf50c83e92aa155ade9625245c25446244ed6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A rede de comunicação que é sobreposta às redes públicas, mas apresenta a maioria das propriedades das redes privadas é conhecida pela sigla",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "VPN."
+    },
+    {
+     "letra": "B",
+     "texto": "DNS."
+    },
+    {
+     "letra": "C",
+     "texto": "DHCP."
+    },
+    {
+     "letra": "D",
+     "texto": "FTP."
+    },
+    {
+     "letra": "E",
+     "texto": "NNTP."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2af21beccaefdc405779f58e03e81a5e0bd7525b71e33c156720d84e3318e942",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta o arquivo do servidor de banco de dados que é utilizado para a autenticação do cliente PostgreSQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pg_hba.conf"
+    },
+    {
+     "letra": "B",
+     "texto": "sp_msx_enlist"
+    },
+    {
+     "letra": "C",
+     "texto": "postgresql.conf"
+    },
+    {
+     "letra": "D",
+     "texto": "pg_ident.conf"
+    },
+    {
+     "letra": "E",
+     "texto": "pg_ctl.conf"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "fcb0b89e25b2590a44c9ac843f426cc791fbdd6b73551cf0de0e2369442445b7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em redes de computadores, NAT (Network Address Translation) é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um protocolo que ajuda os usuários a localizar dados sobre organizações e pessoas."
+    },
+    {
+     "letra": "B",
+     "texto": "a tecnologia que permite que e-mails sejam enviados de um servidor para outro até serem entregues na caixa de correio."
+    },
+    {
+     "letra": "C",
+     "texto": "o protocolo padrão para monitoramento e gerenciamento de redes de comunicação."
+    },
+    {
+     "letra": "D",
+     "texto": "um protocolo de camada 3 projetado para suprir a falta de segurança de informações que trafegam em rede pública."
+    },
+    {
+     "letra": "E",
+     "texto": "uma técnica em que se atribui dinamicamente um endereço IP ao computador quando este se conecta à rede e em que se toma de volta o referido endereço IP quando o host se torna inativo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "06ec3ffd3a2453203cb6c5fbce6fac7644ef6f404c99c0a1fe4c8a74397b2eaa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema de arquivos de 64 bits que pode lidar com até 8 exabytes (EB) de tamanho máximo para um arquivo individual é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "NTFS."
+    },
+    {
+     "letra": "B",
+     "texto": "BTRFS."
+    },
+    {
+     "letra": "C",
+     "texto": "FAT32."
+    },
+    {
+     "letra": "D",
+     "texto": "EXT2."
+    },
+    {
+     "letra": "E",
+     "texto": "XFS."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "e5758a6b1e580e4a9f9ad720ec0a4f22c6588af4370d3b792592af3a58fbdb91",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados relacional, o índice",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garante a consistência dos dados, evitando conflitos e duplicidades."
+    },
+    {
+     "letra": "B",
+     "texto": "permite a criação de relacionamentos entre tabelas, garantindo a integridade referencial."
+    },
+    {
+     "letra": "C",
+     "texto": "é responsável por controlar o acesso e a autenticação dos usuários, garantindo a segurança dos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "permite a organização física dos registros, melhorando o desempenho das consultas."
+    },
+    {
+     "letra": "E",
+     "texto": "facilita a modelagem conceitual, definindo os atributos e as entidades do sistema."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "66ae714ae542a0e15263d59508a52cd6e36c98fe3c6326a59b813caff49707ff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem de dados, o objeto que representa uma entidade do mundo real e contém atributos para descrever suas características é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a visão."
+    },
+    {
+     "letra": "B",
+     "texto": "a função."
+    },
+    {
+     "letra": "C",
+     "texto": "a chave estrangeira."
+    },
+    {
+     "letra": "D",
+     "texto": "o procedimento."
+    },
+    {
+     "letra": "E",
+     "texto": "a tabela."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d4237fe177799267e67aa8dd4b8af1541e58da5f692f71d6c8ab87d4a598acab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta, respectivamente, uma função da administração de dados e uma função da administração de banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "projetar o banco de dados; otimizar o banco de dados para melhorar o seu desempenho"
+    },
+    {
+     "letra": "B",
+     "texto": "garantir a segurança e a privacidade dos dados; viabilizar a recuperação e o backup dos dados"
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciar as transações e a concorrência dos dados; definir e manipular os dados"
+    },
+    {
+     "letra": "D",
+     "texto": "criar scripts SQL e fazer a manutenção delas; executar a modelagem conceitual do sistema"
+    },
+    {
+     "letra": "E",
+     "texto": "administrar o hardware e os servidores do banco de dados; realizar a definição e a manutenção dos requisitos de negócio"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a2966d9dd686e84a174b30a72ddb97fec5369ef8bbad5108c38300434ce0c0e6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": "numero INTEGER PRIMARY KEY, desc_processo TIMESTAMP );",
+   "enunciado": "Conforme o SEI (Software Engineering Institute), as etapas que compõem o tratamento de incidentes correspondem a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "análise forense, relatório forense e resposta forense."
+    },
+    {
+     "letra": "B",
+     "texto": "análise do incidente, definição de autoria e resposta ao gestor da área."
+    },
+    {
+     "letra": "C",
+     "texto": "resposta ao incidente, definição de autoria e resposta ao gestor da área."
+    },
+    {
+     "letra": "D",
+     "texto": "notificação do incidente, análise do incidente e resposta ao incidente."
+    },
+    {
+     "letra": "E",
+     "texto": "notificação da autoria, análise forense e resposta forense."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "ef1061d0deddffee0d98ea431dfe423c53722b5793e4eda8829fe9f6398043c1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O item que fornece uma maneira de capturar as principais características de uma vulnerabilidade e produzir uma pontuação numérica que reflete sua gravidade é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CVSS (common vulnerability scoring system)."
+    },
+    {
+     "letra": "B",
+     "texto": "XSS (cross site script)."
+    },
+    {
+     "letra": "C",
+     "texto": "SQLi (SQL injection)."
+    },
+    {
+     "letra": "D",
+     "texto": "NVD (national vulnerability database)."
+    },
+    {
+     "letra": "E",
+     "texto": "BO (buffer overflow)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "baab56311cf2dff82aace3dbc7a3fac876a84e1e594053b9b9ff460c876e9538",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 4 (mpe_ro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne a assinatura digital, os dados digitais podem ser validados com alta precisão por meio de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ISAKMP."
+    },
+    {
+     "letra": "B",
+     "texto": "hash."
+    },
+    {
+     "letra": "C",
+     "texto": "IKE."
+    },
+    {
+     "letra": "D",
+     "texto": "handshake."
+    },
+    {
+     "letra": "E",
+     "texto": "polimorfismo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/MPE_RO_23/arquivos/869_MPE_RO_SERVIDOR_004_01.PDF",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 4",
+     "certame": "mpe_ro_23"
+    }
+   ]
+  }
+ ]
+}

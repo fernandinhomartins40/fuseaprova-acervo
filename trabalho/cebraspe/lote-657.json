@@ -1,0 +1,1371 @@
+{
+ "lote": "lote-657",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+   "ano": 2025,
+   "orgao": "TCE RN 25",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+   "ano": 2025,
+   "orgao": "TCE RN 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "be757a984d5b7388890533506a1d976e9c55583165a840e563c9bf4132639ded",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de arquiteturas serverless e event-driven, de balanceamento de cargas e de autoescalonamento, julgue os itens a seguir.\n\nEm arquiteturas event-driven serverless, a execução de funções é interrompida por eventos publicados por serviços produtores e modificada por consumidores de forma desacoplada, sendo incomum a utilização de mecanismos de mensageria ou de streams para intermediar a entrega desses eventos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0bc2a1d6ace75c9d2a9ca8573facb9a3b738ee8f400489fb5aa273284262066f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a monitoramento, logging e tracing, julgue os itens que se seguem.\n\nEm plataformas de observabilidade em nuvem, serviços de monitoramento coletam apenas métricas numéricas de infraestrutura, enquanto registros de logs e dados de tracing devem ser armazenados e analisados por ferramentas externas independentes do fabricante e especializadas em regras de negócio segundo o que o auditor determina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "7ec8ad083f6cece0c6511b62cb3b4a61d2747ed94bc37b077325f0d00754bcd2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a monitoramento, logging e tracing, julgue os itens que se seguem.\n\nEm sistemas distribuídos, o tracing distribuído permite acompanhar o percurso completo de uma requisição por múltiplos serviços, registrando a sequência de chamadas entre componentes e o tempo gasto em cada etapa do processamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "415fc2bbdc41cb6077448c32b3b1fa5a98976db80022e6dd880eb4bd8c25b461",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da norma NIST SP 800-53 e da Lei Geral de Proteção de Dados Pessoais (LGPD), julgue os itens subsecutivos.\n\nÉ estabelecido na LGPD que dados pessoais sensíveis incluem informações acerca da origem racial ou étnica, da convicção religiosa, da opinião política, de dados referentes à saúde ou à vida sexual e de dados genéticos ou biométricos vinculados a uma pessoa natural.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "819e32294f3e749190acc80b2786df095e9511b26cfe1c0ff3f1a3cae232376c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da norma NIST SP 800-53 e da Lei Geral de Proteção de Dados Pessoais (LGPD), julgue os itens subsecutivos.\n\nO controle de acesso definido no NIST SP 800-53 estabelece requisitos de segurança destinados à restrição de acesso lógico a sistemas e recursos, com base em políticas organizacionais previamente definidas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "e83eecd6c93028532f3fa314fd39e78df08c2452084d3e8de1aad98c6fe65eb2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de modelagem dimensional, do CRISP-DM e do uso de banco de dados relacionais na análise de dados, julgue os itens a seguir.\n\nA junção externa (LEFT, RIGHT ou FULL OUTER JOIN) garante que todos os registros de pelo menos uma das tabelas sejam preservados no resultado de uma consulta, mesmo na ausência de correspondência na outra tabela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "aa83781376d1053caabd25912930df3cd1fddb81449ef5aa315ab64993758191",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de modelagem dimensional, do CRISP-DM e do uso de banco de dados relacionais na análise de dados, julgue os itens a seguir.\n\nNo modelo de referência CRISP-DM, a fase de preparação de dados ocorre estritamente após a conclusão da fase de modelagem, com o objetivo de formatar as saídas preditivas geradas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ae9416da95baaf282a73efb3273fb8f93ee9bf97577e805d7facfce8d8063770",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de modelagem dimensional, do CRISP-DM e do uso de banco de dados relacionais na análise de dados, julgue os itens a seguir.\n\nO esquema estrela é caracterizado por uma tabela de fatos central conectada a múltiplas tabelas de dimensão altamente normalizadas, e visa otimizar o uso de espaço de armazenamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "04007f508d52527b493d90304b6900bfc61e638c89c37e81921346ec973f7018",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de visualização e análise exploratória de dados, de linguagens e ferramentas de apoio à análise de dados e de técnicas e tarefas de mineração de dados.\n\nA técnica de lematização (lemmatization) reduz palavras à sua raiz por meio de regras heurísticas, frequentemente resultando em formas que não constituem palavras válidas no dicionário do idioma original.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "56b437cf72c4e9eaffd42167b07c59a2404d7ae44eeacaaea5729c851ef526e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de visualização e análise exploratória de dados, de linguagens e ferramentas de apoio à análise de dados e de técnicas e tarefas de mineração de dados.\n\nO boxplot (diagrama de caixa) é uma ferramenta de visualização que possibilita identificar a mediana, a dispersão dos dados e a presença de valores atípicos (outliers) em uma distribuição.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "bc18d1bee37730e5a79eb2d0b8143c7f2aaf2ee4beb947f28652dbfd49e3203b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de visualização e análise exploratória de dados, de linguagens e ferramentas de apoio à análise de dados e de técnicas e tarefas de mineração de dados.\n\nNo ecossistema Python, a biblioteca Pandas oferece a estrutura DataFrame, projetada para manipulação eficiente de dados tabulares bidimensionais com eixos rotulados para linhas e colunas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "a3c1ecdba8d8cc2cfae4560940b9b3d0840c3ba689d6cd317a9d82ca7ba56331",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a conceitos e técnicas de aprendizado de máquina, IA generativa, redes neurais e deep learning.\n\nAs redes adversárias generativas (GANs) operam com duas redes neurais — o gerador e o discriminador —, que colaboram cooperativamente para minimizar a mesma função de perda, produzindo dados sintéticos indistinguíveis dos reais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "c0e278d020b63737c4147e915be6d23211c6d0f036475228c5386f28f93044cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a conceitos e técnicas de aprendizado de máquina, IA generativa, redes neurais e deep learning.\n\nNo aprendizado supervisionado, o modelo é treinado com um conjunto de dados rotulados, no qual a saída ou o resultado desejado para cada observação já é conhecido previamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "9757ee9519ee455d27c1361f1b10c1bce1bd4d2e1a69d2869cfd88b955db43dc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a conceitos e técnicas de aprendizado de máquina, IA generativa, redes neurais e deep learning.\n\nAs redes neurais convolucionais (CNNs) são arquiteturas especializadas no processamento de dados com topologia de grade, como imagens, destacando-se pelo uso de camadas de agrupamento (pooling) para reduzir a dimensionalidade espacial das representações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "1356fadfa3b479fc1235f25d94e63142c300004e02a694eba5a4ec744daa9287",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao processamento de linguagem natural (PLN) e à arquitetura e engenharia de sistemas de IA, julgue os itens a seguir.\n\nNo contexto de MLOps, o fenômeno de concept drift refere-se à degradação do desempenho de um modelo em produção causada exclusivamente por alterações no código-fonte do modelo durante o deploy.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "c1dcbea16819504a535d1bc1ddde7680359fb78b272fe205239bc6b30c1a99b1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 12 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao processamento de linguagem natural (PLN) e à arquitetura e engenharia de sistemas de IA, julgue os itens a seguir.\n\nA arquitetura transformer transformou profundamente o processamento de linguagem natural ao substituir redes neurais recorrentes (RNNs) por mecanismos de atenção, acelerando assim a análise sequencial de textos longos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/1DF944FBC1F3615B14F26879310040E46D9E9B9D55C9090283F7E47D2A4DF2AE.pdf",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 12",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "09cb73aecbc85a95c789cbad847327766561931b082d8bb73554ca3342eb56a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 48 anos de idade, assintomático, em uso regular de alopurinol 300 mg devido ao diagnóstico de gota, compareceu ao ambulatório para consulta de acompanhamento de rotina. No prontuário, constavam três registros prévios de pressão arterial elevada, obtidos em consultas ambulatoriais ao longo dos últimos seis meses. Ele negou tabagismo, etilismo e história familiar de doença cardiovascular (DCV). No exame físico, apresentou peso de 76 kg, altura de 1,80 m e circunferência abdominal de 98 cm. A frequência cardíaca era de 70 bpm e a pressão arterial medida no consultório foi de 158 mmHg × 96 mmHg. Os demais achados do exame físico não mostraram alterações relevantes. Os exames laboratoriais evidenciaram glicemia de jejum de 91 mg/dL, hemoglobina glicada de 5,5% e creatinina sérica de 0,7 mg/dL. O perfil lipídico revelou colesterol total de 230 mg/dL, HDL-colesterol de 30 mg/dL, LDL-colesterol de 150 mg/dL e triglicerídeos de 250 mg/dL.",
+   "enunciado": "A partir desse caso clínico hipotético, julgue os itens a seguir, conforme a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025) e a Diretriz Brasileira de Hipertensão Arterial (2025).\n\nAo referido paciente está indicado o tratamento da hipertensão arterial em monoterapia com qualquer uma das classes de primeira linha: bloqueadores dos canais de cálcio, tiazídicos, inibidores do sistema renina-angiotensina ou bloqueadores dos receptores da angiotensina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "26d40094fe5b67956382f00dae0e6576965e1f6e8781b2776efe2c05e7ba8d8e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 48 anos de idade, assintomático, em uso regular de alopurinol 300 mg devido ao diagnóstico de gota, compareceu ao ambulatório para consulta de acompanhamento de rotina. No prontuário, constavam três registros prévios de pressão arterial elevada, obtidos em consultas ambulatoriais ao longo dos últimos seis meses. Ele negou tabagismo, etilismo e história familiar de doença cardiovascular (DCV). No exame físico, apresentou peso de 76 kg, altura de 1,80 m e circunferência abdominal de 98 cm. A frequência cardíaca era de 70 bpm e a pressão arterial medida no consultório foi de 158 mmHg × 96 mmHg. Os demais achados do exame físico não mostraram alterações relevantes. Os exames laboratoriais evidenciaram glicemia de jejum de 91 mg/dL, hemoglobina glicada de 5,5% e creatinina sérica de 0,7 mg/dL. O perfil lipídico revelou colesterol total de 230 mg/dL, HDL-colesterol de 30 mg/dL, LDL-colesterol de 150 mg/dL e triglicerídeos de 250 mg/dL.",
+   "enunciado": "A partir desse caso clínico hipotético, julgue os itens a seguir, conforme a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025) e a Diretriz Brasileira de Hipertensão Arterial (2025).\n\nNo Brasil, embora a faixa etária de manifestação da DCV aterosclerótica seja cerca de uma década superior à dos países desenvolvidos, permanece essencial priorizar a prevenção cardiovascular, sem negligenciamento de outras doenças do contexto epidemiológico brasileiro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "506a53f933fef078d0ed4e99ddc6e96e1e99dc12f2e9ca04d005c7793b162e26",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 48 anos de idade, assintomático, em uso regular de alopurinol 300 mg devido ao diagnóstico de gota, compareceu ao ambulatório para consulta de acompanhamento de rotina. No prontuário, constavam três registros prévios de pressão arterial elevada, obtidos em consultas ambulatoriais ao longo dos últimos seis meses. Ele negou tabagismo, etilismo e história familiar de doença cardiovascular (DCV). No exame físico, apresentou peso de 76 kg, altura de 1,80 m e circunferência abdominal de 98 cm. A frequência cardíaca era de 70 bpm e a pressão arterial medida no consultório foi de 158 mmHg × 96 mmHg. Os demais achados do exame físico não mostraram alterações relevantes. Os exames laboratoriais evidenciaram glicemia de jejum de 91 mg/dL, hemoglobina glicada de 5,5% e creatinina sérica de 0,7 mg/dL. O perfil lipídico revelou colesterol total de 230 mg/dL, HDL-colesterol de 30 mg/dL, LDL-colesterol de 150 mg/dL e triglicerídeos de 250 mg/dL.",
+   "enunciado": "A partir desse caso clínico hipotético, julgue os itens a seguir, conforme a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025) e a Diretriz Brasileira de Hipertensão Arterial (2025).\n\nNo caso apresentado, recomenda-se a dosagem de Lp(a).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "9ed673bb427801e671b6ad4974492fdd82c09b4e0f6e2e698b5d9ab2f982680d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 48 anos de idade, assintomático, em uso regular de alopurinol 300 mg devido ao diagnóstico de gota, compareceu ao ambulatório para consulta de acompanhamento de rotina. No prontuário, constavam três registros prévios de pressão arterial elevada, obtidos em consultas ambulatoriais ao longo dos últimos seis meses. Ele negou tabagismo, etilismo e história familiar de doença cardiovascular (DCV). No exame físico, apresentou peso de 76 kg, altura de 1,80 m e circunferência abdominal de 98 cm. A frequência cardíaca era de 70 bpm e a pressão arterial medida no consultório foi de 158 mmHg × 96 mmHg. Os demais achados do exame físico não mostraram alterações relevantes. Os exames laboratoriais evidenciaram glicemia de jejum de 91 mg/dL, hemoglobina glicada de 5,5% e creatinina sérica de 0,7 mg/dL. O perfil lipídico revelou colesterol total de 230 mg/dL, HDL-colesterol de 30 mg/dL, LDL-colesterol de 150 mg/dL e triglicerídeos de 250 mg/dL.",
+   "enunciado": "A partir desse caso clínico hipotético, julgue os itens a seguir, conforme a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025) e a Diretriz Brasileira de Hipertensão Arterial (2025).\n\nA dislipidemia, observada no caso clínico em questão, representa o principal fator de risco associado à mortalidade cardiovascular no Brasil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "4c177c7a335bd28059293cdfae5edafbe0286f48315f15472dabf23309d9b195",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 48 anos de idade, assintomático, em uso regular de alopurinol 300 mg devido ao diagnóstico de gota, compareceu ao ambulatório para consulta de acompanhamento de rotina. No prontuário, constavam três registros prévios de pressão arterial elevada, obtidos em consultas ambulatoriais ao longo dos últimos seis meses. Ele negou tabagismo, etilismo e história familiar de doença cardiovascular (DCV). No exame físico, apresentou peso de 76 kg, altura de 1,80 m e circunferência abdominal de 98 cm. A frequência cardíaca era de 70 bpm e a pressão arterial medida no consultório foi de 158 mmHg × 96 mmHg. Os demais achados do exame físico não mostraram alterações relevantes. Os exames laboratoriais evidenciaram glicemia de jejum de 91 mg/dL, hemoglobina glicada de 5,5% e creatinina sérica de 0,7 mg/dL. O perfil lipídico revelou colesterol total de 230 mg/dL, HDL-colesterol de 30 mg/dL, LDL-colesterol de 150 mg/dL e triglicerídeos de 250 mg/dL.",
+   "enunciado": "A partir desse caso clínico hipotético, julgue os itens a seguir, conforme a Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose (2025) e a Diretriz Brasileira de Hipertensão Arterial (2025).\n\nCaso o referido paciente seja estratificado como de risco intermediário por meio do prevent score, a necessidade e a intensidade da terapia hipolipemiante poderão ser definidas com base no escore de cálcio coronário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "d6d90f1bd2babb94d82b72d037c85434f097ff8195bf483344ae8e08ecc54315",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um homem branco de 67 anos de idade, com histórico de cardiomiopatia não isquêmica e em uso de enalapril, espironolactona e carvedilol nas doses máximas recomendadas, procurou o pronto atendimento por apresentar dispneia nas atividades habituais havia cerca de sete dias, associada a ganho ponderal aproximado de 6 kg nas últimas duas semanas. Seu último ecocardiograma havia demonstrado fração de ejeção de 28%. No exame físico, apresentava extremidades bem perfundidas, pressão arterial de 108 mmHg × 72 mmHg, frequência cardíaca de 70 bpm, frequência respiratória de 21 irpm e SatO2 de 95% em ar ambiente. A ausculta pulmonar evidenciou estertores crepitantes bibasais, além de ingurgitamento jugular a 45°, pulsos periféricos preservados e edema bilateral de membros inferiores. Nos exames laboratoriais, observou-se sódio sérico de 133 mEq/L, ureia de 58 mg/dL e creatinina de 1,9 mg/dL, com taxa de filtração glomerular (TFG) de 48 mL/min/1,73 m2. O eletrocardiograma evidenciou sobrecarga atrial e ventricular esquerdas, sem outras alterações significativas.",
+   "enunciado": "Diante do caso clínico hipotético precedente, julgue os próximos itens, de acordo com o Consenso de Especialistas do Colégio Americano de Cardiologia para o Tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (2024).\n\nCaso haja piora do quadro devido a fibrilação atrial permanente, estará indicado o uso da ivabradina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "a00e65d6e7d169cfa6893f742765f8b8d4e439f062856eb618dd35f39860cf43",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um homem branco de 67 anos de idade, com histórico de cardiomiopatia não isquêmica e em uso de enalapril, espironolactona e carvedilol nas doses máximas recomendadas, procurou o pronto atendimento por apresentar dispneia nas atividades habituais havia cerca de sete dias, associada a ganho ponderal aproximado de 6 kg nas últimas duas semanas. Seu último ecocardiograma havia demonstrado fração de ejeção de 28%. No exame físico, apresentava extremidades bem perfundidas, pressão arterial de 108 mmHg × 72 mmHg, frequência cardíaca de 70 bpm, frequência respiratória de 21 irpm e SatO2 de 95% em ar ambiente. A ausculta pulmonar evidenciou estertores crepitantes bibasais, além de ingurgitamento jugular a 45°, pulsos periféricos preservados e edema bilateral de membros inferiores. Nos exames laboratoriais, observou-se sódio sérico de 133 mEq/L, ureia de 58 mg/dL e creatinina de 1,9 mg/dL, com taxa de filtração glomerular (TFG) de 48 mL/min/1,73 m2. O eletrocardiograma evidenciou sobrecarga atrial e ventricular esquerdas, sem outras alterações significativas.",
+   "enunciado": "Diante do caso clínico hipotético precedente, julgue os próximos itens, de acordo com o Consenso de Especialistas do Colégio Americano de Cardiologia para o Tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (2024).\n\nA introdução de um diurético tiazídico no tratamento medicamentoso desse paciente proporcionará a redução dos sinais e sintomas descritos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "47771afb82fe847f1762a9824d945c99ec9490f2c99d7eb3192ff549804775ea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um homem branco de 67 anos de idade, com histórico de cardiomiopatia não isquêmica e em uso de enalapril, espironolactona e carvedilol nas doses máximas recomendadas, procurou o pronto atendimento por apresentar dispneia nas atividades habituais havia cerca de sete dias, associada a ganho ponderal aproximado de 6 kg nas últimas duas semanas. Seu último ecocardiograma havia demonstrado fração de ejeção de 28%. No exame físico, apresentava extremidades bem perfundidas, pressão arterial de 108 mmHg × 72 mmHg, frequência cardíaca de 70 bpm, frequência respiratória de 21 irpm e SatO2 de 95% em ar ambiente. A ausculta pulmonar evidenciou estertores crepitantes bibasais, além de ingurgitamento jugular a 45°, pulsos periféricos preservados e edema bilateral de membros inferiores. Nos exames laboratoriais, observou-se sódio sérico de 133 mEq/L, ureia de 58 mg/dL e creatinina de 1,9 mg/dL, com taxa de filtração glomerular (TFG) de 48 mL/min/1,73 m2. O eletrocardiograma evidenciou sobrecarga atrial e ventricular esquerdas, sem outras alterações significativas.",
+   "enunciado": "Diante do caso clínico hipotético precedente, julgue os próximos itens, de acordo com o Consenso de Especialistas do Colégio Americano de Cardiologia para o Tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (2024).\n\nRecomenda-se ao paciente citado a imediata substituição do enalapril pelo sacubitril-valsartana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "71d1c33e09f1f1fbb73e158ee0eb2e6c502daa384c72e8019491e405e08864e4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um homem branco de 67 anos de idade, com histórico de cardiomiopatia não isquêmica e em uso de enalapril, espironolactona e carvedilol nas doses máximas recomendadas, procurou o pronto atendimento por apresentar dispneia nas atividades habituais havia cerca de sete dias, associada a ganho ponderal aproximado de 6 kg nas últimas duas semanas. Seu último ecocardiograma havia demonstrado fração de ejeção de 28%. No exame físico, apresentava extremidades bem perfundidas, pressão arterial de 108 mmHg × 72 mmHg, frequência cardíaca de 70 bpm, frequência respiratória de 21 irpm e SatO2 de 95% em ar ambiente. A ausculta pulmonar evidenciou estertores crepitantes bibasais, além de ingurgitamento jugular a 45°, pulsos periféricos preservados e edema bilateral de membros inferiores. Nos exames laboratoriais, observou-se sódio sérico de 133 mEq/L, ureia de 58 mg/dL e creatinina de 1,9 mg/dL, com taxa de filtração glomerular (TFG) de 48 mL/min/1,73 m2. O eletrocardiograma evidenciou sobrecarga atrial e ventricular esquerdas, sem outras alterações significativas.",
+   "enunciado": "Diante do caso clínico hipotético precedente, julgue os próximos itens, de acordo com o Consenso de Especialistas do Colégio Americano de Cardiologia para o Tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (2024).\n\nA dapaglifozina deve ser associada ao tratamento do referido paciente, visando-se à redução da morbimortalidade e à atenuação da redução da TFG.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4646ed49642e971cfda1cf00f53150270a9d7692c4e1b08a75ef4c956fe9fe10",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um homem branco de 67 anos de idade, com histórico de cardiomiopatia não isquêmica e em uso de enalapril, espironolactona e carvedilol nas doses máximas recomendadas, procurou o pronto atendimento por apresentar dispneia nas atividades habituais havia cerca de sete dias, associada a ganho ponderal aproximado de 6 kg nas últimas duas semanas. Seu último ecocardiograma havia demonstrado fração de ejeção de 28%. No exame físico, apresentava extremidades bem perfundidas, pressão arterial de 108 mmHg × 72 mmHg, frequência cardíaca de 70 bpm, frequência respiratória de 21 irpm e SatO2 de 95% em ar ambiente. A ausculta pulmonar evidenciou estertores crepitantes bibasais, além de ingurgitamento jugular a 45°, pulsos periféricos preservados e edema bilateral de membros inferiores. Nos exames laboratoriais, observou-se sódio sérico de 133 mEq/L, ureia de 58 mg/dL e creatinina de 1,9 mg/dL, com taxa de filtração glomerular (TFG) de 48 mL/min/1,73 m2. O eletrocardiograma evidenciou sobrecarga atrial e ventricular esquerdas, sem outras alterações significativas.",
+   "enunciado": "Diante do caso clínico hipotético precedente, julgue os próximos itens, de acordo com o Consenso de Especialistas do Colégio Americano de Cardiologia para o Tratamento da Insuficiência Cardíaca com Fração de Ejeção Reduzida (2024).\n\nNo contexto descrito, o paciente se beneficiará da associação de nitrato com hidralazina, haja vista a presença de doença renal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "70b2ba92fc8bf166fe55d3942ac1a3a89f45bb28775b7168ddc8a7ae42101753",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 77 anos de idade passou a apresentar dispneia aos esforços maiores que o habitual havia cerca de três meses. Entre os antecedentes clínicos, destacavam-se hipertensão arterial sistêmica em estágio 1, estando a paciente em uso regular de anlodipino 2,5 mg ao dia, e síndrome do túnel do carpo bilateral, diagnosticada e tratada em um punho havia nove anos e, no outro, havia três anos. No exame físico, não foram identificadas alterações relevantes. A ecocardiografia evidenciou hipertrofia concêntrica do ventrículo esquerdo, com espessura parietal de 15 mm, fração de ejeção de 58%, disfunção diastólica grau II e redução difusa da deformação miocárdica subendocárdica com preservação relativa do ápice, identificada pela técnica de speckle tracking. O eletrocardiograma da paciente em questão é mostrado a seguir. A pesquisa de gamopatia monoclonal resultou negativa.",
+   "enunciado": "Com base no caso clínico apresentado, julgue os itens que se seguem.\n\nPara confirmação do diagnóstico, é ainda necessária a realização de cintilografia miocárdica com tecnécio-99m.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "240eb2fe150e9398bbd7be9267802de1fa4df0b9930c8c17e9fec930816f8888",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 77 anos de idade passou a apresentar dispneia aos esforços maiores que o habitual havia cerca de três meses. Entre os antecedentes clínicos, destacavam-se hipertensão arterial sistêmica em estágio 1, estando a paciente em uso regular de anlodipino 2,5 mg ao dia, e síndrome do túnel do carpo bilateral, diagnosticada e tratada em um punho havia nove anos e, no outro, havia três anos. No exame físico, não foram identificadas alterações relevantes. A ecocardiografia evidenciou hipertrofia concêntrica do ventrículo esquerdo, com espessura parietal de 15 mm, fração de ejeção de 58%, disfunção diastólica grau II e redução difusa da deformação miocárdica subendocárdica com preservação relativa do ápice, identificada pela técnica de speckle tracking. O eletrocardiograma da paciente em questão é mostrado a seguir. A pesquisa de gamopatia monoclonal resultou negativa.",
+   "enunciado": "Com base no caso clínico apresentado, julgue os itens que se seguem.\n\nRecomenda-se estratificar o risco dessa paciente por meio de sistemas de estadiamento validados, incluindo-se biomarcadores como BNP/NT-ProBNP e(ou) troponina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "90d96d0d80c79ae36ffcc81887aa2e46bc794e048118fd00baa54746b4226d64",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 77 anos de idade passou a apresentar dispneia aos esforços maiores que o habitual havia cerca de três meses. Entre os antecedentes clínicos, destacavam-se hipertensão arterial sistêmica em estágio 1, estando a paciente em uso regular de anlodipino 2,5 mg ao dia, e síndrome do túnel do carpo bilateral, diagnosticada e tratada em um punho havia nove anos e, no outro, havia três anos. No exame físico, não foram identificadas alterações relevantes. A ecocardiografia evidenciou hipertrofia concêntrica do ventrículo esquerdo, com espessura parietal de 15 mm, fração de ejeção de 58%, disfunção diastólica grau II e redução difusa da deformação miocárdica subendocárdica com preservação relativa do ápice, identificada pela técnica de speckle tracking. O eletrocardiograma da paciente em questão é mostrado a seguir. A pesquisa de gamopatia monoclonal resultou negativa.",
+   "enunciado": "Com base no caso clínico apresentado, julgue os itens que se seguem.\n\nA mutação no gene PRKAG2 é a mais provável nesse caso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "f67ce558af624c69120ec7fe69f86d2b47ea330ec59fdd76bd081f1cd506ed1f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 84 anos de idade compareceu ao ambulatório queixando-se de dispneia progressiva aos esforços havia seis meses. No atendimento, apresentava dificuldade para caminhar no plano por distâncias maiores que 100 metros. Ela relatou ter hipertensão arterial sistêmica, diagnosticada havia aproximadamente 20 anos, estando em uso regular de lisinopril 20 mg ao dia. Negou vícios. No exame físico, encontrava-se em regular estado geral, com frequência cardíaca de 70 bpm e pressão arterial de 128 mmHg × 72 mmHg, com pulso carotídeo de baixa amplitude, com subida lenta e pico tardio, ictus cordis sustentado e prolongado. Na ausculta cardíaca, observou-se ritmo regular em dois tempos e sopro sistólico ejetivo com pico telessistólico, auscultado no 2.º espaço intercostal direito, junto à borda esternal, de caráter crescendo-decrescendo, com irradiação para as artérias carótidas em intensidade 3+/4, com frêmito palpável. Os demais achados do exame físico não evidenciaram alterações relevantes. O eletrocardiograma realizado no dia da consulta é apresentado a seguir.",
+   "enunciado": "Julgue os seguintes itens, referentes ao caso clínico hipotético precedente.\n\nGradiente médio de pressão sistólica acima de 40 mmHg e área real do orifício aórtico, calculada pela equação de continuidade, superior a 1 cm2 são os achados esperados em eventual ecocardiografia dessa paciente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 64,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "05ef0472468f6f4cdd27d50c2f9fa8e3308cd456a83a8f1f72653e6b5f1b36be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 84 anos de idade compareceu ao ambulatório queixando-se de dispneia progressiva aos esforços havia seis meses. No atendimento, apresentava dificuldade para caminhar no plano por distâncias maiores que 100 metros. Ela relatou ter hipertensão arterial sistêmica, diagnosticada havia aproximadamente 20 anos, estando em uso regular de lisinopril 20 mg ao dia. Negou vícios. No exame físico, encontrava-se em regular estado geral, com frequência cardíaca de 70 bpm e pressão arterial de 128 mmHg × 72 mmHg, com pulso carotídeo de baixa amplitude, com subida lenta e pico tardio, ictus cordis sustentado e prolongado. Na ausculta cardíaca, observou-se ritmo regular em dois tempos e sopro sistólico ejetivo com pico telessistólico, auscultado no 2.º espaço intercostal direito, junto à borda esternal, de caráter crescendo-decrescendo, com irradiação para as artérias carótidas em intensidade 3+/4, com frêmito palpável. Os demais achados do exame físico não evidenciaram alterações relevantes. O eletrocardiograma realizado no dia da consulta é apresentado a seguir.",
+   "enunciado": "Julgue os seguintes itens, referentes ao caso clínico hipotético precedente.\n\nO caso em apreço deve ser avaliado por um heart team, composto por cardiologista clínico, cardiologista intervencionista e cirurgião-cardiovascular, a fim de se definir a estratégia terapêutica mais adequada para a paciente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2124d712c13edcdb24bee18844c72fd79a007765b3c1d9c963ad25c6fc78b312",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 84 anos de idade compareceu ao ambulatório queixando-se de dispneia progressiva aos esforços havia seis meses. No atendimento, apresentava dificuldade para caminhar no plano por distâncias maiores que 100 metros. Ela relatou ter hipertensão arterial sistêmica, diagnosticada havia aproximadamente 20 anos, estando em uso regular de lisinopril 20 mg ao dia. Negou vícios. No exame físico, encontrava-se em regular estado geral, com frequência cardíaca de 70 bpm e pressão arterial de 128 mmHg × 72 mmHg, com pulso carotídeo de baixa amplitude, com subida lenta e pico tardio, ictus cordis sustentado e prolongado. Na ausculta cardíaca, observou-se ritmo regular em dois tempos e sopro sistólico ejetivo com pico telessistólico, auscultado no 2.º espaço intercostal direito, junto à borda esternal, de caráter crescendo-decrescendo, com irradiação para as artérias carótidas em intensidade 3+/4, com frêmito palpável. Os demais achados do exame físico não evidenciaram alterações relevantes. O eletrocardiograma realizado no dia da consulta é apresentado a seguir.",
+   "enunciado": "Julgue os seguintes itens, referentes ao caso clínico hipotético precedente.\n\nA manifestação clínica observada nesse caso está associada ao melhor prognóstico, quando comparada a outras apresentações frequentes da doença, como síncope ou angina.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "559b7cc8f7a059389699e79cec60c1bea671f39f147dba6048d33b09ac88ffc2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 84 anos de idade compareceu ao ambulatório queixando-se de dispneia progressiva aos esforços havia seis meses. No atendimento, apresentava dificuldade para caminhar no plano por distâncias maiores que 100 metros. Ela relatou ter hipertensão arterial sistêmica, diagnosticada havia aproximadamente 20 anos, estando em uso regular de lisinopril 20 mg ao dia. Negou vícios. No exame físico, encontrava-se em regular estado geral, com frequência cardíaca de 70 bpm e pressão arterial de 128 mmHg × 72 mmHg, com pulso carotídeo de baixa amplitude, com subida lenta e pico tardio, ictus cordis sustentado e prolongado. Na ausculta cardíaca, observou-se ritmo regular em dois tempos e sopro sistólico ejetivo com pico telessistólico, auscultado no 2.º espaço intercostal direito, junto à borda esternal, de caráter crescendo-decrescendo, com irradiação para as artérias carótidas em intensidade 3+/4, com frêmito palpável. Os demais achados do exame físico não evidenciaram alterações relevantes. O eletrocardiograma realizado no dia da consulta é apresentado a seguir.",
+   "enunciado": "Julgue os seguintes itens, referentes ao caso clínico hipotético precedente.\n\nRecomenda-se a realização de teste ergoespirométrico para avaliar a reserva inotrópica e a capacidade funcional da paciente, o que contribuirá para orientar a decisão terapêutica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "8a114a62dda70dc5ba59f12d5e5a314cd0f08e985ba90d0d74aed1102eac435e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 70 anos de idade, portadora de hipertensão arterial, procurou a emergência médica por apresentar dor torácica intensa, de caráter lancinante, localizada na parede anterior do tórax e com irradiação para a região cervical, iniciada havia cerca de duas horas e sem alívio com analgésicos usuais. Ela negou comorbidades. No exame físico, encontrava-se sudorética, sem cianose, com SatO2 de 94% em ar ambiente, pressão arterial de 196 mmHg × 118 mmHg e frequência cardíaca de 90 bpm. A ausculta cardíaca revelou ritmo regular em dois tempos, com sopro diastólico de baixa intensidade (1+/4), auscultado no segundo espaço intercostal direito, junto à borda esternal. Os níveis de troponina ultrassensível estavam dentro da normalidade. O eletrocardiograma realizado no atendimento é apresentado a seguir.",
+   "enunciado": "Considerando esse quadro clínico hipotético, julgue os itens subsequentes.\n\nNa chegada da paciente à emergência, deveriam ter sido administrados ácido acetilsalicílico e heparina não fracionada, deixando-se o segundo antiagregante plaquetário (inibidor do P2Y12) para momento posterior, após a definição da anatomia coronariana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "be5ea24d9fd1540ac2430e8fab4443328c1d130ff008eceb215609e5f9097842",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 70 anos de idade, portadora de hipertensão arterial, procurou a emergência médica por apresentar dor torácica intensa, de caráter lancinante, localizada na parede anterior do tórax e com irradiação para a região cervical, iniciada havia cerca de duas horas e sem alívio com analgésicos usuais. Ela negou comorbidades. No exame físico, encontrava-se sudorética, sem cianose, com SatO2 de 94% em ar ambiente, pressão arterial de 196 mmHg × 118 mmHg e frequência cardíaca de 90 bpm. A ausculta cardíaca revelou ritmo regular em dois tempos, com sopro diastólico de baixa intensidade (1+/4), auscultado no segundo espaço intercostal direito, junto à borda esternal. Os níveis de troponina ultrassensível estavam dentro da normalidade. O eletrocardiograma realizado no atendimento é apresentado a seguir.",
+   "enunciado": "Considerando esse quadro clínico hipotético, julgue os itens subsequentes.\n\nO mecanismo fisiopatológico mais provável nesse caso consiste na instabilização e ruptura de uma placa aterosclerótica, com subsequente formação de um trombo oclusivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "a176b5e67c7c9ab85ed4ca35ab5136aea472abd69ac8d58b876e8bb0d9ae2a49",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Uma paciente de 70 anos de idade, portadora de hipertensão arterial, procurou a emergência médica por apresentar dor torácica intensa, de caráter lancinante, localizada na parede anterior do tórax e com irradiação para a região cervical, iniciada havia cerca de duas horas e sem alívio com analgésicos usuais. Ela negou comorbidades. No exame físico, encontrava-se sudorética, sem cianose, com SatO2 de 94% em ar ambiente, pressão arterial de 196 mmHg × 118 mmHg e frequência cardíaca de 90 bpm. A ausculta cardíaca revelou ritmo regular em dois tempos, com sopro diastólico de baixa intensidade (1+/4), auscultado no segundo espaço intercostal direito, junto à borda esternal. Os níveis de troponina ultrassensível estavam dentro da normalidade. O eletrocardiograma realizado no atendimento é apresentado a seguir.",
+   "enunciado": "Considerando esse quadro clínico hipotético, julgue os itens subsequentes.\n\nRecomenda-se a administração intravenosa de metoprolol na paciente, com o objetivo de reduzir a pressão arterial sistólica para valores inferiores a 120 mmHg.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "2a0b4b179c1eb9047cdab19dbf6793389de952cddce73969399f92def64a06bc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 70 anos de idade, hipertenso e ex-tabagista (30 maços/ano), foi admitido no pronto-socorro de um hospital terciário, com quadro de dor torácica súbita havia cerca de três horas. A dor havia se iniciado em repouso, era mal localizada, descrita como opressiva e acompanhada de dispneia intensa. Durante o trajeto até o hospital, o paciente havia apresentado um episódio de síncope sem pródromos, com recuperação espontânea em poucos minutos, sem liberação esfincteriana e sem período pós-ictal. Segundo ele, tinha passado por cirurgia ortopédica para artroplastia de quadril direito havia duas semanas. Relatou também dor e aumento de volume na panturrilha direita havia três dias. Negou febre, tosse produtiva ou hemoptise. Estava em uso somente de anlodipino 5 mg ao dia. No exame físico na admissão, encontrava-se dispneico e ansioso. Apresentava frequência cardíaca de 101 bpm, frequência respiratória de 30 irpm, SatO2 de 89% em ar ambiente e pressão arterial de 88 mmHg × 58 mmHg. A ausculta pulmonar mostrou murmúrio vesicular globalmente diminuído, sem estertores significativos. Observou-se turgência jugular a 45°, além de edema assimétrico em membro inferior direito, com aumento de circunferência da panturrilha, dor à palpação profunda e discreta hiperemia local. O eletrocardiograma realizado na admissão é apresentado a seguir. A concentração de troponina ultrassensível era de 20 ng/L (valor de referência < 14 ng/L) e de BNP era de 650 pg/mL (valor de referência < 100 pg/mL). Os exames laboratoriais de rotina não revelaram anormalidades.",
+   "enunciado": "Tendo como referência o quadro clínico hipotético descrito, julgue os itens subsecutivos.\n\nNesse contexto clínico, indica-se a realização de angiotomografia computadorizada das artérias pulmonares, para confirmação diagnóstica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "375403ed9e4913d47b1dc8d27b5f361a104e277ae26dbd3f56601b699856aa44",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 70 anos de idade, hipertenso e ex-tabagista (30 maços/ano), foi admitido no pronto-socorro de um hospital terciário, com quadro de dor torácica súbita havia cerca de três horas. A dor havia se iniciado em repouso, era mal localizada, descrita como opressiva e acompanhada de dispneia intensa. Durante o trajeto até o hospital, o paciente havia apresentado um episódio de síncope sem pródromos, com recuperação espontânea em poucos minutos, sem liberação esfincteriana e sem período pós-ictal. Segundo ele, tinha passado por cirurgia ortopédica para artroplastia de quadril direito havia duas semanas. Relatou também dor e aumento de volume na panturrilha direita havia três dias. Negou febre, tosse produtiva ou hemoptise. Estava em uso somente de anlodipino 5 mg ao dia. No exame físico na admissão, encontrava-se dispneico e ansioso. Apresentava frequência cardíaca de 101 bpm, frequência respiratória de 30 irpm, SatO2 de 89% em ar ambiente e pressão arterial de 88 mmHg × 58 mmHg. A ausculta pulmonar mostrou murmúrio vesicular globalmente diminuído, sem estertores significativos. Observou-se turgência jugular a 45°, além de edema assimétrico em membro inferior direito, com aumento de circunferência da panturrilha, dor à palpação profunda e discreta hiperemia local. O eletrocardiograma realizado na admissão é apresentado a seguir. A concentração de troponina ultrassensível era de 20 ng/L (valor de referência < 14 ng/L) e de BNP era de 650 pg/mL (valor de referência < 100 pg/mL). Os exames laboratoriais de rotina não revelaram anormalidades.",
+   "enunciado": "Tendo como referência o quadro clínico hipotético descrito, julgue os itens subsecutivos.\n\nEspera-se que a ecocardiografia com doppler evidencie sinais de disfunção do ventrículo direito associados a aumento da pressão na artéria pulmonar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "7961b0bc97bef130fe340eca4607b858e821f835a65987a646cead582d22764a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": "Um paciente de 70 anos de idade, hipertenso e ex-tabagista (30 maços/ano), foi admitido no pronto-socorro de um hospital terciário, com quadro de dor torácica súbita havia cerca de três horas. A dor havia se iniciado em repouso, era mal localizada, descrita como opressiva e acompanhada de dispneia intensa. Durante o trajeto até o hospital, o paciente havia apresentado um episódio de síncope sem pródromos, com recuperação espontânea em poucos minutos, sem liberação esfincteriana e sem período pós-ictal. Segundo ele, tinha passado por cirurgia ortopédica para artroplastia de quadril direito havia duas semanas. Relatou também dor e aumento de volume na panturrilha direita havia três dias. Negou febre, tosse produtiva ou hemoptise. Estava em uso somente de anlodipino 5 mg ao dia. No exame físico na admissão, encontrava-se dispneico e ansioso. Apresentava frequência cardíaca de 101 bpm, frequência respiratória de 30 irpm, SatO2 de 89% em ar ambiente e pressão arterial de 88 mmHg × 58 mmHg. A ausculta pulmonar mostrou murmúrio vesicular globalmente diminuído, sem estertores significativos. Observou-se turgência jugular a 45°, além de edema assimétrico em membro inferior direito, com aumento de circunferência da panturrilha, dor à palpação profunda e discreta hiperemia local. O eletrocardiograma realizado na admissão é apresentado a seguir. A concentração de troponina ultrassensível era de 20 ng/L (valor de referência < 14 ng/L) e de BNP era de 650 pg/mL (valor de referência < 100 pg/mL). Os exames laboratoriais de rotina não revelaram anormalidades.",
+   "enunciado": "Tendo como referência o quadro clínico hipotético descrito, julgue os itens subsecutivos.\n\nNesse caso, é adequado iniciar o uso de heparina de baixo peso molecular por via endovenosa enquanto se aguarda a confirmação diagnóstica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 73,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "9e6b7db5cfc3510a55bf8cc8320bd6af721d51a1ae4b866bdf3fa8cae516ee66",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 13 (tce_rn_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de doenças pulmonares, julgue os itens a seguir.\n\nA ocorrência de infarto pulmonar geralmente indica um quadro de embolia pulmonar de média a grande monta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/TCE_RN_25/arquivos/931EF7082A6A12E0E882CAD17C817E209E700351DC562D6CC2037E0AD8CBAF5B.pdf",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 13",
+     "certame": "tce_rn_25"
+    }
+   ]
+  }
+ ]
+}

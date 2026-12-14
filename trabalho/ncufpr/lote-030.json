@@ -1,0 +1,1847 @@
+{
+ "lote": "lote-030",
+ "provas": {
+  "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf": {
+   "cargo": "Gestor da Informação",
+   "ano": 2022,
+   "orgao": "Alm. Tamandaré"
+  },
+  "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf": {
+   "cargo": "Gestor de Tecnologia da Informação",
+   "ano": 2022,
+   "orgao": "Alm. Tamandaré"
+  },
+  "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/126.pdf": {
+   "cargo": "Médico Clínico Geral 20 horas",
+   "ano": 2022,
+   "orgao": "Alm. Tamandaré"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "168eab164ffa074af51fbead845f4af1589b4eb1e81325370472e97c2add94be",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nSegundo Sharda, Delen e Turban (2019), o termo BI foi cunhado pelo Gaertner Group nos anos 90, mas o conceito é mais antigo com raízes que remontam aos sistemas de informação geradores de relatórios dos anos 70. Os autores mencionam ainda que um sistema de BI apresenta quatro componentes principais: ferramentas de análise de negócios, datawarehouse (DW), BPM e interface com usuário, não necessariamente nesta ordem.\n\n(SHARDA, Ramesh; DELEN, Dursun; TURBAN, Efraim. Business intelligence e análise de dados para a gestão do negócio. Porto Alegre: Bookman, 2019.)\n\nSobre a arquitetura de Business Intelligence (BI) em alto nível e funcionalidades relacionadas, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dashboard é um exemplo de ferramenta de análise de negócios."
+    },
+    {
+     "letra": "B",
+     "texto": "O BI também é conhecimento por sistema de processamento de transações online (OLTP)."
+    },
+    {
+     "letra": "C",
+     "texto": "A arquitetura dos sistemas OLTP é eficiente para relatórios, consultas e análises ad hoc para usuário finais."
+    },
+    {
+     "letra": "D",
+     "texto": "Os aspectos de segurança relacionados às arquiteturas propostas de BI inviabilizam a integração com outros sistemas, tais como bases de dados operacionais e sistemas legados."
+    },
+    {
+     "letra": "E",
+     "texto": "O quadro referencial proposto pelo Gaertner Group para planejamento de um BI decompõe planejamento e execução em componentes de negócio, organização, funcionalidade e infraestrutura."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 21,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "668c3e8398030454672b80c06bb57fde24e499981be759c938da16d00ba50e0d",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nO SEBRAE de Alagoas menciona que a análise dos dados é “um raio-X da organização, tanto no ambiente interno, quanto no externo”. Complementa afirmando que “por meio de indicadores que façam sentido para seu negócio é possível avaliar as mais diversas esferas do negócio.” e que a análise de dados extrapola “os limites do setor de Tecnologia da Informação e gera suporte para as áreas de Recursos Humanos, Logística, Vendas, Compras, Marketing, Financeiro e outros.”. Embora a proposta de valor dos dados seja inegável, os dados precisam obedecer a alguns parâmetros básicos de usabilidade e qualidade. Segundo Sharda, Delen e Turban (2019), “nem todos os dados são úteis para todas as tarefas”. Em outras palavras, os dados precisam “corresponder (cumprir com as especificações adequadas) às tarefas para a qual visa ser usado”. Em essência, os dados precisam estar prontos (ou ainda preparados) para o uso em análise de dados.\n\n(SEBRAE ALAGOAS. Importância da análise de dados. Disponível em: https://blog.sebraealagoas.com.br/gestao/importancia-da-analise-de-dados/. Acesso em: 06 mar. 2022; e SHARDA, Ramesh; DELEN, Dursun; TURBAN, Efraim. Business intelligence e análise de dados para a gestão do negócio. Porto Alegre: Bookman, 2019.)\n\nA respeito da natureza, características e pré-processamento de dados, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Validade dos dados é o termo utilizado para descrever correspondência/descompasso entre os valores reais e os esperados para uma determinada variável."
+    },
+    {
+     "letra": "B",
+     "texto": "Acessibilidade aos dados significa que os dados foram coletados e combinados/fundidos com precisão."
+    },
+    {
+     "letra": "C",
+     "texto": "Segurança e privacidade dos dados significam que os dados estão corretos e adequados para o problema de análise de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "Normalização de dados para identificar os valores discrepantes nos dados com técnicas estatísticas simples é uma subtarefa da tarefa de redução de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "A tarefa de pré-processamento de consolidação de dados trata de derivar variáveis novas e mais informativas a partir das já existentes, usando ampla gama de funções matemáticas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "2fca9002a67df06e511cacea46a8ebc6a5e5e02dced4d33c3736bfa32ff98937",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nCastro e Ferrari (2016), na obra Introdução à Mineração de Dados, explicam que uma anomalia (outlier) é um objeto que difere do padrão normal esperado, ou ainda, “um objeto que se diferencia substancialmente de outros objetos da mesma amostra ou grupo”. Os autores mencionam que a detecção de anomalias tem sido usada “há séculos para detectar e, quando apropriado, executar alguma tomada de decisão sobre objetos anômalos da base de dados”. Várias nomenclaturas são usadas quase indistintamente para detecção de anomalias, como detecção de novidades, detecção de ruídos, detecção de desvios, detecção de falhas, detecção de exceções e mineração de exceções.\n\n(CASTRO, Leandro Nunes de; FERRARI, Daniel Gomes. Introdução à mineração de dados: conceitos básicos, algoritmos e aplicações. São Paulo: Saraiva, 2016.)\n\nA respeito da análise de anomalias (outliers), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma anomalia representa um erro ou ruído que descaracteriza um valor ou uma classe bem definida, de ocorrência indesejada, e reside fora de agrupamentos ou classes típicas."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma possível aplicação de detecção de outliers é o monitoramento de atividade com a finalidade de identificação de acesso não permitido a redes de computadores e ambientes diversos."
+    },
+    {
+     "letra": "C",
+     "texto": "A tarefa de detecção de anomalias é um caso particular de problema de classificação binária e o custo da não detecção de uma anomalia é normalmente maior do que o de identificar um objeto normal como uma anomalia."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma possível aplicação de detecção de outliers são os diagnósticos de faltas, que tratam do monitoramento do desempenho de redes de comunicação para identificação de gargalos."
+    },
+    {
+     "letra": "E",
+     "texto": "Um método algorítmico comum para detecção de anomalias são os algoritmos genéticos – ferramentas de processamento de informação inspiradas na natureza humana que assumem valores que variam em graus de pertinência entre 0 e 1."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "be270ef080ec953f5f0fcaf5c9b737f5b27692b0a7f7581cc459be7ada7bd76a",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nAs funcionalidades da mineração de dados são usadas para especificar os tipos de informações a serem obtidas nas tarefas de mineração e podem ser classificadas em duas: descritivas e preditivas. Em muitos casos, o usuário não tem ideia do tipo de conhecimento contido nos dados ou como usá-lo para gerar modelos, tornando importante a capacidade das ferramentas de mineração em encontrar diferentes tipos de conhecimento. O tipo de aprendizagem, por sua vez, pode ser supervisionado ou não supervisionado.\n\n(CASTRO, Leandro Nunes de; FERRARI, Daniel Gomes. Introdução à mineração de dados: conceitos básicos, algoritmos e aplicações. São Paulo: Saraiva, 2016.)\n\nSobre as tarefas e métodos de mineração de dados, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A tarefa de agrupamento, a exemplo do método K-Means, é do tipo de aprendizagem supervisionada."
+    },
+    {
+     "letra": "B",
+     "texto": "A tarefa de descoberta de regras de associações, a exemplo do método APRIORI, é considerada preditiva."
+    },
+    {
+     "letra": "C",
+     "texto": "Os métodos de regras de decisões, a exemplo do método PRISM, são considerados preditivos."
+    },
+    {
+     "letra": "D",
+     "texto": "A tarefa de regressão, a exemplo de métodos de regressão logística, é considerada descritiva."
+    },
+    {
+     "letra": "E",
+     "texto": "A tarefa de classificação, a exemplo dos métodos de redes neurais artificiais, é considerada descritiva."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "df91696e582ed999cece5bb308f8ba0532334e384a6523c8185d3c84e9cbb5fb",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nEm análise de dados, muitos problemas práticos possuem registros históricos relacionando situações específicas com determinados resultados. Por exemplo, as administradoras de cartões de crédito que possuem registros de transações, incluindo as regulares e as fraudulentas, as montadoras que sabem o histórico de compras de um determinado veículo discriminado por país, estado, cidade e até perfil de cliente, as empresas distribuidoras de canais por assinatura que conseguem relacionar perfil do cliente com os seriados consumidos e vários outros exemplos. Nestas situações nas quais cada registro possui um rótulo de classe ou um valor de saída associado que representa o resultado histórico de registros passados, “o objetivo da análise é, quase invariavelmente, construir um modelo que possa ser usado para predizer qual seria essa saída para novos registros, ou seja, registros cuja classe ou valor de saída são desconhecidos”.\n\n(CASTRO, Leandro Nunes de; FERRARI, Daniel Gomes. Introdução à mineração de dados: conceitos básicos, algoritmos e aplicações. São Paulo: Saraiva, 2016.)\n\nA respeito de análise e mineração de dados, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma árvore de decisão (decision tree) é uma estrutura na qual cada nó interno corresponde a um valor possível no atributo meta ou classe, cada ramo representa um teste de um atributo e os nós folhas representam os resultados de um teste."
+    },
+    {
+     "letra": "B",
+     "texto": "Os métodos de descoberta de regras de associação têm sua saída avaliada quanto ao desempenho por meio de cálculos de erros entre a saída fornecida pelo modelo e a saída desejada."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma forma de apresentar o desempenho de um algoritmo de agrupamento é construindo uma matriz que relaciona as classes desejadas com as classes preditas (matriz de confusão, matriz de contingência ou matriz de erro)."
+    },
+    {
+     "letra": "D",
+     "texto": "No cálculo convencional da acurácia, considera-se o custo de uma decisão incorreta, por parte do classificador, utilizando-se ponderação da importância de cada classe predita."
+    },
+    {
+     "letra": "E",
+     "texto": "A validação cruzada particiona a base de dados em conjuntos de treinamento e teste de modo que os dados de treinamento sejam usados para ajustar os parâmetros livres do modelo e os de teste para estimar a generalização do modelo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "d9c3da286a7671b2978e440d5887d8e3527eb0612766ab190a1b244df0045819",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto\n\nO Conarq publicou em 2009 o e-Arq Brasil, Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos por meio de um “conjunto de procedimentos e operações técnicas, característico do sistema de gestão arquivística de documentos, processado por computador”.\n\n(BRASIL. e-ARQ Brasil: modelo de requisitos para sistemas informatizados de gestão arquivística de documentos. Disponível em: https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/earqbrasil_model_requisitos_2009.pdf. Acesso em: 06 mar. 2022.)\n\nSobre a gestão arquivística de documentos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na idade tradicional, os documentos que estão em curso são conservados nos locais onde foram produzidos sob a responsabilidade do órgão produtor."
+    },
+    {
+     "letra": "B",
+     "texto": "A gestão arquivística de documentos compreende: definição da política arquivística, designação de responsabilidades, planejamento do programa de gestão e implantação do programa de gestão."
+    },
+    {
+     "letra": "C",
+     "texto": "O documento arquivístico caracteriza-se pela unicidade, ou seja, pelas relações que mantém com os demais documentos do órgão ou entidade e que refletem suas funções e atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "Um documento arquivístico é dito único quando pode ser localizado, recuperado, apresentado e interpretado."
+    },
+    {
+     "letra": "E",
+     "texto": "Um documento arquivístico orgânico é aquele que é o que diz ser, independentemente de se tratar de minuta, original ou cópia, e que é livre de adulterações ou qualquer outro tipo de corrupção."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "7280d196cc3d3a6684de36e5f56df13da86da3c51f31cff2601b8f722946d5c0",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o Modelo de Requisitos para Sistemas Informatizados de Gestão Arquivística de Documentos (SIGAD), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um SIGAD pode conter documentos arquivísticos dos tipos pdf, mp3 ou mp4, considerando os critérios de segurança adotados, com vistas a coibir alterações não autorizadas nesses documentos."
+    },
+    {
+     "letra": "B",
+     "texto": "Segundo as diretrizes de digitalização de documentos de arquivo, a institucionalização de uma Unidade Técnica de Digitalização (UTD) pode ser realizada com recursos próprios da instituição desde que conte com equipe qualificada, espaço físico, equipamentos especializados e infraestrutura computacional exclusivamente da instituição produtora."
+    },
+    {
+     "letra": "C",
+     "texto": "Para a instituição que deseja adotar os procedimentos de digitalização, é suficiente a adoção de um plano de classificação de documento arquivísticos (PCDA) e tabela de temporalidade de documentos arquivísticos (TTDA)."
+    },
+    {
+     "letra": "D",
+     "texto": "As recomendações gerais para gestão arquivística de documentos mencionam que a digitalização de fotografias, cartazes, plantas e mapas deve ser feita para o formato JPG ou GIF, compatíveis com o PAdES."
+    },
+    {
+     "letra": "E",
+     "texto": "Os formatos de arquivos padronizados são aqueles cujas especificações são definidas por uma organização que mantém seus direitos, sendo o uso desses arquivos gratuito ou não (p.ex.: .pdf, .jpeg, .doc e .gif)."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "35de746588717a4533f65bfd956a75cb584ac376dbfe09df8fe44dcab390ac8f",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nSegundo o portal do Comitê executivo de Governo Eletrônico que definiu em 2018 os Padrões de Interoperabilidade de Governo Eletrônico – ePING, a interoperabilidade pode ser entendida como uma “característica que se refere à capacidade de diversos sistemas e organizações trabalharem em conjunto (interoperar) de modo a garantir que pessoas, organizações e sistemas computacionais interajam para trocar informações de maneira eficaz e eficiente”. O portal menciona ainda que a arquitetura ePING define “um conjunto mínimo de premissas, políticas e especificações técnicas que regulamentam a utilização da Tecnologia de Informação e Comunicação (TIC) na interoperabilidade de serviços de Governo Eletrônico, estabelecendo as condições de interação com os demais Poderes e esferas de governo e com a sociedade em geral”.\n\n(BRASIL. Comitê Executivo de Governo Eletrônico. Padrões de interoperabilidade de governo eletrônico – ePING. 2018. Disponível em: http://eping.governoeletronico.gov.br. Acesso em: 02 fev. 2022.)\n\nA respeito dos Padrões de Interoperabilidade de Governo Eletrônico – ePING, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Lei de Acesso à Informação (LAI) prevê que o acesso é regra e o sigilo constitui uma exceção, reforçando o uso da interoperabilidade na busca pela publicidade dos dados."
+    },
+    {
+     "letra": "B",
+     "texto": "Para os propósitos de interoperabilidade, a ePING define que serão adotados nas especificações técnicas os padrões abertos, não sendo aceitos os padrões proprietários."
+    },
+    {
+     "letra": "C",
+     "texto": "A dimensão organizacional da ePING prevê o desenvolvimento e adoção de uma política de disseminação de dados e informações visando a facilitar o cruzamento de dados de diferentes fontes de informação, quando da sua utilização por outras organizações."
+    },
+    {
+     "letra": "D",
+     "texto": "Com a finalidade de organizar as definições dos padrões, a arquitetura ePING foi segmentada em três partes: técnica, semântica e organizacional."
+    },
+    {
+     "letra": "E",
+     "texto": "As especificações técnicas da ePING são classificadas em três níveis de situações que caracterizam o grau de aderência às organizações: segurança, inteligência e áreas de integração para governo eletrônico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "4346f91c115ad3a8b29b1af284e8a7a0a2c39713d0e167c6222c67d258973f92",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte texto:\n\nLillian Pierson, na obra Data Science para Leigos (2019), aponta que muitas pessoas ainda acreditam que apenas grandes organizações e com recursos financeiros utilizam ciência de dados para otimização de seus negócios. Na sequência, a autora esclarece que a proliferação de dados criou demanda por informações de forma que todas as organizações reconhecem que estão inseridas em tal ambiente competitivo que a habilidade de se trabalhar com os dados é essencial e indispensável em praticamente toda linha de negócio. (PIERSON, Lillian. Data science para leigos. Rio de Janeiro: Alta Books, 2019.)\n\nA respeito de ciência de dados, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os sistemas de informações geográficas são excelentes para previsões astrológicas, mas perdem precisão quando trabalham com coordenadas e outros dados espaciais."
+    },
+    {
+     "letra": "B",
+     "texto": "O NumPy é um pacote para linguagem R para visualização de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "A principal finalidade de um banco de dados espacial é a manipulação de atributos e localização de um determinado recurso, principalmente os externos ao planeta Terra."
+    },
+    {
+     "letra": "D",
+     "texto": "O Knime tem sido muito utilizado por ser um pacote para R que viabiliza a integração de funcionalidades do R com Python e Excel."
+    },
+    {
+     "letra": "E",
+     "texto": "A Internet das Coisas (IoT) é uma rede de dispositivos conectados que utilizam a internet para se comunicar."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 29,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "613e11d3192cf1e336b45cf0aa1d96488113c866e919b6507c76ba9c29f59838",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os procedimentos comuns utilizados para criações, identificações e procedimentos inerentes à prática de falsificação de documentos em processos eletrônicos, considere as seguintes afirmativas:\n\n1. Um método utilizado para detectar falsificações em imagens é a análise de ampliação delas e detalhado exame pixel a pixel na busca por irregularidades que indiquem a inserção de imagem sobreposta ou alterações. 2. Documentos digitais podem ser nato digitais ou convertidos de formato físico para formato digital. 3. Documentos digitais podem ser divididos entre aqueles com grafismo manual e aqueles que não possuem esta caraterística. 4. A lei que instituiu o processo “eletrônico” ou “digital” no Brasil estabelece que os documentos com grafismo manual não podem ser juntados aos processos eletrônicos.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 4 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente as afirmativas 1 e 2 são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 3 e 4 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1, 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "d280398fdc61d16f1512977d68d603dcf3b608162d2ffd61310f007cfb47a9ef",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a segurança de tecnologia da informação, com base na ISO/IEC 27002, norma internacional que estabelece as melhores práticas para apoiar a implantação do Sistema de Gestão de Segurança da Informação (SGSI) nas organizações, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O conceito de disponibilidade busca prevenir a divulgação intencional ou não intencional do conteúdo de uma mensagem."
+    },
+    {
+     "letra": "B",
+     "texto": "A integridade refere-se aos limites em termos de quem pode obter que tipo de informação."
+    },
+    {
+     "letra": "C",
+     "texto": "A gestão da informação descreve os meios pelos quais uma organização eficientemente planeja, coleta, organiza, usa, controla, dissemina e descarta sua informação."
+    },
+    {
+     "letra": "D",
+     "texto": "No Controle de Acesso Baseado em Reivindicações, o dono dos dados e os usuários individuais são capazes de definir qual acesso será permitido aos seus dados, independentemente da política, ao seu critério."
+    },
+    {
+     "letra": "E",
+     "texto": "No Controle de Acesso Baseado na Função (Role-Based Access Control – RBAC), as permissões são derivadas de uma política e os donos e usuários podem permitir acesso a outros dentro do definido nessa política."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "e93cd886db4c9c8b00522d93311647fb0bc8283c6a5588d5533a9e2e6d3d7448",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo site da ABNT, “Norma é o documento estabelecido por consenso e aprovado por um organismo reconhecido, que fornece regras, diretrizes ou características mínimas para atividades ou para seus resultados, visando à obtenção de um grau ótimo de ordenação em um dado contexto”. Com base nas normas NBR 6021, NBR 6023, NBR 6028 e NBR 10520 atualizadas, considere as seguintes afirmativas:\n\n1. A referência de coleção de publicação periódica apresenta como elementos essenciais: título, subtítulo (se houver), local de publicação, editora, datas de início e de encerramento da publicação (se houver), e ISSN (se houver). 2. A NBR 6023 estabelece que, para documentos online, além dos elementos essenciais e complementares, deve-se registrar o endereço eletrônico, precedido da expressão Disponível em:, e a data de acesso, precedida da expressão Acesso em:. 3. A NBR 6028 menciona que o resumo informativo apresenta os pontos principais do documento sem apresentar detalhamentos, como dados qualitativos e quantitativos, e que, de modo geral, não dispensa a consulta ao original. 4. A NBR 6021 menciona que um dos elementos da primeira capa é o número padrão internacional para publicações seriadas (ISSN), colocado no canto superior direito, conforme a ABNT NBR 10525.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 2 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente as afirmativas 1 e 3 são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 3 e 4 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1, 2 e 4 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "94d35ffe84f5e2d08e6de016aa99002d924b098a00f1099e284da96355ff2667",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas normas NBR 6021, NBR 6023, NBR 6028 e NBR 10520 atualizadas, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A NBR 6023 menciona que, quando uma obra apresenta quatro ou mais autores, convém indicar todos, sendo permitido que se indique apenas o primeiro, seguido da expressão et al."
+    },
+    {
+     "letra": "B",
+     "texto": "A NBR 10520 estabelece que as citações diretas, no texto, de até três linhas, devem estar contidas entre parênteses."
+    },
+    {
+     "letra": "C",
+     "texto": "A NBR 6023 estabelece que os elementos essenciais para livro e/ou folheto são: autor, título, subtítulo (se houver), editora, local, edição (se houver) e data de publicação."
+    },
+    {
+     "letra": "D",
+     "texto": "A NBR 6021 menciona que, quando a publicação comportar lombada, deve conter os elementos na seguinte ordem: logomarca da editora, título da publicação e indicações numéricas de volume, número e data do fascículo."
+    },
+    {
+     "letra": "E",
+     "texto": "As citações indiretas devem especificar no texto a(s) páginas, volume(s), tomo(s) ou seção(ões) da fonte consultada, seguidos de data, separado(s) por vírgula e precedido(s) pelo termo que o(s) caracteriza, de forma abreviada."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "7b6fa881bf030f4f1eb2867d8ccf7169cab8fbdd1cc590c8b35308498c1c36c1",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O modelo denominado “Espiral do Conhecimento de Nonaka e Takeuchi” é composto pelas seguintes etapas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Planejamento, execução, avaliação e adaptação."
+    },
+    {
+     "letra": "B",
+     "texto": "Socialização, externalização, combinação e internalização."
+    },
+    {
+     "letra": "C",
+     "texto": "Análise, projeto, codificação, testes e implantação."
+    },
+    {
+     "letra": "D",
+     "texto": "Teste, avaliação e refatoração."
+    },
+    {
+     "letra": "E",
+     "texto": "Problematização, aprendizado, prototipação, avaliação e institucionalização."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "8ee2e65e339ab65b4e850fc1330a338649134dc8d034194c9f773f36e8c9f6bf",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os conhecimentos “tácito” e “explícito” são definidos na dimensão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "epistemológica."
+    },
+    {
+     "letra": "B",
+     "texto": "científica."
+    },
+    {
+     "letra": "C",
+     "texto": "ontológica."
+    },
+    {
+     "letra": "D",
+     "texto": "funcional."
+    },
+    {
+     "letra": "E",
+     "texto": "administrativa."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "2d73a8612ce141bfa36afcbbcd5c857b7e89a38064b80597ca91345c193d4eb7",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre as técnicas de organização de disco, coletivamente chamadas de conjuntos redundantes de discos independentes (redundant arrays of independent disks – RAID), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As vantagens dos sistemas RAID apresentam um tradeoff, ou seja, é necessário escolher entre confiabilidade e desempenho."
+    },
+    {
+     "letra": "B",
+     "texto": "Os sistemas RAID aumentam a confiabilidade por meio da tecnologia de armazenagem mais tolerante à ação do tempo e de eventos elétricos e eletromagnéticos."
+    },
+    {
+     "letra": "C",
+     "texto": "O RAID nível 10 oferece redundância em nuvem para atingir confiabilidade máxima."
+    },
+    {
+     "letra": "D",
+     "texto": "A confiabilidade é alcançada pela redundância, informações extras que normalmente não são necessárias, mas que podem ser usadas em caso de falha para recriar a informação perdida."
+    },
+    {
+     "letra": "E",
+     "texto": "O RAID nível 10 é usado nas aplicações de alto desempenho em que a segurança dos dados não é crítica."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "3977f3df26d0d48108e2b373db9b2c13c7323cdd1857579ee195ad7f5a456de4",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre as técnicas de Web Mining, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Web Mining tem por objetivo aplicar técnicas estatísticas diretamente sobre textos."
+    },
+    {
+     "letra": "B",
+     "texto": "O processo de Web Mining depende da existência de uma ontologia de tarefa ou de domínio que permita entender como as pessoas escrevem sobre um determinado assunto quando visitam uma página de um sítio na internet."
+    },
+    {
+     "letra": "C",
+     "texto": "A análise de clickstreams é utilizada para conhecer a estratégia dos usuários até seu objetivo para saber se alguém estava perdido no site sem saber como chegar ao objetivo, ou para diferenciar as estratégias de usuários com perfis distintos."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma das principais dificuldades envolvidas no Web Mining é relacionar diferentes sessões de operação de um mesmo usuário para estabelecer seu perfil de uso."
+    },
+    {
+     "letra": "E",
+     "texto": "Estima-se que 80% das informações de uma companha estão contidos em documentos na internet, sendo essa uma das grandes motivações para a tecnologia de Web Mining."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "74560bcf61ec4a1c5bda2699db0d3fa724df0bd966cacf240b46771d9a0984bf",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os servidores virtuais representam os recursos virtuais de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acesso."
+    },
+    {
+     "letra": "B",
+     "texto": "conectividade e rede."
+    },
+    {
+     "letra": "C",
+     "texto": "governança de TI."
+    },
+    {
+     "letra": "D",
+     "texto": "armazenagem."
+    },
+    {
+     "letra": "E",
+     "texto": "processamento e memória."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "19f5c7e4bd4a143b0028fd6761d8dd31a61409d7ea786b744e057ba10a8db114",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do framework SCRUM, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O propósito principal do Product Owner é maximizar a produtividade da equipe, aplicando estratégias de medição de resultados atingidos e operando ações de correção/reorientação quando um desvio é identificado."
+    },
+    {
+     "letra": "B",
+     "texto": "A melhoria contínua é um princípio de projeto que pode ocorrer a qualquer momento, mas o evento principal para ela é a retrospectiva da sprint."
+    },
+    {
+     "letra": "C",
+     "texto": "Histórias são descritivos longos, completos e organizados que compreendem os requisitos que o projeto deve satisfazer."
+    },
+    {
+     "letra": "D",
+     "texto": "É durante a reunião diária (daily scrum) que o Scrum Master atribui resultados esperados de cada membro da equipe para assim determinar quais marcos de projeto pretende atingir dentro do cronograma."
+    },
+    {
+     "letra": "E",
+     "texto": "O backlog do produto é um checklist, o mais completo possível, criado no início do projeto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 39,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "ec7b29920dfa8efacd2c14e30b48d8319d0bf03d5412e8dd5c8a5ec6aa31eaab",
+   "cargos": [
+    "Gestor da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o processo de gestão de um projeto, podem ocorrer conflitos que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "servem como gatilhos que motivam a revisão do plano de projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "não existem se a gestão do projeto for realizada com excelência."
+    },
+    {
+     "letra": "C",
+     "texto": "devem ser esperados, mas não é a gestão de projetos que deve solucioná-los."
+    },
+    {
+     "letra": "D",
+     "texto": "fazem parte da rotina das empresas com culturas de gestão de projetos."
+    },
+    {
+     "letra": "E",
+     "texto": "têm mitigação prevista durante a elaboração do plano do projeto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/122.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "59f14de153beeec9aa58941bd1534c354ec861bba5e03df5f8e0dbc52e758b10",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O professor John von Neumann apresentou um projeto para arquitetura de um computador que é utilizado até os dias de hoje. A respeito desse modelo, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Possuía cinco partes básicas: memória; unidade de lógica e aritmética; unidade de controle; equipamento de entrada; equipamento de saída."
+    },
+    {
+     "letra": "B",
+     "texto": "Em computadores modernos, as unidades de lógica e aritmética, controle e memória, são combinadas em um único chip, denominado CPU (Central Processing Unit – Unidade Central de processamento)."
+    },
+    {
+     "letra": "C",
+     "texto": "Dentro da unidade de controle, há um registrador interno especial denominado acumulador."
+    },
+    {
+     "letra": "D",
+     "texto": "A unidade central de processamento (CPU – Central Processing Unit), em computadores modernos, agrupa a unidade de lógica e aritmética e a unidade de memória."
+    },
+    {
+     "letra": "E",
+     "texto": "Acumuladores na arquitetura de von Neumann estão localizados dentro da unidade de memória."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "72d483a30b1dbf74795d6a5acc5cda911af8b32f4eba146573ef0e4885250c6a",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A hierarquia de memória é uma solução tradicional para armazenar grandes quantidades de dados. Sobre essa hierarquia, considere a imagem e as afirmações abaixo:\n\n(Fonte: Andrew S. Tanenbaum; Todd Austin. Organização estruturada de computadores. 2013.)\n\n1. À medida que subimos na hierarquia, o tempo de acesso aumenta. 2. A capacidade de armazenagem aumenta à medida que descemos na hierarquia. 3. O número de bits por R$ (real) gasto aumenta descendo na hierarquia. 4. Discos magnéticos ou de estado sólido são comumente feitos de memória volátil.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 1 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente as afirmativas 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 3 e 4 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1, 2 e 4 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 22,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q22.png"
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ae1ce93c896b3b7a5be4941cfe51ba26d04499e2b95039b856f7705f473a6125",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as especificações de uma CPU (Central Processing Unit – Unidade Central de Processamento) descritas a seguir.\n\nLitografia: 14 nm Número de núcleos: 18 Número de threads: 36 Frequência baseada em processador: 3.00 GHz Cache: 24.75 MB Velocidade do barramento: 8 GT/s DMI3 TDP: 165 W\n\n(Disponível em: https://www.intel.com.br/content/www/br/pt/products/sku/198017/intel-core-i910980xe-extreme-edition-processor-24-75mcache-3-00- ghz/specifications.html.) Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um thread, ou thread de execução, é um termo de hardware para a sequência básica desordenada de instruções que pode ser passada ou processada por um único núcleo de CPU."
+    },
+    {
+     "letra": "B",
+     "texto": "Litografia refere-se à tecnologia de semicondutor usada para fabricar um circuito integrado; quanto maior a litografia, maior é o número de transistores no processador."
+    },
+    {
+     "letra": "C",
+     "texto": "A potência de design térmico (TDP) representa o consumo médio de energia e é apresentada em volts."
+    },
+    {
+     "letra": "D",
+     "texto": "A velocidade do barramento indicada de 8 GT/s DMI3 significa oito milhões de transferências por segundo."
+    },
+    {
+     "letra": "E",
+     "texto": "A frequência baseada em processador é o ponto operacional em que o TDP é definido e é medida em gigahertz (GHz), ou bilhões de ciclos por segundo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q23.png"
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "910e23e316674753d20b0123c0512ed4c7fc939412bb813f7881f847f0293733",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": "O texto a seguir é referência para as questões 24 e 25.\n\nDe acordo com Tanenbaum (2016), um impasse em sistemas operacionais (deadlock) ocorre em um conjunto de processos quando “cada processo no conjunto estiver esperando por um evento que apenas outro processo no conjunto pode causar”.\n\nA respeito de gerência de recursos, impasses em sistemas operacionais, tem-se os códigos abaixo nas situações (a), (b), (c) e (d):\n\n(Andrew S. Tanenbaum; Herbert Bos. Sistemas operacionais modernos. 2016.)",
+   "enunciado": "A respeito do assunto e dadas as situações e os códigos (a), (b), (c) e (d), considere as seguintes afirmativas:\n\n1. Código e situação (a) estão livres de impasse. 2. Código e situação (b) estão livres de impasse. 3. Código e situação (c) estão livres de impasse. 4. Código e situação (d) estão livres de impasse.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 3 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente as afirmativas 1 e 4 são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 2 e 4 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1, 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c0db36d2ac1d09b024b9fd04dc0eec5410b9253ee77d9c8c311f690ce5852ab8",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": "O texto a seguir é referência para as questões 24 e 25.\n\nDe acordo com Tanenbaum (2016), um impasse em sistemas operacionais (deadlock) ocorre em um conjunto de processos quando “cada processo no conjunto estiver esperando por um evento que apenas outro processo no conjunto pode causar”.\n\nA respeito de gerência de recursos, impasses em sistemas operacionais, tem-se os códigos abaixo nas situações (a), (b), (c) e (d):\n\n(Andrew S. Tanenbaum; Herbert Bos. Sistemas operacionais modernos. 2016.)",
+   "enunciado": "Sobre a ocorrência de um impasse (deadlock), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A execução é interrompida, resultando em falha de segmentação."
+    },
+    {
+     "letra": "B",
+     "texto": "A execução nunca acabará, resultando no bloqueio dos processos."
+    },
+    {
+     "letra": "C",
+     "texto": "A execução é interrompida, resultando em stack overflow (estouro de pilha)."
+    },
+    {
+     "letra": "D",
+     "texto": "A execução ocorrerá normalmente, apenas degradando o desempenho."
+    },
+    {
+     "letra": "E",
+     "texto": "A execução é interrompida, com a finalização de um processo pelo outro."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a726d865589e91f3df5554c03d36cc51877e18e1cdea4503f1c7c928b50bc917",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas operacionais, comumente, múltiplos processos estão competindo pela CPU. Em uma situação em que temos uma CPU disponível, é necessário escolher qual processo será executado em seguida. A parte do sistema operacional que realiza essa escolha é denominada escalonador, que utiliza um algoritmo de escalonamento. Sobre o tema, é correto afirmar que um algoritmo de escalonamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não preemptivo escolhe um processo e o deixa executar pelo tempo máximo fixado."
+    },
+    {
+     "letra": "B",
+     "texto": "preemptivo escolhe um processo para ser executado e permite que seja executado até que ele seja bloqueado (seja em E/S ou esperando por outro processo), ou libera voluntariamente a CPU."
+    },
+    {
+     "letra": "C",
+     "texto": "preemptivo escolhe um processo e o deixa executar pelo tempo máximo fixado."
+    },
+    {
+     "letra": "D",
+     "texto": "preemptivo não toma decisões quando ocorrem as interrupções, sendo exemplos de algoritmos preemptivos: FIFO (first in, first out) e Jobfirst (mais curto primeiro)."
+    },
+    {
+     "letra": "E",
+     "texto": "não preemptivo toma decisões quando ocorrem as interrupções, sendo exemplos de algoritmos não preemptivos: Round- Robin, escalonamento por prioridades, filas múltiplas e escalonamento por fração justa."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "f97dcca6e08b277111fec17bb3ea72349b4133469e4d8e130b32fec0e67fcb61",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Organização Internacional para Padronização (ISO – International Organization for Standardization) propôs que as redes de computadores fossem organizadas em camadas, definindo assim o modelo de Interconexão de Sistemas Abertos (OSI – Open Systems Interconnection) (ISO, 2012). As sete camadas do modelo OSI são, respectivamente em ordem de origem (a mais próxima do usuário primeiro):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aplicação, apresentação, sessão, transporte, rede, enlace e físico."
+    },
+    {
+     "letra": "B",
+     "texto": "Apresentação, aplicação, sessão, transporte, rede, enlace e físico."
+    },
+    {
+     "letra": "C",
+     "texto": "Aplicação, apresentação, sessão, rede, transporte, físico e enlace."
+    },
+    {
+     "letra": "D",
+     "texto": "Apresentação, aplicação, rede, sessão, transporte, enlace e físico."
+    },
+    {
+     "letra": "E",
+     "texto": "Aplicação, apresentação, rede, sessão, transporte, físico e enlace."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "30b4709fa6a33c6f06502b9911dcf4c0f8d9fdd4411d8ddb8c3b0120d66d61ce",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de DNS (Domain Name System – sistema de nomes de domínio) da internet, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O DNS é incapaz de traduzir nomes de hospedeiros para endereços IP."
+    },
+    {
+     "letra": "B",
+     "texto": "O DNS é um banco de dados distribuído, executado em uma hierarquia de servidores de DNS e um protocolo de camada de aplicação."
+    },
+    {
+     "letra": "C",
+     "texto": "Através do DNS, não é possível realizar distribuição de carga entre servidores replicados, tais como servidores web."
+    },
+    {
+     "letra": "D",
+     "texto": "A proteção contra falhas dos servidores de DNS ocorre por meio de replicação de dados entre todos os servidores em sua hierarquia."
+    },
+    {
+     "letra": "E",
+     "texto": "Através do DNS, não é possível permitir que um hospedeiro tenha um ou mais apelidos, ou seja, um nome canônico como: tamandare01.sul-brasil.com.br ter apelido de tamandare.com.br e www.tamandare.com.br."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "7fb9579a4fa3d918c253b1d20d254baa4fcf317fc591373c1a5b86527e266046",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um hospedeiro X deseja enviar a um hospedeiro Y um arquivo de 320 kbits, através de uma rede de comutação de circuitos. Todos os enlaces dessa rede usam TDM (time-division multiplexing – multiplexação por divisão de tempo) de 48 compartimentos e possuem taxa de 1,536 Mbits/s. O circuito fim a fim leva 300 milissegundos para ser ativado, antes que X possa começar a transmitir o arquivo. Em quanto tempo o arquivo será enviado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0,301 segundo."
+    },
+    {
+     "letra": "B",
+     "texto": "0,31 segundo."
+    },
+    {
+     "letra": "C",
+     "texto": "1,3 segundo."
+    },
+    {
+     "letra": "D",
+     "texto": "10,3 segundos."
+    },
+    {
+     "letra": "E",
+     "texto": "13 segundos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "edfd56a733a9bf845f3d433081ed468885fc3e0ae9181097af192fb65ca85269",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": "O texto a seguir é referência para as questões 30 e 31.\n\nEm redes de computadores, quando temos tráfego na rede, todos os dados devem passar por inspeção de segurança; logo, as informações podem ser registradas, descartadas ou transmitidas. Isso pode ser feito por mecanismos operacionais conhecidos como firewalls e sistemas de detecção de invasão (IDSs – Intrusion detection system).",
+   "enunciado": "Sobre firewalls, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Através dos firewalls, não é possível filtrar pacotes, aplicar filtros de estado e gateways de aplicação."
+    },
+    {
+     "letra": "B",
+     "texto": "Descartar todos os pacotes de saída para qualquer endereço IP atende a uma política de não permitir acesso exterior à Web."
+    },
+    {
+     "letra": "C",
+     "texto": "As regras do firewall são executadas em servidores com listas de controle de acesso, tendo cada interface do servidor sua própria lista em nível de hardware."
+    },
+    {
+     "letra": "D",
+     "texto": "Não é possível criar uma política de filtragem baseada na combinação de endereços IP e números de porta."
+    },
+    {
+     "letra": "E",
+     "texto": "É possível com firewalls de filtro de pacotes analisar o conteúdo de um pacote em nível de aplicação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "acfb18e2111e782b398c4b35da4485c2df9bcde084d61948559b27cdf8293fe4",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": "O texto a seguir é referência para as questões 30 e 31.\n\nEm redes de computadores, quando temos tráfego na rede, todos os dados devem passar por inspeção de segurança; logo, as informações podem ser registradas, descartadas ou transmitidas. Isso pode ser feito por mecanismos operacionais conhecidos como firewalls e sistemas de detecção de invasão (IDSs – Intrusion detection system).",
+   "enunciado": "Sobre sistemas de detecção de invasão (IDSs – intrusion detection system), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Baseiam-se em uma inspeção superficial dos pacotes, especializando-se como sensores para detecção de tráfego suspeito e abandono destes pacotes."
+    },
+    {
+     "letra": "B",
+     "texto": "Podem ser usados para detectar uma série de tipos de ataques, incluindo mapeamento de rede, varreduras de porta, varreduras de pilha TCP, ataques de DoS, ataques de inundação de largura de banda, worms, vírus, ataques de vulnerabilidade de OS e ataques de vulnerabilidade de aplicações."
+    },
+    {
+     "letra": "C",
+     "texto": "Sistemas IDS baseados em assinatura mantêm um banco de dados extenso de ataques de assinaturas, onde cada assinatura é um conjunto de regras relacionadas a uma atividade de invasão, não o mantendo assim cego a qualquer novo tipo de ataque."
+    },
+    {
+     "letra": "D",
+     "texto": "Sistemas IDS baseados em anomalias possuem um vasto banco de dados, entretanto, com registros do fluxo de pacotes que são estatisticamente incomuns, sendo completamente cego a novos ataques que ainda não foram registrados."
+    },
+    {
+     "letra": "E",
+     "texto": "Sistemas IDS podem demandar um volume de processamento significativo, pois realizam uma inspeção superficial dos pacotes."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "52e913fba0ae5f058f4847ce5ea75d5d860e9ef0c630193ba8314b42fb7b696d",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um amplo grupo de ameaças à segurança pode ser classificado como ataques de recusa de serviços (DoS – Denialof-Service). Na internet, esses ataques são extremamente comuns, com milhares deles ocorrendo todo ano. A respeito de ataques DoS, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ataques de inundação na largura de banda, em que o atacante envia um grande número de pacotes ao hospedeiro não são uma categoria de ataque DoS."
+    },
+    {
+     "letra": "B",
+     "texto": "Ataques de inundação na conexão, nos quais o atacante estabelece um grande número de conexões TCP semiabertas ou abertas no hospedeiro-alvo, não são uma categoria de ataque DoS."
+    },
+    {
+     "letra": "C",
+     "texto": "Ataques de vulnerabilidade são uma categoria de ataque DoS que envolve o envio de mensagens bem elaboradas, em uma sequência correta de pacotes, a uma aplicação vulnerável ou a um sistema operacional que está sendo executado em um hospedeiro direcionado, explorando a vulnerabilidade a fim de parar o serviço ou quebrar o sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "Ataques de envenenamento de DNS são uma categoria de ataques DoS em que o atacante envia muitas respostas falsas a um servidor de DNS, fazendo o DNS armazenar registros falsos em seu cache."
+    },
+    {
+     "letra": "E",
+     "texto": "Ataques do tipo man-in-the-middle (homem no meio) são uma categoria de ataques DoS em que o atacante intercepta os dados trocados entre os hospedeiros e realiza a alteração das informações."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ],
+   "figuras": [
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-2.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-3.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-4.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-5.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-6.png",
+    "figuras/ncufpr/ncufpr-ncufpr-tamandare2022-gestor-de-tecnologia-da-informacao-123-pdf-q32-7.png"
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b1ce105de2c7efe3e38f8191b425f38ae25b0611a4867f3e30b489c79027771a",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma operação muito comum em árvores é percorrê-la. Para isso, existem alguns métodos em pré-ordem (conhecida também como percurso em profundidade), em ordem (ou ordem simétrica) e em pós-ordem.\n\n(Aaron M. Tenenbaum; Yedidyah Langsam; Moshe J. Augenstein. Estruturas de dados usando C. 1995.)\n\nDiante do exposto, considere a árvore a seguir:\n\nAssinale a alternativa que apresenta o passeio em ordem dessa árvore.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A, B, D, G, C, E, H, I, F."
+    },
+    {
+     "letra": "B",
+     "texto": "G, D, B, H, I, E, F, C, A."
+    },
+    {
+     "letra": "C",
+     "texto": "D, G, B, A, H, E, I, C, F."
+    },
+    {
+     "letra": "D",
+     "texto": "A, B, C, D, E, F, G, H, I."
+    },
+    {
+     "letra": "E",
+     "texto": "G, H, I, D, E, F, B, C, A."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "dfc3a0e0a85b37d30d4cb4e6145529f7400b32a2f0e1df8e02e368ac1b1ffdb1",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o paradigma orientado a objetos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma classe é uma abstração base, a partir da qual os objetos são criados."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma classe é uma instância de um objeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Classes de um mesmo objeto diferenciam-se pelos valores de suas propriedades e de seus identificadores únicos."
+    },
+    {
+     "letra": "D",
+     "texto": "Herança é o relacionamento entre objetos, em que é possível reaproveitar atributos e métodos herdados."
+    },
+    {
+     "letra": "E",
+     "texto": "Um exemplo de polimorfismo pode ser observado quando há duas classes, sem herança, completamente distintas, em que ambas possuem um método com a mesma assinatura, de forma idêntica, mas com comportamentos diferentes."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "4985836969c583e5517dda429467f10c122a2090864da462b8dbb4bb949067b1",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O paradigma de programação funcionalista (ou funcional) tem como principal conceito de programação a abordagem das estruturas de dados do programa como funções matemáticas. A respeito do paradigma funcionalista, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Funções podem ser passadas como argumento e retornadas como resultado, mas não podem ser guardadas como valores em variáveis, tampouco armazenadas como componentes de estruturas de dados maiores."
+    },
+    {
+     "letra": "B",
+     "texto": "Ter funções como cidadãos de primeira classe em uma linguagem funcional implica não ser possível especificar um valor funcional sem dar um nome a ela."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma função anônima (lambda) é uma expressão funcional que não especifica a relação entre entrada e saída."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma diferença do paradigma funcional em relação à imperativa é o que costuma ser chamado de transparência referencial: cada parte do programa funcional sempre tem o mesmo resultado, independentemente do contexto em que ele se encontra."
+    },
+    {
+     "letra": "E",
+     "texto": "Em linguagens puramente funcionais, não é possível fazer uso da recursão, tampouco a recursão é recomendada em linguagens funcionais, por motivos de eficiência e de constantemente causar estouro de pilhas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "405a7ad31d59c9d93fae21a8c85db8292527e2e5af1fcc9ae16ea8df31daac72",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de aspectos e recursos da linguagem SQL (Structured Query Language, padrão SQL 1999), assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Linguagem de Manipulação de Dados (DML – Data Manipulation Language) é um subconjunto da SQL que suporta a criação, exclusão e modificação das definições das tabelas e visões."
+    },
+    {
+     "letra": "B",
+     "texto": "A SQL não provê mecanismos para controle de acesso dos usuários aos objetos de dados, tais como tabelas e visões."
+    },
+    {
+     "letra": "C",
+     "texto": "A Linguagem de Definição de Dados (DDL – Data Definition Language) é um subconjunto da SQL que permite que os usuários formulem consultas e insiram, excluam e modifiquem tuplas."
+    },
+    {
+     "letra": "D",
+     "texto": "Gatilhos e restrições de integridade avançadas são ações executadas pelo SGBD sempre que alterações no banco de dados satisfazem condições especificadas no gatilho."
+    },
+    {
+     "letra": "E",
+     "texto": "Recursos de orientação a objetos, consultas recursivas, consultas de apoio à decisão e gerenciamento de texto e de dados XML não são recursos nem aspectos da linguagem SQL."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "3f7cb125d72b94aaf51bf7623ac8e6b862d1387cc1463c6ec65c84ec582a05a1",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O framework Scrum sugere que seja utilizado o gráfico Burndown, representado na figura a seguir. Nele, o eixo vertical representa a quantidade de trabalho pendente (neste caso pontos de história de usuário), enquanto o eixo horizontal representa o tempo (em dias, nesse caso).\n\nBurndown Chart\n\n(Gomes F, A. Agile – Desenvolvimento de software com entregas frequentes e foco no valor de negócio. 2013.)\n\nSobre a situação representada no gráfico, considere as seguintes afirmativas:\n\n1. A equipe conseguiu cumprir o que foi planejado. 2. O sétimo dia é quando existe maior diferença entre o ideal e o realizado. 3. Entre o primeiro e segundo dias e entre o terceiro e quarto dias, nenhum trabalho foi realizado. 4. No quarto dia, há uma grande divergência entre o ideal e o realizado, sendo uma oportunidade para que o time possa discutir sobre o andamento do trabalho e estratégias para concluir as tarefas dentro do prazo esperado.\n\nAssinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente a afirmativa 4 é verdadeira."
+    },
+    {
+     "letra": "B",
+     "texto": "Somente as afirmativas 1 e 2 são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente as afirmativas 3 e 4 são verdadeiras."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente as afirmativas 1, 2 e 3 são verdadeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "As afirmativas 1, 2, 3 e 4 são verdadeiras."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "b009bdde292c786d589313d81d589725040ac99c7b8f0129ae4a555b5b44d77b",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre valores e princípios ágeis, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processos e ferramentas são mais valorizados do que o indivíduo e as interações."
+    },
+    {
+     "letra": "B",
+     "texto": "Software em funcionamento não é mais importante que uma documentação abrangente."
+    },
+    {
+     "letra": "C",
+     "texto": "A colaboração com o cliente não deve ser priorizada sobre a negociação de contratos."
+    },
+    {
+     "letra": "D",
+     "texto": "Planejamento pré-estabelecido deve ser priorizado acima da capacidade de responder a mudanças."
+    },
+    {
+     "letra": "E",
+     "texto": "É essencial manter a simplicidade – a arte de maximizar a quantidade de trabalho não realizado."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "ae80729697668f9cb7a6981865478e87ff5f55d56b1f0c9cd77b4bb73d3632cf",
+   "cargos": [
+    "Gestor de Tecnologia da Informação (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao framework Scrum, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Product Owner é o representante do dono do produto no time (cliente, parceiro), externo ao time de desenvolvimento e responsável pelo desenvolvimento do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "O Scrum Master é o responsável por definir, comunicar e manter a visão do produto ao longo do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "O time de desenvolvimento é autossustentável a ponto de ser o responsável por garantir que os impedimentos encontrados no trabalho sejam removidos."
+    },
+    {
+     "letra": "D",
+     "texto": "As reuniões (ou cerimônias) do Scrum não devem ter duração máxima definida, etimeboxes (tempo para fazer o trabalho) são desencorajados, pois atrapalham o time a alcançar seu ritmo sustentável de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "São eventos do Scrum: Sprint e reuniões de SprintPlanning, DailyScrum, SprintReview e SprintRetrospective."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/123.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Gestor de Tecnologia da Informação",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "46069ee0124cf0352e48788e18358d94fb7579fb49f8a5a4f667eb0beaea3c2b",
+   "cargos": [
+    "Médico Clínico Geral 20 horas (ncufpr-tamandare2022)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual diretriz na política nacional de atenção básica promove o planejamento, a organização e a gestão de redes de ações e serviços de saúde?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Regionalização."
+    },
+    {
+     "letra": "B",
+     "texto": "Hierarquização."
+    },
+    {
+     "letra": "C",
+     "texto": "Territorialização."
+    },
+    {
+     "letra": "D",
+     "texto": "Adstrição."
+    },
+    {
+     "letra": "E",
+     "texto": "População Adscrita."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://servicos.nc.ufpr.br/documentos/pmat2022/provas/definitivo/126.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Médico Clínico Geral 20 horas",
+     "certame": "ncufpr-tamandare2022"
+    }
+   ]
+  }
+ ]
+}

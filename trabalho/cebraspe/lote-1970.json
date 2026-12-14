@@ -1,0 +1,1363 @@
+{
+ "lote": "lote-1970",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+   "ano": 2023,
+   "orgao": "SEFIN FORTALEZA CE",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+   "ano": 2023,
+   "orgao": "SEFIN FORTALEZA CE",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "7fc51c88a9dcec5371fc68ae490ed4d10438eacd48590d196375402f678eb70b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "library(readr) endereco = “/home/sec/sefin.csv” sefin <- read.csv(endereco, sep=“;”) head(sefin)\n\nO código",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 141,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "5de2d61ba1d90bdd897d1bc360eae32961c99b7db6b48d294d4f98e691396db5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "library(readr) texto <- read.delim(“/home/sec/sefin.txt”, header = F) head(texto,3)\n\nproduzirá, ao ser executado, o resultado a seguir.",
+   "enunciado": "1 id; nome; cartografia; tipo 2 3; Quarup; 48-110-130; Médio 3 4; Mirafiori; 48-110-172; Superior\n\nEmbora o RStudio 2023 permita importar dados diretamente de arquivos Excel a partir da opção Import Dataset, em destaque na figura a seguir, por questão de segurança, somente é possível obter dados de arquivos gravados localmente no servidor que esteja executando o R ou na máquina do usuário, ou seja, não é possível importar dados por meio de URL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 142,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "5e0847337c2341f4948a6ae57b80cf6b37f29915856f982f3a71a71d4b2abc1b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao software livre R, versão 4.3, julgue os itens subsequentes, considerando que todas as bibliotecas necessárias foram corretamente instaladas e disponibilizadas.\n\nO código seq(3, 22, length=6) apresentará, ao ser executado, o resultado a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 143,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "a1f1c3c36d22d5ee405f5316db56ec0896999166261bac745c9ac3e40acc898a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "[1] 3 4 5 6 7 8\n\nO código matrix(1:9, nrow = 3, ncol = 3) apresentará, ao ser executado, o resultado a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 144,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "34a5bc6faaf1c175f8ecdc55cbdd35a961be592afdbb19cef5a8e02e009d6924",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "[,1] [,2] [,3] [1,] 1 2 3 [2,] 4 5 6 [3,] 7 8 9\n\nO código",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 145,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "644e4cf7e12bc9cab5fb49fd3a325856944321344f0756465abb452c4d844ec0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "vector <- c(1,2,3,4,5,6) dim(vector) <- c(2,3) vector\n\napresentará, ao ser executado, o resultado a seguir.",
+   "enunciado": "[,1] [,2] [,3] [1,] 1 3 5 [2,] 2 4 6\n\nO código",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 146,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "72096301283b00beae3a4f19d65a46091c5db72166404250f4735a0e85a9bf1a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "x <- data.frame(“id” = 1:5, “idade” = c(33,50,47,51,54), “nome” = c(“Yeshua”, “Mariah”, “Paul”, “John”, “Peter”)) x[3]\n\napresentará, ao ser executado, o resultado a seguir.",
+   "enunciado": "id idade nome 1 1 33 Yeshua 2 2 50 Mariah 3 3 47 Paul\n\nConsidere-se que, após o código a seguir, tenha sido inserida uma quarta linha com um comando capaz de criar uma regressão linear multivariada para uma variável de nome model. Considere-se, ainda, que o código final tenha sido executado com sucesso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 147,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "7882cc0f03b29d7a56d82d75a4714f19c5984abcbebab7294ba6ce0de701cad2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "x <- c(2, 4, 6, 8) y <- c(4, 8, 12, 16) z <- c(3, 5, 7, 9)",
+   "enunciado": "Nesse caso, a fim de resumir os dados presentes nos vetores x, y e z em apenas um vetor, de modo a mostrar, por exemplo, o maior valor, o menor valor e a média, por meio de agrupamento usando valores categóricos, seria correto inserir uma quinta linha no código, com o comando summarize(model).\n\nCaso o código",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 148,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "6c8ea7578c27ad36787e2df4a1eef5d4f2652ce4abaa64573552aa4fffde839e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "x <- c(2, 4, 6, 8) y <- c(4, 8, 12, 16) z <- c(3, 5, 7, 9)\n\nseja utilizado para se criar uma regressão linear multivariada, em que a variável y é a alvo, e as variáveis x e z são preditoras, então, para isso, é correto usar o comando a seguir.\n\nf <- lm(y > x+z).",
+   "enunciado": "Julgue os itens seguintes, relativos ao software livre QGIS.\n\nNa versão 3.28 do QGIS, o sistema de referência de coordenadas (CRS) é o método de associar coordenadas numéricas com uma posição na superfície da Terra; porém, como se trata de dados de referência, para não haver erros ao projetar dados, o QGIS não permite criar CRS personalizados pelo usuário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 149,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "229af6f186cda489450630dacccd34716bbdf28d4ba5d87880472a095cd486b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 6 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": "x <- c(2, 4, 6, 8) y <- c(4, 8, 12, 16) z <- c(3, 5, 7, 9)\n\nseja utilizado para se criar uma regressão linear multivariada, em que a variável y é a alvo, e as variáveis x e z são preditoras, então, para isso, é correto usar o comando a seguir.\n\nf <- lm(y > x+z).",
+   "enunciado": "Julgue os itens seguintes, relativos ao software livre QGIS.\n\nO QGIS é um sistema de informação geográfica de código aberto com funcionalidades que permitem compor mapas e interativamente explorar dados espaciais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_006_01.PDF",
+     "numero": 150,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 6",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "aadf0d0732f5b43f0b67b42c9851c071c5217e84f084e221aca04fd907cc58b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos fundamentos teóricos e metodológicos da cartografia, julgue os itens a seguir.\n\nFoi Hiparco quem, utilizando métodos astronômicos, deu a primeira solução relativa ao desenvolvimento da superfície da Terra sobre um plano.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "58fc31d06f61b0b9073988e3be760a9bafd092906572a3873c7d8e9404327a9d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos fundamentos teóricos e metodológicos da cartografia, julgue os itens a seguir.\n\nJohann Heinrich Lambert realizou o trabalho Carte Géométrique de la France, que é um dos resultados do avanço cartográfico e geodésico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "9b494f4d01557a10f2e9d583eca6a352602653b9493da6fe8ec306b3bdd43e67",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos fundamentos teóricos e metodológicos da cartografia, julgue os itens a seguir.\n\nO menor comprimento que se pode representar em um desenho é de 1/5 do centímetro, denominado erro gráfico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "237aa78f184f35ca10b94d1e733e87b0437ca0cc277388388e5533ca164fba1a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos fundamentos teóricos e metodológicos da cartografia, julgue os itens a seguir.\n\nUm das dificuldades das projeções é a representação da superfície plana em uma projeção curva.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "18abb2a8345b2785d8f6150fa6790fd7ac7be7f81e712b524134258a69e249a0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A confecção de uma carta topográfica planialtimétrica exige uma série de procedimentos, visando atender à precisão e à representação de todos os elementos que façam parte da área mapeada. Diante dessa informação, julgue os itens seguintes.\n\nOs sistemas de coordenadas são essenciais para expressar a posição de pontos sobre uma superfície plana, elipsóidica ou esférica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "480a9f2ad10ab66325f40fc47c1fae93776b5fde2417b59a6085ca8471a38685",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A confecção de uma carta topográfica planialtimétrica exige uma série de procedimentos, visando atender à precisão e à representação de todos os elementos que façam parte da área mapeada. Diante dessa informação, julgue os itens seguintes.\n\nA Projeção Universal Transversa de Mercator (UTM) é um sistema de coordenadas regional, dadas as suas restrições para utilização internacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "72927b653bddff59cb1c48cb43c5cb41f4c1b2070aa7779a2a52f247aeb47457",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A confecção de uma carta topográfica planialtimétrica exige uma série de procedimentos, visando atender à precisão e à representação de todos os elementos que façam parte da área mapeada. Diante dessa informação, julgue os itens seguintes.\n\nA generalização cartográfica representa uma simplificação de formas e estruturas para, quando necessário, adequar os elementos a uma nova escala.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e5c73961d7d271e34a170b509d6e87c8310b24e2f8a10550e05a06bc5184981c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Projeções são funções matemáticas que relacionam pontos de uma superfície elipsoidal ou esférica a uma superfície plana, conforme mostra a imagem anterior. A partir dessas informações, julgue os itens subsequentes.\n\nA forma e o tamanho do geóide, bem como a sua posição relativa no elipsóide, define o Datum geodésico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "ab7b469d191f25b494b3efb57983b95efd24b2cc691d1b308e9eb287b2980d74",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Projeções são funções matemáticas que relacionam pontos de uma superfície elipsoidal ou esférica a uma superfície plana, conforme mostra a imagem anterior. A partir dessas informações, julgue os itens subsequentes.\n\nO sistema UTM possui um fator de redução de escala K0 que é igual a 1,000977.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "caab552f773b4997db793772f095f51abdeb52fa2267eea79efb0106562380e1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Projeções são funções matemáticas que relacionam pontos de uma superfície elipsoidal ou esférica a uma superfície plana, conforme mostra a imagem anterior. A partir dessas informações, julgue os itens subsequentes.\n\nAs projeções cartográficas podem ser classificadas, de acordo com o método de construção, como geométricas, analíticas ou convencionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "dcea69bd0a336c849899b26cd6226ab04a652518fd836783a7d756f85adaaa91",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às convenções cartográficas que permitem a leitura e a interpretação de cartas topográficas planialtimétricas, julgue os seguintes itens.\n\nPara a construção de um relevo sombreado, toma-se por base uma fonte luminosa com um ângulo de 45º direcionando as vertentes para Noroeste.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "574b30cde65ebf053aca62ab6289da7cee0d891c238fcc4ac907912b6393c64f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às convenções cartográficas que permitem a leitura e a interpretação de cartas topográficas planialtimétricas, julgue os seguintes itens.\n\nA variedade e a quantidade de símbolos em uma carta topográfica não possui relação direta com a escala, e sim com os objetivos que se deseja representar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "4b2d7411e33e7b2b8e4ea9cc3b365e37ec858a9732defd74cf125a74681bc01c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da hidrografia e dos modelos digitais de elevação, julgue os itens subsecutivos.\n\nA rede de drenagem controla a forma geral da topografia do terreno e serve como base para o traçado das curvas de nível.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "82817bb1b569c293c9df9abbfe16eaddb77ed786439cbcba5e6d9718534d4e04",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da hidrografia e dos modelos digitais de elevação, julgue os itens subsecutivos.\n\nAs curvas de nível, quando cruzam os cursos de água, se direcionam no sentido da foz do rio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "e964cb82942e20126d9a2c53241f1263d4cd3309c46f9fb553c3cf114912d373",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da hidrografia e dos modelos digitais de elevação, julgue os itens subsecutivos.\n\nUm modelo digital de elevação é uma estrutura numérica de dados que representa a distribuição espacial da altitude da superfície do terreno.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "369aa9aad7f89bfd9afefb0dffdb15dd349f10d02764b9a6055537de19ecce01",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à cartografia temática, julgue os itens a seguir.\n\nNa construção de um mapa temático, as dimensões X e Y não assumem tanta importância como a variável Z, que é usada para representar o tema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "e722fdebef58a62fa4b78ed17a4fe6f3211bf41928cd141f99d68db9545a5619",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à cartografia temática, julgue os itens a seguir.\n\nO público-alvo da cartografia temática é amplo e diversificado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "302bcee9a0f3ffa5a4920af0c41971d97c087baaaba7f2ffd5418e4d3bd16e75",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nPara o entendimento adequado da geomorfologia, que corresponde ao estudo científico das formas de relevo em relação a sua geometria, gênese e idade, faz-se necessário o entendimento dos demais estudos ambientais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "a741df185acea0c353febdb1cde93141566de0c1c7ec2cc860cdf0dfeded7d92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nProjetos relacionados a planejamento ambiental dispensam o suporte de sistemas de informações geográficas, por considerar essa metodologia inadequada na análise do relevo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "a938dac8d8e36571e92768d60b0951690b9f09570715b054873897b91e4f17f4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nA criação de modelos de evolução da paisagem do período quaternário, com base nos conhecimentos geomorfológicos e nos depósitos superficiais e subsuperficiais associados, é prescindível para a elaboração de políticas de planejamento urbano e rural.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "6ae0129c4044443f0498e32c5e48c8c4f53b5a4414352abb0f54090509f96f24",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nA geomorfologia como apoio ao estudo ambiental precisa utilizar os subsídios técnicos de natureza morfológica e fisiológica, além de incorporar as relações político-econômicas como determinantes das resultantes processuais e derivações espaciais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c6e4ae698f1db9f5fe7ef14bcf05c65c5d2ef9d0de915bb0f9dc8140f4914c57",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nA ampliação de áreas urbanizadas, que resulta na construção de áreas impermeabilizadas, ocasiona maior capacidade de infiltração das águas no solo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "059b6c43d80b488dd68ad6a058a2ed97a494db344a3e9ee99d447e4efdf9959b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nDiferenciar categorias específicas, como na identificação e avaliação de azares naturais, constitui uma das linhas de tratamento da geomorfologia aplicada ao planejamento ambiental.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c2bb4ed53f345ce43aa318d199a4e1208d11f4ad30693c41839a29cb508db18f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da geomorfologia, julgue os itens a seguir.\n\nA canalização dos rios diz respeito a procedimentos de engenharia em canais fluviais, tais como alargamento, aprofundamento e retilinização dos canais, visando, entre outros fatores, controlar as cheias e melhorar a drenagem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "3cb31c5b6a6f5805c22c735cad5c103250176926679332aa0b212aa4dbaaf4cd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nAtualmente, devido aos aspectos da modernização econômica, a terciarização da economia representa uma forte integração entre o setor terciário e o secundário, o que torna mais difícil identificar as fronteiras entre os dois setores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "b1fe592b6ba18a550858e1984bf8f4d43bbffe1790e6bdc1536cedffa3249486",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nO liberalismo econômico baseia-se na não intervenção do Estado na economia, que funcionaria segundo a lógica do mercado em uma situação de livre concorrência.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "a17af2b5ccd97e3cc4ac58640d585b847a10ac24abaef329ce948476c898213e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nUma das consequências da mundialização da economia é a unificação do espaço econômico mundial, em que os países formam blocos econômicos e há a representação de um único espaço econômico, financeiro e monetário.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "24fb8dc00b83b214a77f8abba3989a5821e091beef30cd00118dd009be617359",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nA clássica divisão global entre o norte e o sul é um critério puramente esquemático, pois o que existe é a oposição entre países desenvolvidos e em desenvolvimento, em que o norte é predominantemente pobre, e o sul, rico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "52028982739febb9f14b766ff57fb6107984f0df9dca7ffe7fda5ee39706f835",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nO crescimento econômico diz respeito ao aumento da renda per capita ao longo do tempo; enquanto o desenvolvimento econômico inclui as dinâmicas de produção e a distribuição dos recursos pelos setores da economia, no sentido de melhorar o bem-estar econômico e social.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "4d28df12df92e593b01885585f34df62ada5d151bef443287990ca882e6b4533",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 7 (sefin_fortaleza_ce_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à geografia econômica, julgue os itens subsequentes.\n\nNa globalização, inverte-se a lógica do mercado global, de modo que as empresas transnacionais, visando à instalação ou à permanência em um país, procuram se adaptar à política econômica interna local.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SEFIN_FORTALEZA_CE_23/arquivos/848_SEFIN_CE_ANALISTA_007_01.PDF",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 7",
+     "certame": "sefin_fortaleza_ce_23"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1343 @@
+{
+ "lote": "lote-1106",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+   "ano": 2024,
+   "orgao": "EMBRAPA 24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+   "ano": 2024,
+   "orgao": "EMBRAPA 24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "64c415b69b6ac047a0f90d8b2a818223631e3e39d3c22d4a4e083acbf5b7610c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de bancos de dados relacionais e não relacionais.\n\nO modelo relacional, embora seja eficiente para operações de leitura e escrita simples, pode se tornar ineficiente em situações que exijam processamento de grandes volumes de dados semiestruturados, como logs ou eventos. Já o modelo orientado a documentos é mais flexível para consultas complexas que envolvam múltiplas junções entre documentos, oferecendo melhor desempenho em comparação ao modelo relacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "517f8f484c09b76cd02bf793aaeb8dd788c445ca4478e34794bec099d9e21b16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a BI (Business Intelligence) e visualização de dados, julgue os itens que se seguem.\n\nO gráfico de dispersão pode ser uma ferramenta útil para explorar a relação entre as variáveis, possibilitando uma análise visual inicial; no entanto, técnicas adicionais, como suavização por regressão local, transformação de variáveis ou o uso de gráficos alternativos (como histogramas bivariados), podem ser necessárias para revelar padrões mais claramente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "bda5629118a63ee0dd2bacd3114eb92e8483c67df06af5d739691a9afcfddfbe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a BI (Business Intelligence) e visualização de dados, julgue os itens que se seguem.\n\nPara um data warehouse com grande volume de dados históricos e consultas frequentes, o esquema estrela geralmente apresenta melhor desempenho que o esquema snowflake, pois minimiza a complexidade das junções entre tabelas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "bbb36b73d2a84376416cb2ffd614f5f908c42b492257ba85a2842f581c4e0021",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a BI (Business Intelligence) e visualização de dados, julgue os itens que se seguem.\n\nEm uma arquitetura de BI típica, o data warehouse integra dados de várias fontes externas, realizando extração, transformação e carga (ETL) antes de eles serem disponibilizados para análise.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 84,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "4995941d603bf4309318f4c92637692fcd523030b973fcf33898c51eff710c87",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nO algoritmo Naive Bayes é inadequado para, por exemplo, a análise de dados de produção agrícola na previsão da qualidade de grãos de café, pois exige uma independência completa entre variáveis como pH do solo, umidade e temperatura, e não apresenta bons resultados quando essas variáveis são correlacionadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "69a05800f96d5517b29ae68335f89396a3f54bd0fff8e440a71bc11c0455c376",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nA PCA (análise de componentes principais) é uma técnica que transforma variáveis correlacionadas em componentes principais ortogonais, o que permite a redução da dimensionalidade dos dados; a seleção dos componentes principais é realizada com base na variância explicada por cada componente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "67cf494c4a67fce08c0e9dc63aec670d30d96859a1e777420626a949b28045bd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nO algoritmo Apriori gera primeiro todos os itemsets individuais (itens) e, em seguida, combina-os para gerar itemsets de tamanho maior. Já o algoritmo FP-growth constrói uma estrutura de dados compacta denominada FP-tree, permitindo a mineração de itemsets frequentes sem gerar candidatos. Quanto à eficiência, o Apriori é mais rápido que o FP-growth devido à simplicidade de sua abordagem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "f9d575202285a2886a7f931b13ecd475d63ea4ec7005d347dc2aeb7bed8f18ac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nO K-means exige a definição do número de clusters como parâmetro de entrada e tem um desempenho eficiente em grandes conjuntos de dados, mas é sensível a outliers e só funciona bem para clusters esféricos e de densidade semelhante.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 88,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "495f397119de99ed1b9e62d28b5de9e3de8b726dff36b8b582719a974e22c7d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nAs árvores de decisão são uma técnica de aprendizado supervisionado que é adequada para analisar, por exemplo, a influência de fatores na qualidade da carne bovina em um sistema de produção, permitindo avaliar variáveis tais como alimentação, genética, manejo e peso ao abate e gerando regras interpretáveis, que auxiliam na tomada de decisão com base nessas características.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 89,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "6f7b4b775e0d10af969f8fbd8a512d3f4895db0ae3a93f5a208aa17cd5e5466f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de técnicas utilizadas na ciência de dados, julgue os itens a seguir.\n\nA métrica lift é usada para medir a dependência entre dois itens em uma regra de associação: se o lift de uma regra de associação entre dois itens A e B for maior que 1, então A e B obrigatoriamente aparecerão em conjunto mais frequentemente do que seria esperado se A e B fossem independentes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 90,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "d1cdec366de9076f2d465f9ef499d193e0857fbe56159a0cffa7c1746587edd6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de gestão e governança de dados.\n\nA Infraestrutura Nacional de Dados Espaciais (INDE) é um componente estratégico para a governança de dados espaciais no Brasil, pois define padrões e promove a integração, a interoperabilidade e o compartilhamento de dados geoespaciais entre órgãos públicos, setores privados e a sociedade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "2ed1aae14246dfde4fb2a01d2e23e3953657bbaf488ef4f78b9a821aa42d3407",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de gestão e governança de dados.\n\nOs metadados são fundamentais para a governança de dados, pois fornecem informações sobre a origem, a estrutura, o significado e a qualidade dos dados, contribuindo para a rastreabilidade, segurança, interoperabilidade e conformidade regulatória.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "e8bea5a281bcc3e635e75c0198c5a61b62c78970d7374341a1106596bfef5598",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de gestão e governança de dados.\n\nO DMBoK (Data Management Body of Knowledge) é um framework que descreve as melhores práticas de gestão de dados, focando nas tecnologias de armazenamento e processamento de dados, sem considerar aspectos relacionados a governança, qualidade ou segurança dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 93,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "8151c0e62f6ec141a1ccd5e13d8c1d7d4232017eae09bb9b4bb49bef566df6cd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os métodos HTTP utilizados em APIs REST, julgue os próximos itens, a respeito de integração de dados e mecanismos de interoperabilidade.\n\nOs métodos GET e HEAD são considerados seguros, pois sua execução não deve modificar os dados armazenados no servidor, embora possa gerar efeitos colaterais indiretos, como registros de logs.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "1cf0e9485344e20d1c15100a42452cc2709239a4629261443c9d31e895092b1f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os métodos HTTP utilizados em APIs REST, julgue os próximos itens, a respeito de integração de dados e mecanismos de interoperabilidade.\n\nO método DELETE não é idempotente, pois, a partir da segunda execução, pode gerar respostas inconsistentes do servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "a70e2f890a8bc82cc82cee4ff0824359aec4b3621d347211be771c286db35aaa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os métodos HTTP utilizados em APIs REST, julgue os próximos itens, a respeito de integração de dados e mecanismos de interoperabilidade.\n\nO método POST é seguro e idempotente, pois a execução de múltiplas requisições resulta no mesmo estado final dos dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "61f033ac6e5194232da365feae5e1726ce90a1d534753a509dca4efca0d00cc3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de inteligência artificial e machine learning, julgue os itens que se seguem.\n\nDiferentemente do aprendizado supervisionado e não supervisionado, o aprendizado por reforço baseia-se em um agente que interage com um ambiente e recebe recompensas ou penalidades conforme suas ações, buscando maximizar um retorno cumulativo ao longo do tempo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "e7773d7cd875ba95a9c2683b63f8f93b78cc68b3122706e458c057bbd67b7c42",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de inteligência artificial e machine learning, julgue os itens que se seguem.\n\nPara avaliar o desempenho de um classificador em problemas de classificação com classes significativamente desbalanceadas, a métrica acurácia é a mais adequada, pois considera a proporção de previsões corretas em relação ao total de amostras.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "157e6ec5e2338eef657635d13ec6803be137eb5775f70d2506e02208bf52e06a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de inteligência artificial e machine learning, julgue os itens que se seguem.\n\nO aprendizado não supervisionado se caracteriza pela utilização de dados previamente rotulados para treinar um modelo de machine learning, permitindo que ele aprenda padrões automaticamente a partir dos rótulos desses dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "bccc75c83c92f8b937739a691edae28399bda714fc74a076a274b8ead702045e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com referência à matemática computacional e à ciência da computação aplicadas, julgue os itens a seguir.\n\nA convolução é uma operação matemática que combina duas funções para produzir uma terceira, modificando a forma de uma função com base em outra.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "76122ce6507bf0d656e34f4ee452c7af6c9a0d6011b230778e2626eeb7dfcb24",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com referência à matemática computacional e à ciência da computação aplicadas, julgue os itens a seguir.\n\nA notação Big O é utilizada para descrever o comportamento assintótico de um algoritmo, fornecendo um limite superior para o tempo de execução ou uso de memória em função do tamanho da entrada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 101,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "fa463a0f32d62a4ce83695d2e0046a10db1ca75650fe63e5da73081c5bfb4c8c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a processos de banco de dados ETL (extração, transformação e carga), julgue os itens subsequentes.\n\nNa modelagem de data warehouses, a abordagem top-down torna o processo ETL mais flexível e adaptável a mudanças nos requisitos de negócio, enquanto a abordagem bottom-up exige um ETL rígido e pouco adaptável a novas necessidades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d1f20b84f7ea556a669443f447313255197886c53c0fa0e65486645287479199",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a processos de banco de dados ETL (extração, transformação e carga), julgue os itens subsequentes.\n\nNa extração incremental, apenas os dados alterados desde a última carga são extraídos, tornando o processo mais eficiente que a extração full, que recupera todos os dados da fonte.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 103,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "809d9190450a5625f5a2927b63e61ab0a89bf2b37f0b3c873ac490e5faf7bc90",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um pesquisador está analisando a relação entre duas variáveis: \u0002 (quantidade de certo fertilizante aplicado em uma produção) e \u0003 (produtividade agrícola). Sabendo que o par (\u0002, \u0003) segue, conjuntamente, uma distribuição normal bivariada, ele obteve a média condicional na forma \u0004\u0005\u0003|\u0002 = \u0007\b = 500 + 30\u0007 para descrever a produtividade esperada com base na quantidade \u0007 desse tipo de fertilizante, além das informações apresentadas a seguir. valor esperado de \u0002 50 kg por hectare desvio padrão de \u0002 5 kg por hectare desvio padrão de \u0003 200 kg por hectare Com base nessas informações, julgue os itens a seguir.\n\nO desvio padrão de \u0004\u0005\u0003|\u0002\b é igual a 150 kg por hectare.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "81dd8469c011d1c9c06da76ea8b0ae171a51dd9baf2660805d1c4599de64f3a5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um pesquisador está analisando a relação entre duas variáveis: \u0002 (quantidade de certo fertilizante aplicado em uma produção) e \u0003 (produtividade agrícola). Sabendo que o par (\u0002, \u0003) segue, conjuntamente, uma distribuição normal bivariada, ele obteve a média condicional na forma \u0004\u0005\u0003|\u0002 = \u0007\b = 500 + 30\u0007 para descrever a produtividade esperada com base na quantidade \u0007 desse tipo de fertilizante, além das informações apresentadas a seguir. valor esperado de \u0002 50 kg por hectare desvio padrão de \u0002 5 kg por hectare desvio padrão de \u0003 200 kg por hectare Com base nessas informações, julgue os itens a seguir.\n\nA variância de \u0003 + \u0002 é igual a 2.525 (kg/hectare)\u0002.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "c228c04930e4006e63cd2a4d3796625382559e9ef0770ab03482d3a785af5396",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um pesquisador está analisando a relação entre duas variáveis: \u0002 (quantidade de certo fertilizante aplicado em uma produção) e \u0003 (produtividade agrícola). Sabendo que o par (\u0002, \u0003) segue, conjuntamente, uma distribuição normal bivariada, ele obteve a média condicional na forma \u0004\u0005\u0003|\u0002 = \u0007\b = 500 + 30\u0007 para descrever a produtividade esperada com base na quantidade \u0007 desse tipo de fertilizante, além das informações apresentadas a seguir. valor esperado de \u0002 50 kg por hectare desvio padrão de \u0002 5 kg por hectare desvio padrão de \u0003 200 kg por hectare Com base nessas informações, julgue os itens a seguir.\n\nA correlação linear entre \u0002 e \u0003 é superior a 0,80.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "b938e82b0ce2bbebbf32aad45cdf65bfe2f0e897785ad7df84210934eddc5ae7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um pesquisador está analisando a relação entre duas variáveis: \u0002 (quantidade de certo fertilizante aplicado em uma produção) e \u0003 (produtividade agrícola). Sabendo que o par (\u0002, \u0003) segue, conjuntamente, uma distribuição normal bivariada, ele obteve a média condicional na forma \u0004\u0005\u0003|\u0002 = \u0007\b = 500 + 30\u0007 para descrever a produtividade esperada com base na quantidade \u0007 desse tipo de fertilizante, além das informações apresentadas a seguir. valor esperado de \u0002 50 kg por hectare desvio padrão de \u0002 5 kg por hectare desvio padrão de \u0003 200 kg por hectare Com base nessas informações, julgue os itens a seguir.\n\nO valor esperado de \u0003 é igual a 2.000 kg por hectare.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "c9014864a2c119440a0505c3d2f4a29a03b995b016c7dc572e09c8356f3b9aba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": "Um pesquisador está avaliando a diferença na produtividade agrícola entre duas técnicas e de manejo do solo, testando a hipótese nula \u0003: \u0004 − \u0005 = 0 contra a hipótese alternativa \u0006: \u0004 − \u0005 > 0, em que \u0004 e \u0005 denotam as produtividades médias populacionais proporcionadas por essas técnicas.",
+   "enunciado": "A partir dessa situação hipotética, julgue os próximos itens.\n\nSe \u0002 \u0004 e \u0002 \u0005 denotarem as produtividades médias amostrais correspondentes às técnicas de manejo e , a hipótese nula deverá ser rejeitada se \u0002 \u0004 −\u0002 \u0005 > \u000e, em que \u000e > 0 representa um valor crítico que depende do nível de significância do teste e da forma da distribuição amostral da diferença \u0002 \u0004 −\u0002 \u0005.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "24f00593b1e4fb6174e6946337339f207f1ef0b48f0d2ced3dc740a51210198d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": "Um pesquisador está avaliando a diferença na produtividade agrícola entre duas técnicas e de manejo do solo, testando a hipótese nula \u0003: \u0004 − \u0005 = 0 contra a hipótese alternativa \u0006: \u0004 − \u0005 > 0, em que \u0004 e \u0005 denotam as produtividades médias populacionais proporcionadas por essas técnicas.",
+   "enunciado": "A partir dessa situação hipotética, julgue os próximos itens.\n\nO poder de um teste de hipóteses é definido como a probabilidade de se aceitar a hipótese \u0003 quando a hipótese \u0003, de fato, for verdadeira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "3169a36c4c8cb69c166b376bdc164286afdaa377272fcf77cd025250f7f8b404",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": "Um pesquisador está avaliando a diferença na produtividade agrícola entre duas técnicas e de manejo do solo, testando a hipótese nula \u0003: \u0004 − \u0005 = 0 contra a hipótese alternativa \u0006: \u0004 − \u0005 > 0, em que \u0004 e \u0005 denotam as produtividades médias populacionais proporcionadas por essas técnicas.",
+   "enunciado": "A partir dessa situação hipotética, julgue os próximos itens.\n\nO nível descritivo do teste (p-valor) representa a probabilidade de a hipótese nula ser verdadeira; se, por exemplo, o p-valor fosse igual a 0,001, haveria evidências fortes para se rejeitar \u0003.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/156_041_EMBRAPA_PESQUISADOR_089_01.pdf",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40003965: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "38824bf7c90140f2133a40fe7dedcc87d617e3926be6d2b484b1013e425bd2b2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a nanotecnologia ambiental e sustentabilidade.\n\nOs produtos nanoestruturados empregados em atividades de remediação ambiental não têm impactos negativos para o meio ambiente, pois são biodegradáveis e não geram resíduos danosos ao meio ambiente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "f24e22f159338aaf1aca4615df3fafcf706affe8ce60e428dbb40a0a1cefe836",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a nanotecnologia ambiental e sustentabilidade.\n\nO mercado de materiais de barreira biopoliméricos tem sido viabilizado pelo crescimento das tecnologias em nanoestruturas de reforço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "11cb024028743b0101bcfddcd1f8cbd74c8a23a86164d0ea85bd62f78a40736e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a nanotecnologia ambiental e sustentabilidade.\n\nOs biopolímeros podem ser utilizados como agentes filtrantes e floculantes no tratamento de água.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "b576567e950a603d71b1de7e492a077b2cd5f2cc38700a5e4680782469c1c5e1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a nanotecnologia ambiental e sustentabilidade.\n\nNanosensores, se comparados a outros tipos de sensores, exibem maior sensibilidade e melhor desempenho no monitoramento e na detecção de poluentes ambientais, devido à sua reatividade superficial superior.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "37a10675b67ebc60a7209ad5741115aafa17a2b8005b0f1cbd2139d04278af92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de nanotecnologia em engenharia de materiais, julgue os próximos itens.\n\nOs métodos bottom-up de produção de nanomateriais baseiam-se na sua construção a partir de um material na escala macroscópica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "5ef5b56d98b5cdd17cdb0d1734e7ae64284dc5f913f5c4697188d56b75a7fd04",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de nanotecnologia em engenharia de materiais, julgue os próximos itens.\n\nAs principais abordagens de produção de nanomateriais são os métodos bottom-up e os métodos top-down.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "7eafa28b800c9f551cb7c93c919493acde5d70298720ac05ee77e6423f7fc445",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de nanotecnologia em engenharia de materiais, julgue os próximos itens.\n\nA técnica de análise térmica diferencial (DTA) determina a variação de perda de massa de um nanomaterial em função do aumento de sua temperatura.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "aca2ac7b0a09f57376270a113aa5a2911ec1332b9c2a8bbc20c8f9bfb4808a33",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de nanotecnologia em engenharia de materiais, julgue os próximos itens.\n\nA técnica de medida de quatro pontas possibilita a determinação de propriedades elétricas de nanocompósitos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "f34cc63a9e9a22fe29aff2073b29140333f605fa0149099a77ff50e63f6b7c50",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de nanotecnologia em engenharia de materiais, julgue os próximos itens.\n\nA dificuldade na obtenção de filmes muito finos, com espessura menor que 1 μm, e a necessidade de utilização de tintas com alta viscosidade são algumas limitações da serigrafia rotativa em escala industrial.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "873b4a0a3dcca7fea54b7d5a573c271a454726c7d24cb35b6c10471d8a0ace47",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à nanotecnologia de materiais, julgue os seguintes itens.\n\nEm geral, semicondutores nanoestruturados tendem a apresentar maior condutividade elétrica se comparados a semicondutores em macroescala.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/157_041_EMBRAPA_PESQUISADOR_086_01.pdf",
+     "numero": 85,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40000065: PESQUISADOR",
+     "certame": "embrapa_24"
+    }
+   ]
+  }
+ ]
+}

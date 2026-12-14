@@ -1,0 +1,1379 @@
+{
+ "lote": "lote-994",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+   "ano": 2024,
+   "orgao": "EMBRAPA 24",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+   "ano": 2024,
+   "orgao": "EMBRAPA 24",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "b3d3d0268af7dd7cd2016408dd7421c68213e7c84d07988adef3649f78469bc0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de redes de computadores, julgue os itens que se seguem.\n\nO IPsec, embora situado na camada IP, é orientado a conexões. No contexto do IPsec, a SA (security association) é uma conexão simplex entre duas extremidades, com um identificador de segurança associado a ela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 81,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "7398eccd510304a0c80b727f84050d0fdf5c0bd9469e7a415e39347efb17ebaa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, referentes à programação e estruturas de dados.\n\nO código a seguir, em Java, retornará Tecnológica como resultado de sua execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "8b6fe10df57773a73bfa3ff4777d2e6d5ed5b62d514d1dd49cbb22e7804b1b41",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": "import java.util.ArrayList;",
+   "enunciado": "public class Main { public static void main(String[] args) { ArrayList<String> embrapa = new ArrayList<String>(); embrapa.add(“Ageitec”); embrapa.add(“Agência”); embrapa.add(“Embrapa”); embrapa.add(“de Informação”); embrapa.add(“Tecnológica”); int a=1; for (int i = 0; i < embrapa.size()-2; ++i) { a = a+2; } System.out.println(embrapa.get(a-3)); } }\n\nO código a seguir, em Python, retornará Agropecuária como resultado da sua execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "ecac93b86f279095cf3e475ea1dfe5df69694bcaaaf039eebcee65c79d33cb80",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": "x = [“Brasileira”, “de”, “Agropecuária”] x[1] = “Empresa” y = x.pop(2) x.append(“EMBRAPA”) x.remove(“Brasileira”) print (x[1])",
+   "enunciado": "Julgue os itens subsecutivos, relativos a sistemas operacionais.\n\nPara tratar a necessidade de RAM demandada por todos os processos  muitas vezes, bem maior do que pode ser colocado na memória , o sistema operacional executa a estratégia conhecida como swapping, a qual permite que os processos possam ser executados, mesmo quando estão apenas parcialmente na memória principal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "b35d9f7458eebd62068cb170686361914dc62bbeae69e2c880b1077b3c5d6987",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": "x = [“Brasileira”, “de”, “Agropecuária”] x[1] = “Empresa” y = x.pop(2) x.append(“EMBRAPA”) x.remove(“Brasileira”) print (x[1])",
+   "enunciado": "Julgue os itens subsecutivos, relativos a sistemas operacionais.\n\nNo gerenciamento de processo realizado pelo sistema operacional, um algoritmo de escalonamento não preemptivo escolhe um processo e o deixa executar por determinado tempo fixado, e, caso ele ainda esteja sendo executado ao fim do intervalo de tempo previsto, é bloqueado e volta para a fila de processos a serem executados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "27c8c24081b12a965601af9af5f478c7bc02efbb4a6162cb0783dbb85b762db0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de programação web.\n\nEm uma arquitetura de microsserviços, cada serviço é implementado e escalado de maneira independente, e a comunicação entre os serviços pode ser realizada por meio de protocolos leves, como HTTP/REST, e mensagens assíncronas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a03dd92cbdc99f2288d48bfbfb62649f45414f498c1a91c7c4dd86618c5a430a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de programação web.\n\nO HTML é utilizado para estruturar o conteúdo de uma página web, enquanto o CSS é usado para definir a apresentação visual desses conteúdos, e o JavaScript, para adicionar interatividade à página.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "3bb8ae3d3b84b8976602bf45d9719a1b5e72a23ccd6283fd553d708733fa814a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de programação web.\n\nAngular é um framework amplamente utilizado para o desenvolvimento de aplicações web dinâmicas e baseadas em componentes, enquanto o navegador Google Chrome é usado para testar e depurar essas aplicações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "627f38035e20436fd21216077f575d095c7ead05b527e582e27cdda98ef09398",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de engenharia de software, julgue os seguintes itens.\n\nTestes unitários em DevOps eliminam revisões de software e testes de aceitação, garantindo-se um código sempre livre de erros e com integração e deployment contínuos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "75c2743575aee2ba066d96008b8e6ca05f070da1485956b79ba9a09080fc7b7a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de engenharia de software, julgue os seguintes itens.\n\nEm processos ágeis, a documentação completa e detalhada é prioritária sobre a colaboração constante com os clientes e a resposta às mudanças.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 90,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "4aea43ef9dbb8bbc3a7db0dbf74c350af690dd9179db2423ba68d48eb9dfd3a0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de engenharia de software, julgue os seguintes itens.\n\nNo desenvolvimento ágil de software, a engenharia de requisitos e a ideação ágil não são compatíveis com a arquitetura MVC, pois esta última não permite a flexibilidade necessária para as rápidas mudanças de requisitos típicas dos processos ágeis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "576cb1875a54751d6f58fdb42b4a53f97b34f75d73790dea6e0bdcd6aec26ef6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a banco de dados.\n\nBancos SQL são ótimos para garantir integridade e transações complexas, enquanto bancos NoSQL oferecem escalabilidade e flexibilidade para dados não estruturados ou semiestruturados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "ac3250db72648f82aac5b93e14586bac31bd2b65a8fbf2ec83496d4b48c40be1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos a banco de dados.\n\nSão etapas essenciais no desenvolvimento de um banco de dados robusto e eficiente: projeto conceitual, lógico e físico, entidade-relacionamento (E-R), modelo relacional, integridade, mapeamento E-R e normalização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 93,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "abdbe347cb541fc6f583811f8e9925c65fe35f11b9a76e864e1a9b3acebf527a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à segurança cibernética, julgue os itens que se seguem.\n\nA integração de virtualização, clusterização e conteinerização em um centro de monitoramento de operações e em um centro de operações em segurança melhora significativamente a eficiência e a capacidade de resposta a incidentes cibernéticos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "da6ec5b32218c4257970b05264d4ca49d22ee281890a18a044ed004106ef2d9e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à segurança cibernética, julgue os itens que se seguem.\n\nSistemas de proteção, detecção e prevenção de intrusões em segurança cibernética eliminam a necessidade de monitoramento constante e atualizações regulares.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "3bf69e2dcdcb0dde92c9ddeb6d7db4ddaeb6393a97ec7dc99d7b80d9d81d04b6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue o item a seguir, a respeito de inteligência artificial, Big Data e data warehouse.\n\nBig Data e data warehouse são técnicas de armazenamento que dispensam a necessidade de descoberta de conhecimento e mineração de dados, e, por isso, a aprendizagem de máquina não se aplica ao contexto de Big Data.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "902786987ed8c7d38105973b4caa472cbe57c9b6983a5e32c8ab09b859b2d078",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, considerando a Lei de Acesso à Informação, o Marco Civil da Internet e os demais instrumentos normativos que regulam a publicidade e a segurança de redes de comunicação no Brasil.\n\nDe acordo com Regulamento de Licitações, Contratos e Convênios da Embrapa, as contratações de bens e serviços de TI devem seguir resolução CGPAR, ou outra substituta, aplicável à administração pública federal, desde que não conflitem com a Lei das estatais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "705dc4761b04ba02458899d7feb7b967c86926ebb01d024d4d9d7a58eef43e5a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, considerando a Lei de Acesso à Informação, o Marco Civil da Internet e os demais instrumentos normativos que regulam a publicidade e a segurança de redes de comunicação no Brasil.\n\nA Lei n.º 12.527/2011 permite a divulgação de qualquer informação pública, sem exceções, enquanto os Decretos n.º 7.724/2012 e n.º 7.845/2012 apenas regulamentam a forma de acesso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "746faa6f4d5a22d3ff53580789b1ccfe66dd91069f25675a4640b2d46def7088",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, considerando a Lei de Acesso à Informação, o Marco Civil da Internet e os demais instrumentos normativos que regulam a publicidade e a segurança de redes de comunicação no Brasil.\n\nEstá determinado, no Marco Civil da Internet, que os provedores de aplicação devem monitorar e filtrar o conteúdo gerado pelos usuários para garantir a segurança e a privacidade na rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "86a72c799e80a60a872dbd89e877bfba0a3addc8d3400da60e8d6056d6d3e241",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, considerando a Lei de Acesso à Informação, o Marco Civil da Internet e os demais instrumentos normativos que regulam a publicidade e a segurança de redes de comunicação no Brasil.\n\nÉ tipificada como crime, de acordo com a Lei de delitos informáticos, a invasão de dispositivo informático alheio mediante violação de mecanismo de segurança, previstos agravantes para casos de obtenção de dados sigilosos e divulgação ou comercialização desses dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_035_01.pdf",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40002278: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "b21ecf2ddce8a94b05ccf98021e90aaeec1da90bdc9b5de77556d4f2303c3238",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das aplicações para dispositivos móveis, julgue os itens a seguir.\n\nO Core Data, framework de persistência de dados do iOS, é baseado no padrão ORM (object-relational mapping) e permite gerenciar objetos de forma eficiente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 71,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "204cfbf8e5f3b94d0ba08bb34668485c1d7bf50c8b1a24ef673e86b199aa43fd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das aplicações para dispositivos móveis, julgue os itens a seguir.\n\nEm dispositivos móveis, recomenda-se evitar o uso de componentes que dependam de hover, pois tais dispositivos não possuem um cursor tradicional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "05880bc01a662f68b92a6e71ae16b184ac795df6e53f861717383b188245f77f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das aplicações para dispositivos móveis, julgue os itens a seguir.\n\nComponentes de interface como hamburger menus são considerados obsoletos em designs modernos para dispositivos móveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 73,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "cafe2e137da50fe06e3aad2fc044ff86d79012f98f0baf1347bc58c77f0b9404",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do tratamento e análise de grandes volumes de dados, julgue os itens que se seguem.\n\nA mineração de dados pode ser aplicada para a identificação de padrões de associação, como a regra “se X, então Y”, frequentemente utilizada em análise de cestas de compras.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "6cf4108e2f51b3692c026b66a432887038bde29dae2a4d19abeeca38564911b7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do tratamento e análise de grandes volumes de dados, julgue os itens que se seguem.\n\nA amostragem aleatória simples é a técnica mais eficiente para a análise de grandes volumes de dados, pois reduz o tempo de processamento sem comprometer a precisão dos resultados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "8086a9ba05bd54ccc3382b894544df078e93e34900fb03e49a18dafc908115a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do tratamento e análise de grandes volumes de dados, julgue os itens que se seguem.\n\nA detecção de anomalias é uma técnica de mineração de dados que visa identificar padrões incomuns, ou outliers, sendo útil em aplicações como detecção de fraudes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a4bcc3b55e028ea561af9f7865602a7d9f93d2e57d7a70caa4de8c257a72c0d3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do tratamento e análise de grandes volumes de dados, julgue os itens que se seguem.\n\nO pré-processamento de dados, que inclui as etapas de limpeza e normalização, é opcional no tratamento de grandes volumes de dados, pois ferramentas modernas como o Spark conseguem lidar com dados brutos de forma eficiente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "0780a976f1c6e93eb0083384ae6516999c39f3bca32662ac3b52d975be05cc80",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito de design system, de frameworks para o desenvolvimento de APIs e de orquestração de contêineres.\n\nO Docker Swarm é uma alternativa ao Kubernetes que oferece as mesmas funcionalidades, mas com uma curva de aprendizado mais íngreme e menos recursos avançados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 78,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "6f5aaa3d3fe35d6ffc4fda4a743a2edfa1093223e753d9ea95becb940331ee95",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito de design system, de frameworks para o desenvolvimento de APIs e de orquestração de contêineres.\n\nUm design system inclui componentes reutilizáveis, diretrizes de design e também padrões de código que visam garantir consistência e eficiência no desenvolvimento de interfaces.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "f8f91e270379a7b5e80e511b803a2ddf20ea2fb61877ad95f50305bdd3a5b042",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, a respeito de design system, de frameworks para o desenvolvimento de APIs e de orquestração de contêineres.\n\nOs frameworks Flask (Python) e Sinatra (Ruby) não suportam funcionalidades avançadas, como autenticação ou serialização de dados, por isso, o seu uso é recomendável apenas para projetos pequenos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 80,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "66762e3fdd55fa6050de9373ba39b46a650348ffdb7590ba84f8e8be6a9b060a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nO padrão arquitetural MVC (model-view-controller) é adequado para aplicações de pequeno porte e baixa complexidade, e não é eficiente em sistemas maiores e mais complexos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "554b9a064dc67d743ec2bfff871f00d98af0715e6d3ddad1f86638bac7383910",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nO modelo em espiral combina características do modelo cascata e do modelo iterativo, o que proporciona maior flexibilidade e controle ao incorporar iterações de desenvolvimento e gerenciamento de riscos em cada fase do ciclo de vida do software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b16eb7e51b87f5a2ca7f95aa6fa91f19c8cd5f8c21c66c3b2c45d6c57fc0d857",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nO Scrum prioriza adaptabilidade e colaboração por meio de eventos regulares, o Lean foca na eliminação de desperdícios e na otimização contínua, e o Kanban enfatiza a visualização do trabalho em progresso e a limitação de tarefas simultâneas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "27201fae4ad17f31c2ba5d08470663d932ecf0824451b9bb59b6cb3309f09a59",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nA usabilidade de um software refere-se à facilidade com que os usuários podem aprender a utilizá-lo e alcançar seus objetivos de forma eficiente e satisfatória.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "7d2726ac39ea0eb8d63628e1578815deca91c5e894858a58619ddb45113144d9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nNo desenvolvimento ágil, práticas como TDD (test-driven development) e CI (continuous integration) são utilizadas apenas na fase final do projeto, para garantir a qualidade do software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "7239d312e5307824489d7c137547e3bb4970b73db2cddc5f058b0be3be766e25",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de engenharia de software, julgue os itens a seguir.\n\nA automação de testes em software permite uma cobertura mais ampla e rápida das funcionalidades, além de reduzir a probabilidade de erros humanos durante a execução dos testes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "fa2a66673e89b29f2abfdbac49984e0b280ab1fdbb4c36aa1bb579e2def9f647",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a sistemas de banco de dados.\n\nBancos de dados NoSQL, como os orientados a documentos, armazenam dados em estruturas flexíveis semelhantes a JSON e permitem maior escalabilidade e facilidade na manipulação de dados não estruturados em comparação com bancos de dados relacionais tradicionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4c7d3f5ac99cd4f9c080aa92bcee2f05afa68054a75c7a166857f4943ca84bae",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a sistemas de banco de dados.\n\nDurante o projeto lógico de banco de dados, os modelos entidade-relacionamento são convertidos em esquemas de tabelas, que podem ser implementados em sistemas de gerenciamento de banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "afb48c376797aed69aea0fc208f07c9819fdcf352bcf8565701deb51c7daecc9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a sistemas de banco de dados.\n\nNo SQL, a instrução DELETE pode ser usada para remover colunas inteiras de uma tabela e manter o restante dos dados sem alteração.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "4ac32117a4d619e276b0fc1b7395a079ba87f2d06cecd89c00a69bb8fe9fa322",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA (embrapa_24)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, relativos a sistemas de banco de dados.\n\nNo modelo entidade-relacionamento, os atributos multivalorados devem ser representados como atributos simples, para facilitar a normalização do banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/EMBRAPA_24/arquivos/042_EMBRAPA_ANALISTA_036_01.pdf",
+     "numero": 90,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - OPÇÃO 40001066: ANALISTA",
+     "certame": "embrapa_24"
+    }
+   ]
+  }
+ ]
+}

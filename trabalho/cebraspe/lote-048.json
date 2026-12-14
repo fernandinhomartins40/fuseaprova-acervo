@@ -1,0 +1,1242 @@
+{
+ "lote": "lote-048",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+   "ano": 2026,
+   "orgao": "CAMARA MUNICIPAL PONTA PORA MS 26",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e450bf25a185b3e09fa87318a24e9455e459cb19b8ec82813fe97225843491fe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito de linguagens de definição e manipulação de dados.\n\nA linguagem de definição de dados (DDL) inclui comandos para especificar restrições de integridade que as informações devem seguir quando armazenadas no banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a61eaf365daae136bf8b81aad28eb665377874ad67c2afffca6bdf198ffbfaff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a SQL, julgue os itens subsequentes.\n\nA cláusula SQL WHERE filtra registros e restringe as linhas que serão retornadas ou modificadas por uma consulta com base em condições específicas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "0d4bb8956e0d06c893c8f46223e3264854a36e9444cbf449ca27c0a1dd15d8b0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a SQL, julgue os itens subsequentes.\n\nConsidere que a tabela DISCIPLINA tenha sido criada pela execução do comando SQL apresentado a seguir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "a4a446b07b87b81a758e40b0405db08f9d5cade5bfabffe82701f4d96f3debad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": "CREATE TABLE DISCIPLINA(CODIGO INTEGER, SIGLA CHAR(6), NOME VARCHAR(), CURSO VARHAR(), CARGAHORARIA INTEGER);\n\nNesse caso, a execução do trecho de código a seguir inserirá corretamente dados na tabela DISCIPLINA.\n\nINSERT INTO DISCIPLINA VALUES ('CS-437', 'SISTEMA DE BANCO DE DADOS', 'CIÊNCIA DA COMPUTAÇÃO', 40);",
+   "enunciado": "Julgue os itens a seguir a respeito dos conceitos de controle de proteção, segurança e integridade.\n\nUma chave estrangeira é referenciada por atributos da chave de busca definida pelo comando SQL CREATE INDEX.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8e30f94e6d578c935629af3955f122b83ca451d99d28d3b4097df8dcf42c582d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": "CREATE TABLE DISCIPLINA(CODIGO INTEGER, SIGLA CHAR(6), NOME VARCHAR(), CURSO VARHAR(), CARGAHORARIA INTEGER);\n\nNesse caso, a execução do trecho de código a seguir inserirá corretamente dados na tabela DISCIPLINA.\n\nINSERT INTO DISCIPLINA VALUES ('CS-437', 'SISTEMA DE BANCO DE DADOS', 'CIÊNCIA DA COMPUTAÇÃO', 40);",
+   "enunciado": "Julgue os itens a seguir a respeito dos conceitos de controle de proteção, segurança e integridade.\n\nEm um sistema gerenciador de bancos de dados, privilégios são autorizações que permitem ao usuário realizar leitura, inserção, atualização ou exclusão de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 76,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "d9da99d1454ad76ff323e43cb6c6486ffa3795683f8307504254b90bf9752507",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a banco de dados distribuídos e banco de dados orientado a objetos, julgue os itens seguintes.\n\nUm banco de dados orientado a objetos organiza as informações em uma estrutura de árvore invertida, em que cada registro possui um único elemento-pai e pode ter vários elementos-filhos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "8e99c5f73ae79019248abf4363113d2a9070b3e7ffdbb55fae959a7a2d72cb58",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito a banco de dados distribuídos e banco de dados orientado a objetos, julgue os itens seguintes.\n\nEm um banco de dados distribuídos, existe a possibilidade de latência e de falhas de rede, sendo desejável manter uma cópia dos dados em um data center próximo ao usuário final.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "7fb57718dac510b9deb242fb0f6c930356c1212ef51418ed82e7efd36e625de2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nO conector SC é menor que o LC, sendo comum em painéis de fibra óptica de alta densidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "28aac479b3f07a87620386afae88ed7aa254e5645305434375e8dd65dc150063",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nUm canal com largura de banda de 3.000 Hz que utiliza sinalização com 8 níveis distintos pode transmitir, na ausência de ruído, até 18.000 bps.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "e91e38af20f494ac58c8e520915692da529a7fdb6b9619f5b34d890096fbdf20",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nA relação sinal-ruído de quantização, em um canal com 8 bits por amostra, é de aproximadamente 50 dB.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 81,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "dbd2f215af47bb3f6197eea7edc185de2bad0714cb28649367968c29a2e2dabe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nOs cabos coaxiais usados nas redes Ethernet clássicas 10BASE2 e 10BASE5 têm impedância característica de 75 Ω.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "5b8875f25148009c4868d971f899e9545d0be6caaf0dc6bc63578a39c60f8b13",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nEm um enlace de rádio, mantendo-se a frequência de transmissão de um sinal, dobrar a distância do enlace aumenta a perda no espaço livre em cerca de 3 dB.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 83,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "0cfaf6731fa98554611a86c84de60f1e058e26a5e966278338a843220c4cb0c9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando conceitos relativos a comunicação de dados e redes de computadores, julgue os itens a seguir.\n\nUm transceptor SFP permite trocar o tipo de mídia física (cobre ou fibra) utilizado em um sistema de comunicação de dados, sem necessidade de alterar o equipamento de rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 84,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "5cc6ba128700afe077b5358638026dc124568945789b35130627bd9666715326",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a serviços de comunicação, a redes locais (LANs), a redes de longa distância (WANs) e às arquiteturas OSI e TCP/IP, julgue os itens que seguem.\n\nO protocolo IP opera na camada de rede do modelo TCP/IP e provê um serviço de pacotes não orientado a conexão, baseado no paradigma do melhor esforço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 85,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e18f5ee4315f1b21336cf798301360425b103cb87c357487968ae6865032db17",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a serviços de comunicação, a redes locais (LANs), a redes de longa distância (WANs) e às arquiteturas OSI e TCP/IP, julgue os itens que seguem.\n\nNo modelo OSI, a camada de apresentação é responsável pela tradução, compressão e criptografia dos dados, funções que, no modelo TCP/IP, são desempenhadas pela camada de aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 86,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "6814456f3553b00bf83afaf62a2cf8fe1558e45235a1b2657c0889e8eb879211",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a serviços de comunicação, a redes locais (LANs), a redes de longa distância (WANs) e às arquiteturas OSI e TCP/IP, julgue os itens que seguem.\n\nNas redes LAN sem fio, o protocolo de acesso ao meio é o CSMA/CD, enquanto nas redes Ethernet cabeadas, o protocolo de acesso ao meio é CSMA/CA.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "d6505a2b62d2deebc5a68e90a12f0c2019ef46e463ef36b67a4315532fb8651f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a serviços de comunicação, a redes locais (LANs), a redes de longa distância (WANs) e às arquiteturas OSI e TCP/IP, julgue os itens que seguem.\n\nNa comutação de pacotes, todos os pacotes de uma mesma mensagem seguem o mesmo caminho, definido no estabelecimento da conexão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c69400221dbf7e3b6c9e2ad090af0a16bbbb496d6474d0828e0046e25b8dc7b2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a serviços de comunicação, a redes locais (LANs), a redes de longa distância (WANs) e às arquiteturas OSI e TCP/IP, julgue os itens que seguem.\n\nO TCP, por ser orientado a conexão, garante a entrega dos dados dentro de um prazo máximo (atraso fim a fim limitado) e preserva as fronteiras das mensagens enviadas pela aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "1f22f92274fd87eb35587cb0f07d6ad0c07d33d3b1168bdf815a1b372a675888",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a protocolos e serviços de rede e a sistemas operacionais de redes.\n\nNo SNMP, o gerente (manager) consulta e controla os agentes, que são os softwares executados nos dispositivos gerenciados, enquanto a MIB define as variáveis de gerenciamento que podem ser consultadas e modificadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fff132d33fad536e89e8f63c3fdbaa2c255f07ba03a66c74dcdad74718f8b06a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a protocolos e serviços de rede e a sistemas operacionais de redes.\n\nThreads de um mesmo processo têm espaços de endereçamento independentes e pilhas privadas, de modo que uma alteração de memória feita por uma thread não é visível às demais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "63a1c1f6cb6ee66c82329815d03afce7cd4616fb923d94944bfcc9d9608628be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a protocolos e serviços de rede e a sistemas operacionais de redes.\n\nO SNMP utiliza o TCP como protocolo de transporte para garantir que nenhuma mensagem de gerência seja perdida.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "2611796ff1255fdf929457c98785214bb433cd0cffc03fac40b856588c8eee0f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a protocolos e serviços de rede e a sistemas operacionais de redes.\n\nO DNS é um serviço distribuído e hierárquico, organizado em servidores raiz, servidores de domínios de topo e servidores de autoridade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "81cb2fe5f45a4398af8f656bd4caaaf3d40a968533e782b8235d06e0c4144c04",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de manutenção de computadores, monitores e impressoras, julgue os itens a seguir.\n\nFalhas no fusor de impressoras a laser levam ao aparecimento de letras impressas manchadas e com tonalidade mais clara no papel.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "428e51149734f62109f4891c56a82978ae6914bba1207870a319499baf3211b9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de manutenção de computadores, monitores e impressoras, julgue os itens a seguir.\n\nA tinta contida nos cartuchos de impressoras a jato de tinta não é capaz de danificar os componentes eletrônicos contidos na impressora.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "8136a899c9b2d3c0630058ea450a8321f2a88415b67270a26561de33de261320",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de manutenção de computadores, monitores e impressoras, julgue os itens a seguir.\n\nA utilização de uma interface digital (DVI/HDMI), caso ela esteja disponível em um monitor, elimina o problema de imagem com sombreamento deslocado (“imagem fantasma”).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "7ef4c9965f42355eb0ef5e1ba557923cd67916ddd3a42561780ecff30b2a8418",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de manutenção de computadores, monitores e impressoras, julgue os itens a seguir.\n\nA pasta térmica deve ser aplicada no processador de um computador em camada espessa, a fim de preencher totalmente os espaços entre o processador e o dissipador de calor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "06d6f4cb8063e71ce1a12df30d6f3f6ef7e66920ca5ad16eca242e4b04ee9d19",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de manutenção de computadores, monitores e impressoras, julgue os itens a seguir.\n\nNas fontes de alimentação do padrão ATX, o conector periférico de quatro pinos (MOLEX) fornece tensões de +5 V e +12 V, ao passo que a tensão de +3,3 V é distribuída pelo conector principal de 20 ou 24 pinos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2bc190ab93d476ee110c42b7e8299ab2946da08b834bea117a153035214198ba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos ambientes Linux e Windows, julgue os itens subsecutivos.\n\nEm uma instalação do Windows Server na opção Server Core, o administrador pode utilizar o Windows PowerShell para executar comandos administrativos e automatizar tarefas por meio de scripts, mesmo sem a interface gráfica completa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "0fe13dbb0d1b64d823893e9037ee20817da907127e6a6bff9d81732fed10e7b6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos ambientes Linux e Windows, julgue os itens subsecutivos.\n\nConsidere que, em um sistema Linux que utilize o systemd, os comandos systemctl is-enabled httpd e systemctl is-active httpd sejam executados e retornem, respectivamente, disabled e inactive. Nesse caso, o comando systemctl enable httpd iniciará e habilitará o serviço para inicializações futuras.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "26590a527e02642ea0dd507e1b539a4a833ceb1e6ae94f8c4ab96bcfd276467c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da arquitetura cliente‐servidor, julgue os itens a seguir.\n\nConsidere que, em um computador usado para consultar um sistema web, o navegador atue como cliente nessa comunicação. Nesse caso, se outro processo no mesmo equipamento oferecer um serviço a usuários remotos, tal processo atuará como servidor em uma comunicação distinta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 101,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "cbb754800fa94e643af702c638033cd12241779a5448eca54768b930673d4067",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da arquitetura cliente‐servidor, julgue os itens a seguir.\n\nEm uma arquitetura cliente-servidor, instâncias redundantes podem aumentar a disponibilidade do serviço caso um mecanismo detecte falhas e encaminhe novas solicitações dos clientes para uma instância que ainda permaneça operacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "9e2991f30ff2775e3289ef4c93367db70e781ade77c997e8e57fa3a5f8351e3c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da arquitetura cliente‐servidor, julgue os itens a seguir.\n\nEm uma aplicação cliente-servidor escalada horizontalmente, manter a sessão somente na memória da instância que recebeu a primeira requisição permite enviar requisições posteriores a outras instâncias sem comprometer a continuidade da interação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "c2d03f7690a43b6aabdcedf08e273b010ffd596cd458e676912ddcf330926c10",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de noções de Internet e intranet, julgue os itens a seguir.\n\nQuando o computador de um usuário consulta o endereço IP associado a um nome de domínio, o servidor DNS recursivo deve contatar os servidores raiz em toda resolução, mesmo que mantenha em cache uma resposta ainda válida.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "b4c1edbfb5f6d3bce5f05dfe86888fb91e2a89f610b538c11e09438a43380377",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de noções de Internet e intranet, julgue os itens a seguir.\n\nPara a configuração IPv4 de uma estação da intranet de um órgão público, é adequado que se escolha o endereço 172.32.10.15, uma vez que ele pertence ao bloco 172.16.0.0/12, reservado para redes privadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "d5737e104d41ae1f43f78c88d5956b9f2654691dacba547d86f1261c87f0720a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de ferramentas e aplicações de informática, julgue os itens subsequentes.\n\nEm um documento elaborado no Microsoft Word para desktop, caso se deseje manter parte do documento em orientação retrato e outra parte em paisagem, é necessário que essas partes pertençam a seções distintas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "b11d43072e865b65a9eed096d9af35334ccb59d4b93f40c2c5670194bf7118b0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de ferramentas e aplicações de informática, julgue os itens subsequentes.\n\nNo Microsoft Excel, se B2 = 65 e C2 = 60, então a fórmula a seguir retornará o resultado APTO. =SE(OU(E(B2>=70;C2>=75);E(B2>=60;C2>=B2*90%));”APTO”;”INAPTO”)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d1a79fbf868e19180376b1f6920c98168993ec1240fd669125b7d37e1b69367e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 6 (camara_municipal_pontapora_ms_26)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de ferramentas e aplicações de informática, julgue os itens subsequentes.\n\nNo Excel, se a célula C2 contiver =$ A$ 2+B2 e a fórmula for preenchida até C5, a fórmula em C5 será =$ A$ 5+B5, pois todas as referências de linha se ajustarão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/CAMARA_MUNICIPAL_PONTAPORA_MS_26/arquivos/6C26F5A139EC3E096BA699BB69A268BF1716EE522A6F7E3BF2C5DF73E1168DB8.pdf",
+     "numero": 108,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 6",
+     "certame": "camara_municipal_pontapora_ms_26"
+    }
+   ]
+  }
+ ]
+}

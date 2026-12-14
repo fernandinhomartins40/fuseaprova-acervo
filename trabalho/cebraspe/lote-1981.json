@@ -1,0 +1,1357 @@
+{
+ "lote": "lote-1981",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS",
+   "ano": 2023,
+   "orgao": "SERPRO 23",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a880fcd24157f0dfbd7e60d2eb1f893a2799820dbbef6d6e2f67b9e3153a4608",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à tecnologia de desenvolvimento móvel, julgue os itens subsecutivos.\n\nConsiderando-se que o código a seguir tenha sido desenvolvido por meio de Flutter, que é uma estrutura de código aberto do Google para criar aplicativos multiplataforma, é correto afirmar que, nesse exemplo, há dois widgets: o Center e o Text, os quais descrevem como a visualização dos widgets deve parecer diante de sua configuração e seu estado atuais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d37caf9361f08a41f574883ab5e16a7149bee59c4a676fc82cba438ff937c865",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "import 'package:flutter/material.dart';",
+   "enunciado": "void main() { runApp( const Center( child: Text( 'Hello, world!', textDirection: TextDirection.ltr, ), ), ); }\n\nNo SQLite 3, é possível criar uma tabela com três colunas, X, Y e Z, tal que essas colunas não possuam qualquer tipo de dado específico atribuído, ou seja, é possível armazenar o que se quiser em qualquer uma dessas colunas, pois o SQLite é flexível e indulgente em relação aos tipos de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f0970ca7b340d55175026c088b6a89bbb5278d5223f72a66e9f6164968ab5628",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "import 'package:flutter/material.dart';",
+   "enunciado": "void main() { runApp( const Center( child: Text( 'Hello, world!', textDirection: TextDirection.ltr, ), ), ); }\n\nO SQLite 3 possui características distintas de bancos de dados relacionais como PostgreSQL, Oracle e SqlServer; entre elas, está a característica de que, com o SQLite, o processo que deseja acessar o banco de dados lê e escreve diretamente dos arquivos do banco de dados em disco, sem a necessidade de haver processo de servidor intermediário, ou seja, não há processo de servidor separado que gerencie o banco de dados SQLite.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "343efa3336535fd57dc740ebbb7aacfa5d5514b64030deab25cd53aa31dec985",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos às ferramentas de gestão de configuração.\n\nNo Git, o usuário, para compartilhar um commit com membros de sua equipe de desenvolvimento, deve executar os três passos descritos a seguir: adicionar arquivos da cópia de trabalho à área de staging, usando o comando git add; enviar para seu repositório local, usando o comando git push; e enviar para um repositório remoto compartilhado, usando o comando git checkout.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "027d217e7e3dbda4c1af48af1dd92135b542baef22ac6343a61e590415e2218b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, relativos às ferramentas de gestão de configuração.\n\nNo Git, havendo a necessidade de criar uma nova branch de nome systemmobile quando, por exemplo, se deseja adicionar código a um projeto, mas não se tem certeza se o código funciona corretamente, é possível criar a referida branch por meio do comando git add -b systemmobile.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 82,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "b994fd9f8466eb3d1813924e450e7cf166c68d6ae243a7b5de2e9587e951d0d2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de WebSockets, julgue o item subsecutivo.\n\nO uso de WebSockets com HTTP/2 aproveita novos recursos, tal como multiplexação, que reduz o tempo e os recursos necessários ao fazer várias solicitações ao servidor; por usar CONNECT em vez de GET, pode ser preciso atualizar suas rotas e seus controladores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "d291d5e2009388d54545eb0df286f4235af545aed54090c8ae7a66b9bf5bf7dd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, referentes a ferramentas de integração assíncrona e contêineres.\n\nO Kubernetes permite agrupar hosts executados em contêineres Linux (LXC) em clusters Kubernetes, os quais podem conter um kubelet, que é um grupo de um ou mais contêineres implantados em um nó, suportando aplicações que realizam, por exemplo, a transmissão de dados em tempo real pelo Apache Kafka.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "725691b824f5a431318ca14968b1c386c6f426b70fb9a5af59931b7ac38c5f0b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsequentes, referentes a ferramentas de integração assíncrona e contêineres.\n\nO Apache Kafka 3.4 é uma plataforma voltada para processar dados de eventos de streaming ou dados que não têm início ou fim distintos. Ele possui recursos de publicar (escrever) e assinar (ler) fluxos de eventos e de processar fluxos de eventos à medida que ocorrem; portanto, nessa plataforma, prescinde-se do armazenamento de fluxos de eventos de forma durável.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "b02bf0217a8e9abaf5f3da6c6bd85cca31796046f0943b83532b26aec309db95",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "A engenharia de requisitos é uma etapa crítica no desenvolvimento de software, pois ajuda a garantir que o produto final atenda às necessidades do cliente e aos objetivos do projeto.",
+   "enunciado": "Acerca da engenharia de requisitos, julgue os itens subsequentes.\n\nOs itens de backlog épicos não devem ser adicionados ao backlog do produto, por serem muito amplos e de difícil gestão pelo dono do produto e pelo time de desenvolvimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "4e6375a6004c9c6db6fdc8d0bf8241bd03aa9095fde2284466047f66d78fc83e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "A engenharia de requisitos é uma etapa crítica no desenvolvimento de software, pois ajuda a garantir que o produto final atenda às necessidades do cliente e aos objetivos do projeto.",
+   "enunciado": "Acerca da engenharia de requisitos, julgue os itens subsequentes.\n\nO produto mínimo viável (MVP) é uma ferramenta fundamental no processo de validação de uma ideia de negócio, por meio da coleta de problemas, oportunidades e feedbacks.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 87,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "e8f5f3ac69fcc8b2f9d053d2ccdb9602c0f2b81bf891b893e3548c2836a8b6b8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "A engenharia de requisitos é uma etapa crítica no desenvolvimento de software, pois ajuda a garantir que o produto final atenda às necessidades do cliente e aos objetivos do projeto.",
+   "enunciado": "Acerca da engenharia de requisitos, julgue os itens subsequentes.\n\nA análise de ponto de função tem como base as funcionalidades que um sistema deve realizar, enquanto a story points é baseada em uma estimativa relativa, que compara a complexidade e o esforço de uma tarefa com outras já realizadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "e5c2a501eba4f73338a1937660f5f7ffda0ad69a5aa2e5ea3a21e88e78f2eb74",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "A engenharia de requisitos é uma etapa crítica no desenvolvimento de software, pois ajuda a garantir que o produto final atenda às necessidades do cliente e aos objetivos do projeto.",
+   "enunciado": "Acerca da engenharia de requisitos, julgue os itens subsequentes.\n\nA dívida técnica pode ser vista como um empréstimo que o time de desenvolvimento faz para si mesmo com o objetivo de acelerar o processo de desenvolvimento, porém, por ser considerada uma estratégia ruim, deve ser evitada, devido a suas possíveis consequências negativas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 89,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "2f1c5b5f472ae72f805fff4453165160f6b4854ad3464257dab40c54a11db7d1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, tendo em vista que a qualidade de software pode ser avaliada por meio de testes, revisões, inspeções e outras técnicas.\n\nA técnica de revisão e programação por pares é útil para melhorar a qualidade do código e aumentar a compreensão do projeto, mas requer habilidades de comunicação e colaboração entre os membros da equipe.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2892ef1f18dc4665f74ab7affe6d158c813d5d2a503ccd937435df7615314e5d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, tendo em vista que a qualidade de software pode ser avaliada por meio de testes, revisões, inspeções e outras técnicas.\n\nOs mocks são métodos utilizados para realizar testes unitários quando é impossível testar o objeto real, seja porque ele não está disponível, seja porque não é possível executá-lo durante o teste.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 91,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "07349ccf7792cb3d94b5d76f71f68238e17a9c667b03886de06ef89bd2f9a9bc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da gestão de configuração, julgue o item a seguir.\n\nA prática de database migration é fundamental em DevOps para garantir a consistência dos dados bem como sua disponibilidade e segurança.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "a9fc0a24c100a5b8550717fbc24484bc8db8bd750b04352b2084ee87c6010ab1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": "A infraestrutura é fundamental para garantir o funcionamento adequado de toda a tecnologia de uma empresa ou organização.",
+   "enunciado": "A esse respeito, julgue o seguinte item.\n\nO Terraform permite a criação, alteração e destruição de infraestrutura de nuvem em vários provedores e utiliza a ShellScript para descrever a configuração de sistemas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 93,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "a6e4c05b6187e3a5f408d5091c2cdca228e6f907b420805ee48325e58c594f7e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto à resiliência de aplicações, referente à capacidade de um aplicativo de fornecer seus serviços normalmente mesmo diante de situações adversas, julgue o item a seguir.\n\nArquiteturas de site ativo × ativo são utilizadas para garantir a continuidade dos negócios e fornecer aos usuários uma experiência ininterrupta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 94,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "4764d7362555a12283a306ee36595f580ed817c56cecdd4865dccbaeeebde1c9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das abordagens low-code e no-code, julgue o item subsequente.\n\nLow-code e no-code são abordagens que utilizam plataformas visuais e intuitivas para facilitar o desenvolvimento de aplicativos de forma segura, sem oferecer riscos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 95,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "c51b295495b1fec27fefbb24c3c4d11aedcf09a521054b4f738d50f730129855",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de padrões de projeto, julgue os próximos itens.\n\nO padrão Decorator permite acrescentar funcionalidades a um objeto em tempo de execução, flexibilizando a extensão de classes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "7ea7a30278dd3ae8d7bf61af23bdde2482f1ba8b22e0ee47ef8af8e580dd78e8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de padrões de projeto, julgue os próximos itens.\n\nNo catálogo GoF, a classe Factory Method tem, em seu escopo, os padrões Builder, Prototype, Composite e Iterator.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "e22c0e580768ef048c65beccb960ff112290254a2a72ff7667179e369d7d9774",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de padrões de projeto, julgue os próximos itens.\n\nO objetivo do padrão Observer do catálogo GoF é garantir que todos os dependentes de um objeto sejam notificados quando houver mudança no estado do referido objeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "203e8ace167a168e954ef27b2dfdb74b7dad64c2caa8c3a7a9c9885ef8cf27eb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a design de software, julgue os itens a seguir.\n\nEm DDD (Domain-Driven Design), ubiquitous language representa o jargão utilizado no domínio projeto, que deve ser entendido completamente pela área de negócio e pela equipe de desenvolvimento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "64c945390e846d6ec7f8bb17fa31c6a00e14da8dae5188c9ebc32fc6152f4fe5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a design de software, julgue os itens a seguir.\n\nOs padrões SAGA e CQRS têm como objetivo manter a consistência transacional de uma arquitetura de microsserviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "0b27f2056d663269f75e8b70ed5167b2e8b61a1105fa196068bc690871ddfee8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a tecnologias de integração, julgue os itens seguintes.\n\nA linguagem de programação CORBA permite a execução conjunta de diversos serviços, independentemente de onde os servidores estejam localizados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "24a734982af08f90763534107f70d05822ff64e1018e5b310ab9d356aaa2f9a4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a tecnologias de integração, julgue os itens seguintes.\n\nO serviço que atende uma API RESTful pode ser construído em uma linguagem de programação e depois alterado para outra sem necessidade de alterar a comunicação entre cliente e servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "73957e1dbb74e311b0daff0586d09c39584c02772e2759ebf50931f1a0594615",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto a tecnologias de integração, julgue os itens seguintes.\n\nAs solicitações e respostas empacotadas em mensagens SOAP (Simple Object Access Protocol) são escritas em HTML e contêm as informações para a execução de um web service.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "b623142342d55ee691169c192bc57b3ea05cbe068f3deb31184dcad228ce5e53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de clean code, julgue os itens que se seguem.\n\nO princípio de segregação de interface do SOLID determina a responsividade, em que uma mesma interface atende a vários aparelhos, sem necessidade de modificações individuais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2d0bcca47d47090dbe862dfdc3d9d91872d8b4b1db09484ac66fcc61c94407b1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de clean code, julgue os itens que se seguem.\n\nUma das premissas para que um código seja considerado “limpo” é que suas funções sejam pequenas e cada uma execute apenas uma funcionalidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "8035b1dbc242d18cdedd32676224fc42152586078d833daf8ba424100135e3ac",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos aos 12 fatores (12 factories).\n\nDe acordo com o que preconizam os 12 factories, na situação da figura a seguir, Release deve sempre ter um ID de Release exclusivo e, como deve haver separação estrita entre os estágios de Build, Release e execução, torna-se impossível fazer alterações no código em tempo de execução, pois não há como propagar essas alterações de volta ao estágio de Build.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 106,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "37dd1f3b5ac92ebaa2e6276a1aca68e9dcfca01f9ca96b79463e708fded20cad",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, relativos aos 12 fatores (12 factories).\n\nConsidere-se que, na figura a seguir, Deploys sejam ambientes onde os códigos são disponibilizados, tais como ambiente de produção e de desenvolvimento, e que Codebase se refere a um repositório único em um sistema de controle de revisão descentralizado tal como o Git. Nesse caso, segundo o que preconizam os 12 factories, vários aplicativos devem compartilhar o mesmo código de modo que se tenha uma padronização e não haja comprometimento com as dependências no repositório.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 107,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "8571fa307b94b31dde8690cfa6a06bb8256cded90d7ee9d2ba4ea2dbd3c208bb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência inicial a figura precedente, julgue os itens a seguir, relativos a orientação a serviço.\n\nNa abordagem IaaS, dos itens listados na figura, o usuário é responsável por Applications, Data, Runtime, Middleware e O/S, ao passo que um fornecedor é responsável por gerenciar a Storage e a Virtualization, por exemplo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "8d3774d0a7add0e75e7dda0e7740bf53284b700a2c76ddf74def61423bb46550",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência inicial a figura precedente, julgue os itens a seguir, relativos a orientação a serviço.\n\nAssim como na PaaS, na abordagem IaaS há necessidade de o usuário manter e atualizar os produtos de software, incluindo o sistema operacional, uma vez que os provedores de serviços garantem e proveem os itens que se encontram abaixo de Middleware na figura.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "69e1a7bab4036a12e11bb6d2ed9463c5e6f14e0f4ea0371cd7645318f84b932a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo como referência inicial a figura precedente, julgue os itens a seguir, relativos a orientação a serviço.\n\nNa abordagem PaaS, de todos os itens listados na figura, o usuário tem responsabilidade somente quanto a Applications e Data.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e19403bc0f08ea19f0dc54352419242e3e3e35fce36a9577617cb9cfacda70bd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aprendizado de máquina é um subcampo da inteligência artificial que consiste no treinamento de modelos computacionais para que possam reconhecer padrões e, a partir de um conjunto de dados de entrada, prever o valor de uma variável de saída. Em relação ao aprendizado de máquina, julgue os itens a seguir.\n\nA matriz de confusão permite avaliar o desempenho de um modelo de classificação a partir da frequência de erros e acertos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 111,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "816539df7da5f7a4b5795456c86ee4d119afe9de8a26c63c444b5c4baeb536bb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aprendizado de máquina é um subcampo da inteligência artificial que consiste no treinamento de modelos computacionais para que possam reconhecer padrões e, a partir de um conjunto de dados de entrada, prever o valor de uma variável de saída. Em relação ao aprendizado de máquina, julgue os itens a seguir.\n\nA regressão logística utiliza variáveis independentes categóricas para prever uma variável lógica ou booliana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "bf1139b79d7ac1a34cdefd0fdaa74250d73febd3fe2253dea44297767cb0db77",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aprendizado de máquina é um subcampo da inteligência artificial que consiste no treinamento de modelos computacionais para que possam reconhecer padrões e, a partir de um conjunto de dados de entrada, prever o valor de uma variável de saída. Em relação ao aprendizado de máquina, julgue os itens a seguir.\n\nA medida de confiança de uma regra de associação é calculada pela frequência com que tal regra aparece em transações individuais na base de dados transacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 113,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "02a2dca02c318bec74ab8bd1bd047beaff534ef40915a1fc72d3d685e5f70c50",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aprendizado de máquina é um subcampo da inteligência artificial que consiste no treinamento de modelos computacionais para que possam reconhecer padrões e, a partir de um conjunto de dados de entrada, prever o valor de uma variável de saída. Em relação ao aprendizado de máquina, julgue os itens a seguir.\n\nEm aprendizado de máquina, as características de entrada e saída são definidas, respectivamente, como atributos previsores e atributos alvo ou meta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "36eabceb68e4460b02cc3f188cfc83f004afa399b06d2dd725965c601df68fab",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aprendizado de máquina é um subcampo da inteligência artificial que consiste no treinamento de modelos computacionais para que possam reconhecer padrões e, a partir de um conjunto de dados de entrada, prever o valor de uma variável de saída. Em relação ao aprendizado de máquina, julgue os itens a seguir.\n\nAs técnicas de agrupamento têm por objetivo fazer a previsão de um atributo alvo a partir do agrupamento de dados que compartilhem padrões semelhantes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "498ebf7f0ea539639d83d8d7967c8f6b73926679cd07b9dfa1e2fd11d07539d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de armazenamento e processamento de dados, julgue os itens a seguir.\n\nA heterogeneidade é um dos requisitos de um sistema de arquivos distribuídos e determina que as interfaces de serviço devem ser definidas de modo que os softwares clientes e servidores possam ser implementados para diferentes sistemas operacionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "38695eae9c935323b8ebbc71517605469d38e21ee09a38d41cffc0c061e0a8a1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS (serpro_23)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de armazenamento e processamento de dados, julgue os itens a seguir.\n\nO MapReduce possibilita o processamento de um grande volume de dados por distribuir o processamento entre diferentes computadores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/SERPRO_23/arquivos/846_SERPRO_23_001_01.PDF",
+     "numero": 117,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS",
+     "certame": "serpro_23"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1823 @@
+{
+ "lote": "lote-383",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+   "ano": 2025,
+   "orgao": "IPAAM 25",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "d46ecf2b0ad1977db30c903ebfe5fe81283292b62ee96586f261e42150cd9413",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O IPAAM planeja modernizar sua plataforma de licenciamento ambiental eletrônico, adotando uma arquitetura de software que facilite a evolução de serviços, a integração com sistemas externos e o isolamento de falhas. A equipe de análise de sistemas avalia diferentes abordagens arquiteturais antes de definir o desenho final da solução.\n\nNa situação hipotética apresentada, a abordagem arquitetural mais adequada consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "microsserviços por domínios em contêineres independentes e escaláveis."
+    },
+    {
+     "letra": "B",
+     "texto": "monolito em camadas com todos os módulos no mesmo processo."
+    },
+    {
+     "letra": "C",
+     "texto": "cliente-servidor de duas camadas com banco de dados centralizado."
+    },
+    {
+     "letra": "D",
+     "texto": "MVC único que concentre regras de negócio e integrações externas."
+    },
+    {
+     "letra": "E",
+     "texto": "serviços SOAP em barramento corporativo único para integração."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a50ded798b97b340afec90c5c63922f8f2b87a81f757c7252051f5b8f7d91259",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No IPAAM, analistas ambientais desenvolvem um sistema para análise preditiva de desmatamento na Amazônia, utilizando técnicas de aprendizado de máquina. Nesse contexto, o modelo treinado classifica áreas de floresta como suscetíveis ou não a degradação, com base em dados geoespaciais e históricos.\n\nNo processo de treinamento do modelo de classificação, o método utilizado para ajustar os parâmetros e minimizar erros de predição envolve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "treinamento iterativo em todo o dataset, sem conjunto de validação separado para otimização."
+    },
+    {
+     "letra": "B",
+     "texto": "separação estratificada dos dados, garantindo-se equilíbrio de classes apenas no conjunto de teste."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicação de validação cruzada k-fold adaptada para séries temporais, preservando-se dependência sequencial."
+    },
+    {
+     "letra": "D",
+     "texto": "divisão aleatória dos dados em grupos para validação cruzada, sem se considerar ordem temporal."
+    },
+    {
+     "letra": "E",
+     "texto": "uso exclusivo de divisão treino/teste com proporção fixa 80/20, ignorando-se validação intermediária."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "38a47fc8f4262e87bde2d0dafab7756a0574b5b7f90ff8b28598dda07894ab85",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-I\n\nImagens de satélite e inteligência artificial podem ser aplicadas para determinar os níveis de desmatamento e os detalhes da biodiversidade da Floresta Amazônica, de maneira que culturas agrícolas sejam automaticamente classificadas por um sistema de aprendizado de máquina que usa imagens de satélite nesse mapeamento. É nesse sentido que a ferramenta LLP-Co (learning from label proportions with prototypical contrastive clustering) organiza grandes conjuntos de dados capturados por drones e satélites, que conseguem sobrevoar a floresta e coletar dados em grande escala, inclusive em áreas de cobertura vegetal mais densa. Esses dados são organizados, identificados (rotulados) e classificados pelo sistema, que tem a capacidade de aprender sozinho a partir da supervisão e validação dos pesquisadores. As aplicações do sistema no monitoramento florestal permitem uma maior acurácia no acompanhamento do avanço do desmatamento, possibilitando uma gestão de políticas públicas mais eficaz. Além disso, a identificação e a classificação das espécies vegetais podem revelar detalhes surpreendentes da biodiversidade local, abrindo novos flancos de pesquisas voltadas para a preservação ambiental.\n\nInternet: <https://portal.fgv.br> (com adaptações).",
+   "enunciado": "O sistema LLP-Co, descrito no texto 2A2-I, enquadra-se, segundo a literatura especializada, no conceito de sistema de aprendizado de máquina, porque sua característica central consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispensar qualquer tipo de validação humana no processo de aprendizagem."
+    },
+    {
+     "letra": "B",
+     "texto": "executar instruções determinísticas previamente codificadas."
+    },
+    {
+     "letra": "C",
+     "texto": "operar com base exclusivamente em regras simbólicas definidas por especialistas."
+    },
+    {
+     "letra": "D",
+     "texto": "aprender padrões a partir dos dados e fazer generalizações para novos casos."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar estatística descritiva sobre imagens de satélite."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "3d6dccac953e1e238a52228beb9a1d215a9fa28c8850d3f2b06e8344a2d2c0b6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-I\n\nImagens de satélite e inteligência artificial podem ser aplicadas para determinar os níveis de desmatamento e os detalhes da biodiversidade da Floresta Amazônica, de maneira que culturas agrícolas sejam automaticamente classificadas por um sistema de aprendizado de máquina que usa imagens de satélite nesse mapeamento. É nesse sentido que a ferramenta LLP-Co (learning from label proportions with prototypical contrastive clustering) organiza grandes conjuntos de dados capturados por drones e satélites, que conseguem sobrevoar a floresta e coletar dados em grande escala, inclusive em áreas de cobertura vegetal mais densa. Esses dados são organizados, identificados (rotulados) e classificados pelo sistema, que tem a capacidade de aprender sozinho a partir da supervisão e validação dos pesquisadores. As aplicações do sistema no monitoramento florestal permitem uma maior acurácia no acompanhamento do avanço do desmatamento, possibilitando uma gestão de políticas públicas mais eficaz. Além disso, a identificação e a classificação das espécies vegetais podem revelar detalhes surpreendentes da biodiversidade local, abrindo novos flancos de pesquisas voltadas para a preservação ambiental.\n\nInternet: <https://portal.fgv.br> (com adaptações).",
+   "enunciado": "A classificação automática de culturas agrícolas e espécies vegetais, conforme descrita no texto 2A2-I, corresponde, do ponto de vista da mineração de dados, a uma tarefa de classificação porque",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reduz a dimensionalidade dos dados para a visualização."
+    },
+    {
+     "letra": "B",
+     "texto": "agrupa dados sem rótulos previamente definidos."
+    },
+    {
+     "letra": "C",
+     "texto": "identifica exceções raras em grandes volumes de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "descobre relações frequentes entre atributos independentes."
+    },
+    {
+     "letra": "E",
+     "texto": "associa instâncias a classes previamente definidas a partir de exemplos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "497daa52a4c5629fbaf0e41674d2683d6d205f3c3800d06197e468bc4c0fdf16",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-I\n\nImagens de satélite e inteligência artificial podem ser aplicadas para determinar os níveis de desmatamento e os detalhes da biodiversidade da Floresta Amazônica, de maneira que culturas agrícolas sejam automaticamente classificadas por um sistema de aprendizado de máquina que usa imagens de satélite nesse mapeamento. É nesse sentido que a ferramenta LLP-Co (learning from label proportions with prototypical contrastive clustering) organiza grandes conjuntos de dados capturados por drones e satélites, que conseguem sobrevoar a floresta e coletar dados em grande escala, inclusive em áreas de cobertura vegetal mais densa. Esses dados são organizados, identificados (rotulados) e classificados pelo sistema, que tem a capacidade de aprender sozinho a partir da supervisão e validação dos pesquisadores. As aplicações do sistema no monitoramento florestal permitem uma maior acurácia no acompanhamento do avanço do desmatamento, possibilitando uma gestão de políticas públicas mais eficaz. Além disso, a identificação e a classificação das espécies vegetais podem revelar detalhes surpreendentes da biodiversidade local, abrindo novos flancos de pesquisas voltadas para a preservação ambiental.\n\nInternet: <https://portal.fgv.br> (com adaptações).",
+   "enunciado": "Em relação ao uso integrado de imagens de satélite, dados rotulados e análises espaciais, mencionado no texto 2A2-I, é correto afirmar que a tecnologia que permite organizar, integrar e analisar essas informações georreferenciadas de forma sistemática é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sistema de aprendizado de máquina."
+    },
+    {
+     "letra": "B",
+     "texto": "sistema de mineração de texto aplicado a dados ambientais."
+    },
+    {
+     "letra": "C",
+     "texto": "repositório estático de imagens sem capacidade analítica."
+    },
+    {
+     "letra": "D",
+     "texto": "sistema de informação geográfica (SIG), que integra dados espaciais e atributos."
+    },
+    {
+     "letra": "E",
+     "texto": "banco de dados relacional convencional."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "d21bc8aae5010df64fbb80d523649cfffd30070939e22e922f864c020dc5b798",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-I\n\nImagens de satélite e inteligência artificial podem ser aplicadas para determinar os níveis de desmatamento e os detalhes da biodiversidade da Floresta Amazônica, de maneira que culturas agrícolas sejam automaticamente classificadas por um sistema de aprendizado de máquina que usa imagens de satélite nesse mapeamento. É nesse sentido que a ferramenta LLP-Co (learning from label proportions with prototypical contrastive clustering) organiza grandes conjuntos de dados capturados por drones e satélites, que conseguem sobrevoar a floresta e coletar dados em grande escala, inclusive em áreas de cobertura vegetal mais densa. Esses dados são organizados, identificados (rotulados) e classificados pelo sistema, que tem a capacidade de aprender sozinho a partir da supervisão e validação dos pesquisadores. As aplicações do sistema no monitoramento florestal permitem uma maior acurácia no acompanhamento do avanço do desmatamento, possibilitando uma gestão de políticas públicas mais eficaz. Além disso, a identificação e a classificação das espécies vegetais podem revelar detalhes surpreendentes da biodiversidade local, abrindo novos flancos de pesquisas voltadas para a preservação ambiental.\n\nInternet: <https://portal.fgv.br> (com adaptações).",
+   "enunciado": "No sensoriamento remoto, o emprego de drones e satélites para coletar informações sobre a cobertura vegetal amazônica, conforme consta no texto 2A2-I, fundamenta-se na",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "captura de imagens vetoriais, sem a necessidade de processamento posterior."
+    },
+    {
+     "letra": "B",
+     "texto": "observação direta da superfície terrestre em campo."
+    },
+    {
+     "letra": "C",
+     "texto": "análise espacial restrita a bases de dados locais."
+    },
+    {
+     "letra": "D",
+     "texto": "obtenção de informações da superfície terrestre por meio de sensores, sem contato físico direto."
+    },
+    {
+     "letra": "E",
+     "texto": "utilização de sensores terrestres para gerar informações da superfície terrestre."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2151cc49da2678383e255fd32d14b94af79eecc7110182f3ce530bfc0ee67fb3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-I\n\nImagens de satélite e inteligência artificial podem ser aplicadas para determinar os níveis de desmatamento e os detalhes da biodiversidade da Floresta Amazônica, de maneira que culturas agrícolas sejam automaticamente classificadas por um sistema de aprendizado de máquina que usa imagens de satélite nesse mapeamento. É nesse sentido que a ferramenta LLP-Co (learning from label proportions with prototypical contrastive clustering) organiza grandes conjuntos de dados capturados por drones e satélites, que conseguem sobrevoar a floresta e coletar dados em grande escala, inclusive em áreas de cobertura vegetal mais densa. Esses dados são organizados, identificados (rotulados) e classificados pelo sistema, que tem a capacidade de aprender sozinho a partir da supervisão e validação dos pesquisadores. As aplicações do sistema no monitoramento florestal permitem uma maior acurácia no acompanhamento do avanço do desmatamento, possibilitando uma gestão de políticas públicas mais eficaz. Além disso, a identificação e a classificação das espécies vegetais podem revelar detalhes surpreendentes da biodiversidade local, abrindo novos flancos de pesquisas voltadas para a preservação ambiental.\n\nInternet: <https://portal.fgv.br> (com adaptações).",
+   "enunciado": "Os dados espaciais provenientes de satélites e drones, conforme mencionados no texto 2A2-I, são potencialmente integráveis a diferentes órgãos ambientais. Para viabilizar o compartilhamento desses dados geoespaciais, é fundamental o uso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bases de dados espaciais com metadados em processamento de linguagem natural."
+    },
+    {
+     "letra": "B",
+     "texto": "sistemas isolados de processamento de imagens."
+    },
+    {
+     "letra": "C",
+     "texto": "padrões abertos de interoperabilidade definidos pelo OGC, no âmbito da INDE."
+    },
+    {
+     "letra": "D",
+     "texto": "formatos proprietários restritos a um único sistema."
+    },
+    {
+     "letra": "E",
+     "texto": "armazenamento local sem padronização de acesso."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "bd97a7376f0fd06b9ff62fd5144b3b64749083b24ac8aaba1e9a7991d8281c95",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-II Um órgão ambiental federal responsável pelo monitoramento e pela fiscalização de recursos pesqueiros iniciou um projeto nacional de combate à pesca ilegal. O projeto envolve a integração de dados heterogêneos, incluindo registros administrativos de licenças de pesca, dados de rastreamento de embarcações, imagens de satélite, informações geoespaciais, relatórios de fiscalização e séries históricas de infrações ambientais. A equipe técnica precisa estruturar um ambiente analítico que permita consultas eficientes, automatização de rotinas recorrentes, análise e comunicação clara dos resultados para os gestores responsáveis pela formulação de políticas públicas e pela priorização de ações de fiscalização.",
+   "enunciado": "No fluxo analítico do projeto descrito no texto 2A2-II, o uso de ferramentas como Power BI e Tableau seria tecnicamente adequado porque essas plataformas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dispensam o uso de bancos de dados e linguagens de consulta."
+    },
+    {
+     "letra": "B",
+     "texto": "substituem a necessidade de integração dos dados."
+    },
+    {
+     "letra": "C",
+     "texto": "realizam automaticamente inferências causais sobre os fenômenos analisados."
+    },
+    {
+     "letra": "D",
+     "texto": "restringem a análise de usuários com alto domínio de programação."
+    },
+    {
+     "letra": "E",
+     "texto": "favorecem a exploração interativa dos dados e a comunicação de padrões relevantes."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "8b45c76714b67441e6c686c27cf13baa0c9f288f943a684ddfec1d31528306f2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-II Um órgão ambiental federal responsável pelo monitoramento e pela fiscalização de recursos pesqueiros iniciou um projeto nacional de combate à pesca ilegal. O projeto envolve a integração de dados heterogêneos, incluindo registros administrativos de licenças de pesca, dados de rastreamento de embarcações, imagens de satélite, informações geoespaciais, relatórios de fiscalização e séries históricas de infrações ambientais. A equipe técnica precisa estruturar um ambiente analítico que permita consultas eficientes, automatização de rotinas recorrentes, análise e comunicação clara dos resultados para os gestores responsáveis pela formulação de políticas públicas e pela priorização de ações de fiscalização.",
+   "enunciado": "No contexto do combate à pesca ilegal descrito no texto 2A2-II, a adoção de práticas associadas a Big Data contribui diretamente para a efetividade da fiscalização, porque possibilita",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a identificação de padrões complexos em grandes volumes de dados heterogêneos."
+    },
+    {
+     "letra": "B",
+     "texto": "a substituição da análise humana por sistemas automatizados."
+    },
+    {
+     "letra": "C",
+     "texto": "a centralização de todos os dados em um único formato padronizado."
+    },
+    {
+     "letra": "D",
+     "texto": "a eliminação da necessidade de políticas públicas baseadas em evidências."
+    },
+    {
+     "letra": "E",
+     "texto": "o uso exclusivo de tecnologias proprietárias de visualização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "25cde144178d47f22e88b710fa9e354293e0ac79063c36dfe6f702990e1e88c3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-II Um órgão ambiental federal responsável pelo monitoramento e pela fiscalização de recursos pesqueiros iniciou um projeto nacional de combate à pesca ilegal. O projeto envolve a integração de dados heterogêneos, incluindo registros administrativos de licenças de pesca, dados de rastreamento de embarcações, imagens de satélite, informações geoespaciais, relatórios de fiscalização e séries históricas de infrações ambientais. A equipe técnica precisa estruturar um ambiente analítico que permita consultas eficientes, automatização de rotinas recorrentes, análise e comunicação clara dos resultados para os gestores responsáveis pela formulação de políticas públicas e pela priorização de ações de fiscalização.",
+   "enunciado": "Ainda em relação à situação apresentada no texto 2A2-II, na arquitetura analítica do projeto de combate à pesca ilegal, a integração entre consultas em SQL e o uso de linguagens como Python e R seria tecnicamente justificável porque essa integração",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "limita a escalabilidade da análise ao volume máximo suportado pelo banco relacional."
+    },
+    {
+     "letra": "B",
+     "texto": "concentra as etapas do processo analítico exclusivamente no banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "reduz a necessidade de modelagem e saneamento da base de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "viabiliza a extração estruturada dos dados e a aplicação de métodos estatísticos, modelagem e automação."
+    },
+    {
+     "letra": "E",
+     "texto": "transfere a lógica de persistência e integridade dos dados para as linguagens de programação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "e6b055bf619aa8f35678d5b4b8789d5af61f580f3503835f6cf2f5cbb8e7b877",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-III\n\nUm analista ambiental pretende integrar ao sistema institucional dados disponibilizados por órgãos federais em portais públicos, permitindo reutilização por diferentes aplicações e usuários.",
+   "enunciado": "Considerando-se a intenção do analista ambiental mencionada no texto 2A2-III e o conceito de dados abertos, é correto afirmar que os dados",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são de acesso restrito por meio de plataformas governamentais oficiais."
+    },
+    {
+     "letra": "B",
+     "texto": "apresentam formatos proprietários ou barreiras técnicas que dificultam ou impedem sua redistribuição."
+    },
+    {
+     "letra": "C",
+     "texto": "devem, obrigatoriamente, estar em formato não estruturado, como texto livre ou imagem."
+    },
+    {
+     "letra": "D",
+     "texto": "devem estar disponíveis para uso, reutilização e redistribuição por qualquer pessoa, desde que observada a atribuição de fonte, quando exigida pela licença."
+    },
+    {
+     "letra": "E",
+     "texto": "estão disponíveis somente para fins educacionais e de pesquisa."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "dd2e95f67a1a6e0cc3bbd6f95933c3288cdc3f4dc56b12326b072858bf6a50ea",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "Texto 2A2-III\n\nUm analista ambiental pretende integrar ao sistema institucional dados disponibilizados por órgãos federais em portais públicos, permitindo reutilização por diferentes aplicações e usuários.",
+   "enunciado": "Na situação retratada no texto 2A2-III, considerando-se a necessidade de permitir a reutilização de dados ambientais integrados por diferentes aplicações e usuários, é correto afirmar que o uso de uma view em um banco de dados relacional seria adequado porque isso permite",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "disponibilizar uma representação lógica derivada de uma ou mais tabelas, sem duplicação de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir automaticamente a integridade referencial entre sistemas distintos."
+    },
+    {
+     "letra": "C",
+     "texto": "aumentar a precisão geométrica dos dados ambientais armazenados."
+    },
+    {
+     "letra": "D",
+     "texto": "armazenar fisicamente grandes volumes de dados espaciais consolidados."
+    },
+    {
+     "letra": "E",
+     "texto": "substituir definitivamente tabelas normalizadas no banco de dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "37ad16f820ac2727dead080a99ec6b01cb2ab7f23640aebe4ecb7f195e5a3496",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "BANCOS DE DADOS",
+   "enunciado": "Assinale a opção que corresponde corretamente a um princípio fundamental do modelo relacional no contexto da abordagem relacional de bancos de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os relacionamentos são implementados por ponteiros físicos entre tabelas."
+    },
+    {
+     "letra": "B",
+     "texto": "Toda tabela exige uma chave estrangeira."
+    },
+    {
+     "letra": "C",
+     "texto": "A ordem das linhas e das colunas não tem significado lógico."
+    },
+    {
+     "letra": "D",
+     "texto": "A integridade é garantida apenas por comandos SQL."
+    },
+    {
+     "letra": "E",
+     "texto": "Colunas podem armazenar múltiplos valores simultaneamente."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "d732c2d9664458865ac0301e8de5921bfb1ada0d2008d80fa9baaad62ed514e6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O objetivo principal do processo de normalização de dados em bancos de dados relacionais é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garantir a independência física."
+    },
+    {
+     "letra": "B",
+     "texto": "aumentar o desempenho das consultas."
+    },
+    {
+     "letra": "C",
+     "texto": "eliminar a necessidade de chaves."
+    },
+    {
+     "letra": "D",
+     "texto": "substituir a integridade referencial."
+    },
+    {
+     "letra": "E",
+     "texto": "reduzir redundâncias e anomalias."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "d9b2f71ee44694b6580ce5c3f78120f7c1fe5f3588306eefc4a7393cfb3b31aa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que indica característica central da modelagem dimensional aplicada a sistemas de apoio à decisão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "foco em transações OLTP"
+    },
+    {
+     "letra": "B",
+     "texto": "dependência de chaves naturais compostas"
+    },
+    {
+     "letra": "C",
+     "texto": "estrutura baseada em grafos"
+    },
+    {
+     "letra": "D",
+     "texto": "separação entre fatos e dimensões"
+    },
+    {
+     "letra": "E",
+     "texto": "eliminação de redundâncias operacionais"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "11b4eadfe87fd5cab9d8ab99ec72f54036189213a66c4dc11f108d9c6ba8d8c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O IPAAM mantém um banco de dados SQL para acompanhar empreendimentos e suas licenças ambientais. Esse banco de dados contém as tabelas EMPREENDIMENTO (id_emp, nome) e LICENCA (id_licenca, id_emp, status). O IPAAM deseja listar os nomes dos empreendimentos que possuem mais de uma licença com status 'ATIVA', conforme o padrão SQL ANSI.\n\nConsiderando a situação hipotética apresentada, assinale a opção que apresenta o comando SQL correto para atender à necessidade descrita.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT e.nome FROM EMPREENDIMENTO e JOIN LICENCA l ON e.id_emp = l.id_emp WHERE l.status = 'ATIVA' GROUP BY e.nome HAVING COUNT(*) > 1;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT nome FROM EMPREENDIMENTO WHERE COUNT(status) > 1;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT e.nome FROM EMPREENDIMENTO e JOIN LICENCA l WHERE l.status = 'ATIVA';"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT e.nome FROM EMPREENDIMENTO e GROUP BY e.nome WHERE COUNT(*) > 1;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT e.nome FROM EMPREENDIMENTO e WHERE EXISTS LICENCA;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "2ae3434ea551d959661753b8535826e131ed2a1a31244a342f5e698a1e6492d7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde a um elemento fundamental da arquitetura clássica de bancos de dados para garantir independência de dados, desempenho e flexibilidade na evolução dos sistemas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "replicação"
+    },
+    {
+     "letra": "B",
+     "texto": "ponteiros"
+    },
+    {
+     "letra": "C",
+     "texto": "abstração"
+    },
+    {
+     "letra": "D",
+     "texto": "arquivos"
+    },
+    {
+     "letra": "E",
+     "texto": "indexação"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c3e809af98e2a66d180e8d2cbcff841228ceb2a614d66d6d1df04f491d7d5017",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante um procedimento de recuperação estrutural, um DBA precisa abrir o banco de dados após a aplicação de redo logs, mantendo a consistência dos dados, sem permitir alterações adicionais até a validação completa.\n\nConsiderando o Oracle Database 21c, assinale a opção que corresponde ao comando/estado correto para essa situação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FORCE"
+    },
+    {
+     "letra": "B",
+     "texto": "READONLY"
+    },
+    {
+     "letra": "C",
+     "texto": "MOUNT"
+    },
+    {
+     "letra": "D",
+     "texto": "NOARCHIVELOG"
+    },
+    {
+     "letra": "E",
+     "texto": "RESETLOGS"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 58,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "6e3bdc0a75aa494d9fde5d7db9290bfc45d1483d83a904806e206745f559ed1c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de bancos de dados NoSQL distribuídos, existem princípios que orientam decisões arquiteturais relacionadas a consistência, disponibilidade e tolerância a particionamento, bem como seus impactos na modelagem e no acesso aos dados. Assinale a opção que indica corretamente um conceito associado a esses bancos de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CAP"
+    },
+    {
+     "letra": "B",
+     "texto": "3FN"
+    },
+    {
+     "letra": "C",
+     "texto": "ANSI"
+    },
+    {
+     "letra": "D",
+     "texto": "ACID"
+    },
+    {
+     "letra": "E",
+     "texto": "OLTP"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "62a6ec1c62ca35850bc729f98e126fc53556e0a9635d8174caa2394e1fb3d9d0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de arquiteturas modernas de dados, data lakes são adotados para lidar com grande volume, variedade e velocidade de dados, mantendo flexibilidade para múltiplos usos analíticos, tendo como princípio a estratégia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de cubos."
+    },
+    {
+     "letra": "B",
+     "texto": "de normalização."
+    },
+    {
+     "letra": "C",
+     "texto": "OLTP."
+    },
+    {
+     "letra": "D",
+     "texto": "schema-on-read."
+    },
+    {
+     "letra": "E",
+     "texto": "schema-on-write."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "ceb28b04cddee3cdc428e37aeb04b0e9eb369c06893f37fbe8f4a53d744df3c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto interno de um sistema de gerenciamento de banco de dados (SGBD), os metadados",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executam controle transacional e bloqueio de concorrência."
+    },
+    {
+     "letra": "B",
+     "texto": "garantem normalização automática dos esquemas relacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "replicam dados entre instâncias distribuídas do banco."
+    },
+    {
+     "letra": "D",
+     "texto": "definem as estruturas lógica e física dos objetos do banco."
+    },
+    {
+     "letra": "E",
+     "texto": "armazenam registros de usuários finais permanentemente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 61,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b15f3b27e6514b4a7420458bdd58039db4543c6954460214ec2894744d083767",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na consolidação de bases ambientais heterogêneas que envolvam dados geoespaciais, séries temporais, sensores remotos e registros administrativos, as arquiteturas ETL e ELT são empregadas de forma estratégica, conforme requisitos de qualidade, escalabilidade e governança. Assinale a opção que apresenta uma vantagem conceitual do ELT em ambientes analíticos ambientais modernos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "padronização rígida exigida na origem dos dados ambientais"
+    },
+    {
+     "letra": "B",
+     "texto": "redução do volume de dados brutos carregados"
+    },
+    {
+     "letra": "C",
+     "texto": "transformações obrigatoriamente executadas antes do armazenamento dos dados"
+    },
+    {
+     "letra": "D",
+     "texto": "ocorrência de transformações após carregamento no repositório analítico"
+    },
+    {
+     "letra": "E",
+     "texto": "eliminação da necessidade de governança e controle de qualidade"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 62,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d190845e45aa5ee1d2f3779862d6a65888f80068d39f2ba07e038ee0661918ee",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "GOVERNANÇA DE TI",
+   "enunciado": "Conforme o COBIT 2019, a governança é responsabilidade do corpo diretivo, não sendo exclusiva da área de TI. Uma responsabilidade do corpo diretivo, segundo o COBIT 2019, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executar processos operacionais de TI."
+    },
+    {
+     "letra": "B",
+     "texto": "definir soluções técnicas para infraestrutura."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliar, direcionar e monitorar o uso da TI."
+    },
+    {
+     "letra": "D",
+     "texto": "gerenciar incidentes e problemas de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "administrar contratos com fornecedores de tecnologia."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 63,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "322c752113b7f914bb526766df56b95cee4e0a70989388a6aa811346e456cfbe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A cadeia de valor de serviço é um componente essencial do SVS na ITIL v4. Ela descreve as principais atividades necessárias para responder a demanda e ajudar na criação de valor por meio dos serviços, bem como permite múltiplos fluxos de valor conforme o contexto organizacional. Assinale a opção que apresenta corretamente uma das atividades da cadeia de valor de serviço.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerenciar incidentes"
+    },
+    {
+     "letra": "B",
+     "texto": "garantir transparência com stakeholders"
+    },
+    {
+     "letra": "C",
+     "texto": "gerenciar configuração"
+    },
+    {
+     "letra": "D",
+     "texto": "melhorar serviços"
+    },
+    {
+     "letra": "E",
+     "texto": "controlar mudanças"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 64,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "73b626428b75599a1a74a1f29f7492489b20fb2f3f3bce05efcaeabe2080e0ba",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ISO 27001 estabelece que a segurança da informação deve ser considerada desde o ingresso de um colaborador na organização. De acordo com essa norma, assinale a opção que representa uma medida alinhada aos controles de segurança da informação no processo de admissão de colaboradores em uma organização.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conceder acessos apenas após o primeiro mês de trabalho"
+    },
+    {
+     "letra": "B",
+     "texto": "formalizar responsabilidades de segurança antes do início das atividades"
+    },
+    {
+     "letra": "C",
+     "texto": "restringir treinamentos de segurança a cargos de liderança"
+    },
+    {
+     "letra": "D",
+     "texto": "permitir acessos amplos durante o período de experiência"
+    },
+    {
+     "letra": "E",
+     "texto": "avaliar requisitos de segurança somente se acontecerem incidentes"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "339b8826ac712caf5b9c5ac2508123d9c73ded2e5a4138a0681971670e066087",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que descreve corretamente uma prática recomendada pela ISO 27002 para segurança da informação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar treinamentos apenas no momento da admissão de colaboradores"
+    },
+    {
+     "letra": "B",
+     "texto": "restringir treinamentos a áreas técnicas"
+    },
+    {
+     "letra": "C",
+     "texto": "focar treinamentos apenas caso aconteçam incidentes"
+    },
+    {
+     "letra": "D",
+     "texto": "tratar conscientização como atividade opcional"
+    },
+    {
+     "letra": "E",
+     "texto": "oferecer conscientização contínua em segurança da informação"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "2b8e677d4a5e3972fcaf15b3c4211dbd0117b9918a5421afa96863ca137ff7cc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ISO 22301 exige que a organização defina critérios para recuperação de atividades críticas após uma interrupção. Com base nessa norma, assinale a opção que descreve corretamente o conceito de RTO (recovery time objective).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "prazo para comunicação aos stakeholders"
+    },
+    {
+     "letra": "B",
+     "texto": "intervalo entre testes do plano de continuidade"
+    },
+    {
+     "letra": "C",
+     "texto": "tempo máximo aceitável de perda de dados"
+    },
+    {
+     "letra": "D",
+     "texto": "tempo estimado para detecção do incidente"
+    },
+    {
+     "letra": "E",
+     "texto": "tempo máximo aceitável para retomar uma atividade crítica"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 67,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "60e08e58edd38f4005c8e29e21f2a944daf7aa9db2b2509dd52562d50eb7fa47",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a ISO 31000, que define uma estrutura para integrar a gestão de riscos à governança e as atividades organizacionais, a estrutura de gestão de riscos tem como objetivo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apoiar a implementação eficaz do processo de gestão de riscos."
+    },
+    {
+     "letra": "B",
+     "texto": "centralizar decisões sobre riscos em uma única área."
+    },
+    {
+     "letra": "C",
+     "texto": "criar relatórios exclusivamente para auditoria."
+    },
+    {
+     "letra": "D",
+     "texto": "substituir sistemas de controle interno."
+    },
+    {
+     "letra": "E",
+     "texto": "padronizar controles operacionais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "4863a1e13b338f557e740f2907f5d0fdb1137a75596679fe9effb0e06dea851a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ISO 38500 estabelece princípios que orientam a governança eficaz da TI. Assinale a opção que apresenta corretamente um princípio da governança de TI segundo a referida norma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conformidade"
+    },
+    {
+     "letra": "B",
+     "texto": "eliminação de riscos"
+    },
+    {
+     "letra": "C",
+     "texto": "centralização de todas as decisões técnicas na área de TI"
+    },
+    {
+     "letra": "D",
+     "texto": "maximização da padronização tecnológica"
+    },
+    {
+     "letra": "E",
+     "texto": "priorização apenas da redução de custos"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "8668534fcc4d31b3c29fe1d98fb58c1ff77f35409c54890a2a9d07f693dd9a38",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base na Instrução Normativa SGD/ME n.º 94/2022 e no Guia Prático de Gestão de Processos do Ministério da Economia, assinale a opção que corresponde à abordagem a ser utilizada para estruturar o planejamento da contratação de TIC como processo organizacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "modelar o planejamento em BPMN, definindo entradas, saídas, papéis e pontos de controle"
+    },
+    {
+     "letra": "B",
+     "texto": "tratar o planejamento como atividade pontual, executada quando houver demanda"
+    },
+    {
+     "letra": "C",
+     "texto": "centralizar o planejamento na área de TIC"
+    },
+    {
+     "letra": "D",
+     "texto": "substituir o estudo técnico preliminar (ETP) por fluxos simplificados"
+    },
+    {
+     "letra": "E",
+     "texto": "priorizar, simplificar e flexibilizar o informal em detrimento de padronização"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 70,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "f4412718310af84bc524895792e008905ccbbd60872324569e53f17f10ba61d7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": "AUDITORIA EM SISTEMAS DE TECNOLOGIA DA INFORMAÇÃO",
+   "enunciado": "Em uma organização, a auditoria de um sistema de informação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ignora aspectos relacionados à eficiência dos processos."
+    },
+    {
+     "letra": "B",
+     "texto": "visa avaliar a eficácia desse sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "desconsidera a aderência às necessidades do negócio."
+    },
+    {
+     "letra": "D",
+     "texto": "busca definir estratégias e estabelecer objetivos de negócio."
+    },
+    {
+     "letra": "E",
+     "texto": "trata a eficiência dos fluxos informacionais como atividade de redução de despesas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "d3e779fb36aa318e0570d61425a3309225bc9bb0443ae547599e2229b54e92c4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os controles gerais de TI",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "têm por objetivo garantir que as aplicações sejam desenvolvidas e utilizadas de forma eficiente e efetiva."
+    },
+    {
+     "letra": "B",
+     "texto": "restringem a integridade dos dados armazenados em bancos de dados corporativos."
+    },
+    {
+     "letra": "C",
+     "texto": "são circunscritos à fase de desenvolvimento das aplicações."
+    },
+    {
+     "letra": "D",
+     "texto": "substituem os controles de aplicativos de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "limitam-se à gestão da infraestrutura tecnológica."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "0bc2bf885672510d7d5ac868dca576e14f2e79aabd73b16ab378d27e3e1fcf3a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a ISACA (2010), a auditoria de TI é responsável por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estabelecer os processos de negócio."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o tratamento dos riscos."
+    },
+    {
+     "letra": "C",
+     "texto": "fazer avaliação de riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer os controles dos sistemas de informação."
+    },
+    {
+     "letra": "E",
+     "texto": "estabelecer os critérios de avaliação qualitativa do negócio."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 73,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c614aa9b126300906444a9f3733d484ca108368c3f8a9c1cbaf4b0ea25e53ad5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando a análise de dados é utilizada em uma auditoria, o objetivo e escopo gerais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são indiferentes."
+    },
+    {
+     "letra": "B",
+     "texto": "devem usar SQL."
+    },
+    {
+     "letra": "C",
+     "texto": "mudam conforme a ferramenta de análise."
+    },
+    {
+     "letra": "D",
+     "texto": "são independentes por questões de conformidade."
+    },
+    {
+     "letra": "E",
+     "texto": "não mudam."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 74,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "d2d15f1d051a519b0f4ef386c48782077dcc3b8def3fd0762c24f7f04f2236a7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à arquitetura de computadores, assinale a opção que indica o responsável pelo armazenamento de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CPU"
+    },
+    {
+     "letra": "B",
+     "texto": "interconexão do sistema"
+    },
+    {
+     "letra": "C",
+     "texto": "entrada"
+    },
+    {
+     "letra": "D",
+     "texto": "memória principal"
+    },
+    {
+     "letra": "E",
+     "texto": "saída"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 75,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "84cdc816e1133c087627e731e7b52c62e6454d4a15ff8d7c4a0ddac236995037",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o protocolo DNS, assinale a opção que corresponde ao tipo de registro que é usado para pesquisas reversas de DNS, mapeando um endereço IP de volta para um nome de domínio.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "NS"
+    },
+    {
+     "letra": "B",
+     "texto": "CNAME"
+    },
+    {
+     "letra": "C",
+     "texto": "PTR"
+    },
+    {
+     "letra": "D",
+     "texto": "MX"
+    },
+    {
+     "letra": "E",
+     "texto": "AAAA"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 76,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "f67de8fe2c4673ba0e0bae91d49e1e49ea06901d17d7feff7865815a71fb6582",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde ao comando correto para adicionar um usuário local no Windows Server via prompt de comando (CMD).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "net create [nome_do_usuário] [senha] /useradmin"
+    },
+    {
+     "letra": "B",
+     "texto": "net user [nome_do_usuário] [senha] /add"
+    },
+    {
+     "letra": "C",
+     "texto": "net pass [nome_do_usuário] [username] /add"
+    },
+    {
+     "letra": "D",
+     "texto": "net insertuser [nome_do_usuário] [senha] /useradmin"
+    },
+    {
+     "letra": "E",
+     "texto": "net adminadd [nome_do_usuário] [senha] /insert"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "479813ba9d83e9624ac38a4c37f7d783f79d0336ba3ba2a5074e7e33075bac3e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que apresenta um protocolo de autenticação utilizado em sistemas Windows.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SIP"
+    },
+    {
+     "letra": "B",
+     "texto": "HTTPS"
+    },
+    {
+     "letra": "C",
+     "texto": "SHA512"
+    },
+    {
+     "letra": "D",
+     "texto": "RSA"
+    },
+    {
+     "letra": "E",
+     "texto": "Kerberos"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 78,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "52693e6a6ebb6c5f7ca4fcb3b07de800bee621156c61c042264210db3d2fea40",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a opção que corresponde ao comando utilizado para construir uma imagem docker personalizada a partir de um arquivo docker file e um contexto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "docker build"
+    },
+    {
+     "letra": "B",
+     "texto": "docker compose"
+    },
+    {
+     "letra": "C",
+     "texto": "docker checkpoint"
+    },
+    {
+     "letra": "D",
+     "texto": "docker image"
+    },
+    {
+     "letra": "E",
+     "texto": "docker manage"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 79,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "339a785d7c99f765130ffa47ac1bde677504f29bc5b2422b7c8d9985cdf2af63",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS – CARGO 2 (ipaam_25)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando uma auditoria simples em repositório GitLab, assinale o comando correto que exibe estatísticas de alterações por commit.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "git add --stat"
+    },
+    {
+     "letra": "B",
+     "texto": "git blame --stat"
+    },
+    {
+     "letra": "C",
+     "texto": "git bisect --stat"
+    },
+    {
+     "letra": "D",
+     "texto": "git log --stat"
+    },
+    {
+     "letra": "E",
+     "texto": "git checkout --stat"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/IPAAM_25/arquivos/2DD5B0EA8E0BC9C3873B4E72EA2452ECE6DE2BDAF413A6A268CEE3C7B9F38341.pdf",
+     "numero": 80,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS – CARGO 2",
+     "certame": "ipaam_25"
+    }
+   ]
+  }
+ ]
+}
