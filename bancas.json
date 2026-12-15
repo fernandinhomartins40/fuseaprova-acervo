@@ -612,7 +612,7 @@
       "publica_caderno": true,
       "publica_gabarito_definitivo": true,
       "captcha_ou_login": false,
-      "robots_permite": true,
+      "robots_permite": false,
       "verificado": true,
       "prioridade": 2,
       "observacoes": "Adaptador coletor/bancas/ncufpr.py. /ConcursosAndamento?ano=AAAA -> Concurso?concurso=ID -> provas/definitivo/*.html (cargo -> PDF; o gabarito vem marcado na própria prova, então o PDF entra como caderno e gabarito definitivo). 10 certames 2021-2026, 394 cadernos. Vestibular e processos seletivos da UFPR ficam de fora. Testado em 13/12/2026.",
@@ -620,7 +620,9 @@
         "max_certames": 40,
         "ano_minimo": 2021
       },
-      "verificado_em": "2026-12-15"
+      "verificado_em": "2026-12-15",
+      "bloqueada": true,
+      "motivo_bloqueio": "O robots.txt não permite buscar https://servicos.nc.ufpr.br/PortalNC/ConcursosRealizados (não foi possível ler o robots.txt (ConnectTimeout: HTTPSConnectionPool(host='servicos.nc.ufpr.br', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ser"
     },
     {
       "slug": "fauel",
