@@ -1,0 +1,2205 @@
+{
+ "lote": "lote-567",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf": {
+   "cargo": "Prova / Gabarito Vunesp 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Vunesp 2013",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf": {
+   "cargo": "Prova / Gabarito Vunesp 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Vunesp 2013",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf": {
+   "cargo": "Prova / Gabarito Vunesp 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Vunesp 2013",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf": {
+   "cargo": "Prova / Gabarito Vunesp 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Vunesp 2013",
+   "banca": "Vunesp"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "2ea1dc4c45f51b0882db7b0cfda7fce786e7121c5e66a8b9099048ed474cb530",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema gerenciador de bancos de dados PostgreSQL (v. 9.1), uma forma de melhorar o desempenho (tuning), quando da inserção de grande quantidade de registros em uma tabela, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criar uma nova tabela com o mesmo nome da tabela original e inserir os registros nessa nova tabela."
+    },
+    {
+     "letra": "B",
+     "texto": "criptografar cada registro inserido na tabela com um protocolo de 56 bits."
+    },
+    {
+     "letra": "C",
+     "texto": "desabilitar o autocommit e executar apenas um commit ao final das inserções de registros."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar, obrigatoriamente, um commit a cada novo registro inserido."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar, simultaneamente a cada inserção de novo registro, o backup da tabela."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "57b1f397dc74b2753fd813baccc25a317709b60d881cc1cf46842caefca52bb9",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando EXPLAIN pode ser útil para se fazer o tuning do sistema gerenciador de bancos de dados MySQL (v. 5.6). Esse comando dispõe de duas opções, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "EXTENDED e PARTITIONS."
+    },
+    {
+     "letra": "B",
+     "texto": "PROFILE e SCHEMA."
+    },
+    {
+     "letra": "C",
+     "texto": "SCHEMA e WARNING."
+    },
+    {
+     "letra": "D",
+     "texto": "STATUS e PROFILE."
+    },
+    {
+     "letra": "E",
+     "texto": "WARNING e EXTENDED."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "db4819930709c37d865412cb05c07f4f51b8711acdd8503cf4f364ad1e963a09",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em arquitetura de computadores, o RAID nível 0 é um sistema de armazenamento distribuído que aumenta a velocidade de acesso aos dados, dividindo-os em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois ou mais discos, sem que haja redundância nos dados."
+    },
+    {
+     "letra": "B",
+     "texto": "dois ou mais discos, com informações de paridade para detecção e correção de erros."
+    },
+    {
+     "letra": "C",
+     "texto": "dois ou mais discos, de modo que todos os discos possuam exatamente os mesmos dados."
+    },
+    {
+     "letra": "D",
+     "texto": "três ou mais discos, com informações de paridade distribuída entre todos os discos."
+    },
+    {
+     "letra": "E",
+     "texto": "três ou mais discos, sendo que um dos discos é responsável por armazenar as informações de paridade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "dc11ea938892838c7cd2822230bb8ac356489628cfa376e7eed9a62ed7d14f22",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura de computadores multiprocessados com vários núcleos, é usual a implantação do cache em níveis. Nesse modelo, o acesso à memória de cada núcleo consulta",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o segundo nível de cache (L2) e passa diretamente para a memória principal, se a informação não estiver disponível."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas o cache de maior nível disponível (L2 ou L3), pois o cache L1 é utilizado internamente pelo processador para cálculo de ponto-flutuante."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas o nível de cache mais baixo (L1), pois os demais são utilizados para tarefas avançadas, como o processamento de recursos gráficos."
+    },
+    {
+     "letra": "D",
+     "texto": "o nível de cache mais alto (L3), passando para o nível inferior se a informação não estiver disponível."
+    },
+    {
+     "letra": "E",
+     "texto": "o nível de cache mais baixo (L1), passando para o nível seguinte se a informação não estiver disponível."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "05ffdf8973477792b56fb80576c186131acd214315559584b36acc49fd6ef1fc",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A partir do Windows Server 2008, foi disponibilizada a opção de instalação Server Core. A principal diferença desse modo de instalação em relação ao modo de instalação tradicional é que ele",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não inclui a interface gráfica com o usuário padrão dos sistemas Windows."
+    },
+    {
+     "letra": "B",
+     "texto": "não permite a instalação do serviço de domínio do Active Directory."
+    },
+    {
+     "letra": "C",
+     "texto": "permite que os arquivos de sistema sejam copiados para mais de uma partição do disco."
+    },
+    {
+     "letra": "D",
+     "texto": "utiliza partições do tipo Ext3 ao invés de NTFS."
+    },
+    {
+     "letra": "E",
+     "texto": "limita a memória endereçável pelo sistema para 16 GB."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "9f43960d11d68d05ccb0a060dcb7cc8db8eaad24c265c61379a26d4349507a06",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para gerenciar domínios do Active Directory pelo prompt de comando do Windows Server 2008, é necessário utilizar o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "admanage."
+    },
+    {
+     "letra": "B",
+     "texto": "adservice."
+    },
+    {
+     "letra": "C",
+     "texto": "dcpromo."
+    },
+    {
+     "letra": "D",
+     "texto": "netdom."
+    },
+    {
+     "letra": "E",
+     "texto": "netsh."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "148b236649ec0090de2b5e3738ecfbd64e24c17d7989d685a51c3d1d2e7425aa",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para ativar o cliente DHCP no Windows Server 2008, é necessário",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alterar a variável de ambiente DHCP_ENABLED para TRUE."
+    },
+    {
+     "letra": "B",
+     "texto": "incluir a função de servidor DHCP no gerenciador."
+    },
+    {
+     "letra": "C",
+     "texto": "indicar que o IP deve ser obtido automaticamente na interface desejada."
+    },
+    {
+     "letra": "D",
+     "texto": "iniciar o programa localizado em “Ferramentas Administrativas”."
+    },
+    {
+     "letra": "E",
+     "texto": "iniciar o serviço pelo comando “net start”."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "787cab7ecbddae3ed1719ad75a82e08639cae234c3313fea8b03b4b2160fb952",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Windows Server 2008, o recurso de log, presente no Firewall, tem a função de indicar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as falhas na execução do serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "as tentativas de conexões bem sucedidas ou rejeitadas."
+    },
+    {
+     "letra": "C",
+     "texto": "as alterações realizadas na configuração do serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "as conexões suspeitas que não foram bloqueadas."
+    },
+    {
+     "letra": "E",
+     "texto": "os serviços de rede ativos no domínio."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "f331f245ff8b15021f23d9acf8c930dd223be75eca787e7c5afa9813db84500b",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador executou o comando “net start” no prompt de comando do Windows Server 2008 e obteve a seguinte janela como resultado: Para fazer com que essa saída seja apresentada, página por página, de acordo com o tamanho da tela do prompt, seria necessário executar o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "net start > more"
+    },
+    {
+     "letra": "B",
+     "texto": "net start < less"
+    },
+    {
+     "letra": "C",
+     "texto": "net start | more"
+    },
+    {
+     "letra": "D",
+     "texto": "net start | less"
+    },
+    {
+     "letra": "E",
+     "texto": "more net start 14 CREN1301/010-AdmBancoDados"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-vunesp-28002-prova-gabarito-vunesp-2013-28002-pdf-q52.png"
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "57b9df873cdfa161ef10ac56a1e36f10190dc152eb6f6afe5b42b4b7790fba30",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As informações dos usuários cadastrados no sistema operacional Linux são armazenadas em um arquivo do diretório /etc. Entretanto, por padrão, as senhas dos usuários são armazenadas no arquivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "/boot/logon"
+    },
+    {
+     "letra": "B",
+     "texto": "/boot/users"
+    },
+    {
+     "letra": "C",
+     "texto": "/etc/passwd"
+    },
+    {
+     "letra": "D",
+     "texto": "/etc/shadow"
+    },
+    {
+     "letra": "E",
+     "texto": "/etc/sudoers"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "4940bad20d3eef477632d1170b7b026d40c3be0fba58b1b7241b560d95416aab",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A seguinte listagem, apresentada parcialmente, foi obtida por meio da execução do comando ls no diretório / do sistema operacional Linux: total 96 drwxr-xr-x 2 root root 4096 Mar 29 2013 bin drwxr-xr-x 3 root root 4096 Mar 29 2013 boot drwxr-xr-x 2 root root 4096 Mar 29 2013 cdrom drwxr-xr-x 14 root root 4040 Oct 6 12:14 dev drwxr-xr-x 132 root root 12288 Oct 6 12:14 etc drwxr-xr-x 3 root root 4096 Mar 29 2013 home Considerando o formato da apresentação da listagem, pode- -se dizer que a opção do comando ls utilizada para obter a listagem é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "-a"
+    },
+    {
+     "letra": "B",
+     "texto": "-al"
+    },
+    {
+     "letra": "C",
+     "texto": "-f"
+    },
+    {
+     "letra": "D",
+     "texto": "-g"
+    },
+    {
+     "letra": "E",
+     "texto": "-l"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "c79bc4b60eec0355b9e8fd72fa49d74783ab68abeaefd8166df5d2f96e9de1de",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Linux, os serviços acessados por intermédio da rede de computadores são implementados por meio da arquitetura Cliente/Servidor. A configuração do atendimento e do funcionamento das requisições desses serviços deve ser feita no arquivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "/etc/init.d"
+    },
+    {
+     "letra": "B",
+     "texto": "/etc/inetd.conf"
+    },
+    {
+     "letra": "C",
+     "texto": "/etc/networks"
+    },
+    {
+     "letra": "D",
+     "texto": "/etc/networking"
+    },
+    {
+     "letra": "E",
+     "texto": "/etc/network.conf"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "f63f668a7afee4a9def34b5f53592b556ad8cccacf2519dab5fb7bb08423ab11",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Linux, o comando umask é utilizado para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alterar os atributos de um arquivo para que apenas o proprietário possa editar."
+    },
+    {
+     "letra": "B",
+     "texto": "alterar os atributos de um arquivo para que todos os usuários o possam visualizar."
+    },
+    {
+     "letra": "C",
+     "texto": "definir a permissão padrão para todos os novos arquivos criados."
+    },
+    {
+     "letra": "D",
+     "texto": "executar um aplicativo com os direitos de um superusuário."
+    },
+    {
+     "letra": "E",
+     "texto": "modificar o direito de execução de um aplicativo de dispositivo."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a9a314f830bb463e2f628ea2d63621209959902489b22031877358f57e0dcb2f",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Linux, o modelo geral de configuração de ambiente para todos os novos usuários adicionados é definido no diretório:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "/etc/init"
+    },
+    {
+     "letra": "B",
+     "texto": "/etc/udef"
+    },
+    {
+     "letra": "C",
+     "texto": "/etc/udev"
+    },
+    {
+     "letra": "D",
+     "texto": "/etc/users"
+    },
+    {
+     "letra": "E",
+     "texto": "/etc/skel"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "35d534e5d7124d89e236abe889ae3f64200a25129533c18d2d438277860b973e",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema gerenciador de bancos de dados Microsoft SQL Server 2012, é possível criar papéis (roles). Os dois tipos ou categorias de papéis que podem ser criados são",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de chave e de auditoria."
+    },
+    {
+     "letra": "B",
+     "texto": "de esquema e de visões."
+    },
+    {
+     "letra": "C",
+     "texto": "de instância e de segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "de certificado e de replicação."
+    },
+    {
+     "letra": "E",
+     "texto": "de base de dados e de aplicação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "e8475f3e92039fa515b1c665609ff2961c82536a5ced59bfbf6954311763b71c",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema gerenciador de bancos de dados PostgreSQL (v. 9.1), para se obter a lista dos papéis existentes em um banco de dados, deve-se acessar a visão do sistema denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pg_rules."
+    },
+    {
+     "letra": "B",
+     "texto": "pg_stats."
+    },
+    {
+     "letra": "C",
+     "texto": "pg_user."
+    },
+    {
+     "letra": "D",
+     "texto": "pg_roles."
+    },
+    {
+     "letra": "E",
+     "texto": "pg_cursors."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "fb76bf48140b443e83a1194b4fdb0b94591603f1bc28d21993aac23e39775adc",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28002)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-30504)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre os tipos de backup online e offline do sistema gerenciador de bancos de dados MySQL (v. 5.6).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O backup do tipo online ocorre quando o servidor MySQL já tiver sido encerrado."
+    },
+    {
+     "letra": "B",
+     "texto": "O backup do tipo online ocorre quando o servidor MySQL estiver sendo executado."
+    },
+    {
+     "letra": "C",
+     "texto": "O backup do tipo online só pode ser feito uma única vez a cada trinta dias."
+    },
+    {
+     "letra": "D",
+     "texto": "O backup do tipo offline ocorre quando o servidor MySQL estiver sendo executado."
+    },
+    {
+     "letra": "E",
+     "texto": "O backup do tipo offline só pode ser feito diretamente pelo DBA do sistema."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28002.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28002"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30504.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-30504"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "2f3b33710cf5faf3a6ea87c13019010d495bce7fe3e956b1672de96db56f0d7e",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Seguindo a norma-padrão da língua portuguesa, a frase – Um levantamento mostrou que os adolescentes americanos consomem em média 357 calorias diárias dessa fonte. – recebe o acréscimo correto das vírgulas em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um levantamento mostrou, que os adolescentes americanos consomem em média 357 calorias, diárias dessa fonte."
+    },
+    {
+     "letra": "B",
+     "texto": "Um levantamento mostrou que, os adolescentes americanos consomem, em média 357 calorias diárias dessa fonte."
+    },
+    {
+     "letra": "C",
+     "texto": "Um levantamento mostrou que os adolescentes americanos consomem, em média, 357 calorias diárias dessa fonte."
+    },
+    {
+     "letra": "D",
+     "texto": "Um levantamento, mostrou que os adolescentes americanos, consomem em média 357 calorias diárias dessa fonte."
+    },
+    {
+     "letra": "E",
+     "texto": "Um levantamento mostrou que os adolescentes americanos, consomem em média 357 calorias diárias, dessa fonte. 4 CREN1301/017-Auditor Matemática"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 10,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 10,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "94813a8999e5d1d7427cbb791ad6cfd8323a64af0c307957c68823280a28a4a9",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Leia os trechos de reportagens. O ex-prestador de serviços da Agência Nacional de Segurança (NSA, sigla em inglês) Edward Snowden deixou a zona de trânsito do aeroporto de Moscou e entrou na Rússia depois que as autoridades do país garantiram a ele asilo temporário por um ano, disse seu advogado nesta quinta-feira. Os EUA exigiam que a Rússia extraditasse Snowden para que ele enfrentasse as acusações na Justiça, mas o presidente Vladimir Putin descartou o pedido. (http://ultimosegundo.ig.com.br. 01.08.2013. Adaptado) O soldado Bradley Manning (...) foi sentenciado a 35 anos de prisão (...). Ele também sofrerá uma dispensa desonrosa do exército, de acordo com a juíza do caso, a coronel Denise Lind. (...) classifica a pena como uma “vitória estratégica”, uma vez que o soldado poderá pleitear liberdade condicional em menos de nove anos. (http://g1.globo.com. 21.08.2013. Adaptado) Esses norte-americanos foram, respectivamente, acusado e sentenciado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pela difusão de dados falsos às forças militares da Otan no ataque à Líbia e por maus-tratos aos prisioneiros na base americana de Guantánamo."
+    },
+    {
+     "letra": "B",
+     "texto": "pelo compartilhamento de códigos de segurança do Pentágono nas redes sociais e pela responsabilidade por abusos cometidos na Guerra do Iraque."
+    },
+    {
+     "letra": "C",
+     "texto": "por contraespionagem para favorecer o programa nuclear do Irã e pela divulgação de informações sigilosas sobre a morte de Osama Bin Laden."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo planejamento da invasão ao site da agência espacial norte-americana e pelo fornecimento de armas químicas aos rebeldes da Primavera Árabe."
+    },
+    {
+     "letra": "E",
+     "texto": "pela revelação do monitoramento norte-americano de telefones e internet e pelo vazamento de documentos confidenciais para o site WikiLeaks. 8 CREN1301/017-Auditor"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "29c4f42ebc27fb995ef3e2dd87a7b0d04fbd11630ad5971095612fc3b679bf0a",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o e-mail preparado no MS-Outlook 2010, na sua instalação padrão: Assinale a alternativa que contém o tipo de formatação encontrado no grupo Formatar, da guia de opções Formatar Texto, aplicado na mensagem.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Texto sem Formatação."
+    },
+    {
+     "letra": "B",
+     "texto": "Rich Text."
+    },
+    {
+     "letra": "C",
+     "texto": "WordPad."
+    },
+    {
+     "letra": "D",
+     "texto": "NotePad."
+    },
+    {
+     "letra": "E",
+     "texto": "HTML. 10 CREN1301/017-Auditor Conhecimentos Específicos"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-vunesp-28001-prova-gabarito-vunesp-2013-28001-pdf-q30.png"
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8f8177cbb7e717aceec406c98e39a499a4044f57325a71da08c40a8436efc580",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando seus conhecimentos sobre improbidade administrativa, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Ministério Público deve aprovar, desde a peça inicial, o ato supostamente lesivo à moralidade administrativa, não bastando que se afirme que o fará ao longo da fase probatória."
+    },
+    {
+     "letra": "B",
+     "texto": "O entendimento majoritário é de que a ação judicial cabível para processar e aplicar as penas decorrentes dos atos de improbidade de natureza civil deve ser titularizada, com exclusividade, pelo ministério público federal."
+    },
+    {
+     "letra": "C",
+     "texto": "O entendimento majoritário é de que a ação judicial cabível para processar e aplicar as penas decorrentes dos atos de improbidade de natureza civil deve ser titularizada, com exclusividade, pelo ministério público estadual."
+    },
+    {
+     "letra": "D",
+     "texto": "Só o Superior Tribunal de Justiça é o foro competente para apurar ato de improbidade de governador do estado."
+    },
+    {
+     "letra": "E",
+     "texto": "O prazo prescricional de 5 (cinco) anos de que trata o art. 23 da Lei n.º 8.429/92 tem como termo inicial o término do exercício de mandato, de cargo em comissão ou de função de confiança."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "09d6c9a279bfa497cedb61565e5ed47cb55f7913aa0dbd8f32c12c0b3d19f2f9",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "“O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições”. Tendo em vista este comando legal, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode haver responsabilidade civil sem que haja penal, mas inexoravelmente haverá a obrigação administrativa."
+    },
+    {
+     "letra": "B",
+     "texto": "sempre que houver a responsabilidade penal, por consequência lógica, haverá a responsabilidade administrativa e civil."
+    },
+    {
+     "letra": "C",
+     "texto": "a administração pode não aplicar a pena de demissão ao servidor em processo disciplinar se este for absolvido em processo criminal."
+    },
+    {
+     "letra": "D",
+     "texto": "o estatuto do servidor público federal prevê que as sanções penais, cíveis e administrativas podem ser cumuladas."
+    },
+    {
+     "letra": "E",
+     "texto": "ação penal só pode ser intentada após o fim do processo disciplinar."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "6cfe5acba4fedae4f8e1486153573c819af99f0dbc01033cb5704a4a96055c64",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um determinado funcionário público deixou de praticar ato de ofício, com infração de dever funcional, ao atender à influência de sua namorada. Neste cenário, a conduta desse funcionário se amolda ao tipo penal de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "peculato."
+    },
+    {
+     "letra": "B",
+     "texto": "tráfico de influência."
+    },
+    {
+     "letra": "C",
+     "texto": "corrupção passiva."
+    },
+    {
+     "letra": "D",
+     "texto": "prevaricação."
+    },
+    {
+     "letra": "E",
+     "texto": "concussão."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "1be7f86f96c383ac209d4c1ca6fe9becd62b36ca3932b2510c286603b33991e5",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os crimes contra administração pública, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no crime de peculato culposo, a reparação do dano que precede à sentença penal condenatória irrecorrível é causa de redução da pena."
+    },
+    {
+     "letra": "B",
+     "texto": "tão somente o funcionário público pode ser sujeito ativo do crime de prevaricação, embora o particular possa ser responsabilizado a título de coautoria e participação."
+    },
+    {
+     "letra": "C",
+     "texto": "o delito de corrupção ativa é considerado crime próprio."
+    },
+    {
+     "letra": "D",
+     "texto": "o crime de concussão é considerado crime material."
+    },
+    {
+     "letra": "E",
+     "texto": "para os fins de aplicação da lei penal, só o servidor concursado é considerado sujeito ativo dos crimes de funcionário público contra a administração."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "b884fc11619698e1c70363c189a48cf27aa5d807f89346f43018d24b9155393c",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As normas gerais sobre licitações e contratos administrativos pertinentes a obras, serviços, inclusive de publicidade, compras, alienações e locações foram estabelecidas pela Lei n.º 8.666/93, que determina, ainda, que estão subordinados ao regime dessa Lei, além dos órgãos da administração direta,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os fundos especiais, as autarquias, as fundações públicas, as empresas públicas, as sociedades de economia mista e demais entidades controladas direta ou indiretamente pela União, Estados, Distrito Federal e Municípios."
+    },
+    {
+     "letra": "B",
+     "texto": "as autarquias, as fundações em geral, as empresas públicas, as sociedades de economia mista e demais entidades controladas direta ou indiretamente pela União, Estados, Distrito Federal e Municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "os fundos regulados e especiais, as fundações públicas privadas, as sociedades de economia mista e demais entidades da União, Estados, Distrito Federal e Municípios."
+    },
+    {
+     "letra": "D",
+     "texto": "os fundos regulados e especiais, as autarquias, as fundações públicas, as empresas públicas e privadas, as sociedades de economia mista e demais entidades controladas direta ou indiretamente pela União, Estados, Distrito Federal e Municípios."
+    },
+    {
+     "letra": "E",
+     "texto": "os fundos regulados, as autarquias mistas, as fundações públicas, as empresas públicas, as sociedades de economia mista e demais entidades controladas ou consolidadas direta ou indiretamente pela União, Estados e Municípios."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "e3cd1a4b71def73785b73e36c5139400c9cd3346d3aa72b84b4fe6575b112942",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o artigo 3.º da Lei n.º 8.666/93, a licitação destina-se a garantir a observância do princípio constitucional da isonomia, a seleção da proposta mais vantajosa para a administração e a promoção do desenvolvimento nacional sustentável e será processada e julgada em estrita conformidade com os princípios básicos da legalidade, da impessoalidade, da moralidade, da igualdade, bem como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da propaganda, da probidade administrativa, da veiculação ao instrumento convocatório, do julgamento objetivo."
+    },
+    {
+     "letra": "B",
+     "texto": "da probidade administrativa, da veiculação ao instrumento convocatório, do julgamento objetivo direto e dos que lhes são correlatos."
+    },
+    {
+     "letra": "C",
+     "texto": "da publicidade, da probidade administrativa, da vinculação ao instrumento convocatório, do julgamento objetivo e dos que lhes são correlatos."
+    },
+    {
+     "letra": "D",
+     "texto": "da probidade administrativa, da vinculação ao instrumento convocatório, do julgamento objetivo direto e dos que se convergem administrativamente."
+    },
+    {
+     "letra": "E",
+     "texto": "da publicidade, da probidade administrativa, da vinculação ao instrumento convocatório, do julgamento objetivo e dos que convergem administrativamente."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "db956d764d853a66f28dbeaa0b0d99a9c00aa3870473b24ccf75449a7f4c9643",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A modalidade de licitação entre interessados devidamente cadastrados ou que atenderem a todas as condições exigidas para cadastramento até o terceiro dia anterior à data do recebimento das propostas, observada a necessária qualificação, é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concorrência."
+    },
+    {
+     "letra": "B",
+     "texto": "leilão."
+    },
+    {
+     "letra": "C",
+     "texto": "concurso."
+    },
+    {
+     "letra": "D",
+     "texto": "carta-convite."
+    },
+    {
+     "letra": "E",
+     "texto": "tomada de preços."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "152a6b45775a2985524cd97034621f2b7c46ecd21b2460deca21389b9fb8c0fa",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": "Atualidades",
+   "enunciado": "Leia o texto e classifique os itens que o completam como verdadeiros (V) ou falsos (F). O regime jurídico dos contratos administrativos instituído pela Lei n.º 8.666/93 confere à Administração Pública, em relação a eles, a prerrogativa de:\n( ) \u0007modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado;\n( ) em casos específicos rescindi-los, unilateralmente;\n( ) \u0007tornar pública qualquer improbidade administrativa do contrato;\n( ) fiscalizar sua respectiva execução;\n( ) \u0007aplicar sanções motivadas pela inexecução total ou parcial do ajuste;\n( ) \u0007nos casos de serviços essenciais, ocupar definitivamente bens móveis, imóveis, pessoal e serviços vinculados ao objeto do contrato. A classificação correta obtida, de cima para baixo, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V, V, V, F, V, V."
+    },
+    {
+     "letra": "B",
+     "texto": "V, V, F, V, V, F."
+    },
+    {
+     "letra": "C",
+     "texto": "F, F, V, V, V, V."
+    },
+    {
+     "letra": "D",
+     "texto": "V, V, V, V, V, F."
+    },
+    {
+     "letra": "E",
+     "texto": "F, V, F, V, V, F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "c6b470b9e0c6585efe24b69263470f3349cf9d948dd4c03de6a71a53ada24c45",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei n.º 10.520/02 instituiu, no âmbito da União, Estados, Distrito Federal e Municípios, nos termos do art. 37, inciso XXI, da Constituição Federal, a modalidade de licitação, para aquisição de bens e serviços comuns, denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pregão."
+    },
+    {
+     "letra": "B",
+     "texto": "concurso."
+    },
+    {
+     "letra": "C",
+     "texto": "leilão eletrônico."
+    },
+    {
+     "letra": "D",
+     "texto": "concorrência."
+    },
+    {
+     "letra": "E",
+     "texto": "licitação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "0127aafb64153b10b632ccba1e129fa68fdd250d6401172189aed1e63b4cb987",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei n.º 11.079/04, que instituiu normas gerais para licitação e contratação de parceria público-privada no âmbito da administração pública, é vedada a celebração de contrato de parceria público-privada (PPP) cujo período de prestação do serviço seja inferior a 5 (cinco) anos, que tenha como objeto único o fornecimento de mão de obra, o fornecimento e instalação de equipamentos ou a execução de obra pública e cujo valor do contrato seja inferior a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 10.000.000,00 (dez milhões de reais)."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 15.000.000,00 (quinze milhões de reais)."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 20.000.000,00 (vinte milhões de reais)."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 25.000.000,00 (vinte e cinco milhões de reais)."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 30.000.000,00 (trinta milhões de reais). 12 CREN1301/017-Auditor"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "9e83c9cd95962c3c574007206851f470729996a37c9e2568bf277a05f03d5759",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considera-se a construção, total ou parcial, conservação, reforma, ampliação ou melhoramento de quaisquer obras de interesse público, delegada pelo poder concedente, mediante licitação, na modalidade de concorrência, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para a sua realização, por sua conta e risco, de forma que o investimento da concessionária seja remunerado e amortizado mediante a exploração do serviço ou da obra por prazo determinado, como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concessão de serviço público precedida da execução de obra pública."
+    },
+    {
+     "letra": "B",
+     "texto": "terceirização dos serviços públicos com obras de infraestrutura."
+    },
+    {
+     "letra": "C",
+     "texto": "consorciação dos serviços públicos de obras civis com retorno financeiro."
+    },
+    {
+     "letra": "D",
+     "texto": "concessão dos serviços públicos procedida de plano, execução e transferência de obra pública."
+    },
+    {
+     "letra": "E",
+     "texto": "consorciação dos serviços públicos precedida de execução e planejamento de obra pública."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "f26a71340915809a355270eb36bc7a6f60c72401d4769ffe8201f6d82785e7cb",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Atendendo ao disposto na Constituição Federal, a Lei de Diretrizes Orçamentárias (LDO) além de compreender as metas e prioridades da administração pública federal, incluindo as despesas de capital para o exercício financeiro subsequente, orientar a elaboração da Lei Orçamentária Anual, dispor sobre as alterações na legislação tributária e estabelecer a política de aplicação das agências financeiras oficiais de fomento, disporá ainda sobre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o balanço social."
+    },
+    {
+     "letra": "B",
+     "texto": "as demonstrações de execução orçamentária."
+    },
+    {
+     "letra": "C",
+     "texto": "o lucro ou prejuízo orçamentário ou de execução."
+    },
+    {
+     "letra": "D",
+     "texto": "o equilíbrio entre receitas e despesas."
+    },
+    {
+     "letra": "E",
+     "texto": "os restos a pagar."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "c35ce365243e19b7a8b55d258ea92d3b3b48631648c9925b554ab435945baf58",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No caso de aumento da despesa pública por ocasião da criação, expansão ou aperfeiçoamento de ação governamental, deverá ser apresentada estimativa do impacto orçamentário- -financeiro no exercício em que deva entrar em vigor e nos dois subsequentes, bem como declaração do ordenador da despesa de que o aumento tem adequação orçamentária e financeira com a Lei Orçamentária Anual e compatibilidade com o Plano Plurianual e com a Lei de Diretrizes o Orçamentárias sob o risco de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "que essas despesas sejam transferidas para aprovação no exercício orçamentário subsequente."
+    },
+    {
+     "letra": "B",
+     "texto": "a geração de despesa ou assunção de obrigação serem consideradas não autorizadas, irregulares e lesivas ao patrimônio público."
+    },
+    {
+     "letra": "C",
+     "texto": "o poder executivo edite medida provisória específica para inclusão de tais despesas em caráter extraordinário no orçamento do corrente exercício."
+    },
+    {
+     "letra": "D",
+     "texto": "transferência de responsabilidade pela aprovação da Lei de Diretrizes Orçamentárias, diante da exceção do assunto."
+    },
+    {
+     "letra": "E",
+     "texto": "utilização indevida do orçamento público diante das despesas extraordinárias frente ao orçamento do corrente exercício orçamentário."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7004baed034c231c3d48525a13c4f775a7b6b2d88553ed892b7e6251eec698c9",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que tange à Preservação do Patrimônio Público, salvo se destinada por lei aos regimes de previdência social, geral e próprio dos servidores públicos, a aplicação da receita de capital derivada da alienação de bens e direitos que integram o patrimônio público para o financiamento de despesa corrente será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transferida."
+    },
+    {
+     "letra": "B",
+     "texto": "cancelada."
+    },
+    {
+     "letra": "C",
+     "texto": "deferida."
+    },
+    {
+     "letra": "D",
+     "texto": "aprovada."
+    },
+    {
+     "letra": "E",
+     "texto": "vedada."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "281288c73b8c55e9ca5bbdfb840a68408729682f7f970ab84b7f14562105ede1",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os Princípios de Contabilidade representam a essência das doutrinas e teorias relativas à Ciência da Contabilidade, consoante o entendimento predominante nos universos científico e profissional de nosso País. Concernem, pois, à Contabilidade no seu sentido mais amplo de ciência social, cujo objeto é o patrimônio das entidades. Nesse sentido, o princípio que refere-se ao processo de mensuração e apresentação dos componentes patrimoniais para produzir informações íntegras e tempestivas é o da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Continuidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Entidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Essência sobre a forma."
+    },
+    {
+     "letra": "D",
+     "texto": "Oportunidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Competência."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "fc0b6ecd3406075457883097de68dfd1479c644b569450ffafa0eb7b6b1456a9",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre as características qualitativas da informação contábil-financeira útil, de acordo com as normas brasileiras de contabilidade, aquela que ajuda a assegurar aos usuários que a informação representa fidedignamente o fenômeno econômico que se propõe representar, bem como significa que diferentes observadores, cônscios e independentes, podem chegar a um consenso, embora não cheguem necessariamente a um completo acordo, quanto ao retrato de uma realidade econômica em particular ser uma representação fidedigna, é a da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Verificabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Comparabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Tempestividade."
+    },
+    {
+     "letra": "D",
+     "texto": "Compreensibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Consistência."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "a01cc765f326b142610191f20359e1197dc4d499c008cf55b631f55acd02a504",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tempo entre a aquisição de ativos para processamento e sua realização em caixa ou seus equivalentes corresponde",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à maturação de um estoque."
+    },
+    {
+     "letra": "B",
+     "texto": "ao ciclo de apuração de receita."
+    },
+    {
+     "letra": "C",
+     "texto": "ao ciclo operacional da entidade."
+    },
+    {
+     "letra": "D",
+     "texto": "ao giro dos estoques."
+    },
+    {
+     "letra": "E",
+     "texto": "ao giro das contas a receber."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "e1dd001cfb6a6f1731c4320380746ca4378cafdd8c43c0e4492e6143fb1c1064",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o enunciado a seguir, classificando os itens que o completam como verdadeiros (V) ou falsos (F). De acordo com as normas brasileiras de contabilidade (atuais), as notas explicativas devem:\n( ) \u0007apresentar informação acerca da base para a elaboração das demonstrações contábeis e das políticas contábeis específicas utilizadas;\n( ) \u0007divulgar a informação requerida pelos Pronunciamentos Técnicos, Orientações e Interpretações do CPC que não tenha sido apresentada nas demonstrações contábeis;\n( ) \u0007divulgar as ações financeiras e sociais e previdenciárias da comunidade onde a Entidade esteja contextualizada;\n( ) \u0007prover informação adicional que não tenha sido apresentada nas demonstrações contábeis, mas que seja relevante para sua compreensão;\n( ) \u0007prover de informações para contextualização do relatório da Administração da Entidade. A classificação correta obtida, de cima para baixo, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V, V, V, V, F."
+    },
+    {
+     "letra": "B",
+     "texto": "V, V, F, V, F."
+    },
+    {
+     "letra": "C",
+     "texto": "F, V, F, V, V."
+    },
+    {
+     "letra": "D",
+     "texto": "F, F, F, F, F."
+    },
+    {
+     "letra": "E",
+     "texto": "V, V, V, V, V."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "9d05e2b70499000f0a7cd1123d7c588ffafd9687f40b2cb800a129465201dc00",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": "Atualidades",
+   "enunciado": "Os créditos da Fazenda Pública, de natureza tributária ou não tributária, serão escriturados como receita do exercício em que forem arrecadados, nas respectivas rubricas orçamentárias, sendo que os exigíveis pelo transcurso do prazo para pagamento serão inscritos, na forma da legislação própria, como , em registro próprio, após apurada a sua liquidez e certeza, e a respectiva receita será escriturada a esse título. Assinale a alternativa que preenche corretamente a lacuna do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "restos a pagar"
+    },
+    {
+     "letra": "B",
+     "texto": "receita imobiliária"
+    },
+    {
+     "letra": "C",
+     "texto": "receita a apropriar"
+    },
+    {
+     "letra": "D",
+     "texto": "créditos transitórios"
+    },
+    {
+     "letra": "E",
+     "texto": "dívida ativa"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "5665a4198ef2a4c8f1d2f1bffcc6b90af121a0f6bb8cc6b4809baf7b6cc24e24",
+   "cargos": [
+    "Prova / Gabarito Vunesp 2013 (vunesp-28001)",
+    "Prova / Gabarito Vunesp 2013 (vunesp-31635)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei do Orçamento, recursos alocados em Constituição de Fundos Rotativos deverão ser classificados como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Despesas de capital – investimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "Transferências de capital – despesas mobiliárias."
+    },
+    {
+     "letra": "C",
+     "texto": "Despesas correntes – transferências correntes."
+    },
+    {
+     "letra": "D",
+     "texto": "Despesas de capital – inversões financeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "Transferências correntes – subvenções econômicas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28001.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-28001"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31635.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Vunesp 2013",
+     "certame": "vunesp-31635"
+    }
+   ]
+  }
+ ]
+}

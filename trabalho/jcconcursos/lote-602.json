@@ -1,0 +1,1829 @@
+{
+ "lote": "lote-602",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "7cc522d72bc7fc1beacb95971f1e16f627b2c3a5d44387bd99f74df7ef8310cb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma rede pode ser ponto a ponto (também chamada de grupo de trabalho) ou baseada em servidor (também chamada de rede cliente/servidor). Sobre esses tipos de rede, considere:\n\nI. Em uma rede ponto a ponto, computadores são conectados em grupo para que outros usuários possam compartilhar recursos e informações. Há um local central para autenticação de usuários, porém, não há um local central para armazenamento de arquivos ou acesso à recursos.\n\nII. Em uma rede baseada em servidor, o servidor é o local central onde os usuários compartilham e acessam recursos da rede. Cada computador conectado à rede é chamado de computador cliente.\n\nIII. Em uma rede baseada em servidor, os usuários têm uma conta de usuário e senha para efetuar login no servidor e acessar os recursos compartilhados. Os sistemas operacionais de servidor são desenvolvidos para suportar a carga quando vários computadores clientes acessarem os recursos baseados em servidor.\n\nEstá correto o que se afirma APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "III."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "552a2e16883eff266c6486fc0387f4a7a1454055c2111b5e1de3aa078da37bef",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Windows Server 2008, um modelo de domínio único é o mais fácil de administrar e o que tem o menor custo de manutenção. Ele consiste em uma floresta que contém um único domínio. Esse domínio é o domínio raiz da floresta e contém todas as contas de usuário e de grupo da floresta. Já no modelo de domínio ...... todos os dados de objeto de um domínio são replicados para todos os controladores desse domínio. Por esse motivo, se a floresta incluir um grande número de usuários distribuídos em diferentes localizações geográficas conectadas por uma rede de longa distância (WAN), poderá ser necessário implantar domínios desse tipo para reduzir o tráfego de replicação em vínculos WAN.\n\nPreenche corretamente a lacuna:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "continental"
+    },
+    {
+     "letra": "B",
+     "texto": "regional"
+    },
+    {
+     "letra": "C",
+     "texto": "global"
+    },
+    {
+     "letra": "D",
+     "texto": "compartilhado"
+    },
+    {
+     "letra": "E",
+     "texto": "em malha"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "d409d4f9c339effbc493d96aa79f98d6732a6bd3d2150eec594e362212eadd09",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Windows Server, um domínio do Active Directory é uma coleção de computadores que compartilham um conjunto comum de políticas, um nome e um banco de dados de seus membros. O Active Directory está organizado em uma estrutura lógica composta por diversos componentes, dentre eles, Forests, Domains e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Containers."
+    },
+    {
+     "letra": "B",
+     "texto": "Organizational Units."
+    },
+    {
+     "letra": "C",
+     "texto": "Domain Controllers."
+    },
+    {
+     "letra": "D",
+     "texto": "Backup Diretory."
+    },
+    {
+     "letra": "E",
+     "texto": "Namespaces."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "f46dcc27f617bc992f7cfdf9f81528b760a55ca7689f5b9e22cf65f6c56d2db4",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": "Atenção: As questões de números 61 a 63 se referem à suíte de aplicativos BROffice.",
+   "enunciado": "No editor de planilhas eletrônicas Calc, para apagar a célula atual basta pressionar a tecla Delete (Del). Neste caso será apagado somente o conteúdo da célula e não sua formatação. Para apagar rapidamente o texto e a formatação da célula devese pressionar  I . Pressionando  II irá surgir uma janela, na qual será possível escolher o conteúdo que se deseja apagar.\n\nAs lacunas I e II são, correta e respectivamente, preenchidas por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SHIFT+Backspace e CTRL+DELETE"
+    },
+    {
+     "letra": "B",
+     "texto": "CTRL+Backspace e ALT+DELETE"
+    },
+    {
+     "letra": "C",
+     "texto": "SHIFT+DELETE e Backspace"
+    },
+    {
+     "letra": "D",
+     "texto": "Backspace e SHIFT+DELETE"
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 61,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "ad346bcf68d3b7b4b61458e46e4f5d244595ca16b8ad73f322393ec12a278f5a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": "e ALT+DELETE",
+   "enunciado": "Existem caracteres que apesar de não serem impressos, fazem parte do documento e podem ser visualizados, caso desejado. Para exibir estes caracteres no editor de textos Writer, deve-se clicar no item Caracteres não imprimíveis do menu Exibir ou utilizar as teclas de atalho",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CTRL+ALT+P."
+    },
+    {
+     "letra": "B",
+     "texto": "CTRL+TAB."
+    },
+    {
+     "letra": "C",
+     "texto": "ALT+PrintScreen."
+    },
+    {
+     "letra": "D",
+     "texto": "CTRL+F10."
+    },
+    {
+     "letra": "E",
+     "texto": "CTRL+SHIFT+E."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 62,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "8f0d701ba2250852c855b33b6c6dd9ccc1d2ea9b578875cb045e5e3fcdf50270",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O editor de textos Writer, quando ativado o recurso de coletar palavras, irá memorizar as palavras digitadas pelo usuário. Se o recurso de completar palavras também estiver ativo, essas palavras armazenadas serão sugeridas após o usuário digitar a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "terceira letra de uma palavra."
+    },
+    {
+     "letra": "B",
+     "texto": "segunda letra de uma palavra."
+    },
+    {
+     "letra": "C",
+     "texto": "quarta letra de uma palavra seguida da tecla ENTER."
+    },
+    {
+     "letra": "D",
+     "texto": "primeira letra de uma palavra seguida de um CTRL+ESPAÇO."
+    },
+    {
+     "letra": "E",
+     "texto": "segunda letra de uma palavra seguida de um Tab."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 63,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "9d2c7ed1747387070e5479b63a51a110869a83adf7375afb664b141713d4adab",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O recurso que permite que as pesquisas na internet efetuadas no site de pesquisa do Google iniba resultados com conteúdos adultos é chamado de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GoogleBlock."
+    },
+    {
+     "letra": "B",
+     "texto": "InPrivate."
+    },
+    {
+     "letra": "C",
+     "texto": "RatedFilters."
+    },
+    {
+     "letra": "D",
+     "texto": "SafeSearch."
+    },
+    {
+     "letra": "E",
+     "texto": "SiteWall."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 64,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "011eb68da780e54570e21f6009c035b289926b46761ade31a68bbe416a00ab6f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "RSS é um",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "protocolo de comunicação utilizado por alguns sites da intranet para transmitir conteúdo por meio de um canal seguro."
+    },
+    {
+     "letra": "B",
+     "texto": "formato de conteúdo disponibilizado por alguns sites da internet. É descrito utilizando a linguagem XML e geralmente é utilizado para exibir notícias."
+    },
+    {
+     "letra": "C",
+     "texto": "servidor de arquivos remotos que suplantou o antigo FTP, possibilitando a utilização de criptografia assimétrica em seu acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "serviço de comunicação entre usuários e pode ser considerado uma evolução do antigo IRC."
+    },
+    {
+     "letra": "E",
+     "texto": "dos registros utilizados por servidores DNS, juntamente com os registros tipo A e CNAME."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9099fee0267119bb8928b473cb6866ef23e8a4564be7b6aab4aafed79200e369",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um determinado tipo de servidor permite que páginas comumente acessadas na internet sejam armazenadas localmente. Quando tais páginas são requisitadas, suas cópias locais são transferidas para o usuário de forma transparente e, por estarem já armazenadas no servidor local, são retornadas de forma muito mais ágil. Estes servidores são chamados de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "WAN."
+    },
+    {
+     "letra": "B",
+     "texto": "DDoS."
+    },
+    {
+     "letra": "C",
+     "texto": "Web Servers."
+    },
+    {
+     "letra": "D",
+     "texto": "PPP."
+    },
+    {
+     "letra": "E",
+     "texto": "Proxy."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "6e118964dfa7faf3147d8333ed7e7dbf81c4858681b007269178d1b5d993780a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos conceitos mais utilizados na comunicação entre computadores, seja por internet ou mesmo localmente, é a utilização de camadas, como os protocolos TCP/IP e o modelo OSI. A camada de rede no modelo de protocolos TCP/IP e no modelo OSI recebem, respectivamente, os números",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "3 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "2 e 1."
+    },
+    {
+     "letra": "E",
+     "texto": "1 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 67,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "8e8d3a992998126743435d0338aeafb439e0f579750dd649a6731b6ae47ae1c1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nVocê recebe uma mensagem de e-mail contendo um link para o site da rede social ou da companhia aérea que você utiliza. Ao clicar, você é direcionado para uma página Web na qual é solicitado o seu nome de usuário e a sua senha que, ao serem fornecidos, serão enviados a golpistas que passarão a ter acesso ao site e poderão efetuar ações em seu nome, como enviar mensagens ou emitir passagens aéreas.\n\nEste tipo de golpe é conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Phishing."
+    },
+    {
+     "letra": "B",
+     "texto": "Malware."
+    },
+    {
+     "letra": "C",
+     "texto": "Pharming."
+    },
+    {
+     "letra": "D",
+     "texto": "Advance Fee Fraud."
+    },
+    {
+     "letra": "E",
+     "texto": "Identity Theft."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "74bd6a76e09ad5ae6f1f9f1730162d8274d77de0fc0f6d8b29797bf77c5fbb20",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao acessar servidores de e-mail com programas convencionais, como o Outlook ou Thunderbird, são utilizados protocolos de comunicação para o envio de mensagens, como o  I e para o recebimento de mensagens, como o  II ou \nIII . Já com a utilização de webmails, no qual o acesso é feito diretamente nas páginas disponibilizadas em servidores, o usuário, ao receber a mensagem na tela de seu computador, faz uso do protocolo  IV .\n\nAs lacunas de I a IV são preenchidas, correta e respectivamente, por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IMAP4, POP3, HTTP, SMTP."
+    },
+    {
+     "letra": "B",
+     "texto": "POP3, IMAP4, HTTP, SMTP."
+    },
+    {
+     "letra": "C",
+     "texto": "SMTP, POP3, IMAP4, HTTP."
+    },
+    {
+     "letra": "D",
+     "texto": "HTTP, IMAP4, SMTP, POP3."
+    },
+    {
+     "letra": "E",
+     "texto": "POP3, SMTP, IMAP4, HTTP."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 69,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "de9240eeeb83d6951d353dd54b7b76f9a67b808c9036003e0199301abae82bee",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-29985)"
+   ],
+   "textoApoio": "e ALT+DELETE",
+   "enunciado": "Considere:\n\nSua utilização traz benefícios como:\n\n− Garante a autenticidade do e-mail e a integridade dos dados nele contidos.\n\n− Permite a criptografia dos e-mails trocados.\n\n− Aumenta o nível de segurança das informações trocadas por e-mail dentro da empresa.\n\n− Garante que os e-mails enviados para fornecedores, parceiros e clientes são provenientes da empresa.\n\nO trecho trata da utilização de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "servidor firewall."
+    },
+    {
+     "letra": "B",
+     "texto": "certificados digitais."
+    },
+    {
+     "letra": "C",
+     "texto": "criptografia simétrica."
+    },
+    {
+     "letra": "D",
+     "texto": "SSH."
+    },
+    {
+     "letra": "E",
+     "texto": "Telnet."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/29985.pdf",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-29985"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "c33b1d43baccc64404fc7b6ee78d292994c5bd93dc5476007f230d25020d7afa",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as quatro situações hipotéticas referentes ao preparo e administração de 100.000 UI (Unidades Internacionais) de benzilpenicilina procaína + benzilpenicilina potássica.\n\nI. Utilizar frasco contendo 400.000 UI de benzilpenicilina procaína e potássica, injetar 8 mL de diluente, aspirar 2,5 mL da solução e aplicar no paciente esse volume.\n\nII. Após a reconstituição, armazenar o medicamento no congelador em temperatura variando de −2 a + 2 ºC (menos dois a mais dois graus Celsius).\n\nIII. Averiguar com o paciente e/ou familiar, previamente à administração, história de hipersensibilidade à penicilina.\n\nIV. Administrar o medicamento diluído em 100 mL de soro glicosado a 5% por via intravenosa, em veia de grosso calibre.\n\nEstá correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "III e IV."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "7377f90f3689617ae5dfacd2fc1af0b292c1c472248bfa26125ef7cde7b93ae7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um paciente está sendo internado para administração de radiofármaco. Atendendo as recomendações da NR (Norma Regulamentadora) 32, sobre segurança e saúde no trabalho em serviços de saúde, o quarto destinado à internação desse cliente deve possuir, dentre outros,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sanitário privativo e acesso controlado."
+    },
+    {
+     "letra": "B",
+     "texto": "biombo de material impermeável junto ao leito e paredes e pisos com cantos retos."
+    },
+    {
+     "letra": "C",
+     "texto": "quarto e sanitário blindados."
+    },
+    {
+     "letra": "D",
+     "texto": "paredes e pisos com cantos arredondados e sanitário blindado."
+    },
+    {
+     "letra": "E",
+     "texto": "sinalização e quarto blindado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "b61c425a7e3cc04cfd73aad7f784afc4ba5e122b337d276c8d0864ffa8eedfb8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Devido ao câncer de mama foram retirados, cirurgicamente, a mama esquerda, os gânglios da axila correspondente e o músculo peitoral menor. Um dos cuidados de enfermagem, no pós-operatório imediato, prestado a essa mulher mastectomizada é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "evitar posicionar o braço esquerdo sobre o tórax, mantendo-o em posição de retroversão."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar curativo não compressivo e de pequeno tamanho para reduzir o edema e estimular a circulação local."
+    },
+    {
+     "letra": "C",
+     "texto": "não administrar medicamento por via intramuscular no braço esquerdo."
+    },
+    {
+     "letra": "D",
+     "texto": "aferir a pressão arterial em ambos os braços, avaliando se os valores obtidos são iguais."
+    },
+    {
+     "letra": "E",
+     "texto": "orientar a mulher para evitar a deambulação precoce devido à alta incidência de linfedema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "569e6834cf57b0504a548d2a1ca869bc4a136dee84b6778359baa4861c8f7431",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um paciente adulto com doença neoplásica apresenta anemia induzida por quimioterapia. O medicamento indicado para a correção dessa anemia é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a citarabina."
+    },
+    {
+     "letra": "B",
+     "texto": "a eritropoietina."
+    },
+    {
+     "letra": "C",
+     "texto": "a fitomenadiona."
+    },
+    {
+     "letra": "D",
+     "texto": "a ivermectina."
+    },
+    {
+     "letra": "E",
+     "texto": "o propiltiouracil."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "1082836ffe0ec270a1b98f895d48495f334c67bb3a600bdb3675749f264bf37f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para promover a adesão do idoso à terapia farmacológica, a equipe multidisciplinar deve considerar os diversos fatores intervenientes e adotar intervenções, tais como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "envio de mensagem por correio e rodízio no uso e dosagem dos medicamentos."
+    },
+    {
+     "letra": "B",
+     "texto": "uso de caixas dispensadoras e contato pessoal, por telefone ou internet."
+    },
+    {
+     "letra": "C",
+     "texto": "envio de mensagem oficializada por meio de memorando e abolição dos medicamentos que, rotineiramente, os idosos esquecem de ingerir."
+    },
+    {
+     "letra": "D",
+     "texto": "simplificação do esquema farmacológico por meio do rodízio no uso dos medicamentos ou fracionamento da dosagem."
+    },
+    {
+     "letra": "E",
+     "texto": "contato pessoal e abolição dos medicamentos que rotineiramente os idosos esquecem de ingerir."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "88f58c6b03800237ff1457f886f898d3b4063164aefde589663c23505520b7e2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Retinopatia Diabética apresenta comportamento mais agressivo nos pacientes insulinodependentes com risco de ocorrer, dentre as complicações mais frequentes,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pterígio."
+    },
+    {
+     "letra": "B",
+     "texto": "ceratocone."
+    },
+    {
+     "letra": "C",
+     "texto": "ambliopia."
+    },
+    {
+     "letra": "D",
+     "texto": "perda da visão."
+    },
+    {
+     "letra": "E",
+     "texto": "descolamento do vítreo posterior."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c975e9bf91de6880f0bdfe976c9d314e556fa992f9e4df51944edfb02bd3f578",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um paciente, é diagnosticado a doença de Ménière que se caracteriza por acometer",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a meninge e atualmente é reconhecida como meningite não infecciosa."
+    },
+    {
+     "letra": "B",
+     "texto": "o intestino delgado, com comprometimento dos plexos nervosos e dos movimentos peristálticos."
+    },
+    {
+     "letra": "C",
+     "texto": "o sistema nervoso autônomo e ocasionando a hipertensão arterial com disautonomia."
+    },
+    {
+     "letra": "D",
+     "texto": "a orelha interna e é reconhecida como hidropsia endolinfática."
+    },
+    {
+     "letra": "E",
+     "texto": "o fascículo atrioventricular e ocasionando a fibrilação ventricular."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "1a4c307d19ad4f510eca1b2b21f00fd6350c884ba6732285bc2c1bc9565bd924",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o protocolo do Ministério da Saúde/2009, a hepatite viral crônica B pode ser dividida em fases, sendo elas:\n\n1a Fase 2a Fase 3a Fase 4a Fase",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incubação Replicação viral Latência Portador sintomático"
+    },
+    {
+     "letra": "B",
+     "texto": "Secundária Latência Terciária Não há"
+    },
+    {
+     "letra": "C",
+     "texto": "Primária Secundária Não há Não há"
+    },
+    {
+     "letra": "D",
+     "texto": "Latência Tolerância à replicação viral Reativação Não há"
+    },
+    {
+     "letra": "E",
+     "texto": "Imunotolerância Imunoclearance Portador inativo Reativação"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "3a9a1f65ff7bbcd78440f9dccfc8084296611059b35753d1ae4b10f469b36cf8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na lista de doenças, agravos e eventos de importância para a saúde de uma cidade constam, entre outros, acidentes por animais peçonhentos, eventos adversos pós-vacinação, infecção cirúrgica, blastomicose sul-americana e síndrome do corrimento uretral masculino. Considerando a Portaria no 104/2011 do Ministério da Saúde, dessa listagem NÃO são consideradas Doenças de Notificação Compulsória:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "síndrome do corrimento uretral masculino e blastomicose sul-americana."
+    },
+    {
+     "letra": "B",
+     "texto": "síndrome do corrimento uretral masculino e eventos adversos pós-vacinação."
+    },
+    {
+     "letra": "C",
+     "texto": "acidentes por animais peçonhentos e eventos adversos pós-vacinação."
+    },
+    {
+     "letra": "D",
+     "texto": "acidentes por animais peçonhentos e síndrome do corrimento uretral masculino."
+    },
+    {
+     "letra": "E",
+     "texto": "infecção cirúrgica e blastomicose sul-americana."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "f6ea0c63ab1c274e9e1b4f79d871a542191b139c0e6654c9290bc1041f0e442f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a consulta do pré-natal, uma gestante solicita informações sobre as vacinas a serem aplicadas no neonato. Com base no calendário de vacinação do Ministério da Saúde, a criança ao nascer deve receber",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "BCG-ID (intradérmica) e contra hepatite B."
+    },
+    {
+     "letra": "B",
+     "texto": "BCG-VO (via oral) e tetravalente."
+    },
+    {
+     "letra": "C",
+     "texto": "BCG-ID, contra hepatite B e Hib (Haemophilus influenzae tipo b)."
+    },
+    {
+     "letra": "D",
+     "texto": "VORH (Vacina Oral de Rotavírus Humano)."
+    },
+    {
+     "letra": "E",
+     "texto": "BCG-VO fracionada e VORH (Vacina Oral de Rotavírus Humano)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "7cd5d78945b9814c007524b1f7dcc946341dd5bcfcc0a282bbab836892e36454",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O familiar responsável por um paciente com quadro de confusão mental deve ser orientado para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "repreender o paciente nas situações de delírios e alucinações, criticando suas atitudes e isolando-o do convívio familiar e social."
+    },
+    {
+     "letra": "B",
+     "texto": "promover a reorientação temporoespacial, retirando do ambiente sinalizações, relógios e calendários."
+    },
+    {
+     "letra": "C",
+     "texto": "explicar as atividades e procedimentos desenvolvidos junto ao paciente, repetindo quantas vezes forem necessárias, se apresentar déficit de memória."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer um padrão de questionamento com as perguntas sendo repetidas, rotineiramente, no mínimo, duas vezes, com emprego de vocabulário diferente em cada ocasião."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar técnicas de comunicação com perguntas indiretas e frases longas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "798744b27a8c57aadeae14d4e1be61a59f610c540717c8c696289a62245a9aea",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o atendimento inicial em uma emergência obstétrica à trabalhadora na 32a semana de gestação, em trabalho de parto prematuro, deve-se mantê-la, quando possível, em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tratamento medicamentoso por meio da corticoterapia, que devido à atividade antitrofoblástica diminui a probabilidade de ocorrer doença trofoblástica."
+    },
+    {
+     "letra": "B",
+     "texto": "posição de Trendelemburg, objetivando melhorar a irrigação cerebral da mãe e do feto."
+    },
+    {
+     "letra": "C",
+     "texto": "decúbito lateral esquerdo, a fim de evitar a compressão da veia cava inferior pelo útero."
+    },
+    {
+     "letra": "D",
+     "texto": "tratamento medicamentoso com Misoprostol por via vaginal, objetivando evitar o descolamento prematuro da placenta."
+    },
+    {
+     "letra": "E",
+     "texto": "posição de Depage com oxigenoterapia, a fim de facilitar a circulação placentária."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "413e53fd51ae68a43d703e9e35296f48994c14da61d9738961f8d5909c1181a4",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma determinada comunidade há uma equipe multiprofissional atuando na atenção básica por meio da Estratégia Saúde da Família. Considerando o processo de trabalho em equipe, os profissionais de saúde devem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desenvolver ações restritas à prática de consultório, orientações e dispensação de medicamentos e de insumos."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolver ações de saúde ora comuns (como as ações de planejamento), ora preservando as especificidades de seus núcleos de atuação e competência."
+    },
+    {
+     "letra": "C",
+     "texto": "promover a enucleação da atuação profissional específica, tendo-se o cuidado de não transpassar a ação de vigilância."
+    },
+    {
+     "letra": "D",
+     "texto": "desconstruir a interdisciplinaridade para a construção de um modelo de gestão focado no princípio da transversalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "conceber um novo processo de trabalho, evitando-se o conceito de responsabilidade compartilhada."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "8986b7ffb30c7a88abecbcf19c7e8a8fbfee74177903d61da12835dd030412bc",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Manual da Humanização (Secretaria Estadual da Saúde/Rio Grande do Sul), dois parâmetros para humanização do trabalho dos profissionais, quanto à gestão e participação dos profissionais, são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diminuição do vínculo entre profissionais e gestores do sistema de saúde e oportunidades de reconhecimento e resolução de conflitos e divergências."
+    },
+    {
+     "letra": "B",
+     "texto": "proibição da reflexão sobre as dificuldades na execução do trabalho de atendimento aos usuários e valorização do trabalho por meio de atos de reconhecimento profissional."
+    },
+    {
+     "letra": "C",
+     "texto": "motivação profissional por meio de demonstração da satisfação pelo trabalho desenvolvido e negação dos mecanismos de coleta de sugestões para a melhoria do trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "negação dos mecanismos de coleta de sugestões para a melhoria do trabalho e desenvolvimento de relação empática entre profissionais e usuários."
+    },
+    {
+     "letra": "E",
+     "texto": "oportunidades de discussão da qualidade dos serviços prestados e aplicação sistemática de normas de trabalho."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "b81e8f60ad0eb1231fcdfb73df22a3add9a87a696bb9d2fb9f681f833c0183f6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos métodos de planejamento, é possível fazer uma distinção entre o planejamento normativo e o planejamento estratégico situacional. Considera-se planejamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "normativo: é também conhecido como planejamento transversal porque configura em sua estrutura o Triângulo de Governo, representado pelo projeto de governo, a governabilidade e a capacidade de governo."
+    },
+    {
+     "letra": "B",
+     "texto": "estratégico situacional: caracteriza-se por eliminar do planejamento a esfera política e social porque é o planejador quem realiza o diagnóstico de situação e a partir dele elabora um único plano de ação."
+    },
+    {
+     "letra": "C",
+     "texto": "normativo: apesar de atender as diretrizes e princípios do Sistema Único de Saúde (SUS), é um modelo assistencial e gerencial não prevalente nos serviços de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "estratégico situacional: é um método que trabalha no processamento de problemas atuais, problemas potenciais (ameaças e oportunidades) e dos macroproblemas."
+    },
+    {
+     "letra": "E",
+     "texto": "estratégico situacional: é também conhecido como planejamento tradicional porque não leva em consideração a historicidade e a dinamicidade dos fenômenos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "aeb7fd6411ea580bddd263ca9173fa84c8f4728c60083df77102a2dbd8368249",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às políticas públicas de atenção à saúde do trabalhador, em 2002, foi criada a Rede Nacional de Atenção Integral à Saúde do Trabalhador que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "propõe ações de saúde do trabalhador inseridas no trabalho das equipes de Saúde da Família e da Unidade Básica de Saúde, privilegiando a capacitação da equipe multiprofissional do Serviço Especializado em Engenharia de Segurança e em Medicina do Trabalho (SESMT) da empresa para efetuar as visitas domiciliares."
+    },
+    {
+     "letra": "B",
+     "texto": "tem como premissa básica a participação e controle social dos trabalhadores na identificação dos fatores de risco nos processos de trabalho e as repercussões sobre o processo saúde-doença, na manutenção das condições geradoras de acidentes e doenças."
+    },
+    {
+     "letra": "C",
+     "texto": "consiste em uma rede nacional de informações, estruturada de forma diferente do SUS, pois é organizada de maneira centralizada, para implementar ações de assistência e de promoção da saúde do trabalhador, sendo que as ações de vigilância são atribuições do Observatório Nacional de Saúde Ocupacional."
+    },
+    {
+     "letra": "D",
+     "texto": "se organiza em Centros de Referência em Saúde do Trabalhador em nível federal, estadual, regional, municipal e distrital, e conforme o tamanho do distrito constitui-se os polos de triagem seccionais."
+    },
+    {
+     "letra": "E",
+     "texto": "integra e articula as redes assistenciais e linhas de cuidado de atenções básica, secundária e terciária, pré-hospitalar e hospitalar, nos três níveis de gestão nacional, estadual e municipal."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "3c2328ec5e0c69a3e630ea7a39c56cdc693739e14675e6bb4d1344c9688c1e8c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o Decreto no 3.048/1999, o Regime Geral de Previdência Social compreende prestações, expressas em benefícios e serviços, quanto ao:\n\nI. Segurado: aposentadoria por invalidez, por idade, por tempo de contribuição, especial; auxílio-doença; salário-família; salário-maternidade; auxílio-acidente.\n\nII. Dependente: pensão por morte e auxílio-reclusão.\n\nIII. Segurado e dependente: reabilitação profissional.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "21259eef1bb0a2bd9ad9130a0ec6eaad2a2b308234723a4ed6bc91b0f8501f26",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tabela abaixo expressa, parcialmente, a distribuição dos óbitos por acidente do trabalho fatal, segundo a ocupação, baseada na classificação do Cadastro Brasileiro de Ocupações – CBO, analisados pela Seção de Segurança e Saúde do Trabalhador/RS (agosto de 2001 a dezembro de 2007).\n\nGrupo CBO Descritor do Grupo de CBO (1984) Número Óbitos AT Frequência % 95 Trabalhadores da construção civil e trabalhadores assemelhados. 75 33,63 85 Eletricistas, eletrônicos e trabalhadores assemelhados. 19 8,52 62 Trabalhadores agropecuários polivalentes e trabalhadores assemelhados. 13 5,83 99 Trabalhadores não-classificados sob outras epígrafes. 13 5,83 72 Trabalhadores metalúrgicos e siderúrgicos. 12 5,38 87 Encanadores, soldadores, chapeadores, caldeireiros e montadores de estruturas metálicas. 9 4,04 (SFIT)\n\nA análise dos dados apresentados acima permite concluir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o grupo da construção civil é o que mais contribuiu para a morte de trabalhadores, cujo número de óbitos poderia ter sido maior, se influenciado pela inserção de trabalhadores de outros grupos."
+    },
+    {
+     "letra": "B",
+     "texto": "os trabalhadores da ocupação 87 correm menos risco de acidentes, têm mais segurança nas condições de trabalho e são menos suscetíveis aos acidentes e doenças ocupacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "os trabalhadores de ocupações assemelhadas aumentam a estatística fatal por falta de segurança e pela ilegalidade profissional, como categoria não registrada no Conselho Regional do Trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "as Comunicações de Acidente de Trabalho (CAT) não foram emitidas em todas as ocorrências de acidente de trabalho no grupo 72."
+    },
+    {
+     "letra": "E",
+     "texto": "os empregadores da construção civil emitem maior número de Laudos Técnicos das Condições Ambientais de Trabalho do que os de outras áreas, refletindo na maior quantidade de dados informados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "d79b33ab0eb74e8da6250e57fa1a919ed77f50a9228f7939831981fb791ceded",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A exposição ao ruído ocasiona lesões auditivas, por vezes irreversíveis, e para evitar a perda da audição é necessário elaborar um Programa de Conservação Auditiva, que segundo Carvalho, incluem:\n\nI. Avaliação e monitoramento da exposição ao ruído.\n\nII. Medidas administrativas e de controle ambiental.\n\nIII. Avaliação e monitoramento audiológico.\n\nIV. Seleção e uso de protetores auditivos.\n\nV. Medidas educativas e avaliação do Programa de Conservação Auditiva.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e V, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, IV e V, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II, III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III, IV e V."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "36c55638501d8320e313b52e51728fb66bd4688ab785a65628b82c63a2510515",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a palestra sobre prevenção de acidentes do trabalho, o enfermeiro aborda sobre a classificação dos diferentes fatores de riscos aos quais os trabalhadores podem ser expostos e explica que os limites de tolerância ou limites de exposição ocupacional são considerados como sendo aqueles que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "têm precisão invariável, com valores fixos, embora considerados dados pouco disponíveis, baseados em informação de pouca relevância por serem provenientes da experiência industrial e de estudos experimentais com animais."
+    },
+    {
+     "letra": "B",
+     "texto": "possibilitam a comparação dos resultados das avaliações de campo com valores padrões, servindo como guias de prevenção."
+    },
+    {
+     "letra": "C",
+     "texto": "não contribuem no controle dos ambientes de trabalho, pois não ajudam a reduzir riscos advindos da presença de agentes ambientais."
+    },
+    {
+     "letra": "D",
+     "texto": "correspondem às concentrações de agentes químicos ou intensidade de agentes físicos no ambiente de trabalho, sob os quais os trabalhadores ficam expostos durante a vida laboral sofrendo graves efeitos adversos à sua saúde, inclusive após o afastamento da exposição."
+    },
+    {
+     "letra": "E",
+     "texto": "visam garantir a proteção à saúde do trabalhador, pois em razão das variabilidades individuais, a maioria dos trabalhadores apresentam desconforto ou dano, quando expostos a concentrações iguais ou inferiores aos determinados nesses limites."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "ca9dbad535f89bee8a571189690561c8a2aaaab4977cb3c68be8ebcae4e5b2af",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No programa educativo sobre psicopatologia do trabalho, o enfermeiro esclarece que, segundo Carvalho, o apoio psicológico tornou-se necessário no tratamento de lesões por esforços repetitivos, principalmente aos trabalhadores que apresentam componente ansioso-depressivo, porque",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "essas lesões por esforços repetitivos, embora não sejam de notificação compulsória em rede de serviços sentinela, influenciam no vínculo empregatício do trabalhador."
+    },
+    {
+     "letra": "B",
+     "texto": "a abordagem do sofrimento mental e dos aspectos psicossociais relacionados à patologia em questão é útil no processo reabilitacional."
+    },
+    {
+     "letra": "C",
+     "texto": "a ocorrência de doença osteomuscular relacionada ao trabalho implica na perda de estabilidade no trabalho e na demissão por justa causa."
+    },
+    {
+     "letra": "D",
+     "texto": "essas pessoas se sentem pressionadas para se recuperarem em longo período de tempo, embora não acarrete insegurança no retorno ao trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "as atividades coletivas, do tipo terapia em grupo, com os portadores da lesão são contraindicadas, pois a socialização das dificuldades pessoais é fator impeditivo ao tratamento da doença."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "f6ed7987ca98165314c3db83ddec19234341d87891b96b97c8ee4896e8c43a64",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao analisar a pauta durante a reunião, a enfermeira propõe a discussão sobre os aspectos toxicológicos ambientais e ocupacionais, em relação ao risco de câncer ocupacional, pois segundo o Instituto Nacional do Câncer, considera-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as ações relacionadas à interlocução de saúde-trabalho e câncer são amplamente facilitadas, pois possuem lócus de ação única no Ministério da Saúde, o que facilita o diálogo e a viabilização de ações efetivas."
+    },
+    {
+     "letra": "B",
+     "texto": "a responsabilização nas ações para suprir todas as lacunas da esfera governamental cabe às empresas, devido a fragmentação das políticas públicas de saúde do trabalhador e a inexistência de legislações sobre prevenção de riscos ambiental e ocupacional."
+    },
+    {
+     "letra": "C",
+     "texto": "a prevenção na área de Saúde do Trabalhador pressupõe atuar, dentre outras, nos determinantes do processo de adoecimento relacionado ao trabalho, nos ambientes e processos de trabalho danosos à saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "a situação do trabalhador com câncer envolve práticas de assistência e terapêutica de baixo custo, e as medidas preventivas não são influenciadas por comportamento pessoal, ocupacional e ambiental na exposição aos agentes cancerígenos."
+    },
+    {
+     "letra": "E",
+     "texto": "o grande número de agentes físicos e químicos, excluindo-se os biológicos, presentes nas esferas ambiental e ocupacional, aumentam o risco de câncer, justificando a necessidade de divulgação sobre o potencial cancerígeno desses agentes."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "99d59b0bf9ff8e006f3d4ab4f0ac190d124aedef45ebc5efd5892f6874a0ab6c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme a NR 7 e visando a adequada operacionalização do Programa de Controle Médico de Saúde Ocupacional – PCMSO, considera-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dentre os exames médicos a todos os trabalhadores é obrigatória a realização dos exames: admissional, periódico, audiométrico, de retorno ao trabalho, de mudança de função e demissional."
+    },
+    {
+     "letra": "B",
+     "texto": "as ações preventivas são direcionadas especificamente às doenças ocupacionais, uma vez que doenças não ocupacionais, como hipertensão arterial, ações de prevenção do câncer ginecológico e tratamento do alcoolismo, demandam procedimentos de alta complexidade e ocasionam maior ônus ao empregador."
+    },
+    {
+     "letra": "C",
+     "texto": "sendo constatada a ocorrência ou agravamento de doenças profissionais, ou sendo verificadas alterações que revelem qualquer tipo de disfunção de órgão ou sistema biológico, mesmo sem sintomatologia, deverá, dentre outros, ser solicitada à empresa a emissão da Comunicação de Acidente do Trabalho – CAT."
+    },
+    {
+     "letra": "D",
+     "texto": "os dados obtidos nos exames médicos, as conclusões e as medidas aplicadas deverão ser registrados em prontuário, mantidos por período mínimo de 10 (dez) anos após o desligamento do trabalhador."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os procedimentos relacionados ao PCMSO, as avaliações clinicas e os exames complementares serão custeados majoritariamente pelo empregador, cabendo ao empregado custear o valor restante até 0,1% do valor do seu salário base."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "3e7e63fc33e541c1e30fe4e767bf5f6ccdfda137d8272163f300dd3c0565cd0a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao estruturar o Serviço Especializado em Engenharia de Segurança e em Medicina do Trabalho − SESMT, a empresa também deve saber que, segundo a NR 4, este serviço",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assume atividades de caráter essencialmente prevencionista, sendo vedado aos profissionais o atendimento de emergência, e quando necessário deverá ser acionado os serviços de emergência do município."
+    },
+    {
+     "letra": "B",
+     "texto": "deve ser registrado no órgão regional da Delegacia Regional do Trabalho (DRT) e no Ministério da Saúde."
+    },
+    {
+     "letra": "C",
+     "texto": "é responsável por analisar e registrar todos os acidentes ocorridos na empresa, quando houver vítima, uma vez que em casos sem vítima é desnecessário proceder à análise e registro."
+    },
+    {
+     "letra": "D",
+     "texto": "é integrado por equipe multidisciplinar, minimamente constituída por enfermeiro, médico, auxiliar ou técnico de enfermagem, técnico de segurança do trabalho e membros representantes da Comissão Interna de Prevenção de Acidentes − CIPA."
+    },
+    {
+     "letra": "E",
+     "texto": "deve manter entrosamento permanente com a CIPA, dela valendo-se como agente multiplicador, estudando suas observações e solicitações, propondo soluções corretivas e preventivas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "b626a071c10c01db443b8542fc5f17ba3406c9c82f0f83a426f529fc58c0d574",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os trabalhadores da empresa estão se organizando para o período de eleições da Comissão Interna de Prevenção de Acidentes. Portanto, devem considerar que, segundo as recomendações da NR 5, a CIPA",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem como uma de suas atribuições identificar os riscos do processo de trabalho e elaborar o mapa de riscos, com a participação do maior número de trabalhadores, com assessoria do SESMT, onde houver."
+    },
+    {
+     "letra": "B",
+     "texto": "terá reuniões ordinárias semestrais a serem realizadas fora do expediente normal da empresa e em local previamente determinado."
+    },
+    {
+     "letra": "C",
+     "texto": "é constituída por representantes dos empregadores e dos empregados, eleitos em escrutínio secreto, cujo mandato dos membros eleitos terá a duração de um ano, permitida uma reeleição."
+    },
+    {
+     "letra": "D",
+     "texto": "provê estabilidade profissional por três anos, pois assegura, aos eleitos, a permanência no cargo, uma vez que não podem ser transferidos ou demitidos, independente da causa, durante o período do mandato."
+    },
+    {
+     "letra": "E",
+     "texto": "tem poder político para requerer ao empregador e ao SESMT a paralisação de máquina ou do setor onde houver risco grave aos trabalhadores e comunicar, simultaneamente, aos sindicatos para articulação de greves e reivindicação de condições seguras de trabalho."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "3c4f5e8a590a587b2f89d2579cfbdd228b434f007a9e0c3b0285005da95a4c9b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em orientações aos trabalhadores sobre Equipamentos de Proteção Individual − EPI, o enfermeiro ressalta que, segundo a NR 6, o EPI",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é fornecido gratuitamente pela empresa, enquanto as medidas de proteção coletiva estiverem sendo implantadas, sendo que a higienização e a manutenção periódica em caso de dano ou avaria são de responsabilidade dos empregados."
+    },
+    {
+     "letra": "B",
+     "texto": "de fabricação nacional ou importado, é comercializado após a emissão do CA (Certificado de Aprovação) expedido pela DRT e pelo Serviço de Vigilância Sanitária."
+    },
+    {
+     "letra": "C",
+     "texto": "é fornecido ao trabalhador, devendo ser usado corretamente, mediante treinamento oferecido pelo fabricante, fornecedor do produto ou empresa especializada em educação ocupacional, isentando o empregador dessa tarefa instrucional."
+    },
+    {
+     "letra": "D",
+     "texto": "conforme o risco existente em determinada atividade, é recomendado ao empregador pelo SESMT, ouvida a CIPA e trabalhadores usuários."
+    },
+    {
+     "letra": "E",
+     "texto": "também conhecido como Equipamento Conjugado de Proteção Individual, é composto por vários dispositivos, em que o fabricante associa a proteção, a partir de cinco ou mais riscos que ocorrem simultaneamente ameaçando a segurança e a saúde no trabalho."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "010aa104391dea8c677a8ed90d66f0a39257be582f6a2a5c2c9410f1ecce1349",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-30649)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a avaliação do Programa de Prevenção de Riscos Ambientais − PPRA existente na empresa, foram identificadas necessidades de complementações no mesmo, pois conforme a NR 9, o PPRA",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve atentar para as áreas de risco com agentes físicos a que possam estar expostos os trabalhadores, dentre outros: ruídos, vibrações, pressões anormais, temperaturas extremas, radiações ionizantes, radiações não ionizantes, infrassom e ultrassom."
+    },
+    {
+     "letra": "B",
+     "texto": "considera risco ambiental a presença de agentes biológicos como bactérias, fungos, bacilos, parasitas, protozoários, vírus, príons, toxinas, névoas, entre outros."
+    },
+    {
+     "letra": "C",
+     "texto": "inclui, na sua elaboração, etapas como reconhecimento dos riscos, estabelecimento de prioridades, implantação de medidas de avaliação, registro dos dados, evitando a divulgação destes para evitar apreensões desnecessárias entre os trabalhadores."
+    },
+    {
+     "letra": "D",
+     "texto": "visa à preservação da saúde e da integridade dos trabalhadores, com a antecipação, reconhecimento, avaliação e controle da ocorrência de riscos ambientais existentes ou que venham a existir no ambiente de trabalho e no domicílio do trabalhador."
+    },
+    {
+     "letra": "E",
+     "texto": "considera nível de ação, o valor abaixo do qual devem ser iniciadas as ações preventivas de forma a eliminar a probabilidade de que as exposições ambientais ultrapassem os limites de exposição."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30649.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-30649"
+    }
+   ]
+  }
+ ]
+}

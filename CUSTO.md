@@ -61,3 +61,5 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 2026-12-15 | jcconcursos | 63 | 2133 | 232 em revisão |
 | 2026-12-15 | estudegratis | 17 | 333 | 21 em revisão |
 | 2026-12-15 | jcconcursos | 77 | 2524 | 208 em revisão |
+| 2026-12-15 | estudegratis | 6 | 72 | 30 em revisão |
+| 2026-12-15 | jcconcursos | 118 | 3033 | 158 em revisão |
