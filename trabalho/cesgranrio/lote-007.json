@@ -1,0 +1,1322 @@
+{
+ "lote": "lote-007",
+ "provas": {
+  "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D": {
+   "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+   "ano": 2024,
+   "orgao": "BANCO DA AMAZÔNIA",
+   "banca": "Cesgranrio"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "c97ed5bcb108bc2217aae68db4025a8acd27e2aa3ee78760dc9746070986d5f0",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um designer de interação está desenvolvendo uma nova interface para um sistema de gerenciamento de projetos. Para garantir que a interface seja intuitiva e fácil de usar, ele precisa considerar os aspectos cognitivos que influenciam a maneira como os usuários percebem e interagem com a interface. Ao projetar uma interface de usuário, é importante considerar a carga cognitiva dos usuários, isto é, a quantidade de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dados que o sistema pode processar simultaneamente."
+    },
+    {
+     "letra": "B",
+     "texto": "esforço físico necessário para interagir com a interface."
+    },
+    {
+     "letra": "C",
+     "texto": "esforço mental necessário para processar informações e completar tarefas."
+    },
+    {
+     "letra": "D",
+     "texto": "memória de armazenamento necessária para salvar os dados do usuário."
+    },
+    {
+     "letra": "E",
+     "texto": "tempo que um usuário gasta utilizando a interface."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "5e03e30086144e6aa861de080ace6f184522494dfe860161b998e7d002fadb7a",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tabelas criadas segundo o Modelo Relacional de Dados podem ter a qualidade de seus esquemas avaliada por meio de critérios conhecidos como formas normais. Com base nas chaves primárias (PKs) definidas e nas dependências funcionais (DFs) conhecidas, é possível realizar essa avaliação. Nesse contexto, considere as seguintes tabelas, suas PKs (atributos sublinhados) e suas DFs:\n\nAgencia (codAgencia, bairro)\n\nCliente (CPF, nome, endereco)\n\nContaCorrente (CPF, codAgencia, codConta, saldo, telefone)\n\nCPF → endereco\n\nCPF → nome\n\ncodAgencia → bairro\n\ncodAgencia → telefone\n\nCPF, codAgencia, codConta → saldo\n\nAdmita como critérios apenas as três formas normais mais simples: • primeira forma normal ou 1FN; • segunda forma normal ou 2FN; e • terceira forma normal ou 3FN. Considerando-se as tabelas apresentadas e esses três critérios, verifica-se que a tabela",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Agencia não está na 2FN."
+    },
+    {
+     "letra": "B",
+     "texto": "Agencia não está na 3FN."
+    },
+    {
+     "letra": "C",
+     "texto": "Cliente não está na 1FN."
+    },
+    {
+     "letra": "D",
+     "texto": "ContaCorrente não está na 1FN."
+    },
+    {
+     "letra": "E",
+     "texto": "ContaCorrente não está na 2FN. 12"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "d0a357e1d4fa6e005f6b6ea62034fe1b3d877d3961a508a3932123be3bf20e1a",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma instituição financeira realiza o controle de empréstimos para pessoas físicas por meio de duas tabelas definidas segundo o Modelo Relacional de Dados, apresentadas a seguir. CLI (CPF, nome, data-nascimento) EMP (CPF-cli, data-emp, valor-emp) A tabela CLI tem dados de clientes da instituição financeira, e a sua chave primária é CPF. A tabela EMP tem dados dos empréstimos realizados para cada cliente, e sua chave primária é formada por CPF-cli e data-emp, ou seja, um cliente pode pegar empréstimos em datas diferentes e não pode pegar mais de um empréstimo em uma mesma data. O valor do empréstimo é expresso em reais. Um dos programas de controle de empréstimos utiliza o seguinte comando SQL: SELECT CPF FROM CLI C WHERE NOT EXISTS (\n\nSELECT *\n\nFROM EMP E\n\nWHERE C.CPF = E.CPF-cli\n\nAND valor-emp < 10 ) Esse comando SQL apresenta o CPF dos clientes que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "possuem menos de 10 empréstimos."
+    },
+    {
+     "letra": "B",
+     "texto": "possuem algum empréstimo realizado há menos de 10 dias."
+    },
+    {
+     "letra": "C",
+     "texto": "possuem empréstimos, mas não estão cadastrados na tabela CLI."
+    },
+    {
+     "letra": "D",
+     "texto": "não possuem nenhum empréstimo realizado com valor inferior a 10 reais."
+    },
+    {
+     "letra": "E",
+     "texto": "não possuem empréstimos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "7df3d24a38fbab838295b8fd5e9249ddab11c8a5ed70e67d91efd2e6928fe9ed",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Modelo Entidade Relacionamento (MER) foi proposto por Peter Chen em 1976 com o objetivo de capturar informação semântica a respeito do mundo real e, por meio do seu diagrama (Diagrama Entidade-Relacionamento — DER), ser uma ferramenta para projeto de banco de dados. Ao criar um DER, deve-se considerar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as tabelas com chave primária composta possuem uma notação especial."
+    },
+    {
+     "letra": "B",
+     "texto": "duas entidades distintas podem ter mais de um relacionamento entre elas."
+    },
+    {
+     "letra": "C",
+     "texto": "duas entidades podem estar ligadas diretamente, sem a necessidade de um relacionamento entre elas."
+    },
+    {
+     "letra": "D",
+     "texto": "as entidades fracas são aquelas que podem ou não estar relacionadas a outras entidades."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas as entidades podem possuir atributos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "681bf86e990118aae58c0a40179a74c9f2453b69cec72abe9c4abad70d38f025",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os dados armazenados em um Data Warehouse (DW) são organizados de modo a apoiar a tomada de decisão por parte dos gestores de uma organização. As principais, mas não únicas, fontes de dados para um DW são os bancos de dados transacionais (BDT), utilizados em sistemas de informação que apoiam as operações de uma organização. A movimentação de dados dos BDT para um DW previamente definido e configurado é realizada por meio de um processo que realiza ações de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criação de um modelo multidimensional de dados"
+    },
+    {
+     "letra": "B",
+     "texto": "definição de um esquema denominado “flocos de neve”"
+    },
+    {
+     "letra": "C",
+     "texto": "extração, transformação e carga de dados"
+    },
+    {
+     "letra": "D",
+     "texto": "mineração de dados"
+    },
+    {
+     "letra": "E",
+     "texto": "projeções realizadas nas dimensões dos dados 13"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "abe9a762047d03c0540dd7f57b027fa1ea58a22c8140474ddc40618a8d32299f",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma tabela definida e organizada segundo o Modelo Relacional de Dados podem ser definidas várias chaves. A respeito dessas chaves, verifica-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ausência de valor em uma chave estrangeira é sempre indicada por um número negativo."
+    },
+    {
+     "letra": "B",
+     "texto": "uma tabela pode ter, no máximo, três chaves primárias."
+    },
+    {
+     "letra": "C",
+     "texto": "uma chave primária pode ser, ao mesmo tempo, uma chave estrangeira."
+    },
+    {
+     "letra": "D",
+     "texto": "uma chave primária não pode ser composta por mais de dois atributos."
+    },
+    {
+     "letra": "E",
+     "texto": "uma chave primária do tipo data pode ser apontada por chave estrangeira do tipo número."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a64e6e0c31bab858636175cd8477396fcf1382ab0f66451050d0260a65dc37fe",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um desenvolvedor está trabalhando em um projeto que requer o armazenamento de documentos, os quais são descritos por metadados variados, dependendo de diferentes requisitos de negócio. Ele decide avaliar diferentes opções de implementação disponíveis na empresa e descobre que o MongoDB pode ser usado no projeto. Considerando-se esse contexto, é adequado usar o MongoDB porque esse gerenciador de banco de dados",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "armazena dados em formato estrela, que otimiza consultas para metadados variados."
+    },
+    {
+     "letra": "B",
+     "texto": "armazena dados como documentos JSON, permitindo que cada registro na base tenha uma estrutura diferente e flexível."
+    },
+    {
+     "letra": "C",
+     "texto": "estrutura dados como grafos, representando entidades e suas relações através de nós e arestas."
+    },
+    {
+     "letra": "D",
+     "texto": "organiza dados em colunas, otimizando consultas a documentos com grandes volumes de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "usa tabelas relacionais com esquemas rígidos para garantir integridade referencial. 14"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "99191eefd0b20c7cceda30f83d768a459efbbc921773a23b1b001e7ae7b238b2",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um desenvolvedor está utilizando JDBC (Java Database Connectivity) para interagir com um banco de dados e obteve uma variável rs com a linha de código: rs = java.sql.DriverManager.executeQuery(\"SELECT * FROM sua_tabela\"); Considerando-se esse contexto, qual das seguintes linhas de código mostra corretamente como avançar a posição do cursor quando é necessário obter o próximo registro?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rs.moveNext();"
+    },
+    {
+     "letra": "B",
+     "texto": "rs.fetchNext();"
+    },
+    {
+     "letra": "C",
+     "texto": "rs.next();"
+    },
+    {
+     "letra": "D",
+     "texto": "rs.getNext();"
+    },
+    {
+     "letra": "E",
+     "texto": "rs.advance();"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9298ee38541f2242e4b1ae97e1fad10f5fe24f85b00d2e3b77edf61ba659940a",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um desenvolvedor está criando um aplicativo móvel usando React Native 0.59. Durante o desenvolvimento, ele precisa gerenciar o estado do aplicativo de forma eficiente e decide utilizar o Context API para passar dados entre componentes sem a necessidade de prop drilling. Ele precisa criar um contexto para compartilhar dados entre vários componentes do aplicativo. Considerando-se o contexto descrito, qual das seguintes opções descreve corretamente o processo de criação e uso de um contexto em React Native 0.59?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Importar o Context API do módulo ‘react-native’ e usar o método createContext()."
+    },
+    {
+     "letra": "B",
+     "texto": "Utilizar o método createContext() da biblioteca ‘react’ para criar um contexto, e envolver os componentes com o provedor do contexto."
+    },
+    {
+     "letra": "C",
+     "texto": "Utilizar a classe Component da biblioteca ‘react-manager’ para definir um contexto e passar dados entre os componentes."
+    },
+    {
+     "letra": "D",
+     "texto": "Utilizar a função useState() da biblioteca ‘react-native’ para criar um contexto e compartilhar o estado entre os componentes."
+    },
+    {
+     "letra": "E",
+     "texto": "Utilizar o módulo ‘react-navigation’ para criar e gerenciar o contexto global do aplicativo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "9164555ed52cbe91dd95ca69a34b67605226f23713a90f4dbc2a16cee630237f",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o desenvolvimento de um projeto de software em uma empresa de tecnologia, foram identificados diversos problemas relacionados à falta de testes adequados. Muitas funcionalidades do software estavam com bugs, o que gerou retrabalho e atrasos na entrega do projeto. Para resolver esses problemas, a equipe responsável decidiu adotar a prática de Desenvolvimento Orientado por Testes (Test-Driven Development—TDD). Quais são as etapas do ciclo de TDD que essa equipe deve seguir para garantir a implementação correta das funcionalidades e a redução de bugs no projeto?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escrever todos os testes, implementar todo o código, executar todos os testes e, depois, corrigir o código a partir do relatório de falhas."
+    },
+    {
+     "letra": "B",
+     "texto": "Escrever todos os testes, garantir que todos falham, implementar todo o código, executar cada teste um a um e corrigir imediatamente o código até tudo funcionar."
+    },
+    {
+     "letra": "C",
+     "texto": "Escrever um teste, executá-lo e vê-lo falhar, implementar o código necessário para passar em todos os testes já criados, refatorar o código e, em seguida, repetir todo o processo."
+    },
+    {
+     "letra": "D",
+     "texto": "Escrever todos os testes de unidade, implementar todo o código, executar todos os testes de unidade, corrigir todos os erros encontrados nas unidades, escrever todos os testes de integração, executar todos os testes e corrigir o código a partir do relatório de falhas."
+    },
+    {
+     "letra": "E",
+     "texto": "Refatorar o código existente com foco na qualidade, escrever todos os testes para o novo código, testar todo o código e corrigi-lo a partir do relatório de falhas. 15"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 51,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "95184621d6dd53d06c6ec1cc17262d3e2ed634d11b0385dcb2e9235d4bc9a5d8",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um grande banco estabeleceu um novo canal de comunicação com os clientes via um app de mensagens instantâneas para smartphone. Esse app irá interagir com um software de resposta automática já existente por mensagens em XML. Cada mensagem enviada ao software já existente terá o formato do seguinte exemplo: <MENSAGEM> <NOME>Nome do Cliente</NOME> <AGENCIA>9999-9</AGENCIA> <CONTA>9999-9</CONTA> <CPF>999.999.999-99</CPF> <TEXTO>Esse é um exemplo de mensagem</TEXTO> </MENSAGEM> Qual esquema XSD define corretamente a estrutura dessa mensagem?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<!ELEMENT MENSAGEM (NOME, AGENCIA, CONTA, CPF, TEXTO)> <!ELEMENT NOME (#PCDATA)> <!ELEMENT AGENCIA (#PCDATA)> <!ELEMENT CONTA (#PCDATA)> <!ELEMENT CPF (#PCDATA)> <!ELEMENT TEXTO (#PCDATA)>"
+    },
+    {
+     "letra": "B",
+     "texto": "<!DOCTYPE MENSAGEM [ <!ELEMENT MENSAGEM (NOME, AGENCIA, CONTA, CPF, TEXTO)> <!ELEMENT NOME (#PCDATA)> <!ELEMENT AGENCIA (#PCDATA)> <!ELEMENT CONTA (#PCDATA)> <!ELEMENT CPF (#PCDATA)> <!ELEMENT TEXTO (#PCDATA)> ]>"
+    },
+    {
+     "letra": "C",
+     "texto": "<xsd:schema xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"> <xsd:element name=\"MENSAGEM\"> <xsd:complexType> <xsd:sequence> <xsd:element name=\"NOME\" type=\"xsd:string\"/> <xsd:element name=\"AGENCIA\" type=\"xsd:string\"/> <xsd:element name=\"CONTA\" type=\"xsd:string\"/> <xsd:element name=\"CPF\" type=\"xsd:string\"/> <xsd:element name=\"TEXTO\" type=\"xsd:string\"/> </xsd:sequence> </xsd:complexType> </xsd:element> </xsd:schema>"
+    },
+    {
+     "letra": "D",
+     "texto": "<xsd:schema xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"> <xsd:element name=\"MENSAGEM\"> <xsd:complexType> <xsd:sequence> <xsd:element name=\"NOME\" type=\"xsd:string\"/> <xsd:element name=\"AGENCIA\" type=\"xsd:integer\"/> <xsd:element name=\"CONTA\" type=\"xsd:integer\"/> <xsd:element name=\"CPF\" type=\"xsd:integer\"/> <xsd:element name=\"TEXTO\" type=\"xsd:string\"/> </xsd:sequence> </xsd:complexType> </xsd:element> </xsd:schema> 16"
+    },
+    {
+     "letra": "E",
+     "texto": "<xsd:schema xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"> <xsd:element name=\"MENSAGEM\"> <xsd:sequence> <xsd:element name=\"NOME\" type=\"xsd:string\"/> <xsd:element name=\"AGENCIA\" type=\"xsd:integer\"/> <xsd:element name=\"CONTA\" type=\"xsd:integer\"/> <xsd:element name=\"CPF\" type=\"xsd:integer\"/> <xsd:element name=\"TEXTO\" type=\"xsd:string\"/> </xsd:sequence> </xsd:element> </xsd:schema>"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "0626800dc694f69efffd2e75cbf9cec8d3f05caeb3343b7ed3f16c68465e67f3",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um banco comercial possui em sua base de dados uma tabela que informa o cliente que indicou diretamente outro cliente, identificando, de forma correlata, o cliente indicador e o cliente indicado. Essa tabela contém duas colunas, cpfIndicador e cpfIndicado, que contêm, respectivamente, o CPF de quem indicou e o CPF de quem foi indicado. Considerando essa tabela, o departamento de marketing imaginou uma promoção em que o número de pontos que cada cliente faria seria igual ao número de clientes que ele trouxesse ao banco, considerando também, como indicados pelo cliente original, de forma recursiva, todos os clientes indicados por clientes que ele indicou, sucessivamente. Foi solicitado ao setor de TI que gerasse um código JavaScript para implementar essa promoção. Nesse contexto, considere o código JavaScript incompleto a seguir, do qual uma linha foi removida intencionalmente, na posição indicada com o comentário <<LINHA DE CODIGO>>. function indicou(lista, indicador) { let resposta = []; for (let i = 0; i < lista.length; i++) { let item = lista[i]; if (item[0] === indicador) { if (!resposta.includes(item[1])) { //<< LINHA DE CODIGO >> resposta.push(item[1]); } } } return resposta; } Que linha de código JavaScript pode ser escrita na posição de <<LINHA DE CODIGO>> para garantir uma implementação correta e recursiva?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "resposta = resposta.concat(indicou(lista, item[1]));"
+    },
+    {
+     "letra": "B",
+     "texto": "resposta.concat(indicou(lista, item[1]));"
+    },
+    {
+     "letra": "C",
+     "texto": "resposta = indicou(lista, item[1]);"
+    },
+    {
+     "letra": "D",
+     "texto": "resposta.push(item[0]);"
+    },
+    {
+     "letra": "E",
+     "texto": "indicou(lista, item[1]).forEach(resposta.push); 17"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b322830c66b3a96d0da6ee30705c2b7083ff197483f0d4a43a2663832c876a77",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A equipe de TI de um banco está desenvolvendo um aplicativo de agenda para gerentes bancários. O aplicativo precisa enviar dados sobre clientes para os celulares dos gerentes. Cada cliente deve ser descrito por um objeto JSON com exatamente três pares nome/valor, que devem indicar o nome do cliente, uma string, o endereço do cliente, também apenas uma string, e uma array de strings que representam os telefones. Todos os objetos representando clientes devem ser enviados em um objeto contendo uma array sob nome \"clientes\". Considerando-se esse contexto, para criar um arquivo de teste com dois clientes, qual é a representação correta dos dados solicitados?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "{\"clientes\": [ { \"nome\": \"João Silva\", \"endereco\": \"Rua A, 123\", \"telefones\": [\"1234-5678\"]},{\"nome\": \"Maria Oliveira\", \"endereco\": \"Rua B, 456\", \"telefones\": [\"8765-4321\"]}]}"
+    },
+    {
+     "letra": "B",
+     "texto": "{\"clientes\": [ { \"nome\": \"João Silva\", \"endereco\": [\"Rua A, 123\"], \"telefones\": \"1234-5678\" }, { \"nome\": \"Maria Oliveira\", \"endereco\": [\"Rua B, 456\"], \"telefones\": \"8765-4321\" }]}"
+    },
+    {
+     "letra": "C",
+     "texto": "{\"clientes\": [ { \"nome\": \"João Silva\", \"endereco\": \"Rua A, 123\", \"telefones\": \"1234-5678\" }, { \"nome\": \"Maria Oliveira\", \"endereco\": \"Rua B, 456\", \"telefones\": \"8765-4321\" }]}"
+    },
+    {
+     "letra": "D",
+     "texto": "{\"clientes\": [ { \"nome\": \"João Silva\", \"endereco\": {\"rua\": \"Rua A\", \"numero\": 123}, \"telefones\": [\"1234-5678\"]},{\"nome\": \"Maria Oliveira\", \"endereco\": {\"rua\": \"Rua B\", \"numero\": 456}, \"telefones\": [\"8765-4321\"]}]}"
+    },
+    {
+     "letra": "E",
+     "texto": "{ \"clientes\": { \"nome\": \"João Silva\", \"endereco\" : \"Rua A, 123\", \"telefones\": [\"1234-5678\"] }, { \"nome\": \"Maria Oliveira\", \"endereco\": \"Rua B, 456\", \"telefones\": [\"8765-4321\"] }}"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "0d19b51bcc15bc55054e496f4abe866310a5056600c3ef4f0278bdc812ee1a12",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": "18",
+   "enunciado": "Um arquiteto de software está projetando uma solução baseada em Arquitetura Orientada a Serviços (SOA, sigla em inglês) para integrar vários sistemas de uma grande empresa. Ele explicou que, para facilitar a descoberta e a comunicação entre os serviços, será utilizado um registro de serviços. Diante desse contexto, um registro de serviços em SOA é usado para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "armazenar os dados persistentes de cada serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir a execução sequencial de transações entre serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "garantir que todos os serviços utilizem a mesma linguagem de programação."
+    },
+    {
+     "letra": "D",
+     "texto": "monitorar a performance dos serviços em tempo real."
+    },
+    {
+     "letra": "E",
+     "texto": "registrar, descobrir e permitir o consumo dinâmico de serviços."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "8309ac4d2200fbbc0baeb181acdb062098b15f10c283f38ba426788239edb14e",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um time de desenvolvimento está trabalhando em um sistema financeiro que processa transações bancárias. Para garantir que o sistema seja flexível, escalável e fácil de manter, o time decide usar padrões de projeto. Após uma análise cuidadosa de uma situação encontrada, eles escolhem como solução uma combinação de dois padrões de projeto. O primeiro padrão de projeto escolhido é usado para criar instâncias de objetos necessários para processar diferentes tipos de transações, enquanto o segundo padrão de projeto escolhido garante que o sistema possa tratar uma série de requisições de transações de forma flexível e extensível. Considerando-se o contexto descrito, quais são os dois padrões de projeto escolhidos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Abstract Factory e Command"
+    },
+    {
+     "letra": "B",
+     "texto": "Builder e Strategy"
+    },
+    {
+     "letra": "C",
+     "texto": "Factory Method e Chain of Responsibility"
+    },
+    {
+     "letra": "D",
+     "texto": "Prototype e Mediator"
+    },
+    {
+     "letra": "E",
+     "texto": "Singleton e Observer"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "620b8c3634ceb92742b88901e5be1b5f2aec54bbeefefb14e9403e1e67564a36",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um time de desenvolvimento de software está adotando a cultura DevOps para melhorar a colaboração entre as equipes de desenvolvimento e operações. O objetivo é acelerar a entrega de software, melhorar a qualidade e aumentar a satisfação dos clientes. A equipe está implementando práticas para assegurar que o código funcione corretamente em diferentes ambientes antes de ser lançado em produção. Entre as práticas de DevOps, aquela que é específica e essencial para garantir que o código funcione de forma consistente em diferentes ambientes é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Integração Contínua"
+    },
+    {
+     "letra": "B",
+     "texto": "Desenvolvimento Ágil"
+    },
+    {
+     "letra": "C",
+     "texto": "Pipeline de CI/CD"
+    },
+    {
+     "letra": "D",
+     "texto": "Monitoramento de Aplicações"
+    },
+    {
+     "letra": "E",
+     "texto": "Conteinerização"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "81430b53482a559891ab0cc86b990b0011117a4d729306697f7a6607a1c1cef0",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um desenvolvedor está projetando um sistema de comunicação entre serviços web e precisa escolher entre SOAP e REST. As características necessárias para o sistema incluem: • simplicidade e facilidade de uso; • uso de diferentes formatos de dados (não apenas XML); • alta performance e baixa latência; e • escalabilidade e facilidade de manutenção. Com base nesses requisitos, um argumento para a escolha correta entre SOAP e REST é que se deve usar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "REST porque ele oferece melhor suporte para transações complexas e segurança avançada, com apoio de WSDL, além de ser mais escalável e fácil de manter."
+    },
+    {
+     "letra": "B",
+     "texto": "REST porque ele é baseado em HTTP e permite a comunicação através de diferentes formatos de dados, como XML, JSON e texto simples, sendo mais simples e fácil de usar."
+    },
+    {
+     "letra": "C",
+     "texto": "SOAP porque ele é baseado em HTML5, usa comandos GET e faz transferência de dados rápida por IPv6."
+    },
+    {
+     "letra": "D",
+     "texto": "SOAP porque, por ser baseado em JSON e IPv6, é mais leve e oferece melhor performance e baixa latência em comparação com REST."
+    },
+    {
+     "letra": "E",
+     "texto": "SOAP porque ele permite de forma direta o uso de diferentes formatos de dados como XML, JSON e YAML, além de ser mais simples e fácil de usar por executar com SMTP."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "0172c99ae6163fa1d41217ed755533adecf260d2a8be4b6cf1aeb9e9eca06efa",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os componentes do perímetro de segurança incorporam atividades de monitoramento e filtragem do tráfego de rede para fortalecer a segurança do trânsito de dados entre redes. Esses componentes devem ser independentes para assegurar que o comprometimento de um componente não afete diretamente os demais. Um desses componentes opera no nível de aplicação e é capaz de inspecionar o conteúdo das mensagens de aplicação e fazer a intermediação do tráfego entre as estações da rede interna e os servidores externos para impor a política de segurança da organização. Esse componente é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IDS"
+    },
+    {
+     "letra": "B",
+     "texto": "Gateway VPN"
+    },
+    {
+     "letra": "C",
+     "texto": "Firewall Stateless"
+    },
+    {
+     "letra": "D",
+     "texto": "Firewall Stateful"
+    },
+    {
+     "letra": "E",
+     "texto": "Firewall Proxy"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 59,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "a3364d8c592883c373e7a779e1644755d832840751f0f94071cde9d58424fe86",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O protocolo de comunicação Transmission Control Protocol (TCP) fornece um serviço orientado à conexão com controle de fluxo e erro fim-a-fim. Para fazer um controle de fluxo eficiente, o TCP adota o mecanismo de janela deslizante e permite que o tamanho da janela varie com o tempo. Para evitar receber mais dados do que pode armazenar, o receptor envia anúncios de janela menores enquanto seu buffer se enche. No caso extremo de buffer cheio, o receptor anuncia um tamanho de janela zero para interromper a transmissão do emissor. Quando o espaço do buffer se torna disponível, o receptor anuncia um tamanho de janela diferente de zero para disparar o fluxo de dados novamente. Após o anúncio de um tamanho de janela zero, é importante evitar a síndrome da janela tola, na qual cada confirmação do receptor anuncia uma pequena quantidade de espaço disponível no seu buffer e cada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "segmento enviado pelo emissor transporta uma pequena quantidade de dados, que volta a encher o buffer do receptor e a interromper a transmissão do emissor."
+    },
+    {
+     "letra": "B",
+     "texto": "segmento enviado pelo emissor transporta uma grande quantidade de dados, que provoca um erro no receptor e o encerramento da conexão."
+    },
+    {
+     "letra": "C",
+     "texto": "segmento enviado pelo emissor transporta uma grande quantidade de dados, que é ignorada e descartada pelo receptor."
+    },
+    {
+     "letra": "D",
+     "texto": "confirmação é entregue e ignorada pelo emissor, que mantém a interrupção da transmissão do emissor."
+    },
+    {
+     "letra": "E",
+     "texto": "confirmação é perdida e não chega até o emissor, que mantém a interrupção da transmissão do emissor."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "f2ec2a51dab644cbb131c9a54cc54527ba37ee890cce26045887f8cc15cea3ef",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema autônomo, ou Autonomous System (AS), é uma grande rede, ou grupos de redes, que possui uma gestão comum e uma política unificada de encaminhamento de pacotes. Esses sistemas podem ser agrupados em diferentes categorias, dependendo de sua conectividade e de sua política operacional. Um AS que mantém ligações com mais de um AS, mas que não permite que o tráfego de um AS ao qual está ligado seja enviado para outro AS através da sua infraestrutura, é categorizado como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "stub AS"
+    },
+    {
+     "letra": "B",
+     "texto": "single AS"
+    },
+    {
+     "letra": "C",
+     "texto": "multilinked AS"
+    },
+    {
+     "letra": "D",
+     "texto": "multihomed AS"
+    },
+    {
+     "letra": "E",
+     "texto": "transit AS 19"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 61,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "65c15e5aa8c17accc6ff87f95b18916d1e03fb4986133959bedee92ac0f69976",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Wi-Fi Alliance integrou a solução de segurança do padrão IEEE 802.11i no Wi-Fi Protected Access 2 (WPA2). Ao contrário do Wired Equivalent Privacy (WEP), que adotava um algoritmo de cifragem de fluxo, o mecanismo de confidencialidade (sigilo) do WPA2 adota um algoritmo de cifragem de bloco. O algoritmo de cifragem de bloco e o correspondente modo de operação adotados no WPA2 são, respectivamente, o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "RC4 e o ECB"
+    },
+    {
+     "letra": "B",
+     "texto": "AES e o ECB"
+    },
+    {
+     "letra": "C",
+     "texto": "AES e o Counter"
+    },
+    {
+     "letra": "D",
+     "texto": "3DES e o ECB"
+    },
+    {
+     "letra": "E",
+     "texto": "3DES e o Counter"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "2c928a7fe5006690bed5fe1303871417bb118135f64f501a54f08c310a775346",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A arquitetura de rede da internet permite a interconexão em nível de rede através de um mecanismo que fornece um serviço de troca de pacotes. Esse mecanismo separa as atividades de comunicação de dados das atividades específicas de cada aplicação. O encaminhamento de pacotes entre as redes lógicas do Internet Protocol (IP) é realizado por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ponte"
+    },
+    {
+     "letra": "B",
+     "texto": "roteador"
+    },
+    {
+     "letra": "C",
+     "texto": "repetidor"
+    },
+    {
+     "letra": "D",
+     "texto": "switch L2"
+    },
+    {
+     "letra": "E",
+     "texto": "gateway de aplicação"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ef5bcb827950bfb0400fce5f0d90729124604dc8e1ee4ded5bcd671dbebd6b9d",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O padrão do Internet Protocol version 6 (IPv6) define diferentes tipos de endereçamento para diferentes finalidades. O endereço link-local é um endereço unicast IPv6 que pode ser configurado automaticamente em qualquer interface de rede usando o prefixo de link-local FE80::/10 e o identificador de interface no formato modificado EUI-64 (64-bit Extended Unique Identifier). Considerando-se uma interface de rede que possui o identificador de interface IEEE 48-bit MAC com o valor FC:99:47:40:FF:10, o endereço link-local IPv6 no formato modificado EUI-64 é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FE80::FC99:47FF:FE40:FF10"
+    },
+    {
+     "letra": "B",
+     "texto": "FE80::FE99:47FF:FE40:FF10"
+    },
+    {
+     "letra": "C",
+     "texto": "FE80::40FF:10FF:FEFC:9947"
+    },
+    {
+     "letra": "D",
+     "texto": "FE80::FFFE:FC99:4740:FF10"
+    },
+    {
+     "letra": "E",
+     "texto": "FE80::FFFE:FE99:4740:FF10"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2c66f1c2273eef17c158a31d5621aae6edc03dab21173a232eb4d4115bac254c",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": "20",
+   "enunciado": "Em uma empresa, o endereço IP principal da sua rede de computadores é 172.20.0.0, com a máscara para sub-redes sendo 255.255.248.0. Desprezando-se qualquer tipo de sub-rede com endereço IP igual ao da rede principal, quantas sub-redes são possíveis de construir com essa máscara de sub-rede?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3"
+    },
+    {
+     "letra": "B",
+     "texto": "7"
+    },
+    {
+     "letra": "C",
+     "texto": "15"
+    },
+    {
+     "letra": "D",
+     "texto": "31"
+    },
+    {
+     "letra": "E",
+     "texto": "63"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "51ae482a04f55f2d4acddfc524c4c5578a40533ade0b78f77dada7e17f590008",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa de um sistema financeiro configurará sua rede com a finalidade de tornar a transmissão de arquivos mais segura, utilizando, para tal, a forma de transferência que usa suporte TLS explícito em uma conexão TCP/IP criptografada, com autenticação do usuário, via porta 21, de modo que possa ser possível a transferência segura de arquivos via WEB. A especificação dessa configuração faz uso do protocolo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FTPS"
+    },
+    {
+     "letra": "B",
+     "texto": "FTPES"
+    },
+    {
+     "letra": "C",
+     "texto": "trivial FTP"
+    },
+    {
+     "letra": "D",
+     "texto": "Anonymous FTP"
+    },
+    {
+     "letra": "E",
+     "texto": "Transfer with password"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "5ecac70da330552e275523c6af7f1cf8a69456a1dd511521475315cdb13819da",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de rede de computadores baseados no sistema operacional MS Windows precisa estabelecer, através do Active Directory, uma relação de confiança, de modo que a confiança de um domínio seja estendida para além de outros domínios confiáveis dentro de uma floresta. Esse tipo de confiança é identificado no Active Directory do MS Windows como sendo confiança",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "externa"
+    },
+    {
+     "letra": "B",
+     "texto": "explícita"
+    },
+    {
+     "letra": "C",
+     "texto": "intransitiva"
+    },
+    {
+     "letra": "D",
+     "texto": "transitiva"
+    },
+    {
+     "letra": "E",
+     "texto": "unidirecional"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 67,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "fb1ba6f7f84257e5ae55fb3680a8e30dc654b702feb77fc99d9f83466dc83bbf",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de um servidor de redes, configurado com uma das principais distribuições disponíveis para o sistema operacional Linux, precisa monitorar, de forma interativa, os recursos do sistema e os processos do servidor em tempo real. Para essa operação, utiliza-se o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "du"
+    },
+    {
+     "letra": "B",
+     "texto": "ps"
+    },
+    {
+     "letra": "C",
+     "texto": "diff"
+    },
+    {
+     "letra": "D",
+     "texto": "htop"
+    },
+    {
+     "letra": "E",
+     "texto": "nano"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 68,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "348cd1e6ae9ce44f0bebc0af1e25d0a562abf0c128ea6a7106cf5bd23c1af05b",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa do sistema financeiro moldou sua estrutura procurando seguir as orientações do modelo ITIL 4, garantindo que os seus processos organizacionais estejam em conformidade com suas políticas, estratégias e objetivos, permitindo integração com o framework do COBIT 2019. Nesse caso, qual é o componente-chave do ITIL 4, segundo o qual essa empresa está agindo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cadeia de valores"
+    },
+    {
+     "letra": "B",
+     "texto": "governança"
+    },
+    {
+     "letra": "C",
+     "texto": "melhoria contínua"
+    },
+    {
+     "letra": "D",
+     "texto": "organização de pessoas"
+    },
+    {
+     "letra": "E",
+     "texto": "princípios de orientação"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "bdafe2dec5b4df47f24ca5c02ee572a28fc5b0b85cdc4d6a2183244b193de6ef",
+   "cargos": [
+    "TÉCNICO CIENTIFICO - PROVA B (portal-13)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O objetivo do Scrum é prover uma forma mais rápida, confiável e eficiente de desenvolver softwares na indústria de tecnologia. Nesse sentido, o Scrum proporciona aos participantes uma atuação com visão crítica, capaz de lidar com mudanças e de sugerir modificações para melhorar a produtividade como um todo. Dentre os papéis dos participantes definidos pelo Scrum, um deles foca no retorno do investimento e no valor agregado para o cliente, buscando entender o produto, os objetivos de negócio e as necessidades dos diferentes interessados (stakeholders), para tomar as melhores decisões quanto à prioridade das tarefas do backlog do produto. Essa é a descrição do papel da(o)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "equipe de desenvolvimento"
+    },
+    {
+     "letra": "B",
+     "texto": "scrum master"
+    },
+    {
+     "letra": "C",
+     "texto": "scrum manager"
+    },
+    {
+     "letra": "D",
+     "texto": "product owner"
+    },
+    {
+     "letra": "E",
+     "texto": "supervisor de sprint 21"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/13/conteudos/651506e5-0b34-4bf9-ba24-77dcdd89074a.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A34Z&sr=c&sp=r&sig=nn1RWxi5D%2BR5%2FhtEo%2F0VaVe1%2FUGqnm6dfNFAaAhKY1M%3D",
+     "numero": 70,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TÉCNICO CIENTIFICO - PROVA B",
+     "certame": "portal-13"
+    }
+   ]
+  }
+ ]
+}

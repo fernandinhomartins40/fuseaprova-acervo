@@ -124,9 +124,9 @@
         "max_certames": 200,
         "max_paginas": 8
       },
-      "verificado_em": "2026-12-13",
-      "bloqueada": true,
-      "motivo_bloqueio": "O servidor respondeu HTTP 403 para https://concursos.cesgranrio.org.br/api/PortalEventos?page=1.",
+      "verificado_em": "2026-12-15",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
       "so_local": true
     },
     {
@@ -467,9 +467,9 @@
         "max_certames": 200,
         "ano_minimo": 2021
       },
-      "verificado_em": "2026-12-13",
-      "bloqueada": true,
-      "motivo_bloqueio": "A página https://selecon.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "verificado_em": "2026-12-15",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
       "so_local": true
     },
     {
@@ -897,13 +897,13 @@
       },
       "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026.",
       "verificado": true,
-      "verificado_em": "2026-12-13",
+      "verificado_em": "2026-12-15",
       "robots_permite": true,
       "publica_caderno": true,
       "publica_gabarito_definitivo": true,
       "captcha_ou_login": true,
-      "bloqueada": true,
-      "motivo_bloqueio": "A página https://igeduc.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
       "so_local": true
     },
     {
@@ -920,13 +920,13 @@
       },
       "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026.",
       "verificado": true,
-      "verificado_em": "2026-12-13",
+      "verificado_em": "2026-12-15",
       "robots_permite": true,
       "publica_caderno": true,
       "publica_gabarito_definitivo": true,
       "captcha_ou_login": true,
-      "bloqueada": true,
-      "motivo_bloqueio": "A página https://indepac.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
       "so_local": true
     },
     {

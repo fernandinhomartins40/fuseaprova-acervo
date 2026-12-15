@@ -62,3 +62,24 @@ No caderno https://conhecimento.fgv.br/sites/default/files/concursos/pesquisador
 - **Coleta pelo PC do dono: SIM**, para Cesgranrio, Selecon, Igeduc e Indepac (`so_local: true` em bancas.json). O Actions pula essas bancas. O PC roda `ferramentas/coletar-local.ps1` a cada 30 min pelo Agendador de Tarefas (`ferramentas/agendar-coleta-local.ps1`). O coletor segue respeitando robots.txt e o rate limit, e para se o site pedir captcha ou login também no PC.
 - **Coleta no GitHub a cada 30 min.** Quando uma rodada traz coisa nova, a próxima já começa logo em seguida, até esvaziar a fila.
 - **Duet:** fica para depois, para revisar o que for coletado. Ninguém resolve com IA por enquanto.
+
+## 2026-12-15 — cesgranrio:portal-19:prova-1-arquiteto:ayochxqnmjjno23c5mcmwbj-2bcl6wrsjtxoi-3d: definitivo contradiz o preliminar
+No caderno https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/19/conteudos/f996fb6c-5b19-42b4-ac76-2f8814ab31ce.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A26Z&sr=c&sp=r&sig=f9IWWt2uaYOcHXqNMjjNo23C5MCMwbJ%2BCl6wrsJTXoI%3D, o gabarito definitivo traz outra letra que o preliminar nas questões 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — cesgranrio:portal-19:prova-1-arquiteto:ayochxqnmjjno23c5mcmwbj-2bcl6wrsjtxoi-3d: definitivo contradiz o preliminar
+No caderno https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/19/conteudos/f996fb6c-5b19-42b4-ac76-2f8814ab31ce.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A26Z&sr=c&sp=r&sig=f9IWWt2uaYOcHXqNMjjNo23C5MCMwbJ%2BCl6wrsJTXoI%3D, o gabarito definitivo traz outra letra que o preliminar nas questões 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — selecon:selecon-mt-89:processo-seletivo-01-2026-prefeitura-municipal-de-conquista-d-oeste-mt:577cf9da-4017-4507-8563-384925ee9b9b-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/779/concursos/89/anexos/577cf9da-4017-4507-8563-384925ee9b9b.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 24, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — cesgranrio:portal-19:prova-1-arquiteto:ayochxqnmjjno23c5mcmwbj-2bcl6wrsjtxoi-3d: definitivo contradiz o preliminar
+No caderno https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/19/conteudos/f996fb6c-5b19-42b4-ac76-2f8814ab31ce.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A26Z&sr=c&sp=r&sig=f9IWWt2uaYOcHXqNMjjNo23C5MCMwbJ%2BCl6wrsJTXoI%3D, o gabarito definitivo traz outra letra que o preliminar nas questões 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — selecon:selecon-mt-89:processo-seletivo-01-2026-prefeitura-municipal-de-conquista-d-oeste-mt:577cf9da-4017-4507-8563-384925ee9b9b-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/779/concursos/89/anexos/577cf9da-4017-4507-8563-384925ee9b9b.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 24, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — cesgranrio:portal-19:prova-1-arquiteto:ayochxqnmjjno23c5mcmwbj-2bcl6wrsjtxoi-3d: definitivo contradiz o preliminar
+No caderno https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos/19/conteudos/f996fb6c-5b19-42b4-ac76-2f8814ab31ce.pdf?sv=2025-01-05&se=2036-12-12T03%3A34%3A26Z&sr=c&sp=r&sig=f9IWWt2uaYOcHXqNMjjNo23C5MCMwbJ%2BCl6wrsJTXoI%3D, o gabarito definitivo traz outra letra que o preliminar nas questões 31, 32, 34, 35, 36, 37, 38, 39, 40, 41, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — selecon:selecon-mt-89:processo-seletivo-01-2026-prefeitura-municipal-de-conquista-d-oeste-mt:577cf9da-4017-4507-8563-384925ee9b9b-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/779/concursos/89/anexos/577cf9da-4017-4507-8563-384925ee9b9b.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 24, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
