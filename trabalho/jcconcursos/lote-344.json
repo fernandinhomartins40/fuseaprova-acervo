@@ -1,0 +1,1830 @@
+{
+ "lote": "lote-344",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14355.pdf": {
+   "cargo": "Profissional Junior Ciencias Contabeis",
+   "ano": 2012,
+   "orgao": "Petrobras",
+   "banca": "Cesgranrio"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf": {
+   "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+   "ano": 2012,
+   "orgao": "Petrobras",
+   "banca": "Cesgranrio"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "d462cd2b9d723c64000d090bfc88568cd5b23b98ceca6c6534b04284822f4d47",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma árvore B+ difere de uma árvore B no sentido que a árvore B+",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem um limite inferior menor do que a árvore B para o número de chaves que um nó interno pode conter."
+    },
+    {
+     "letra": "B",
+     "texto": "tem um limite superior maior do que a árvore B para o número de chaves que um nó interno pode conter"
+    },
+    {
+     "letra": "C",
+     "texto": "permite que as folhas tenham profundidades variadas enquanto que a árvore B obriga que a profundidade de todas as folhas seja a mesma."
+    },
+    {
+     "letra": "D",
+     "texto": "permite um armazenamento maior do que a árvore B."
+    },
+    {
+     "letra": "E",
+     "texto": "armazena apenas ponteiros de chaves e filhos nos nós internos, enquanto as árvores B armazenam, também, informações “satélite” (ou ponteiros para tais informações) nos nós internos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "81176f7d17ad0c2ec83aefac6cbe7120c9102b258cd9c7800c082adc1a27088b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código implementado em Java: class ArraySort {\n\nprivate double [] a;\n\nprivate int nElems;\n\n// outras funcoes omitidas\n\n// …\n\npublic void Sort()\n\n{\n\nint in, out;\n\nfor (out = nElems-1; out > 1; out--)\n\nfor (in = 0; in < out; in++)\n\nif (a[in] > a[in+1])\n\nswap(in, in+1);\n\n} // fim da Sort\n\nprivate void swap (int x, int y)\n\n{\n\ndouble temp = a[x];\n\na[x] = a[y];\n\na[y] = temp;\n\n} } // fim da classe ArraySort O código apresenta a implentação de uma classe ArraySort, que contém um método denominado Sort, cuja finalidade é implementar a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "arrumação dos nós na forma adequada em uma árvore binária."
+    },
+    {
+     "letra": "B",
+     "texto": "arrumação dos nós na forma adequada em uma árvore B."
+    },
+    {
+     "letra": "C",
+     "texto": "ordenação em uma lista encadeada utilizando o método do quicksort."
+    },
+    {
+     "letra": "D",
+     "texto": "ordenação em um vetor utilizando o método do quicksort."
+    },
+    {
+     "letra": "E",
+     "texto": "ordenação em um vetor utilizando o método da bolha (bubble sort)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "6b8d846d5ee31f4b7542be230f12f73a71fd3a0648a99d22181eba4cb69d54a4",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte trecho de código na linguagem Java. class ContaBancaria { protected double saldo; public Conta(double SaldoInicial) // constructor { saldo = SaldoInicial; } public void deposito(double valor) { saldo = saldo + valor; } public void retirada(double valor) { saldo = saldo - valor; } } // fim da classe ContaBancaria public class ContaBancariaExt extends ContaBancaria { public void display() { System.out.println(“Saldo = ” + saldo); } } // fim da classe ContaBancariaExt Um programa que utilize a classe ContaBancariaExt e crie uma instância (objeto) dessa classe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá chamar o método deposito."
+    },
+    {
+     "letra": "B",
+     "texto": "não poderá chamar o método retirada."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá chamar apenas o método display."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá chamar todos os métodos, menos o método display."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá chamar todos os métodos da classe Conta- Bancaria e o método display."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "c87c659e8ad67abcda70e1a96c882c3f02b9ae8a0f512ac74dab8f99bbaaef8d",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma árvore B é uma estrutura de dados em árvore na qual",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a profundidade das folhas é variável."
+    },
+    {
+     "letra": "B",
+     "texto": "as chaves armazenadas em cada nó são mantidas em uma ordem aleatória."
+    },
+    {
+     "letra": "C",
+     "texto": "os nós das folhas têm, no máximo, 1 filho."
+    },
+    {
+     "letra": "D",
+     "texto": "existem limites inferiores e superiores para o número de chaves que os nós intermediários podem conter."
+    },
+    {
+     "letra": "E",
+     "texto": "um nó interno contém N chaves e (N-1) filhos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "d7e81e511e1257f0b3dd0fa9d709b5bbff2cb120b80addc9a6b3a4d97316876d",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O predicado g(x, y) é avaliado como verdadeiro se “x gosta de y”. A sentença “se uma pessoa não gosta de si mesma então não gosta de qualquer outra” pode ser expressa em lógica de primeira ordem como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "¬g(i, i) → Vx¬g(i, x)"
+    },
+    {
+     "letra": "B",
+     "texto": "¬g(i, i) → ¬Vx¬g(i, x)"
+    },
+    {
+     "letra": "C",
+     "texto": "Ǝx g(x, i) → ¬Ǝx¬g(i, x)"
+    },
+    {
+     "letra": "D",
+     "texto": "Ǝx g(i, x) → ¬Vx¬g(i, x)"
+    },
+    {
+     "letra": "E",
+     "texto": "¬Ǝx¬g(x, i) → ¬Vx¬g(i, x) 9"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "5d7bf7193669d966729a3c72ecd915f116541686a9048d3d363d8d521ea955c4",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Inicialmente, aplicações www utilizavam apenas páginas estáticas previamente armazenadas e estruturadas segundo regras de linguagens de marcação como o HTML. Com o passar do tempo, as páginas puderam passar a ser geradas dinamicamente, com base em algum processamento realizado no servidor. Também se tornou possível incrementar as tecnologias e a capacidade de processamento no ambiente dos clientes. Linguagens de script, por exemplo, puderam passar a ser embutidas nas páginas e executadas no ambiente do cliente, em seu navegador. Outra forma mais independente de dotar o cliente de um poder de processamento é permitir que ele possa executar pequenos trechos de código em linguagens de programação como Java, por exemplo. O navegador pode receber esses trechos de código como um recurso independente, sem a necessidade de embutir o código em uma página HTML, e a aplicação passa a contar com um ambiente mais extenso para a sua execução (que passa a incluir uma máquina virtual). Esses pequenos trechos de código executáveis em uma máquina virtual no cliente ficaram conhecidos como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Servlets"
+    },
+    {
+     "letra": "B",
+     "texto": "CGIs"
+    },
+    {
+     "letra": "C",
+     "texto": "Applets"
+    },
+    {
+     "letra": "D",
+     "texto": "DLLs"
+    },
+    {
+     "letra": "E",
+     "texto": "Sockets"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "8c9ba52fbbbbba27177af6575663f6149df68123db2a2ba39f2a91201a14aabe",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tecnologia da Internet foi concebida para integrar diferentes redes físicas em uma grande rede interconectada. A entrega de datagramas IP está baseada em uma tecnologia desenvolvida especificamente para permitir que os pacotes trafeguem por essas diferentes redes, sendo capaz de encaminhar esses pacotes de rede em rede, independentemente das tecnologias específicas de cada uma delas, até que a entrega ao destino final, na rede destinatária, seja efetuada. Um dos protocolos mais importantes nessa tarefa é o protocolo ARP utilizado para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "descobrir o endereço IP do roteador que deverá ser usado no encaminhamento dos pacotes que devem seguir para outras redes."
+    },
+    {
+     "letra": "B",
+     "texto": "facilitar a interface entre o IP e o protocolo do nível de transporte da arquitetura, que pode ser orientado a conexão ou não."
+    },
+    {
+     "letra": "C",
+     "texto": "informar a todas as estações o endereço IP dos roteadores disponíveis na rede."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar a resolução de endereços IP em endereços da sub-rede pela qual o pacote irá trafegar."
+    },
+    {
+     "letra": "E",
+     "texto": "transformar o nome do domínio do destino em um endereço IP."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "60ff89270101a6c9e7a54e43a0fdb1aa4650d454fcbc5000918b590c3c6c139b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma rede de computadores, utilizam-se endereços de 32 bits para identificar as estações. Em uma determinada sub-rede M, todas as estações têm os 21 bits mais significativos idênticos pois esses bits determinam que a estação pertence à sub-rede M. Considere que, para os bits restantes, são proibidas: sequências com todos os bits iguais a 1 e todas as sequências que são compostas por zeros adjacentes começando do bit menos significativo. Quantas estações podem ser endereçadas nessa sub- -rede?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2.000"
+    },
+    {
+     "letra": "B",
+     "texto": "2.012"
+    },
+    {
+     "letra": "C",
+     "texto": "2.024"
+    },
+    {
+     "letra": "D",
+     "texto": "2.036"
+    },
+    {
+     "letra": "E",
+     "texto": "2.048"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "dc2b5c86a2380aac59a7df6d11e58e27662ba7a9cf01f37a43ee3415d8d1aa76",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Várias linguagens orientadas a objetos surgiram ao longo do tempo, como SmallTalk, C++, Java e C#. A característica essencial das linguagens orientadas a objetos é de que elas incluem facilidades para permitir a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criação de classes e suas instâncias e a utilização do conceito de herança como forma de facilitar o reuso e a extensão do código ou das interfaces."
+    },
+    {
+     "letra": "B",
+     "texto": "construção de aplicações distribuídas e concorrentes, já que objetos devem ser usados apenas em aplicações que tenham essas características."
+    },
+    {
+     "letra": "C",
+     "texto": "exposição da implementação e dos detalhes do código interno dos módulos, classes e objetos, ao invés de esconder esses detalhes por intermédio de interfaces com funções."
+    },
+    {
+     "letra": "D",
+     "texto": "implementação de rotinas em linguagens de baixo nível de forma a aumentar a eficiência do código."
+    },
+    {
+     "letra": "E",
+     "texto": "utilização de interpretadores ao invés de compiladores, o que confere uma característica mais flexível à linguagem."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "2ec3de83ccd5dd9763b368dfb6bc07bc77e5595e38d8133698a398f628f51e82",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": "10",
+   "enunciado": "A arquitetura da Internet prevê que os protocolos do nível de transporte utilizem o conceito de portas. Nesse contexto, as portas são abstrações utilizadas para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criar circuitos para que o retardo de entrega das informações possa manter-se constante."
+    },
+    {
+     "letra": "B",
+     "texto": "identificar rotas nos roteadores, indexando suas tabelas de encaminhamento."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar a multiplexação do meio físico para permitir que várias bandas de frequência sejam aproveitadas para transmissão de informações em diferentes canais."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar a multiplexação das aplicações, permitindo identificar diferentes processos de aplicação em uma mesma estação terminal."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar a configuração do acesso dos usuários aos equipamentos da rede, abrindo ou fechando esses acessos de acordo com a senha digitada."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "873bb872004166cb69824efed866c54c09d14cca3c6654ec8a13390cb9afc5af",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos sistemas distribuídos como sistema de três camadas, todo desenvolvimento é orientado à produção de 3 módulos (ou camadas) independentes, com interligações comunicacionais bem determinadas. Esses módulos são as camadas de Lógica de Negócio, de Acesso a Dados e de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transporte"
+    },
+    {
+     "letra": "B",
+     "texto": "Rede"
+    },
+    {
+     "letra": "C",
+     "texto": "Enlace"
+    },
+    {
+     "letra": "D",
+     "texto": "Aplicação"
+    },
+    {
+     "letra": "E",
+     "texto": "Apresentação"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "85aebc9abafe04270d2c79f78df2fa4d6a830c1f382436e6b6ce3d87a1ea0da7",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As aplicações WWW foram originalmente projetadas para não manter qualquer tipo de estado. No entanto, com a evolução e o aumento da complexidade das aplicações, desenvolvedores começaram a sentir a necessidade de manter informações que pudessem persistir mais tempo do que apenas o intervalo de uma interação. Nesse sentido, uma determinada técnica permite ao servidor enviar um pequeno conjunto de informações que fica armazenado no cliente. Toda a vez que o browser do cliente interagir com esse servidor, ele enviará as informações contidas nesse conjunto, o que permitirá ao servidor, entre outras coisas, identificar o cliente, saber suas preferências e efetuar correlações com operações feitas anteriormente. A esse pequeno conjunto de informações armazenado no cliente, dá-se o nome de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "socket"
+    },
+    {
+     "letra": "B",
+     "texto": "cookie"
+    },
+    {
+     "letra": "C",
+     "texto": "protocolo"
+    },
+    {
+     "letra": "D",
+     "texto": "conexão"
+    },
+    {
+     "letra": "E",
+     "texto": "datagrama"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "dcc473fb5aaa710bb749c20380abd1a4e9d42c61e959634a208ad9564cf1b342",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os resultados da análise/avaliação de riscos ajudam a direcionar e determinar as ações gerenciais apropriadas e as prioridades para o gerenciamento e para a implementação dos controles selecionados para a proteção contra esses riscos. De acordo com a ISO/IEC 27002,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o escopo de uma análise/avaliação de riscos deve ser, obrigatoriamente, toda a organização, pois essa é a única forma de garantir a segurança de forma integral."
+    },
+    {
+     "letra": "B",
+     "texto": "o processo de avaliar os riscos de segurança da informação e selecionar os controles deve ser realizado apenas uma vez, preferencialmente antes da implantação de qualquer sistema, de forma antecipada, para que se possam evitar situações inesperadas."
+    },
+    {
+     "letra": "C",
+     "texto": "as análises/avaliações de riscos são muito peculiares e específicas, por isso não podem ser realizadas de forma metódica nem são capazes de gerar resultados que podem ser comparados ou reproduzidos."
+    },
+    {
+     "letra": "D",
+     "texto": "convém que a análise/avaliação de riscos de segurança da informação tenha um escopo claramente definido para ser eficaz e que inclua relacionamentos com as análises/avaliações de riscos em outras áreas, se necessário."
+    },
+    {
+     "letra": "E",
+     "texto": "convém que as análises/avaliações de riscos identifiquem, quantifiquem e priorizem os riscos com base em critérios para a aceitação dos riscos e dos objetivos relevantes não apenas para a organização e sim para toda a comunidade de atuação e seu mercado."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "6a4effe588fcae3cb50de3ac07e9c181bc430e68524be155444d30aeac6302c7",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Certificados Digitais podem ser utilizados em um processo de comunicação segura. Esses certificados são expedidos e assinados por um terceiro confiável, denominado Autoridade Certificadora (CA – Certification Authority), o qual confirma a identidade do usuário ou host. O esquema de Certificados Digitais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fornece um conjunto de dados confiável que atesta a associação de uma chave pública a um usuário final."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensa o conhecimento do certificado da CA que expediu o certificado do usuário ou host."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensa formatos padronizados para os certificados."
+    },
+    {
+     "letra": "D",
+     "texto": "impede a revogação de Certificados Digitais anteriormente emitidos."
+    },
+    {
+     "letra": "E",
+     "texto": "substitui a criptografia dos dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4c8e68fa1f46acd34504fe34f9915ebcd3b704f59577d2d05bbe9025c0ccc08f",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ISO 27002 estabelece que é conveniente que a tarefa de definir a classificação de um ativo, analisando-o criticamente a intervalos regulares, e assegurando que ele está atualizado e no nível apropriado é de responsabilidade do",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "consumidor"
+    },
+    {
+     "letra": "B",
+     "texto": "gerente"
+    },
+    {
+     "letra": "C",
+     "texto": "diretor executivo"
+    },
+    {
+     "letra": "D",
+     "texto": "usuário do ativo"
+    },
+    {
+     "letra": "E",
+     "texto": "proprietário do ativo 11"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "c4cd1b17b26695472463baab55cc7442b2254914784faa76fd7c0f993da7e63b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Arquitetura Orientada a Serviços (Service Oriented Architecture – SOA) é uma forma de arquitetura para sistemas distribuídos que define a presença de agentes, os quais podem assumir o papel de fornecedores ou solicitadores de serviços. Essa arquitetura caracteriza-se por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "especificar estrutura Interna detalhada dos agentes, incluindo suas características, como a linguagem de implementação e a estrutura de suas bases de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "especificar mensagens padronizadas e dependentes da plataforma específica de hardware utilizada entre os agentes."
+    },
+    {
+     "letra": "C",
+     "texto": "definir serviços em termos das mensagens trocadas entre os agentes e não pelas características internas e específicas desses agentes."
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar tecnologias de Web service para implementar um sistema distribuído, o que garante a transformação de uma arquitetura orientada a objetos em uma SOA."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar tecnologias específicas de representação de dados que utilizem padrões baseados em XML."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "cf471c00c0ddfdd2bb745f4511c484120a5b2efa6f7c31308cc617f636d9b978",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Web service é uma solução utilizada na integração de sistemas e na sua comunicação, o que torna possível a novas aplicações interagirem com aquelas que já existem e que sistemas desenvolvidos em plataformas diferentes se tornem compatíveis. Nessa solução, os componentes permitem às aplicações enviar e receber dados em formato XML. Algumas tecnologias comumente utilizadas em Web service incluem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FTP, ATM, WDSL"
+    },
+    {
+     "letra": "B",
+     "texto": "MAC, FDM, TDM"
+    },
+    {
+     "letra": "C",
+     "texto": "USB, LLC, CSMA/CD"
+    },
+    {
+     "letra": "D",
+     "texto": "WSDL, UDDI, SOAP"
+    },
+    {
+     "letra": "E",
+     "texto": "SOAP, DNS, DHCP"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "68f5231f061bd70e656e081e1b38f40e5e965806038f9ab03654d692eb481fe0",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A arquitetura de protocolos da Internet prevê que a camada de Aplicação é responsável por fornecer os serviços aos usuários por intermédio de protocolos específicos. O suporte à camada de Aplicação é fornecido pela camada de Transporte, cuja responsabilidade é a de controlar a comunicação fim-a-fim entre processos de aplicação. O suporte à camada de Transporte, por sua vez, é fornecido pela camada imediatamente inferior, denominada camada Inter-redes. São exemplos de protocolos respectivamente utilizados nas camadas de Aplicação, Transporte e Inter-redes:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FTP, TCP, CSMA/CD"
+    },
+    {
+     "letra": "B",
+     "texto": "HTTP, UDP, IP"
+    },
+    {
+     "letra": "C",
+     "texto": "CSMA/CD, TCP, IP"
+    },
+    {
+     "letra": "D",
+     "texto": "HTTP, FTP, DHCP"
+    },
+    {
+     "letra": "E",
+     "texto": "TCP, UDP, HTTP"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "68a55482c9b48396e08e956e8f40f139a579c7009308b684cc95ce3d51eefc34",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a ISO/IEC 27002:2005, o objetivo da classificação da informação é assegurar que os ativos da informação recebam um nível adequado de proteção. A informação deve ser classificada para indicar a importância, a prioridade e o nível de proteção. A nova lei sobre classificação de informações, aprovada no Congresso em outubro de 2011, estabelece que nenhum documento poderá permanecer mais de 50 anos em sigilo e que o documento classificado como confidencial deixará de existir. Essa lei altera os aspectos de classificação relacionados a critérios de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Confidencialidade"
+    },
+    {
+     "letra": "B",
+     "texto": "Integridade"
+    },
+    {
+     "letra": "C",
+     "texto": "Identidade"
+    },
+    {
+     "letra": "D",
+     "texto": "Autenticidade"
+    },
+    {
+     "letra": "E",
+     "texto": "Prazos de Retenção"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "afe13467eaf47dc0e7a72a82964556b2903d2ddb1933e06de0ad2df475d744ba",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Padrão de Projeto de Software ou Padrão de Desenho de Software, também muito conhecido pelo termo original em inglês Design Pattern, descreve uma solução geral reutilizável para um problema recorrente no desenvolvimento de sistemas de software. A descrição de um padrão de projeto deve conter",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o código final, em uma linguagem de programação, da solução apresentada."
+    },
+    {
+     "letra": "B",
+     "texto": "a descrição de uma aplicação completa e concreta que contenha o padrão sendo definido."
+    },
+    {
+     "letra": "C",
+     "texto": "a indicação de uma linguagem de programação orientada a objetos que contenha os conceitos que ofereçam suporte direto à implementação dos padrões descritos e sua utilização na solução apresentada."
+    },
+    {
+     "letra": "D",
+     "texto": "a descrição do problema utilizando uma linguagem formal."
+    },
+    {
+     "letra": "E",
+     "texto": "um nome, a descrição do problema, a solução utilizando alguma notação ou linguagem própria de projeto, em quais situações a solução é aplicável, e as consequências do uso da solução apresentada."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "1dd26dca0ddd5ffdb990f5f30f7fab921d1ce699a6d089eb2207887a97387a3f",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com a proliferação de aplicações e serviços utilizados na Internet, o conjunto geral de marcadores presente na linguagem HTML começou a se tornar restritivo, e a necessidade de extensões para criar novos tipos de marcadores começou a surgir. Uma das soluções adotadas pelo W3C foi padronizar uma nova linguagem com a capacidade de ser extensível, sobre a qual rótulos pudessem ser criados de acordo com a necessidade das aplicações. De fato, tal linguagem é muito mais uma metalinguagem, no sentido de que, a partir dela, outras linguagens (até mesmo a própria HTML) com suas marcações poderiam ser geradas. Essa metalinguagem é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "UML"
+    },
+    {
+     "letra": "B",
+     "texto": "WML"
+    },
+    {
+     "letra": "C",
+     "texto": "XML"
+    },
+    {
+     "letra": "D",
+     "texto": "VML"
+    },
+    {
+     "letra": "E",
+     "texto": "SVG 12"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "66e5e0bc945ffad4c2c1f4426b16d61234810b3c522bf8b316d511761df2975c",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os protocolos de aplicação da arquitetura da Internet normalmente indicam o tipo de serviço do nível de transporte que é o adequado para o suporte das características intrínsecas das aplicações. Essas características levam à escolha do serviço que pode ser o de Circuito Virtual ou o de Datagrama. Para cada um desses tipos de serviço, existe um protocolo de transporte próprio, definido pelo IETF para ser utilizado. Em um sistema de tempo real que envolve a transmissão de voz digital com interatividade, o melhor protocolo de transporte para a transmissão da voz é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IP"
+    },
+    {
+     "letra": "B",
+     "texto": "UDP"
+    },
+    {
+     "letra": "C",
+     "texto": "TCP"
+    },
+    {
+     "letra": "D",
+     "texto": "HTTP"
+    },
+    {
+     "letra": "E",
+     "texto": "SNMP"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "2ac1ee819c99f9fde81472c3fef0dca5eae8d688374b31a6cdc2f1e7f87d657d",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O objetivo de uma Política de Segurança é prover uma orientação e um apoio da direção para a segurança da informação, de acordo com os requisitos do negócio e com as leis e regulamentações relevantes. A Política de Segurança deve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser analisada criticamente a intervalos planejados ou quando mudanças significativas ocorrerem, para assegurar a sua contínua pertinência, adequação e eficácia."
+    },
+    {
+     "letra": "B",
+     "texto": "ser estabelecida a priori e não deve sofrer modificações, já que dela dependem os controles que asseguram a integridade e confidencialidade dos ativos da organização."
+    },
+    {
+     "letra": "C",
+     "texto": "ser sólida o suficiente para não ter que ser criticada na presença de mudanças no ambiente organizacional, nas circunstâncias do negócio ou no ambiente técnico."
+    },
+    {
+     "letra": "D",
+     "texto": "gerar um documento que será mantido com a classificação mais alta possível de confidencialidade, disponível apenas aos gestores, já que estabelece critérios de natureza crítica para a organização e que não devem ser amplamente divulgados sob pena de comprometer a segurança como um todo."
+    },
+    {
+     "letra": "E",
+     "texto": "isentar-se de estabelecer responsabilidades específicas de gestão da segurança da informação, já que as estruturas organizacionais podem ser modificadas, e essas responsabilidades teriam que ser modificadas também."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 54,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "a9187c34fc7671143d861416f6b8406715916fa702a65d00e8977d3236601aa9",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa desenvolveu uma aplicação Web implementada em um servidor principal, que responde a requisições realizadas por clientes utilizando o protocolo http e devolve páginas formatadas após um acesso ao banco de dados, localizado em um servidor próprio, dentro da mesma rede em que a aplicação está hospedada. Para que essa aplicação possa funcionar adequadamente e de forma padronizada, é preciso garantir que, no servidor principal, seja permitido",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receber datagramas para a porta 67."
+    },
+    {
+     "letra": "B",
+     "texto": "receber datagramas para a porta 161."
+    },
+    {
+     "letra": "C",
+     "texto": "estabelecer conexões TCP solicitadas, com a porta 22."
+    },
+    {
+     "letra": "D",
+     "texto": "estabelecer conexões TCP solicitadas, com a porta 80."
+    },
+    {
+     "letra": "E",
+     "texto": "estabelecer conexões TCP solicitadas, com a porta 110."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "f10f3bc69de20a94d7c734422049e9313e71ff91fb86f7f7a8e152eb1bd8ea2c",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": "13",
+   "enunciado": "Em um determinado sistema que utiliza paginação de memória, endereços lógicos foram projetados com 16 bits, dos quais os 4 mais significativos indicam uma entrada na tabela de páginas. Nesse sistema existe um registrador especial que contém o endereço do início da tabela de páginas, que está armazenada na memória e contém 16 entradas, cada uma com 8 bits. Em cada entrada dessa tabela de páginas, os quatro bits mais significativos (os da esquerda) são bits de controle e os quatro restantes correspondem aos 4 bits mais significativos do endereço da página física de memória. Considere que o conteúdo da memória e do registrador do início (base) da tabela de páginas é o da figura, na qual todos os valores encontram-se representados em hexadecimal. Um acesso de leitura ao endereço lógico B80A retornará, em hexadecimal, o valor",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "D5"
+    },
+    {
+     "letra": "B",
+     "texto": "FD"
+    },
+    {
+     "letra": "C",
+     "texto": "FE"
+    },
+    {
+     "letra": "D",
+     "texto": "18"
+    },
+    {
+     "letra": "E",
+     "texto": "45 14"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "feec8f604724658eacb425ba91a958158bad740774b37ecf710917ef2cf5d7c1",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um determinado sistema computacional, números inteiros são representados com 16 bits e complemento a 2. A operação de subtração representada por 40B1 – 40EA, na qual os números estão representados em hexadecimal, tem como resultado, em base decimal, o número",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "65479"
+    },
+    {
+     "letra": "B",
+     "texto": "33179"
+    },
+    {
+     "letra": "C",
+     "texto": "-57"
+    },
+    {
+     "letra": "D",
+     "texto": "-2435"
+    },
+    {
+     "letra": "E",
+     "texto": "-3875"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "acc705dea72b5c313ae5a6717da607bd5025afcee98ddccbe20e11742f246524",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um microprocessador hipotético, no qual utiliza-se a representação em complemento a 2, encontra-se uma Unidade Lógica-Aritmética (ULA) capaz de somar e subtrair inteiros de 16 bits fornecendo como resultado um inteiro de 16 bits. A ULA tem dois registros internos para operandos de entrada (ALUx e ALUy) e um registro interno de saída (ALUz), todos de 16 bits. A ULA também atualiza, para cada operação realizada, um registro de 4 bits de FLAGS que inclui: • 1 bit de overflow (V) • 1 bit de carry (C) • 1 bit indicativo de resultado negativo (N) (1 caso o resultado da última operação tenha sido < 0) • 1 bit indicativo de resultado zero (Z) (1 caso o resultado da última operação tenha sido = 0) O registro de FLAGS tem, como bit mais significativo, V, seguido pelo C, N e Z. Em um determinado instante, os valores em hexadecimal armazenados em ALUx e ALUy são, respectivamente A000 e 804A. Nesse momento, a Unidade de Controle (UC) do processador envia um sinal de controle acionando a operação de soma da ULA. Como resultado, o registro de FLAGS conterá, em binários, o valor",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1100"
+    },
+    {
+     "letra": "B",
+     "texto": "1010"
+    },
+    {
+     "letra": "C",
+     "texto": "0010"
+    },
+    {
+     "letra": "D",
+     "texto": "0001"
+    },
+    {
+     "letra": "E",
+     "texto": "0101"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "a8902467c5a425c43cfda69f20e0186f267508caa2c1a6e0dada70e4d832c597",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A sequência de níveis do modelo de maturidade do CobiT 4.1 após o Não existente é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Repetível porém intuitivo, Inicial/Ad hoc, Gerenciado e Mensurável, Processo definido, Otimizado."
+    },
+    {
+     "letra": "B",
+     "texto": "Inicial/Ad hoc, Repetível porém intuitivo, Processo definido, Gerenciado e Mensurável e Otimizado."
+    },
+    {
+     "letra": "C",
+     "texto": "Inicial/Ad hoc, Processo definido, Gerenciado e Mensurável, Repetível porém intuitivo e Otimizado."
+    },
+    {
+     "letra": "D",
+     "texto": "Repetível porém intuitivo, Processo definido, Inicial/ Ad hoc, Gerenciado e Mensurável e Otimizado."
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciado e Mensurável, Repetível porém intuitivo, Processo definido, Inicial/Ad hoc e Otimizado."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "feb456e77f994433100dd51afe568bc828b279785ebd3abe592c97047f46682d",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O projeto da memória de um sistema computacional leva em consideração três aspectos essenciais: a quantidade de armazenamento, a rapidez no acesso e o preço por bit de armazenamento. Uma correta ordenação dos tipos de memória, partindo do nível mais alto para o mais baixo da hierarquia é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cache L2, cache L1, cache de disco, discos, memória principal (RAM), registradores."
+    },
+    {
+     "letra": "B",
+     "texto": "Discos, cache de disco, memória principal (RAM), cache L2, cache L1, registradores."
+    },
+    {
+     "letra": "C",
+     "texto": "Cache L2, cache L1, cache de disco, memória principal (RAM), registradores, discos."
+    },
+    {
+     "letra": "D",
+     "texto": "Memória principal (RAM), registradores, cache L1, cache L2, cache de disco, discos."
+    },
+    {
+     "letra": "E",
+     "texto": "Registradores, cache L1, cache L2, memória principal (RAM), cache de disco, discos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "d4711be592d736d5bb3fa7bf06100d4777a8fa657e3a89f7836711cc3e86bc39",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Há diversas formas pelas quais um sistema computacional pode tratar os eventos de entrada e saída (E/S). O esquema no qual a Unidade Central de Processamento (UCP) fica ocupada em um laço de repetição (loop) à espera do término de uma operação de E/S é conhecido como esquema de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Interrupção"
+    },
+    {
+     "letra": "B",
+     "texto": "Prioridades"
+    },
+    {
+     "letra": "C",
+     "texto": "E/S programada"
+    },
+    {
+     "letra": "D",
+     "texto": "E/S mapeada em memória"
+    },
+    {
+     "letra": "E",
+     "texto": "DMA"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 61,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "59ee8ebd926a9fe2c9e69248308c3c3c430f056a5bd655e721092dfd5ddd6eae",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Alguns esquemas de escalonamento de processos podem ter efeitos negativos em determinadas situações. A situação de starvation é alcançada quando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um esquema de escalonamento no qual todos os processos obtêm uma fatia proporcional do tempo de processamento acontece."
+    },
+    {
+     "letra": "B",
+     "texto": "um processo qualquer é capaz de interromper a execução de outro por decisão do sistema operacional."
+    },
+    {
+     "letra": "C",
+     "texto": "um processo é executado sempre até o fim antes que o escalonamento de algum outro processo seja efetuado, como por exemplo, na disciplina FCFS sem preempção."
+    },
+    {
+     "letra": "D",
+     "texto": "alguns processos ou classes de processos permanecem sempre à espera do processador devido ao fato de que o escalonamento acaba sempre por privilegiar a escolha de outros processos."
+    },
+    {
+     "letra": "E",
+     "texto": "o sistema operacional (SO) utilizado é voltado para aplicações de tempo real, impedindo que o usuário submeta processos de naturezas diferentes daquelas características esperadas e para as quais o SO está preparado. 15"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 62,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "6f47eeaa7ce7c271e311fc2bdc792f5b18178d3139753ed89514935b11902b4b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A principal diferença entre os sistemas RAID 4 e RAID 5 é que no RAID 4",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os bits de paridade são armazenados em um disco separado, enquanto que no RAID 5 os bits de paridade são espalhados pelos vários discos."
+    },
+    {
+     "letra": "B",
+     "texto": "os bits de paridade são desprezados, enquanto que no RAID 5 eles são utilizados."
+    },
+    {
+     "letra": "C",
+     "texto": "o número máximo de discos utilizados é 4, enquanto que no RAID 5 o número máximo de discos é 5."
+    },
+    {
+     "letra": "D",
+     "texto": "a intercalação dos bits nos vários discos é realizada bit a bit, enquanto que no RAID 5 é realizada por blocos de bits."
+    },
+    {
+     "letra": "E",
+     "texto": "utiliza-se apenas a técnica de espelhamento sem intercalação e sem paridade, enquanto que no RAID 5 utiliza-se apenas a intercalação sem paridade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "348f6287ee7e55a16c8325cab2053b472dfbd85f8cf24cd6b0b39071a970b39f",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um Sistema Operacional (SO) utiliza-se um mecanismo de escalonamento de processos baseado em Round Robin (RR) com um quantum igual a duas unidades de tempo. Quatro processos (W, X, Y e Z) são submetidos para execução simultaneamente. Porém, cada um demanda um tempo diferente de execução total do processador, catalogado na tabela a seguir. W X Y Z Tempo de execução total 4 5 4 6 Define-se o Turnaround Time (TAT) como sendo o tempo total que um processo passa em execução no processador mais o tempo em que ele espera na fila, enquanto o processador está ocupado com outros processos. Considerando que nenhum outro processo é submetido ao sistema e que a ordem na fila escolhida pelo SO é W, X, Y e Z, o TAT do processo X, em unidades de tempo, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10"
+    },
+    {
+     "letra": "B",
+     "texto": "14"
+    },
+    {
+     "letra": "C",
+     "texto": "17"
+    },
+    {
+     "letra": "D",
+     "texto": "19"
+    },
+    {
+     "letra": "E",
+     "texto": "21"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "f1ce15b02a61e4170366ae4b58e2e2d79368f18db24bf039d22b511ea25fbdc4",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em redes de computadores que utilizam o protocolo IP, é comum atribuir endereços a subredes associados ao conceito de máscara. A aplicação da máscara a um endereço X de uma estação qualquer corresponde a efetuar uma operação lógica E (AND) entre os bits do endereço X e a máscara. O resultado de se aplicar a máscara é obter o endereço da subrede à qual o endereço X pertence. De acordo com essas definições, uma estação com endereço 200.20.35.81 pertence a uma subrede que tem endereço e máscara, respectivamente, iguais a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "200.20.35.64 e 255.255.255.224"
+    },
+    {
+     "letra": "B",
+     "texto": "200.20.35.80 e 255.255.255.224"
+    },
+    {
+     "letra": "C",
+     "texto": "200.20.35.64 e 255.255.255.240"
+    },
+    {
+     "letra": "D",
+     "texto": "200.20.35.128 e 255.255.255.240"
+    },
+    {
+     "letra": "E",
+     "texto": "200.20.35.128 e 255.255.255.248"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "9095256acb5bb85cded56ba076a5686fa1f1475f1631d3ab064f8e925f237dc0",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema com multiprogramação, vários processos podem competir por um conjunto finito de recursos presentes no sistema, como, por exemplo, o acesso a regiões da memória ou dispositivos de entrada e saída (E/S). Quando um processo X requisita um acesso a um determinado recurso e esse se encontra ocupado ou sendo utilizado por um processo Y de forma exclusiva, o sistema operacional coloca o requisitante em estado de espera. Se o processo Y, por sua vez, também requisitar um recurso que esteja de posse do processo X de forma exclusiva, ambos entrarão em um estado conhecido pelo nome de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusão mútua"
+    },
+    {
+     "letra": "B",
+     "texto": "espera ocupada"
+    },
+    {
+     "letra": "C",
+     "texto": "preempção"
+    },
+    {
+     "letra": "D",
+     "texto": "escalonamento"
+    },
+    {
+     "letra": "E",
+     "texto": "deadlock"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 66,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "be505dc2bfc70ff55422d98724e55cf7baeb527f8688231dd84a43958eaea16c",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De uma forma geral, um compilador é um programa que recebe como entrada o texto de um programa (fonte) em uma certa linguagem e produz como saída outro texto de programa em uma linguagem diferente da utilizada no fonte. Para isso, compiladores são estruturados internamente em uma série de módulos que produzem, em sequência, representações intermediárias do programa fonte ou de suas partes. A quebra do texto do programa fonte em unidades básicas da linguagem denominadas de tokens é realizada pelo módulo denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Interpretador"
+    },
+    {
+     "letra": "B",
+     "texto": "Analisador Léxico"
+    },
+    {
+     "letra": "C",
+     "texto": "Analisador Sintático"
+    },
+    {
+     "letra": "D",
+     "texto": "Tratador de Contexto"
+    },
+    {
+     "letra": "E",
+     "texto": "Gerador de Código"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "1ed41fc5623b488271324854d04d6d21e625d221b4be0f664ebbd6de2acd4ba3",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os processos baseados em Desenvolvimento Iterativo e Incremental foram criados em resposta às fraquezas do modelo em Cascata Original. Dentre as fraquezas do Modelo em Cascata tratadas pelo processos de Desenvolvimento Interativo e Incremental está o fato de que no Modelo em Cascata,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em cada passo terminado do processo, segue-se, então, para o próximo passo."
+    },
+    {
+     "letra": "B",
+     "texto": "a execução de testes após a implementação não é prevista."
+    },
+    {
+     "letra": "C",
+     "texto": "a fase de análise de requisitos não é prevista."
+    },
+    {
+     "letra": "D",
+     "texto": "a fase de implementação pode ser iniciada mesmo antes do fim da fase de projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "a fase de projeto pode ser iniciada mesmo antes do fim da fase de análise. 16"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "abef0dd039c2ac6e105c597c35fb37d6628b10a2bd9bdab257e640a175b5e73e",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das técnicas para teste de software mais conhecida consiste em avaliar, exclusivamente, o comportamento externo do componente de software, em que os dados de entrada são fornecidos, o teste é executado e o resultado obtido é comparado a um resultado esperado, previamente conhecido. Detalhes de implementação não são considerados e os casos de teste são todos derivados da especificação. Esse tipo de teste é conhecido como teste",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não funcional"
+    },
+    {
+     "letra": "B",
+     "texto": "de regressão"
+    },
+    {
+     "letra": "C",
+     "texto": "da caixa branca"
+    },
+    {
+     "letra": "D",
+     "texto": "da caixa preta"
+    },
+    {
+     "letra": "E",
+     "texto": "da caixa cinza"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "b71c04a0901a7bb8da5595cf25b3665f8be38cb51e64335541579d45928d0a8c",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações (cesgranrio-14362)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um processador hipotético tem dois registradores de uso geral X e Y, ambos de 8 bits. As instruções desse processador têm um formato de tamanho fixo de 32 bits, dos quais os 8 mais significativos, ou seja, os primeiros lidos da memória durante a busca, são utilizados para o OpCode e os 24 restantes para operandos. Uma das operações desse processador, cujo OpCode é igual a 10110100, utiliza dois operandos: o primeiro é imediato de 8 bits e o segundo utiliza os 16 bits restantes para um endereçamento direto. O resultado da execução dessa operação é colocar a soma dos dois operandos no registrador X. Os operandos são inteiros de 8 bits e utiliza-se o complemento a 2. Considere que a próxima instrução a ser executada está no endereço 00A1. O conteúdo da memória, nesse instante, está ilustrado na Figura. Como resultado da operação, o registrador X conterá o valor, em base decimal, de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "264"
+    },
+    {
+     "letra": "B",
+     "texto": "255"
+    },
+    {
+     "letra": "C",
+     "texto": "− 264"
+    },
+    {
+     "letra": "D",
+     "texto": "− 37"
+    },
+    {
+     "letra": "E",
+     "texto": "7 17"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14362.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Desenvolvimento de Aplicações",
+     "certame": "cesgranrio-14362"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "5c8430549a26b977829dc0b463233ad269e8b974ba0e39ec16165b0e4b4d1704",
+   "cargos": [
+    "Profissional Junior Ciencias Contabeis (cesgranrio-14355)"
+   ],
+   "textoApoio": "6",
+   "enunciado": "Uma companhia comercial, constituída sob a forma jurídica de sociedade anônima de capital fechado, que elabora suas demonstrações contábeis em 31 de dezembro, antes de fechar o balanço de 2010, apresentou as seguintes informações parciais retiradas de seus registros contábeis: Ocorrência Valor Vencimento Adiantamento de salários 8.000,00 28/fev/2011 Adiantamento de Clientes 14.000,00 20/abr/2011 Empréstimo a Diretores 26.000,00 30/jan/2011 Empréstimo a Empregados 10.000,00 30/jun/2011 Considerando exclusivamente as ocorrências e os valores informados acima, no balanço da companhia, em 31 de dezembro de 2010, o total do Ativo Circulante, em reais, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "18.000,00"
+    },
+    {
+     "letra": "B",
+     "texto": "22.000,00"
+    },
+    {
+     "letra": "C",
+     "texto": "36.000,00"
+    },
+    {
+     "letra": "D",
+     "texto": "44.000,00"
+    },
+    {
+     "letra": "E",
+     "texto": "58.000,00"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14355.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Junior Ciencias Contabeis",
+     "certame": "cesgranrio-14355"
+    }
+   ]
+  }
+ ]
+}

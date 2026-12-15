@@ -1,0 +1,1823 @@
+{
+ "lote": "lote-339",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf": {
+   "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+   "ano": 2012,
+   "orgao": "Petrobras",
+   "banca": "Cesgranrio"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14361.pdf": {
+   "cargo": "Profissional Júnior Tecnologia da Informação Análise de Sistemas",
+   "ano": 2012,
+   "orgao": "Petrobras",
+   "banca": "Cesgranrio"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "cfef6645c68c96e0664c55ca672f6f8f380be7968c17806c99394160951fd3a3",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A paravirtualização é uma solução alternativa para quando ocorrem problemas de desempenho da virtualização total. Para possibilitar esse tipo de virtualização,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas o sistema convidado deve ser modificado para chamar a máquina virtual sempre que for executar uma instrução privilegiada."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas os programas aplicativos executados no sistema convidado devem ser modificados para chamarem a máquina virtual sempre que forem executar uma instrução privilegiada."
+    },
+    {
+     "letra": "C",
+     "texto": "o sistema convidado e os programas aplicativos que nele são executados devem ser modificados para chamarem a máquina virtual sempre que forem executar uma instrução privilegiada."
+    },
+    {
+     "letra": "D",
+     "texto": "o sistema convidado e os programas aplicativos nele executados não devem ser modificados, por isso não precisam chamar a máquina virtual quando forem executar uma instrução privilegiada."
+    },
+    {
+     "letra": "E",
+     "texto": "o sistema convidado deve utilizar a virtualização total, já os programas nele executados devem utilizar a paravirtualização."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "dec61c3b72e1302d1dc19bb8586694e683500a7ac829fd464db812e86ab0555a",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No método de organização de aglomerados de computadores (clusters), conhecido como servidor secundário passivo (passive standby), o servidor inativo (secundário) entra em operação quando considera ter ocorrido uma falha no servidor ativo (primário). Tal falha é detectada quando o servidor para de receber as mensagens de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "keep alive"
+    },
+    {
+     "letra": "B",
+     "texto": "heartbeat"
+    },
+    {
+     "letra": "C",
+     "texto": "standby"
+    },
+    {
+     "letra": "D",
+     "texto": "sync"
+    },
+    {
+     "letra": "E",
+     "texto": "on air"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "1f6702a17a5df79c4627f762bcb5bd5089e2f594aaef5a2a718ebe2946c1ea6a",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O modelo de referência OSI da ISO é dividido em sete camadas funcionais, todas elas importantes para a interconexão de sistemas. Uma dessas camadas define a sintaxe e a semântica das informações transmitidas, tornando possível a comunicação entre equipamentos que utilizam diferentes representações de dados. A camada que tem essa função é a de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresentação"
+    },
+    {
+     "letra": "B",
+     "texto": "associação"
+    },
+    {
+     "letra": "C",
+     "texto": "rede"
+    },
+    {
+     "letra": "D",
+     "texto": "sessão"
+    },
+    {
+     "letra": "E",
+     "texto": "transporte"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "a048c26ca070cba9072aa3b107b7281f33af3a3f3923dfdab530a31800c910e4",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O serviço de DNS é mantido pelo servidor named do pacote de software BIND em vários ambientes UNIX. Para permitir consultas recursivas apenas para as estações da rede 192.168.10/24, deve-se configurar o arquivo named.conf com a opção",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permit-recursion { 192.168.10/24; };"
+    },
+    {
+     "letra": "B",
+     "texto": "allow-recursion { 192.168.10/24; };"
+    },
+    {
+     "letra": "C",
+     "texto": "restrict-recursion { 192.168.10/24; };"
+    },
+    {
+     "letra": "D",
+     "texto": "enable-recursion { 192.168.10/24; };"
+    },
+    {
+     "letra": "E",
+     "texto": "recursion 192.168.10/24;"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "47a6a5acadf69d9832114c017ec0038860b0dfdc9e6179a6885f534f20569ce5",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O IPSec é formado por um conjunto de protocolos que, através de serviços de autenticação e privacidade na camada IP, oferece comunicação segura pela internet. Dentre esses protocolos, há um que lida com a privacidade e também com a autenticação, podendo fazer transporte em modo túnel. Esse protocolo é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "L2TP"
+    },
+    {
+     "letra": "B",
+     "texto": "PPTP"
+    },
+    {
+     "letra": "C",
+     "texto": "AH"
+    },
+    {
+     "letra": "D",
+     "texto": "ESP"
+    },
+    {
+     "letra": "E",
+     "texto": "IKE 8"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "78b36c55d1956f70a95412e9eae4483c1256fee474ff5a47acbc72350dc1a674",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Network Information Service (NIS) fornece informações sobre a rede através de mapas de informação. Esses mapas são mantidos por um servidor mestre e podem ser replicados para um servidor escravo. Para configurar um servidor como escravo, deve-se executar o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ypslave –m nome_servidor_mestre"
+    },
+    {
+     "letra": "B",
+     "texto": "ypinit –s nome_servidor_mestre"
+    },
+    {
+     "letra": "C",
+     "texto": "ypinit –m nome_servidor_mestre –s nome_servidor_escravo"
+    },
+    {
+     "letra": "D",
+     "texto": "ypconf –m nome_servidor_mestre –s nome_servidor_escravo"
+    },
+    {
+     "letra": "E",
+     "texto": "ypconf –s nome_servidor_mestre"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "d9ab005999057281a6d59be83a12ce0eafd6fb3c782e6e4ba5ec981a224ae2d7",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sistemas MIMD (Multiple Instruction Multiple Data) podem ser subdivididos de acordo com a forma de comunicação entre os processadores e o grau de compartilhamento da memória. No SMP (Symetric Multiprocessors), em um sistema fortemente acoplado, constata-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada processador utiliza uma única memória ou um conjunto de memórias por meio de um barramento compartilhado no mesmo hardware, e que o tempo de acesso a qualquer região da memória é aproximadamente o mesmo para cada processador."
+    },
+    {
+     "letra": "B",
+     "texto": "cada processador utiliza uma única memória ou um conjunto de memórias por meio de um barramento compartilhado no mesmo hardware, mas que o tempo de acesso a diferentes regiões da memória é diferente para cada processador."
+    },
+    {
+     "letra": "C",
+     "texto": "vários processadores compartilham uma única memória ou um conjunto de memórias por meio de um barramento compartilhado no mesmo hardware, e que o tempo de acesso a qualquer região da memória é aproximadamente o mesmo para cada processador."
+    },
+    {
+     "letra": "D",
+     "texto": "vários processadores compartilham uma única memória ou um conjunto de memórias por meio de um barramento compartilhado no mesmo hardware, mas que o tempo de acesso a diferentes regiões da memória é diferente para cada processador."
+    },
+    {
+     "letra": "E",
+     "texto": "vários sistemas de computação compartilham dados de suas memórias por meio de uma rede de comunicação de dados externa ao hardware, e que o tempo de acesso a qualquer região da memória, em cada sistema de computação, pode ou não ser o mesmo para cada processador."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "4727970cf60c95e8f195904763c6580682171dd02d606ba10919da65fdbd1fdc",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O File Transfer Protocol (FTP) é utilizado para enviar arquivos de um sistema para outro, sob comando de um usuário autenticado. Para fazer a autenticação, o servidor FTP precisa receber a identificação e a senha do usuário. Para proteger essas informações com criptografia, o cliente FTP deve verificar se o servidor FTP suporta as extensões de segurança, invocando para tanto, explicitamente, o mecanismo de autenticação e de segurança com um determinado comando. Tal comando é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "AUTH"
+    },
+    {
+     "letra": "B",
+     "texto": "CRIPT"
+    },
+    {
+     "letra": "C",
+     "texto": "MECH"
+    },
+    {
+     "letra": "D",
+     "texto": "SEC"
+    },
+    {
+     "letra": "E",
+     "texto": "TLS"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "9f13f77e39483bb8dab1da289b3402da5fda08b302e534fe526b3d23b27d192e",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para ajudar a tornar os endereços IPv6 mais fáceis de serem manipulados, o padrão permite fazer a representação desses endereços de forma compacta, sem que se produza interpretação ambígua. A forma mais compacta de representação do endereço FE80:0000:0000:0000:0202:BEFF:0000:8329 é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FE80:0:0202:BEFF:0000:8329"
+    },
+    {
+     "letra": "B",
+     "texto": "FE80:0:0202:BEFF:0:8329"
+    },
+    {
+     "letra": "C",
+     "texto": "FE80:0:202:BEFF:0:8329"
+    },
+    {
+     "letra": "D",
+     "texto": "FE80::202:BEFF:0:8329"
+    },
+    {
+     "letra": "E",
+     "texto": "FE80::202:BEFF::8329 9"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "9472b3d78b546d92f08a69f7d7b2ef288521e5ee59c549199154256f0eb4b660",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A adoção de Sistemas Integrados de Gestão cria a expectativa de benefícios para a operação empresarial. Diversas pesquisas com usuários desses sistemas identificaram não apenas esses benefícios, mas também algumas barreiras e dificuldades para uma implantação rápida e bem-sucedida. Dentre esses benefícios e barreiras, a literatura cita, entre outros, respectivamente, a(o)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "reação à mudança e o uso de um mesmo banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "otimização da comunicação e a redução do retrabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "integração das informações que fluem pela empresa e a reação à mudança."
+    },
+    {
+     "letra": "D",
+     "texto": "custo e o prazo elevados e a integração das informações que fluem pela empresa."
+    },
+    {
+     "letra": "E",
+     "texto": "desinteresse gerencial e a otimização da comunicação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "e848eee598cffbd53746e8235a665f7641adeb29bca20832c48e4cd048e1c322",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os objetivos principais da adoção de Sistemas Integrados de Gestão (ERP) são facilitar a identificação da ação dos concorrentes e acompanhar os principais índices de atividade econômica da área de atuação da empresa adotante. PORQUE Os Sistemas Integrados de Gestão são construídos com as melhores características dos sistemas de informação executiva e dos sistemas especialistas. Analisando-se as afirmações acima, conclui-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as duas afirmações são verdadeiras, e a segunda justifica a primeira."
+    },
+    {
+     "letra": "B",
+     "texto": "as duas afirmações são verdadeiras, e a segunda não justifica a primeira."
+    },
+    {
+     "letra": "C",
+     "texto": "a primeira afirmação é verdadeira, e a segunda é falsa."
+    },
+    {
+     "letra": "D",
+     "texto": "a primeira afirmação é falsa, e a segunda é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas afirmações são falsas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "45e3016c5309bf913def3e1e2abb4f2e92e9bea51562958f99f9ff811f6192bd",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma maneira de construir aplicações distribuídas é usar algum mecanismo para comunicação entre processos (IPC), tais como uma API de baixo nível fornecida pelo sistema operacional ou chamadas de procedimento remoto (RPC). Em comparação com o uso da API de baixo nível, o uso do RPC",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumenta a eficiência do sistema resultante, porque representa requisições de um processo a outro em uma linguagem declarativa."
+    },
+    {
+     "letra": "B",
+     "texto": "aumenta a quantidade de erros de transmissão, porque a requisição do processo cliente para o servidor é assíncrona."
+    },
+    {
+     "letra": "C",
+     "texto": "diminui a dependência do sistema resultante sobre o sistema operacional subjacente e os protocolos de rede."
+    },
+    {
+     "letra": "D",
+     "texto": "diminui a interoperabilidade do sistema resultante, ao tornar mais difícil a eventual mudança do mecanismo IPC utilizado."
+    },
+    {
+     "letra": "E",
+     "texto": "diminui a portabilidade e a capacidade de o sistema resultante dar suporte a ambientes heterogêneos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "e05cf1fb12be1373fb83947bcf2f010f6063b3d00cbb8b53a27137c15dd4b213",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um padrão de projeto do catálogo GoF (Gang of Four) é o Template Method, cuja finalidade é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definir uma família de algoritmos, encapsular cada um e fazê-los intercambiáveis."
+    },
+    {
+     "letra": "B",
+     "texto": "desacoplar uma abstração de sua implementação, de tal forma que as duas possam variar independentemente."
+    },
+    {
+     "letra": "C",
+     "texto": "encapsular uma requisição para parametrizar clientes com diferentes requisições e filas e dar suporte a ações reversíveis."
+    },
+    {
+     "letra": "D",
+     "texto": "oferecer uma interface única de nível mais elevado para um conjunto de interfaces de um subsistema."
+    },
+    {
+     "letra": "E",
+     "texto": "permitir a definição da parte invariante de um algoritmo separadamente de sua parte variante."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "750b42a35cbbbeb60ab6a272380e29d93ef5d4d3362e61c740dcc821e6ebcc5f",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O HTTP é o protocolo usado para transferência de dados entre um cliente e um servidor WEB. Considere o trecho (incompleto) de mensagem codificada com esse protocolo. HTTP/1.1 200 OK Content-type: text/html Set-Cookie: x=y <<restante da mensagem>> Essa mensagem corresponde a conteúdo enviado pelo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cliente ao servidor e solicita o registro de um cookie de nome x e valor y."
+    },
+    {
+     "letra": "B",
+     "texto": "cliente ao servidor e solicita o registro de um cookie de nome y e valor x."
+    },
+    {
+     "letra": "C",
+     "texto": "servidor ao cliente e solicita a atualização de um cookie x por outro y."
+    },
+    {
+     "letra": "D",
+     "texto": "servidor ao cliente e solicita o registro de um cookie de nome y e valor x."
+    },
+    {
+     "letra": "E",
+     "texto": "servidor ao cliente e solicita o registro de um cookie de nome x e valor y."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "03b9f32e0110711db3fe1d70566bf266031ed74586e0648fe2be0a004fd54156",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Utilizado em serviços web, o protocolo SOAP é baseado em XML. PORQUE A sintaxe de mensagens SOAP é independente de sistema operacional. Analisando-se as afirmativas acima, conclui-se que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as duas afirmações são verdadeiras, e a segunda justifica a primeira."
+    },
+    {
+     "letra": "B",
+     "texto": "as duas afirmações são verdadeiras, e a segunda não justifica a primeira."
+    },
+    {
+     "letra": "C",
+     "texto": "a primeira afirmação é verdadeira, e a segunda é falsa."
+    },
+    {
+     "letra": "D",
+     "texto": "a primeira afirmação é falsa, e a segunda é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas afirmações são falsas. 10"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "1d339b13a30d89aa20aaf87a5b044f6b0a2caf8065bc8bea2e7978bf694646b4",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A arquitetura da Internet é definida por uma suíte de protocolos, dentre os quais encontram-se o TCP e o UDP. Uma característica comum a esses protocolos é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fornecer à camada de aplicação um serviço não confiável de transmissão de pacotes."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar durante uma conexão as fases de estabelecimento, transferência e término da ligação."
+    },
+    {
+     "letra": "C",
+     "texto": "utilizar números de sequência para garantir que as mensagens são entregues na mesma ordem em que foram enviadas."
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar o Internet Protocol (IP) como protocolo subjacente para a entrega dos datagramas."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar retornos (mensagens ACK), retransmissão e timeout durante uma conexão."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "cf3768644704ab868952b7db505d6b692ce6d09bb1e31cb653afc64ac059e257",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o Cobit 4.1, para o processo de instalar e homologar soluções e mudanças, quais atividades o proprietário dos processos de negócios é responsável por realizar junto com o responsável pelo desenvolvimento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Confeccionar e revisar o planejamento de implantação."
+    },
+    {
+     "letra": "B",
+     "texto": "Definir e revisar a estratégia de testes e a metodologia de planejamento de testes operacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "Confeccionar e manter um repositório de requisitos técnicos, de negócios, além de testes realizados em sistemas homologados."
+    },
+    {
+     "letra": "D",
+     "texto": "Fornecer o ambiente de testes e conduzir os testes finais de aceitação."
+    },
+    {
+     "letra": "E",
+     "texto": "Recomendar a migração para produção baseada nos critérios de homologação acordados."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "08e2f49427dbdb6c3ec5b55d0e07bba637eb9689acd75543cdffbe5bfedc91d5",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quais são as áreas foco da governança de TI, segundo o Cobit 4.1?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Visão estratégica; planejamento e organização; análise de riscos; entrega de valor agregado de TI; monitoramento e controle"
+    },
+    {
+     "letra": "B",
+     "texto": "Planejamento e organização; aquisição; implantação; entrega; suporte e monitoramento"
+    },
+    {
+     "letra": "C",
+     "texto": "Alinhamento estratégico; entrega de valor; gestão de recursos; gestão de riscos; mensuração de desempenho"
+    },
+    {
+     "letra": "D",
+     "texto": "Processos; controles; desempenho; monitoração; gerenciamento de metas"
+    },
+    {
+     "letra": "E",
+     "texto": "Metas e objetivos dos processos; papéis e responsabilidades; repetibilidade dos processos; políticas e procedimentos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "8c118e93085b07c12f8a35eee005f919d21e2fd6e714497c25bfff2eccdfe9bf",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o ITIL v2, um dos objetivos do gerenciamento de versões, quando é realizada a implantação de uma nova versão de software, é garantir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o CAB registrou os novos ICs."
+    },
+    {
+     "letra": "B",
+     "texto": "o novo IC foi tratado pelo processo de ITSCM."
+    },
+    {
+     "letra": "C",
+     "texto": "o MTBF da nova versão está registrado na CMDB."
+    },
+    {
+     "letra": "D",
+     "texto": "uma cópia mestre do software está na DSL."
+    },
+    {
+     "letra": "E",
+     "texto": "uma nova RFC foi criada para a nova versão do software."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "67ee3c2a54d8af2eb397bacacd12b15f3ed4e9731d47b1bda7a66cf9d035db9e",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma estação de trabalho apresentou defeitos repetidamente ao ser ligada. Para solucioná-los, o analista de suporte substituiu seu disco por outro similar, porém de um modelo mais novo. Qual processo do ITIL v2 é responsável por registrar o novo disco dessa estação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gerenciamento de Incidentes"
+    },
+    {
+     "letra": "B",
+     "texto": "Gerenciamento de Problemas"
+    },
+    {
+     "letra": "C",
+     "texto": "Gerenciamento de Mudanças"
+    },
+    {
+     "letra": "D",
+     "texto": "Gerenciamento de Configuração"
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciamento de Entrega"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "323e6c41763f9e8fb1882b1bbc9d6ac11aed22c676704252e4f1dafb4646b0e7",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma auditoria em determinada empresa identificou que as aplicações ficavam indisponíveis por muito tempo e tinham muitas correções devido a testes inadequados, sem planos de testes documentados e aprovados. Em qual domínio do Cobit 4.1 estão definidos os controles relativos às melhores práticas que resolvem essa situação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Planejar e Organizar"
+    },
+    {
+     "letra": "B",
+     "texto": "Adquirir e Implementar"
+    },
+    {
+     "letra": "C",
+     "texto": "Entregar e Suportar"
+    },
+    {
+     "letra": "D",
+     "texto": "Monitorar e Avaliar"
+    },
+    {
+     "letra": "E",
+     "texto": "Testar e Homologar"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "bcb7ea27928e054cd88d1017c67b68af6289f85be51ff94e7af7890d603925c9",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O controle sobre o processo Comunicar Metas e Diretrizes Gerenciais do domínio Planejar e Organizar do Cobit 4.1 é obtido através da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definição de uma estrutura de controle de TI, do desenvolvimento e implementação de políticas de TI e da imposição de políticas de TI"
+    },
+    {
+     "letra": "B",
+     "texto": "revisão de metas de desempenho do pessoal, da definição de metas de performance de TI e da definição de processos de TI"
+    },
+    {
+     "letra": "C",
+     "texto": "definição de uma estrutura de controle de TI, da criação do comitê de práticas e padrões de qualidade e da redução dos riscos de interrupção dos serviços"
+    },
+    {
+     "letra": "D",
+     "texto": "realização de avaliações e mitigações de risco de TI, da criação de planos de ação para solução de problemas de TI e da publicação de diretrizes de gestão de projeto de TI"
+    },
+    {
+     "letra": "E",
+     "texto": "da especificação de requisitos de negócio alinhados com a estratégia de TI, da definição de objetivos de TI e da divulgação de metas de TI"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "31583aa92ba8aae6462b95dea567c629f8cf22818d10adcf78d6b82308f29154",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um incidente de TI de grande impacto nas atividades de vendas de uma empresa aconteceu, interrompendo os serviços de informática por cerca de 2 horas. Segundo o ITIL v2, os responsáveis pela gerência de incidentes devem informar os responsáveis por um outro processo de suporte a serviços, que é o gerenciamento de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "continuidade de serviços"
+    },
+    {
+     "letra": "B",
+     "texto": "entrega"
+    },
+    {
+     "letra": "C",
+     "texto": "problemas"
+    },
+    {
+     "letra": "D",
+     "texto": "mudanças"
+    },
+    {
+     "letra": "E",
+     "texto": "nível de serviço 11"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 54,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "fff34d7499d17bf9d9c65949cd42a4980524abb9032642e683702e6a31815153",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o ITIL v2, na operação de TI, o responsável pelo processo de garantia dos recursos de hardware, software e pessoal, suficientes e necessários às demandas do negócio é o gerente de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nível de serviço"
+    },
+    {
+     "letra": "B",
+     "texto": "capacidade"
+    },
+    {
+     "letra": "C",
+     "texto": "continuidade"
+    },
+    {
+     "letra": "D",
+     "texto": "disponibilidade"
+    },
+    {
+     "letra": "E",
+     "texto": "qualidade"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "1a761b5d2a4cb73eb8ec6a661d8e1ab0c60c1a8f6f523a0995364db46f007831",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto dos sistemas de informação, workflow (fluxo de trabalho) pode ser entendido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a apresentação dos resultados da coleta de requisitos para a construção do documento regulador das atividades de um negócio."
+    },
+    {
+     "letra": "B",
+     "texto": "a descrição de um processo de cálculo numa planilha eletrônica para consolidar um orçamento qualquer."
+    },
+    {
+     "letra": "C",
+     "texto": "o movimento de informações conforme elas fluem pela sequência de etapas que compõe os procedimentos de trabalho de uma organização."
+    },
+    {
+     "letra": "D",
+     "texto": "um conjunto de processos que envolvem a criação, a comunicação e a entrega de valor para os clientes, bem como a administração do relacionamento com eles, de modo que beneficie a organização e seu público interessado."
+    },
+    {
+     "letra": "E",
+     "texto": "um método de identificação de tarefas comuns para construir uma camada de aplicativo genérico para realizá-lo num SGBD."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4fa38f8472e9a555cc25a7d3e1c40960956e61154f442ff53fe52d1ac5b279ea",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Muitas empresas desenvolvem seus próprios códigos de ética, que podem ser considerados como um conjunto de princípios destinados a orientar a tomada de decisão na organização. A disseminação do uso da TI e de suas aplicações, incluindo os sistemas de informação, criou diversos aspectos que devem ser considerados nesse contexto. Alguns autores estabelecem quatro categorias nas quais esses aspectos éticos podem ser classificados. Dentre essas categorias, encontram-se a privacidade e a acessibilidade. Exemplos de aspectos a elas relacionados são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acesso à informação confidencial e responsabilidade por erro de informação"
+    },
+    {
+     "letra": "B",
+     "texto": "responsabilidade por erro de informação e tratamento da pirataria de software"
+    },
+    {
+     "letra": "C",
+     "texto": "responsabilidade pela fidelidade das informações coletadas e vigilância eletrônica dos empregados"
+    },
+    {
+     "letra": "D",
+     "texto": "tratamento da pirataria de software e responsabilidade pela fidelidade das informações coletadas"
+    },
+    {
+     "letra": "E",
+     "texto": "vigilância eletrônica dos empregados e política de acesso à informação"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9c50289480059154e5f03b56cab551b4ad08f13a66a14be7b3f89e160dc05589",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os Sistemas de Suporte à Decisão (SSD) e os de Suporte Executivo (SSE) têm características que os tornam mais adequados para algumas aplicações em detrimento de outras. Resumidamente, os",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SSD são interativos sob controle do usuário e oferecem dados e modelos para a solução de problemas semiestruturados, e os SSE, geralmente, dão suporte à função de planejamento estratégico de uma empresa, envolvem questões não estruturadas e utilizam informações do ambiente externo."
+    },
+    {
+     "letra": "B",
+     "texto": "SSD incorporam informações resumidas dos sistemas SSE e servem para tomada de decisões em situações estruturadas e os SSE dependem dos dados dos STP (sistemas de processamento de transações) para resolver problemas operacionais, usando bases de dados construídas com informações do ambiente interno da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "SSD são sistemas de extração de relatórios periódicos de formato preestabelecido, para apoio a ações de planejamento estratégico e baseiam-se em informações externas para resolver problemas estruturados, e os SSE incorporam informações resumidas dos sistemas SSD e servem para tomada de decisões baseadas em informações estáveis e maduras."
+    },
+    {
+     "letra": "D",
+     "texto": "SSD servem para atender às operações estruturadas e de planejamento da organização, e os SSE geram relatórios predefinidos para serem utilizados diretamente pelo nível operacional."
+    },
+    {
+     "letra": "E",
+     "texto": "SSD dependem dos dados dos STP (sistemas de processamento de transações) para usar em suas bases de dados, e os SSE servem para atender às operações estruturadas e à rotina da organização."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "1705b73cc93bca664b26a7d2c002cd0308a49921c893fc2d7f796bc63546b8aa",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o PMBOK 4a edição, um dos recursos para melhorar a estimativa da duração esperada (te) de uma atividade é utilizar uma média ponderada, calculada a partir de três estimativas para essa duração: a duração mais provável (tm), a duração otimista (to) e a duração pessimista (tp). Um gerente de projeto resolveu usar essa técnica para estimar a duração esperada de determinada atividade, para a qual ele tem as seguintes informações: tm = 5 dias, tp = 7 dias e to = 3 dias. Resolveu, também, usar a sugestão do PMBOK para os pesos das estimativas, portanto, considerou duas estimativas com peso um, e a outra com o peso quatro. Considerando o dia de 24 horas, qual o valor, em horas, da duração esperada?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "96"
+    },
+    {
+     "letra": "B",
+     "texto": "120"
+    },
+    {
+     "letra": "C",
+     "texto": "144"
+    },
+    {
+     "letra": "D",
+     "texto": "180"
+    },
+    {
+     "letra": "E",
+     "texto": "240 12"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "ae01f6a4120f87607268780ad0bdab9ae3896fd552a1be847b30199fb0494c2a",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na Álgebra Relacional, o número de tuplas resultante de uma operação de projeção (projection) sobre uma relação R é sempre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "igual ou menor que o número de tuplas da relação R"
+    },
+    {
+     "letra": "B",
+     "texto": "igual ao número de tuplas da relação R"
+    },
+    {
+     "letra": "C",
+     "texto": "maior que o número de tuplas da relação R"
+    },
+    {
+     "letra": "D",
+     "texto": "metade do número de tuplas da relação R"
+    },
+    {
+     "letra": "E",
+     "texto": "o dobro do número de tuplas da relação R"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "e4a8494d55826d61d6e770dcb7d260d094038ffb6b540076e3ab0a8cfe0e268b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o PMBOK 4a edição, há diferenças entre projetos e operações, e, entre elas, tem-se que as(os)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "operações são contínuas e produzem produtos, serviços ou resultados repetitivos, e os projetos são temporários e terminam."
+    },
+    {
+     "letra": "B",
+     "texto": "operações são temporárias e produzem produtos, serviços ou resultados repetitivos, e os projetos são contínuos."
+    },
+    {
+     "letra": "C",
+     "texto": "projetos são contínuos e produzem produtos, serviços ou resultados repetitivos, e as operações são contínuas, mas terminam."
+    },
+    {
+     "letra": "D",
+     "texto": "projetos são temporários e produzem produtos, serviços ou resultados repetitivos, e as operações são temporárias e terminam."
+    },
+    {
+     "letra": "E",
+     "texto": "projetos são contínuos, mas terminam, e as operações são temporárias e produzem produtos, serviços ou resultados repetitivos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 61,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "cbbc25765bf0be25a55f7a87bcb56597f12adf06b6bf9ee5027ab5c845ae3f00",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O PMBOK 4a edição descreve a responsabilidade de diversos tipos de gerentes. O gerente de portfólio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desempenha uma função gerencial dentro de uma área administrativa ou funcional do negócio, como recursos humanos, finanças, contabilidade ou aquisição."
+    },
+    {
+     "letra": "B",
+     "texto": "é designado pela organização executora para atingir os objetivos do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "é responsável pelo gerenciamento de projetos relacionados de forma coordenada visando a obter benefícios e controles não disponíveis no gerenciamento individual."
+    },
+    {
+     "letra": "D",
+     "texto": "é responsável pela governança de alto nível de um conjunto de projetos ou programas que podem ou não ser interdependentes."
+    },
+    {
+     "letra": "E",
+     "texto": "é responsável pela análise dos projetos de acordo com o retorno sobre o investimento, o seu valor, os riscos associados à adoção do projeto e outros atrtibutos do mesmo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 62,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "07ef8277c1196e2321d6f2c6b093332e79307141d80e09b80f0a00d1e3b2af16",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Seja o histograma apresentado, de um determinado projeto, atualizado ao final de cada mês. Seu objetivo é controlar, em percentual, o volume já consumido, até a data da atualização, dos recursos financeiros disponíveis para esse projeto. Se os recursos disponíveis do projeto eram de R$ 2.000.000,00, quantos reais foram consumidos, nesse projeto, no mês de março?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "200.000,00"
+    },
+    {
+     "letra": "B",
+     "texto": "400.000,00"
+    },
+    {
+     "letra": "C",
+     "texto": "600.000,00"
+    },
+    {
+     "letra": "D",
+     "texto": "800.000,00"
+    },
+    {
+     "letra": "E",
+     "texto": "1.600.000,00 13"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "0fff16cfe84c7384b1e4e83169fafbcc472af06295dae2aebc7db0d0c01fcc74",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das definições de Coletar os Requisitos é dada pelo PMBOK 4a edição, com a seguinte descrição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "documento pelo qual a empresa identifica marcos e métricas importantes para o processo de desenvolvimento das atividades de entrega de um produto, serviço ou resultado."
+    },
+    {
+     "letra": "B",
+     "texto": "produto necessário para o cumprimento dos compromissos de entrega entre as gerências internas e externas da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "processo de definir e documentar as funções e funcionalidades do projeto e do produto necessárias para atender às necessidades e expectativas das partes interessadas."
+    },
+    {
+     "letra": "D",
+     "texto": "processo de desenvolvimento de uma descrição detalhada do projeto e do produto."
+    },
+    {
+     "letra": "E",
+     "texto": "trabalho que precisa ser realizado para entregar um produto, serviço ou resultado com as características especificadas pelos interessados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7fd4d545602372ac3a5f0577794c3ff1003c2b6729d03a8d49ac07d4ea2735db",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "curso (NomeCurso, CodigoCurso) departamento(NomeDepartamento, CódigoDepartamento) disciplina (NomeDisciplina, NomeDepartamento)\n\nNomeDepartamento referencia departamento curriculocurso(NomeCurso, NomeDisciplina) estudante (CPF, nome, NomeCurso)\n\nNomeCurso referencia curso inscricaoestudante (CPF, NomeDisciplina)\n\nCPF referencia estudante\n\nNomeDisciplina referencia disciplina HEUSER, Carlos Alberto. Projeto de Banco de Dados. Adaptado. A interpretação do esquema acima, no qual as chaves primárias estão em negrito, permite concluir que para qualquer estado do banco de dados correspondente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada estudante frequenta, no máximo, uma disciplina."
+    },
+    {
+     "letra": "B",
+     "texto": "a exclusão de uma linha da tabela estudante exige que se verifique antecipadamente a não existência de linha na tabela disciplina que referencie a linha que está sendo excluída da tabela estudante."
+    },
+    {
+     "letra": "C",
+     "texto": "um estudante pode estar associado a vários cursos."
+    },
+    {
+     "letra": "D",
+     "texto": "uma disciplina pode ser do currículo de mais de um curso."
+    },
+    {
+     "letra": "E",
+     "texto": "uma disciplina pode pertencer a mais de um departamento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "373425a43f1306752bac5d9dcdcf52889bd70dc10676125d6fe6f2959ca7d829",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de banco de dados (DBA) realiza diversas atividades sobre um sistema de gerência de banco de dados (SGBD), dentre as quais NÃO é possível incluir a(o)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "construção de esquemas de bancos de dados através da Linguagem de Manipulação de Dados desse SGBD."
+    },
+    {
+     "letra": "B",
+     "texto": "definição de quais tipos de índices criar sobre as tabelas existentes em banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "definição de regras de acesso e de segurança sobre dados armazenados."
+    },
+    {
+     "letra": "D",
+     "texto": "elaboração do projeto físico, como a distribuição (vertical ou horizontal) de banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "monitoramento do desempenho das operações realizadas sobre o SGBD."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 66,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "0475c3f89f679e843cd14128a7f3920d82871b288fe7d7c9b3cbef3f00012670",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conceito de independência de dados em sistemas de gerência de banco de dados está relacionado aos vários níveis de abstração de dados, conhecidos como esquemas. A independência de dados",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conceitual é a possibilidade de alterar o esquema interno sem precisar modificar o esquema externo."
+    },
+    {
+     "letra": "B",
+     "texto": "física é a possibilidade de alterar o esquema interno sem precisar modificar o esquema conceitual."
+    },
+    {
+     "letra": "C",
+     "texto": "externa é a possibilidade de alterar o esquema interno sem precisar modificar o esquema físico."
+    },
+    {
+     "letra": "D",
+     "texto": "interna é a possibilidade de alterar o esquema conceitual sem precisar modificar o esquema externo."
+    },
+    {
+     "letra": "E",
+     "texto": "lógica é a possibilidade de alterar o esquema externo sem precisar modificar o esquema interno. 14"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "0dfb6343e111680a494bc38b38dabb1ad88a6c2ed3cf6789aaa539ff44d49d6f",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um projetista de banco de dados construiu o modelo lógico relacional incompleto apresentado a seguir. Autor(id, cpfAutor, nomeAutor) Livro(id, tituloLivro) Capitulo(id, tituloCapitulo) Secao(id, tituloSecao) Para completar o modelo, esse projetista deseja representar a existência dos seguintes relacionamentos: muitos-para-muitos entre autores e livros, um-para-muitos de livros para capítulos e um-para-muitos de capítulos para seções. Três restrições que o projetista deve seguir são: • poder apenas criar campos adicionais nas relações existentes, ou então criar novas relações com seus próprios campos; • cada relação do modelo resultante deve ter uma chave primária simples, denominada id; • cada chave estrangeira criada deve ter nome na forma idX, onde X é o nome da relação referenciada. De acordo com o descrito, quais são, respectivamente, as quantidades mínimas de chaves primárias e de chaves estrangeiras no modelo resultante criado pelo projetista?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4 e 5"
+    },
+    {
+     "letra": "B",
+     "texto": "4 e 6"
+    },
+    {
+     "letra": "C",
+     "texto": "5 e 4"
+    },
+    {
+     "letra": "D",
+     "texto": "5 e 5"
+    },
+    {
+     "letra": "E",
+     "texto": "5 e 6"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "cbc1f3627dd5307e500f7b6cd0d68493caaebe38f2ba21c97133f87ebed7ffa7",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o Diagrama Entidade-Relacionamento (DER), no qual cada um dos tipos de relacionamentos (Agrega, Possui, Está em, Abriga e Coordena) deve ser lido no sentido horário. O DER fornecido representa que toda(o)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diretoria tem um ou mais locais associados, além de permitir saber quais os locais de uma determinada diretoria."
+    },
+    {
+     "letra": "B",
+     "texto": "divisão tem um ou mais empregados associados, além de permitir saber quais os empregados de uma determinada divisão."
+    },
+    {
+     "letra": "C",
+     "texto": "divisão tem uma e somente uma diretoria associada, além de permitir saber qual a diretoria de uma determinada divisão."
+    },
+    {
+     "letra": "D",
+     "texto": "departamento tem um e somente um empregado coordenador, além de permitir saber qual o coordenador de um determinado departamento."
+    },
+    {
+     "letra": "E",
+     "texto": "empregado tem um e somente um empregado que o coordena, além de permitir saber quais os empregados coordenados por um dado empregado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "6f4892b513364215bd2fb0e3ef28543749abc84b9563a5ffa2390b5bec8ac9ee",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura (cesgranrio-14360)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos fatores de qualidade das decisões baseadas em informações obtidas em Sistemas de Informação é a qualidade da própria informação. Alguns autores classificam os atributos das informações em três dimensões: conteúdo, tempo e forma. Exemplos de atributos dessas dimensões são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "amplitude, detalhe e período"
+    },
+    {
+     "letra": "B",
+     "texto": "clareza, frequência e integridade"
+    },
+    {
+     "letra": "C",
+     "texto": "período, relevância e concisão"
+    },
+    {
+     "letra": "D",
+     "texto": "prontidão, precisão e clareza"
+    },
+    {
+     "letra": "E",
+     "texto": "relevância, prontidão e mídia 15"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14360.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise da Infraestrutura",
+     "certame": "cesgranrio-14360"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "c79633c300860a34f3dd4053bac2836a1d8543715f790b8775521e3d1ca0b10b",
+   "cargos": [
+    "Profissional Júnior Tecnologia da Informação Análise de Sistemas (cesgranrio-14361)"
+   ],
+   "textoApoio": "6",
+   "enunciado": "Em qual dos diagramas a seguir a operação opA2() consegue enxergar o atributo b1?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    },
+    {
+     "letra": "E",
+     "texto": "7"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/14361.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Profissional Júnior Tecnologia da Informação Análise de Sistemas",
+     "certame": "cesgranrio-14361"
+    }
+   ]
+  }
+ ]
+}
