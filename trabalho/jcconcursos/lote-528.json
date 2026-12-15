@@ -1,0 +1,1836 @@
+{
+ "lote": "lote-528",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "46aec24e14d224ae3a83a9c03590de7b94f944751242336dc6ab03c0246ee9d9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura do Sistema Gerenciador de Bancos de Dados Oracle, existem os processos executados em background mandatórios e opcionais. Exemplos de processo mandatório e processo opcional são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Job Queue (CJQ) e Space Management Coordinator (SMCO)."
+    },
+    {
+     "letra": "B",
+     "texto": "Recoverer (RECO) e Archiver (ARC)."
+    },
+    {
+     "letra": "C",
+     "texto": "LogWriter (LGWR) e System Monitor (SMON)."
+    },
+    {
+     "letra": "D",
+     "texto": "Archiver (ARC) e Checkpoint (CKPT)."
+    },
+    {
+     "letra": "E",
+     "texto": "Flashback Data Archiver (FBDA) e Database Writer (DBW)."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0f447b6962b1f73093bd172c06c1f12513d13e7504ed410bb6f26b1a66222dfb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando uma base de dados é criada no Sistema Gerenciador de Bancos de Dados Oracle, são criadas, automaticamente, duas contas administrativas, cujas denominações são",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FILE e SNAME."
+    },
+    {
+     "letra": "B",
+     "texto": "FORCE e MAXLOG."
+    },
+    {
+     "letra": "C",
+     "texto": "SQLU e ROLL."
+    },
+    {
+     "letra": "D",
+     "texto": "SYS e SYSTEM."
+    },
+    {
+     "letra": "E",
+     "texto": "SID e SGA."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "5e971fda096a6088e31bb3a8fa3c2ef8772fe426e1149954cfc3a266361d3611",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das técnicas de armazenamento de bancos de dados emprega conjuntos de discos que podem ser organizados segundo diversos níveis, utilizando, por exemplo, espelhamento de dados e/ou cálculo e armazenamento de paridade. Essa técnica recebe a denominação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ODMG."
+    },
+    {
+     "letra": "B",
+     "texto": "DB2."
+    },
+    {
+     "letra": "C",
+     "texto": "ODBC."
+    },
+    {
+     "letra": "D",
+     "texto": "SOAP."
+    },
+    {
+     "letra": "E",
+     "texto": "RAID."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e2cb6dca7573a418533ae49db8f8ffe75fc5b017c6bfef7483df504956710553",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No armazenamento de registros das tabelas de um banco de dados relacional, há uma técnica conhecida como registros desordenados (ou heap files), na qual novos registros são inseridos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no início do arquivo correspondente."
+    },
+    {
+     "letra": "B",
+     "texto": "de acordo com o tipo de dados presente em cada tabela."
+    },
+    {
+     "letra": "C",
+     "texto": "ao final do arquivo correspondente."
+    },
+    {
+     "letra": "D",
+     "texto": "em uma posição intermediária no arquivo correspondente."
+    },
+    {
+     "letra": "E",
+     "texto": "de acordo com um índice previamente definido."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "718529bd627e1205a117609b657d90e796dae0852b6275715e8335f1fdc2022a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um tipo de banco de dados é representado pelos bancos de dados relacionais distribuídos, nos quais pode ser feita a fragmentação de dados, que consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criptografar todas as tabelas do banco de dados utilizando uma chave pública."
+    },
+    {
+     "letra": "B",
+     "texto": "dividir as tabelas do banco de dados e armazenar cada parte em um local (site) diferente."
+    },
+    {
+     "letra": "C",
+     "texto": "excluir os registros das tabelas que possuam atributos com valores nulos."
+    },
+    {
+     "letra": "D",
+     "texto": "excluir todas as tabelas que não possuam chave estrangeira."
+    },
+    {
+     "letra": "E",
+     "texto": "replicar todas as tabelas do banco de dados em todos os locais (sites)."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "e451c0261eedbc31953eacf13bb2a859ec2c861f37372a72411348e5eb9f59e8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No projeto de bancos de dados relacionais é comum ocorrer a necessidade de modelar conjuntos de entidades fracas, cuja principal característica é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não possuir atributos que possam assumir a função de chave primária."
+    },
+    {
+     "letra": "B",
+     "texto": "aceitar a inserção apenas de valores numéricos."
+    },
+    {
+     "letra": "C",
+     "texto": "ter apenas uma chave candidata."
+    },
+    {
+     "letra": "D",
+     "texto": "não aceitar atributos de tamanho variável."
+    },
+    {
+     "letra": "E",
+     "texto": "ter, no máximo, três atributos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "c99ffe0547ef709024f2e6c201b904355e003068057d41744dcb538a0091938b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No projeto de bancos de dados relacionais é usual a tarefa de permitir ou restringir a presença de valores nulos para determinados atributos. O significado de um valor nulo é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o valor zero."
+    },
+    {
+     "letra": "B",
+     "texto": "um valor especial designado pelo código ASCII da tecla #."
+    },
+    {
+     "letra": "C",
+     "texto": "o valor correspondente à tecla F12."
+    },
+    {
+     "letra": "D",
+     "texto": "a ausência de valor."
+    },
+    {
+     "letra": "E",
+     "texto": "um valor fora do domínio do atributo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ced1ea82e43ef237edadf9c6b2a69f8119cee46a52d497472da632656da89c34",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando do projeto de um banco de dados relacional, pode haver a indicação de que um conjunto de entidades tem participação total em um conjunto de relacionamentos, isto significa que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada entidade do conjunto de entidades participa em todos os relacionamentos do conjunto de relacionamentos."
+    },
+    {
+     "letra": "B",
+     "texto": "há, no mínimo, metade das entidades do conjunto de entidades que participam em pelo menos um relacionamento do conjunto de relacionamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "as entidades do conjunto de entidades não possuem atributos do tipo booleano ou do tipo data."
+    },
+    {
+     "letra": "D",
+     "texto": "cada entidade do conjunto de entidades participa em pelo menos um relacionamento do conjunto de relacionamentos."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os atributos do conjunto de entidades são indexados com a técnica de árvores binárias."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "1b595832ea51e52207e255830e9ae372d3d868b4114f03e81e484231aa98597b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em alguns casos, visando a sintonização (tuning) de bancos de dados relacionais, considerando uma consulta SQL, prováveis resultados de operações intermediárias são armazenados para uso pelas operações seguintes. A essa técnica atribui-se a denominação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "canalização."
+    },
+    {
+     "letra": "B",
+     "texto": "transitividade."
+    },
+    {
+     "letra": "C",
+     "texto": "particionamento."
+    },
+    {
+     "letra": "D",
+     "texto": "cobertura."
+    },
+    {
+     "letra": "E",
+     "texto": "materialização."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "8ca15a3208a2b5c40ab5b7ab0ff521de45d9cba4db810bacc5f6cba10e651f29",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que contém uma atividade administrativa sobre um banco de dados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Determinar a política de concessão de autorizações para acesso a tabelas do banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "Realizar, mensalmente, a desfragmentação dos discos do banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Registrar, a cada hora, a temperatura e umidade na sala dos servidores de banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "Verificar, semanalmente, o estado das baterias do sistema de nobreak ."
+    },
+    {
+     "letra": "E",
+     "texto": "Proceder a troca do sistema de ventilação dos servidores do banco de dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "09b034523988555b174422e76cae451e1055afded692b36e2c82abb3c02b24e2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem de um data warehouse, pode ser feito o snowflaking, que significa",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "criptografar as tabelas fato e dimensão."
+    },
+    {
+     "letra": "B",
+     "texto": "normalizar as tabelas dimensão."
+    },
+    {
+     "letra": "C",
+     "texto": "excluir atributos do tipo binário."
+    },
+    {
+     "letra": "D",
+     "texto": "indexar as tabelas dimensão por todos seus atributos."
+    },
+    {
+     "letra": "E",
+     "texto": "duplicar a tabela fato."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "8ea4cc9f35e61d156fb216878d8a889945f0e5f5b0dde4ec744fa3caa7e548ab",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das funções desempenhadas pelas técnicas de mineração de dados consiste em determinar que itens de um conjunto de dados ocorrem de forma simultânea. Essa função recebe a denominação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "análise de afinidade."
+    },
+    {
+     "letra": "B",
+     "texto": "estimativa."
+    },
+    {
+     "letra": "C",
+     "texto": "previsão."
+    },
+    {
+     "letra": "D",
+     "texto": "seleção adaptativa."
+    },
+    {
+     "letra": "E",
+     "texto": "análise de variância."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "808c0422582a3b8622ed9a56736cad4c0dc568192c7306cbe3a35044fcfaa116",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando um data warehouse, podem ser utilizadas, para sua consulta, as ferramentas MOLAP (Multidimensional OLAP), cuja característica principal é fazer o acesso a um conjunto de dados previamente calculados, denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "matriz de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "lista ligada."
+    },
+    {
+     "letra": "C",
+     "texto": "matriz hash."
+    },
+    {
+     "letra": "D",
+     "texto": "milestone."
+    },
+    {
+     "letra": "E",
+     "texto": "cubo de dados."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 56,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "c4ac2153f9f7fd1b4f0f125bb863606c6ed04af8b582ccd75fba9393a743ea70",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a Gestão Eletrônica de Documentos (GED), há diversas características decorrentes de sua aplicação. Sobre a GED, pode-se dizer que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não necessita utilizar a rede de computadores da empresa, pois seu acesso é apenas local."
+    },
+    {
+     "letra": "B",
+     "texto": "não proporciona colaboração na questão do atendimento a clientes."
+    },
+    {
+     "letra": "C",
+     "texto": "torna mais lento o processo de tomada de decisões na empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "diminui a agilidade em transações entre empresas."
+    },
+    {
+     "letra": "E",
+     "texto": "proporciona grande velocidade e precisão na localização de documentos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "44dbe6f3802618261a48c6b7524b9409f295226f3773ada00745bd4aeeb661d2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a gestão do conhecimento, é correto afirmar que se constitui",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no conjunto de práticas voltadas para a obtenção de melhorias na qualidade de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "no conjunto de processos para criar, obter, armazenar, manter e disseminar o conhecimento de um empreendimento."
+    },
+    {
+     "letra": "C",
+     "texto": "exclusivamente no conjunto de programas utilizado para o gerenciamento do cronograma dos projetos."
+    },
+    {
+     "letra": "D",
+     "texto": "no sistema gerenciador de banco de dados selecionado para ser utilizado pelo empreendimento."
+    },
+    {
+     "letra": "E",
+     "texto": "somente no conjunto de mídias eletrônicas que contém todas as bases de dados do empreendimento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "2ebd14806ce911dadd2d4d9586881ef0440d0f62ad013242f92c3ff9c134b154",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Modelo de Requisitos MoReq − Jus, versão 1.2, do Conselho Nacional de Justiça, apresenta diversos requisitos para cada uma das funcionalidades nele descritas. Esses requisitos contêm um número de referência, o requisito propriamente dito e o nível de obrigatoriedade para sua aplicação. Esse nível de obrigatoriedade compreende dois patamares, que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "P (Permanente) e T (Temporário)."
+    },
+    {
+     "letra": "B",
+     "texto": "P (Parcial) e C (Completo)."
+    },
+    {
+     "letra": "C",
+     "texto": "O (Obrigatório) e D (Desejável)."
+    },
+    {
+     "letra": "D",
+     "texto": "I (Inicial) e F (Final)."
+    },
+    {
+     "letra": "E",
+     "texto": "S (Simples) e C (Composto)."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "b9971d6d437647f3a1dc0913777010aab1677d747c98c81a04f0d18ab53e41bd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o Modelo de Requisitos MoReq − Jus, versão 1.2, do Conselho Nacional de Justiça, são abordados diversos aspectos referentes à funcionalidade, visando a gestão de processos e documentos. Em particular, o subitem Trilha de Auditoria está inserido na funcionalidade",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Armazenamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Tramitação."
+    },
+    {
+     "letra": "C",
+     "texto": "Usabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Segurança."
+    },
+    {
+     "letra": "E",
+     "texto": "Preservação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "7ece124bb27c15bd2bbafcdafbcf5e994396dd1683d5393c6c892830f609a6e8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": "Direito Constitucional",
+   "enunciado": "Considere as seguintes assertivas a respeito das ações constitucionais, previstas na Constituição Federal brasileira, dentre os direitos e deveres individuais e coletivos:\n\nI. Possuem legitimidade ativa para impetrar mandado de injunção a pessoa física, pessoa jurídica, coletividades, como sindicatos e associações e o Ministério Público.\n\nII. O habeas data é gratuito, tanto no procedimento administrativo quanto no procedimento judicial, inclusive na fase recursal.\n\nIII. O mandado de injunção foi inserido pelo Poder Constituinte Originário inicialmente na Constituição da República de 1934.\n\nIV. Qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, em qualquer hipótese, isento de custas judiciais e do ônus da sucumbência.\n\nEstá correto o que se afirma APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "0630af332e334e7e593932acfc2b90e27bf31643b3d6e3b94699c9613f6af85a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes hipóteses:\n\nI. Cancelamento da naturalização por sentença judicial, ainda que não transitada em julgado.\n\nII. Incapacidade civil absoluta.\n\nIII. Recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5o, VIII, da Constituição Federal brasileira.\n\nIV. Improbidade administrativa, nos termos do art. 37, § 4o, da Constituição Federal brasileira.\n\nDe acordo com a Constituição Federal brasileira, a perda de direitos políticos ocorrerá APENAS nas hipóteses indicadas em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e IV. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "14a62b59de5ad9e165bbf96ae3e47c816250b66ea09c6c34c90d5b1cb2089fc8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nI. direito civil.\n\nII. direito agrário.\n\nIII. direito processual.\n\nIV. direito tributário.\n\nV. direito financeiro.\n\nVI. direito penitenciário.\n\nVII. direito do trabalho.\n\nCompete privativamente à União legislar APENAS sobre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e VII."
+    },
+    {
+     "letra": "B",
+     "texto": "I, III, IV e VI."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III, IV e V."
+    },
+    {
+     "letra": "D",
+     "texto": "I, IV, V e VI."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III, VI e VII. MPEMA-An. Min.-Processual/Direito-C03 5"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "7ca3d9ece2918f6b705927163fac675f8a7d85b6d27f0d44b8394ac4050eb78a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ano de 2012, o IBGE apontou que o Estado do Maranhão possuía mais de 6 milhões de habitantes. Entre as cidades com maior número de habitantes está Imperatriz (205.063) e entre as cidades com menor número está São Félix de Balsas (4.636). Nestes dois casos, de acordo com a Constituição Federal brasileira, para a composição das Câmaras Municipais, será observado o limite máximo, respectivamente, de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "19 e 11 Vereadores."
+    },
+    {
+     "letra": "B",
+     "texto": "21 e 9 Vereadores."
+    },
+    {
+     "letra": "C",
+     "texto": "23 e 13 Vereadores."
+    },
+    {
+     "letra": "D",
+     "texto": "25 e 15 Vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "27 e 17 Vereadores. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "4e128451a87b0efdeb78ad9e6a823c2e9379d73171c467041b5931269a956a8d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes condutas:\n\nConduta A: avaliar periodicamente a funcionalidade do Sistema Tributário Nacional, em sua estrutura e seus componentes, e o desempenho das administrações tributárias da União, dos Estados e do Distrito Federal e dos Municípios.\n\nConduta B: aprovar, por maioria absoluta e por voto secreto, a exoneração, de ofício, do Procurador-Geral da República antes do término de seu mandato.\n\nConduta C: autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País, quando a ausência exceder a quinze dias.\n\nConduta D: escolher dois terços dos membros do Tribunal de Contas da União.\n\nCompete privativamente ao Senado Federal, as condutas indicadas APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A, B e C."
+    },
+    {
+     "letra": "B",
+     "texto": "B, C e D."
+    },
+    {
+     "letra": "C",
+     "texto": "B e D."
+    },
+    {
+     "letra": "D",
+     "texto": "A e C."
+    },
+    {
+     "letra": "E",
+     "texto": "A e B. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d50beb9da19ce6e0da4453a33d7c40dcd36c3e83ef44d4fa26bf60f73eb9722f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a Constituição Federal brasileira, no tocante às reuniões é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A sessão legislativa só poderá ser interrompida para posterior aprovação do projeto de lei de diretrizes orçamentárias."
+    },
+    {
+     "letra": "B",
+     "texto": "O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 28 de fevereiro a 21 de julho e de 1o de agosto a 23 de dezembro."
+    },
+    {
+     "letra": "C",
+     "texto": "A Câmara dos Deputados e o Senado Federal reunir-se-ão em sessão conjunta para, dentre outros assuntos, conhecer do veto e sobre ele deliberar."
+    },
+    {
+     "letra": "D",
+     "texto": "Cada uma das Casas reunir-se-á em sessões preparatórias para eleição das respectivas Mesas, para mandato de um ano, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente."
+    },
+    {
+     "letra": "E",
+     "texto": "A Mesa do Congresso Nacional será presidida pelo Presidente da Câmara dos Deputados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "3b5494eb97363cf1b7e1e7785b7e34aff4953aeab829060d9b843600474274a1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Conselho da República é órgão superior de consulta do Presidente da República, e dele participam, dentre outros, seis cidadãos brasileiros natos, com mais de trinta e cinco anos de idade, sendo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de dois anos, permitida a recondução."
+    },
+    {
+     "letra": "B",
+     "texto": "dois nomeados pelo Presidente da República, dois eleitos pelo Senado Federal e dois eleitos pela Câmara dos Deputados, todos com mandato de três anos, vedada a recondução."
+    },
+    {
+     "letra": "C",
+     "texto": "três eleitos pelo Senado Federal e três eleitos pela Câmara dos Deputados, todos com mandato de três anos, vedada a recondução."
+    },
+    {
+     "letra": "D",
+     "texto": "três eleitos pelo Senado Federal e três eleitos pela Câmara dos Deputados, todos com mandato de dois anos, permitida a recondução."
+    },
+    {
+     "letra": "E",
+     "texto": "três nomeados pelo Presidente da República e três eleitos pelo Senado Federal, todos com mandato de dois anos, permitida a recondução. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "64c08e366b0fa7498f714fdae7d70f65d20d2ef80bca4a2f25f9d1cc41c2606f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Constituição Federal brasileira, NÃO compete ao Conselho de Defesa Nacional",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "propor os critérios e condições de utilização de áreas indispensáveis à segurança do território nacional."
+    },
+    {
+     "letra": "B",
+     "texto": "opinar nas hipóteses de declaração de guerra e de celebração da paz, nos termos da Constituição Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "opinar sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal."
+    },
+    {
+     "letra": "D",
+     "texto": "pronunciar-se sobre as questões relevantes para a estabilidade das instituições democráticas."
+    },
+    {
+     "letra": "E",
+     "texto": "estudar, propor e acompanhar o desenvolvimento de iniciativas necessárias a garantir a independência nacional e a defesa do Estado democrático. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "87f5c5c51b27b5cd1855aaeef9d1d772d4ec3c8c852f9c9d14b27265ba051960",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte situação hipotética: O Tribunal de Justiça Militar do Estado A possui vinte e três julgadores. O Tribunal Regional do Trabalho B possui cem julgadores. O Tribunal Regional Federal C possui duzentos julgadores e o Tribunal de Justiça D possui centro e vinte julgadores. De acordo com a Constituição Federal brasileira, poderão constituir órgão especial, apenas os Tribunais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A e D, com o mínimo de sete membros."
+    },
+    {
+     "letra": "B",
+     "texto": "A e B, com o mínimo de onze membros."
+    },
+    {
+     "letra": "C",
+     "texto": "A, C e D, com o mínimo de sete membros."
+    },
+    {
+     "letra": "D",
+     "texto": "B, C e D, com o mínimo de onze membros."
+    },
+    {
+     "letra": "E",
+     "texto": "B e C, com o mínimo de quinze membros. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28611-prova-gabarito-fundacao-carlos-chagas-2013-28611-q29.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28611-prova-gabarito-fundacao-carlos-chagas-2013-28611-q29-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28611-prova-gabarito-fundacao-carlos-chagas-2013-28611-q29-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28611-prova-gabarito-fundacao-carlos-chagas-2013-28611-q29-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28611-prova-gabarito-fundacao-carlos-chagas-2013-28611-q29-5.png"
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "16ffcee4f91a7c977e7c17daa8f7d77fc12782f980b7bb9fcc9bd19afe4344f2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes assertivas:\n\nI. Atos administrativos normativos são aqueles que contêm um comando geral do Executivo visando ao cumprimento de uma lei. Exemplo: regimento.\n\nII. Atos administrativos ordinatórios são os que visam a disciplinar o funcionamento da Administração e a conduta funcional de seus agentes. São exemplos os avisos.\n\nIII. Atos administrativos enunciativos são aqueles em que a Administração se limita a certificar ou a atestar um fato, ou emitir uma opinião sobre determinado assunto, constantes de registros, processos e arquivos públicos.\n\nSobre atos administrativos está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "437fd51a1459e8ec24894722b1ed17e27c4f8d0c200900f451dbb8b331585048",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": "(B) é composto por membros nomeados pelo Presidente da República após aprovada a escolha pela maioria absoluta do Congresso Nacional.\n\n(C) é composto por um número maior de membros do Ministério Público da União do que de membros do Ministério Público dos Estados.\n\n(D) deverá zelar pela autonomia funcional e administrativa do Ministério Público, sendo vedada a expedição de atos regulamentares, inclusive no âmbito de sua competência, mas poderá recomendar providências.\n\n(E) não possui em sua composição advogados, tratando-se de órgão administrativo exclusivo do Ministério Público. _________________________________________________________",
+   "enunciado": "Nos termos da Lei no 8.112/90, detectada a qualquer tempo a acumulação ilegal de cargos, empregos ou funções públicas, a autoridade competente notificará o servidor, por intermédio de sua chefia imediata, para apresentar opção em determinado prazo, contado da data da ciência e, na hipótese de omissão, adotará procedimento sumário para a sua apuração e regularização imediata. O prazo a que se refere o enunciado é improrrogável de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dez dias."
+    },
+    {
+     "letra": "B",
+     "texto": "quinze dias."
+    },
+    {
+     "letra": "C",
+     "texto": "vinte dias."
+    },
+    {
+     "letra": "D",
+     "texto": "trinta dias."
+    },
+    {
+     "letra": "E",
+     "texto": "cinco dias. MPEMA-An. Min.-Processual/Direito-C03"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "1b5af9bdca29bb95a28cd59797dcebcbb0e3737c0328c56eb9724764d2902927",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos termos da Lei no 8.666/93, o contratado é responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato. A inadimplência do contratado não transfere à Administração Pública a responsabilidade pelo pagamento de tais encargos, exceto em uma hipótese, na qual a Administração responderá solidariamente com o contratado. A exceção refere-se aos encargos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "administrativos."
+    },
+    {
+     "letra": "B",
+     "texto": "trabalhistas."
+    },
+    {
+     "letra": "C",
+     "texto": "fiscais."
+    },
+    {
+     "letra": "D",
+     "texto": "comerciais."
+    },
+    {
+     "letra": "E",
+     "texto": "previdenciários."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "7da432607d9734cd0bf9a979e2a542f4e551e8b907ac8ac532f8dd0510e9430f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos termos da Lei no 8.666/93, para a compra ou locação de imóvel destinado ao atendimento das finalidades precípuas da Administração Pública, cujas necessidades de instalação e localização condicionem a sua escolha, desde que o preço seja compatível com o valor de mercado, segundo avaliação prévia, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inexigível a licitação."
+    },
+    {
+     "letra": "B",
+     "texto": "obrigatória a licitação na modalidade leilão."
+    },
+    {
+     "letra": "C",
+     "texto": "dispensável a licitação."
+    },
+    {
+     "letra": "D",
+     "texto": "obrigatória a licitação na modalidade convite."
+    },
+    {
+     "letra": "E",
+     "texto": "obrigatória a licitação na modalidade pregão."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "29c849237875e8996b7b1e2f958be5ccb95ec8c52ea11053c5e2b256566fefb3",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a Lei no 9.784/99, que trata do processo administrativo no âmbito da Administração Pública Federal, inexistindo disposição específica, os atos do órgão ou autoridade responsável pelo processo e dos administrados que dele participem devem ser praticados no prazo de cinco dias, salvo motivo de força maior. Referido prazo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser dilatado até o dobro, mediante comprovada justificação."
+    },
+    {
+     "letra": "B",
+     "texto": "não pode ser dilatado."
+    },
+    {
+     "letra": "C",
+     "texto": "pode ser estendido por mais quinze dias, desde que comprovadamente justificado."
+    },
+    {
+     "letra": "D",
+     "texto": "pode ser dilatado por até três dias, independentemente de justificação."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser estendido para até trinta dias em situações absolutamente excepcionais, comprovadamente justificadas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "e7cc7ea97255b05f18f58c80f83d8c1eb1f8fca98c97937bc5d566b18108ca32",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinado órgão administrativo e seu titular, ao constatarem a inexistência de impedimento legal, delegaram parte da sua competência a outros órgãos e titulares, mesmo não lhes sendo hierarquicamente subordinados, assim o fazendo por ser conveniente, em razão de circunstâncias de índole técnica. A propósito do tema e nos termos da Lei no 9.784/99, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Lei no 9.784/99 não autoriza delegação em razão de circunstâncias de índole técnica, mas apenas de índole jurídica."
+    },
+    {
+     "letra": "B",
+     "texto": "É possível a delegação em questão, por estar autorizada pela Lei no 9.784/99."
+    },
+    {
+     "letra": "C",
+     "texto": "Não é cabível a delegação, vez que a competência é sempre irrenunciável."
+    },
+    {
+     "letra": "D",
+     "texto": "A Lei no 9.784/99 não autoriza delegação em razão de circunstâncias de índole técnica, mas apenas de índole territorial."
+    },
+    {
+     "letra": "E",
+     "texto": "A delegação em questão não é possível, vez que não se aplica a órgãos e titulares que não sejam hierarquicamente subordinados ao delegante."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a74196df47af7c87b69efa9eb6584637d2784a052337dea3f9315c2d3d2f3ba2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Paulo foi condenado, pela Justiça Estadual do Maranhão, por ato de improbidade administrativa, tendo-lhe sido aplicadas as sanções de ressarcimento integral do dano, perda da função pública, suspensão dos direitos políticos e multa civil de duas vezes o valor do dano. Em razão da condenação, Paulo ingressou com recurso ao Tribunal de Justiça do Estado, o qual aguarda julgamento. Nos termos da Lei no 8.429/92, só se efetivam com o trânsito em julgado da sentença condenatória",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a multa civil, o ressarcimento integral do dano e a perda da função pública."
+    },
+    {
+     "letra": "B",
+     "texto": "a perda da função pública e o ressarcimento integral do dano."
+    },
+    {
+     "letra": "C",
+     "texto": "a perda da função pública e a multa civil."
+    },
+    {
+     "letra": "D",
+     "texto": "a suspensão dos direitos políticos e a multa civil."
+    },
+    {
+     "letra": "E",
+     "texto": "a suspensão dos direitos políticos e a perda da função pública. MPEMA-An. Min.-Processual/Direito-C03"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "00704c0f5c3c11b28f051e129c333a12d3a43fddcb738809a616171d7109bf0a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Francisco, servidor público estadual, representou ao Ministério Público contra seu colega de serviço público, Flávio, também servidor público estadual, alegando ter este cometido ato de improbidade administrativa causador de prejuízo ao erário. No entanto, Francisco agiu dessa forma apenas para prejudicar Flávio, pois sabia de sua inocência. Nos termos da Lei no 8.429/92, a conduta de Francisco constitui",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "crime sujeito à pena de reclusão e, além da sanção penal, Francisco também está sujeito a indenizar Flávio pelos danos materiais, morais ou à imagem que houver provocado."
+    },
+    {
+     "letra": "B",
+     "texto": "crime sujeito à pena de reclusão, não sendo cabível, na espécie, indenização por eventuais danos causados."
+    },
+    {
+     "letra": "C",
+     "texto": "crime sujeito à pena de detenção e, além da sanção penal, Francisco também está sujeito a indenizar Flávio pelos danos materiais, morais ou à imagem que houver provocado."
+    },
+    {
+     "letra": "D",
+     "texto": "crime sujeito à pena de detenção, não sendo cabível, na espécie, indenização por eventuais danos causados."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas ilícito administrativo sujeito à pena de advertência, sem prejuízo da indenização pelos danos materiais, morais ou à imagem que houver provocado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "dc68040d209c2a4da9c2d7e8f1cacfcd7144b06e7232728f1ae98c61c66b3412",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": "(B) é composto por membros nomeados pelo Presidente da República após aprovada a escolha pela maioria absoluta do Congresso Nacional.\n\n(C) é composto por um número maior de membros do Ministério Público da União do que de membros do Ministério Público dos Estados.\n\n(D) deverá zelar pela autonomia funcional e administrativa do Ministério Público, sendo vedada a expedição de atos regulamentares, inclusive no âmbito de sua competência, mas poderá recomendar providências.\n\n(E) não possui em sua composição advogados, tratando-se de órgão administrativo exclusivo do Ministério Público. _________________________________________________________",
+   "enunciado": "No procedimento da ação de improbidade administrativa, o requerido tem a oportunidade de manifestar-se por escrito, trazendo seus argumentos de defesa, antes que a petição inicial seja recebida pelo juiz e, se acolhida a manifestação do requerido, a ação poderá ser extinta de plano, isto é, não haverá o recebimento da inicial. Nos termos da Lei no 8.429/92, a assertiva em questão está",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "incorreta, pois a manifestação do requerido, antes do recebimento da inicial, jamais terá o condão de impedir a continuidade do processo."
+    },
+    {
+     "letra": "B",
+     "texto": "correta, pois existe a fase de notificação do requerido para manifestar-se por escrito antes de o juiz proferir decisão acerca do recebimento da inicial."
+    },
+    {
+     "letra": "C",
+     "texto": "correta, no entanto, a manifestação do requerido não será por escrito, mas sim, oralmente, em audiência de justificação."
+    },
+    {
+     "letra": "D",
+     "texto": "incorreta, pois inexiste essa oportunidade de “defesa” do requerido antes do recebimento da inicial."
+    },
+    {
+     "letra": "E",
+     "texto": "incorreta, porque o juiz só pode extinguir o processo depois de ouvido o autor em réplica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "d8606a5a447256a84790b0702142a5bb6097a97ee0c76583264f6dda4c814a59",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": "Direito Civil",
+   "enunciado": "Nos termos preconizados pelo Código Civil brasileiro, quando a lei dispuser que determinado ato é anulável, sem estabelecer prazo para pleitear-se a anulação, será este, a contar da data da conclusão do ato, de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 ano."
+    },
+    {
+     "letra": "B",
+     "texto": "2 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "3 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "4 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "5 anos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "14faf22dfa8cc5601b2bcf496b0aec10a1bb10ef23bb184bbace61dc96d260e1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Josué e Serafina foram casados durante 15 anos e tiveram apenas um filho, Téo, que completou 18 anos neste ano de 2013. Josué e Serafina resolvem se divorciar amigavelmente também neste ano de 2013 e estabelecem o pagamento de pensão alimentícia mensal por Josué em favor de Téo, que iniciou o curso de Direito em uma Universidade Particular, no valor de R$ 3.500,00. Havendo inadimplemento por parte de Josué, para cobrança das prestações vencidas, Téo deverá observar o prazo prescricional de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 ano."
+    },
+    {
+     "letra": "B",
+     "texto": "2 anos."
+    },
+    {
+     "letra": "C",
+     "texto": "3 anos."
+    },
+    {
+     "letra": "D",
+     "texto": "4 anos."
+    },
+    {
+     "letra": "E",
+     "texto": "5 anos. MPEMA-An. Min.-Processual/Direito-C03"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "48bad7990b3ad4df4ed38366bea5d60d3c971f8f86eaa82cf95fe279b8a1090c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o pagamento, no direito obrigacional, analise as seguintes assertivas:\n\nI. No caso de Imputação do Pagamento, havendo capital e juros, o pagamento imputar-se-á primeiro no capital, e depois, nos juros vencidos, salvo estipulação em contrário.\n\nII. O pagamento feito de boa-fé ao credor putativo não é válido para exonerar o devedor do débito para com o verdadeiro credor.\n\nIII. O terceiro não interessado, que paga a dívida em seu próprio nome, tem direito a reembolsar-se do que pagar, mas não se sub-roga nos direitos do credor e se pagar antes de vencida a dívida, só terá direito ao reembolso no vencimento.\n\nDe acordo com o Código Civil brasileiro, está correto o que se afirma APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "III."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "3098a69d59995de418d4c8180e5eaae111b4728873d405e1b8b822e5228741c9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Mauro e Marina namoram há cerca de cinco anos e pretendem casar-se em breve. Para tanto, após o noivado, o casal está tomando as providências necessárias preconizadas pelo Código Civil brasileiro para formalização do ato. Neste caso,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se Mauro for divorciado, o casamento com Marina não deverá ser realizado enquanto não houver sido homologada ou decidida a partilha dos bens do casal."
+    },
+    {
+     "letra": "B",
+     "texto": "a habilitação será feita pessoalmente perante o oficial do Registro Civil, com a audiência do Ministério Público, sendo necessária a homologação judicial."
+    },
+    {
+     "letra": "C",
+     "texto": "após a extração do certificado de habilitação pelo oficial do registro, a eficácia da habilitação será de 120 dias, a contar da data em que foi extraído o certificado."
+    },
+    {
+     "letra": "D",
+     "texto": "o registro do casamento religioso não se submete aos mesmos requisitos exigidos para o casamento civil."
+    },
+    {
+     "letra": "E",
+     "texto": "o casamento pode celebrar-se mediante procuração, por instrumento público ou particular, com poderes especiais. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 44,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "fb49f60ca0b7e41e7889e8c3fb429b13758dfd430a68261dfe9a97bd9d9f528b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28611)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Joaquim e Maria são casados há 3 anos e residem juntos na cidade de São Luís. Maria engravida neste ano de 2013. No curso da gravidez Joaquim descobre que Maria é adúltera e mantinha um relacionamento extraconjugal há um ano com Pedro, o vizinho do andar de baixo. Neste caso, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prova da impotência do cônjuge para gerar, à época da concepção não ilide a presunção de paternidade, prevalecendo a paternidade socioafetiva em relação à biológica."
+    },
+    {
+     "letra": "B",
+     "texto": "Joaquim tem o direito de contestar a paternidade do futuro filho, devendo observar o prazo prescricional de 3 anos após o nascimento."
+    },
+    {
+     "letra": "C",
+     "texto": "basta a confissão de Maria de que o futuro filho não é de Joaquim para exclusão da paternidade."
+    },
+    {
+     "letra": "D",
+     "texto": "no caso de contestação da paternidade do futuro filho de Maria, falecendo Joaquim, os seus eventuais herdeiros não poderão prosseguir na ação."
+    },
+    {
+     "letra": "E",
+     "texto": "não basta o adultério da mulher, ainda que confessado, para ilidir a presunção legal da paternidade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28611.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28611"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2090 @@
+{
+ "lote": "lote-519",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "5089765e0ebc8f9a1bbf6e3af133998c28ac211164b11d64a920d09d8f4bcee5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a classe Java a seguir em uma aplicação que utiliza JPA, uma API que permite fazer o mapeamento de persistência objeto/relacional:\n\npackage dao;\n\nimport javax.persistence.*;\n\npublic class ClienteDao {\n\nprivate EntityManagerFactory emf; private EntityManager em; private EntityTransaction et;\n\nprivate void iniciarTransacao() { emf = Persistence.createEntityManagerFactory(\"Exemplo\"); em = emf.createEntityManager(); et = em.getTransaction(); et.begin(); } }\n\nO parâmetro “Exemplo”, passado para o método createEntityManagerFactory da classe Persistence refere-se ao nome",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da unidade de persistência definido na tag persistence-unit contida no arquivo persistence.xml."
+    },
+    {
+     "letra": "B",
+     "texto": "do arquivo de persistência Exemplo.xml que contém as tags com os parâmetros de conexão com o banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "do banco de dados relacional ao qual a aplicação deseja se conectar."
+    },
+    {
+     "letra": "D",
+     "texto": "da tabela do banco de dados na qual os dados da aplicação serão persistidos."
+    },
+    {
+     "letra": "E",
+     "texto": "da classe que faz a conexão com o banco de dados relacional ao qual a aplicação deseja se conectar."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d1f362acbaece1532ea3bdb29b93195052257789821f1e4c2d551bcf79b6fc45",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a servlet Java a seguir presente em uma aplicação web desenvolvida em Java utilizando a IDE NetBeans e o servidor Tomcat:\n\npackage controle;\n\nimport entity.Cliente; import java.io.*; import javax.servlet.*; import javax.servlet.annotation.*; import javax.servlet.http.*;\n\n@WebServlet(name = \"Controle\", urlPatterns = {\"/Controle\"}) public class Controle extends HttpServlet { protected void processRequest(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException { int id; String nome, telefone; double renda; id = Integer.parseInt(request.getParameter(\"id_cli\")); nome = request.getParameter(\"nome_cli\"); telefone = request.getParameter(\"telefone_cli\"); renda = Double.parseDouble(request.getParameter(\"renda_cli\")); Cliente cli = new Cliente(); cli.setId(id); cli.setNome(nome); cli.setTelefone(telefone); cli.setRenda(renda); } @Override protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException { processRequest(request, response); } @Override protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException { processRequest(request, response); } }\n\nDe acordo com o código acima, pode-se concluir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os dados recebidos do formulário são encapsulados no objeto cli da classe Cliente, presente no pacote controle."
+    },
+    {
+     "letra": "B",
+     "texto": "os dados que chegam do formulário são recebidos diretamente no método processRequest, sem passar antes por nenhum outro método."
+    },
+    {
+     "letra": "C",
+     "texto": "todos os atributos da classe Cliente são do tipo String."
+    },
+    {
+     "letra": "D",
+     "texto": "id_cli, nome_cli, telefone_cli e renda_cli são nomes dos campos do formulário definidos pelo atributo name na tag input."
+    },
+    {
+     "letra": "E",
+     "texto": "a interface HttpServlet possui os métodos doPost, doGet e proccessRequest."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "67f1ae3b873bd240716a396cb7525ec93f525d1dcaaa9ddb21f0167664257752",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação web desenvolvida com Java utilizando o padrão MVC, as servlets e as classes no padrão DAO são representadas, respectivamente, nos componentes",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Controller e View."
+    },
+    {
+     "letra": "B",
+     "texto": "View e Model."
+    },
+    {
+     "letra": "C",
+     "texto": "Controller e Model."
+    },
+    {
+     "letra": "D",
+     "texto": "Model e Controller."
+    },
+    {
+     "letra": "E",
+     "texto": "View e Controller."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "60d617170e09517b88d31dc3011ced104785920af1d6725b01af440f6f042d58",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma servlet Java de uma aplicação há o seguinte fragmento de código:\n\nrequest.setAttribute(\"mensagem\", \"Não há clientes cadastrados com esse nome\"); RequestDispatcher disp = request.getRequestDispatcher(\"mensagens.jsp\"); disp.forward(request, response);\n\nPara receber e exibir o conteúdo da variável de requisição \"mensagem\" na página mensagens.jsp utilizam-se:\n\nI. ${mensagem}\n\nII. <% String mensagem=(String) request.getAttribute(\"mensagem\");\n\nout.print(mensagem);%>\n\nIII. <%out.print(request.getAttribute(\"mensagem\"));%>\n\nIV. <%=request.getAttribute(\"mensagem\")%>\n\nEstá correto que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a9a122a408f49baf50d97bf2a7ed04d16cc900b31274b8f4b7e88d9991eac31c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 46 e 47, considere as infomações abaixo.\n\nUma aplicação web que contém uma página HTML com o formulário a seguir:\n\n<form method=\"post\" action=\"Controle001\" name=\"frm\" onsubmit =\"javascript:return validar();\"> <p> <label> Id <input type=\"text\" name=\"id\"/> </label> </p> <p> <label> Renda <input type=\"text\" name=\"renda\"/> </label> </p> <p> <input type=\"submit\" value=\"Salvar\"/> </p> </form>\n\nNa mesma aplicação há um arquivo JavaScript externo ligado corretamente à página que contém o formulário. Considere que nesse arquivo tenha a seguinte função:\n\nfunction validar(){ var id=document.frm.id.value; var renda=document.frm.renda.value; var eId=/^\\d+$/; var eRenda=/^[+-]?((\\d+|\\d{1,3}(\\,\\d{3})+)(\\.\\d*)?|\\.\\d+)$/; if(eId.test(id)==true) { if(eRenda.test(renda)==true) { return true; } else { alert('O valor do ID digitado é inválido'); document.frm.renda.focus(); return false; } } else { alert('O valor da renda digitada é inválido'); document.frm.id.focus(); return false; } }\n\nConsidere a execução da aplicação em um ambiente ideal em que o navegador está com as configurações padrão, permitindo a execução de código JavaScript.",
+   "enunciado": "Analise o fragmento de código a seguir:\n\n<h:selectOneMenu id=“descricoes” value=“#{descricaoBean.descricoes}”> <f:selectItem id=“item1” itemLabel=“Notícias” itemValue=“1” /> <f:selectItem id=“item2” itemLabel=“Musicas” itemValue=“2” /> <f:selectItem id=“item3” itemLabel=“Esportes” itemValue=“3” /> </h:selectOneMenu>\n\nTrata-se de um fragmento de uma página web que utiliza as tags HTML do framework",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "JSTL."
+    },
+    {
+     "letra": "B",
+     "texto": "jBPM."
+    },
+    {
+     "letra": "C",
+     "texto": "JSP."
+    },
+    {
+     "letra": "D",
+     "texto": "XSLT."
+    },
+    {
+     "letra": "E",
+     "texto": "JSF."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "636e878430ed0ab6e7560992d7c6b1e4e341fada5c151f57ff03a8d05e3976a7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "jBPM é um sistema de gerenciamento de processos de negócios que permite executar os processos de negócio utilizando a especificação BPMN. O jBPM",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "possui interligação nativa com web services, mas não possui integração nativa com o Hibernate."
+    },
+    {
+     "letra": "B",
+     "texto": "aborda a modelagem de processos através de uma linguagem própria, facilitando o desenvolvimento de processos que envolvem cumprimento de tarefas e tomada de decisões."
+    },
+    {
+     "letra": "C",
+     "texto": "requer uma JDK versão 3 ou superior e deve ser executado exclusivamente como um serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "em sua versão 5 usa BPMN 1.0 como a linguagem para expressar os processos de negócio."
+    },
+    {
+     "letra": "E",
+     "texto": "oferece recursos de gerenciamento de processos de negócio de uma forma que somente os usuários de negócios entendem."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "f4a988c87cbec417fd7c2982327e0bdc40f0e88a833053d2f6168c9f2623076f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao armazenamento dos documentos institucionais não-digitais e digitais, segundo o MoReq-Jus versão 1.0, analise:\n\nI. As instalações de armazenamento (depósitos, arquivos, computadores) devem prever limitação de acesso aos documentos, como, por exemplo, controle das áreas de armazenamento e sistemas de detecção de entradas não-autorizadas.\n\nII. Fatores como tipo de suporte, peso, grau de contaminação do documento e do ambiente, temperatura e umidade influenciarão na adequação das condições de armazenamento.\n\nIII. O uso mais ou menos frequente dos documentos deve ser considerado na seleção das opções de armazenamento.\n\nIV. Além do custo dos dispositivos de armazenamento, deve ser considerado o dos equipamentos para sua manipulação e de software de controle.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "72278f3575fcad4cc5b3844d5f3a91ef5af8d76f364d00d8f54b0290d55c87ce",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema de gestão de documentos deve prever controles de acesso e procedimentos de segurança que garantam a confidencialidade, a integridade, a disponibilidade e a autenticidade dos documentos. Com relação aos procedimentos de segurança, do MoReq-Jus versão 1.0, pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o controle de acesso deve garantir a exibição dos documentos, criptografados ou não, e dos metadados a todos os usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "problemas de segurança são resolvidos apenas com tecnologia e devem estar previstos na Política de Segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "a trilha de auditoria deve registrar o movimento e a utilização dos documentos institucionais dentro de um GestãoDoc, informando quem operou, a data, a hora e as ações tomadas."
+    },
+    {
+     "letra": "D",
+     "texto": "o monitoramento e mapeamento das permissões de acesso não são um processo contínuo nos sistemas de gestão de documentos, mas devem ser feitos pelo menos duas vezes ao ano."
+    },
+    {
+     "letra": "E",
+     "texto": "a área reservada à instalação do GestãoDoc deverá ser restrita e com controle de acesso lógico, com o objetivo de controlar o acesso às informações."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "b34a6291d9a6185d1d874c4af1dc7473ef06fc928bccfff63469dd54a565d1dd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os 3 elementos básicos que mantém a arquitetura de implementação dos web services são descritos abaixo.\n\nI. Protocolo de comunicação baseado em XML para permitir que os aplicativos troquem informações. É um padrão W3C, projetado para se comunicar via internet, independente de plataforma e de linguagem que permite contornar firewalls e acessar um web service.\n\nII. Linguagem baseada em XML e padronizada pela W3C que é utilizada para localizar e descrever web services.\n\nIII. Serviço de diretório, em que as empresas podem se registrar e procurar web services. É um diretório para armazenar informações sobre os web services.\n\nA associação correta entre o elemento e a sua descrição é:\n\nI II III",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SOAP WSDL REST"
+    },
+    {
+     "letra": "B",
+     "texto": "HTTP SOAP WSDL"
+    },
+    {
+     "letra": "C",
+     "texto": "RPC REST WSDL"
+    },
+    {
+     "letra": "D",
+     "texto": "SOAP WSDL UDDI"
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "6936cbaf1b96b307c2d7f81700a570e5f9b29fa4f2c1645d1af4a44320a2c921",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NÃO é uma função descrita pela ITIL v3:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Central de Serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "Gerenciamento Técnico."
+    },
+    {
+     "letra": "C",
+     "texto": "Gerenciamento de Operações de TI."
+    },
+    {
+     "letra": "D",
+     "texto": "Gerenciamento de Aplicativo."
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciamento de Conhecimento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "25c2dde99aaf454361b18255bd0b4d1cbb292db3ec8c5b0044b569f9603a1391",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A publicação Desenho de Serviço da ITIL v3 define uma abordagem para implantação de novos serviços ou serviços modificados. O Pacote de Desenho de Serviço define quais serviços deverão ser colocados em produção através dos componentes denominados Pacotes de Serviço. Os Pacotes de Serviço descrevem o que deve entrar em produção, mas não especificam como. Existem algumas abordagens que podem ser utilizadas para colocar um Serviço de TI em produção. Uma dessas abordagens permite colocar serviços novos ou modificados em produção de uma única vez, como por exemplo, substituição de servidores devido ao término de contrato de leasing.\n\nA abordagem citada no texto é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Push and Pull."
+    },
+    {
+     "letra": "B",
+     "texto": "Big Bang."
+    },
+    {
+     "letra": "C",
+     "texto": "Phased."
+    },
+    {
+     "letra": "D",
+     "texto": "Automatized."
+    },
+    {
+     "letra": "E",
+     "texto": "Manual."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "caafe6d0daa78eb0bb8c30baff12c7327a31f797351398030ea8d3d8ae156aaf",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A publicação Transição de Serviço da ITIL v3 descreve a existência de uma ou mais localidades em que as versões definitivas e autorizadas de todos os itens de configuração de software são armazenadas de maneira segura. Essa localidade também pode conter itens de configuração associados, como licenças e documentação. É uma área única de armazenamento lógico (mesmo que existam diversas localidades) controlada pelo Gerenciamento de Configuração e Ativo de Serviço.\n\nO texto descreve a área conhecida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sobressalentes definitivos."
+    },
+    {
+     "letra": "B",
+     "texto": "Sistema de Gerenciamento de Configuração."
+    },
+    {
+     "letra": "C",
+     "texto": "Base de Conhecimento."
+    },
+    {
+     "letra": "D",
+     "texto": "Biblioteca de Mídia Definitiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Depósito de Conhecimento."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d0fcfbf31c79ff29fa9a8b7d39e66be8b2307280fbf66877a32677c6fe84e94a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28600)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos conceitos presentes na publicação Operação de Serviço da ITIL v3, considere:\n\nI. Solução de contorno é uma solução para reduzir ou eliminar o impacto de um incidente ou problema para o qual a resolução completa ainda não está disponível.\n\nII. Erro Conhecido é um problema para o qual já existe causa raiz identificada e solução documentada.\n\nIII. Incidente é uma interrupção não planejada ou redução na qualidade de um serviço de TI.\n\nIV. Evento é um alerta de notificação criado por qualquer Serviço de TI, Item de Configuração ou Ferramenta de Monitoração.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28600.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28600"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28600-prova-gabarito-fundacao-carlos-chagas-2013-28600-q60.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28600-prova-gabarito-fundacao-carlos-chagas-2013-28600-q60-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28600-prova-gabarito-fundacao-carlos-chagas-2013-28600-q60-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28600-prova-gabarito-fundacao-carlos-chagas-2013-28600-q60-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28600-prova-gabarito-fundacao-carlos-chagas-2013-28600-q60-5.png"
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a25b8a3073a917287a06e9c4e5b3a4d098fff5ccca46556c1f1aa25c0677e129",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentro da Teoria Geral da Administração, a função de Planejamento refere-se, especificamente, às decisões sobre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a divisão da autoridade, responsabilidades e recursos."
+    },
+    {
+     "letra": "B",
+     "texto": "a execução de planos, sendo a direção, a coordenação e a autogestão suas possíveis estratégias."
+    },
+    {
+     "letra": "C",
+     "texto": "o ordenamento das partes de um todo."
+    },
+    {
+     "letra": "D",
+     "texto": "os objetivos e os recursos necessários para sua consecução."
+    },
+    {
+     "letra": "E",
+     "texto": "assegurar a realização dos objetivos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "1558700033df17cf4ea0a3833c04a5b0a3d743909f14617adb6f14c95587f190",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentro da Teoria Geral da Administração, em nossos dias, há um debate sobre a denominação de uma das funções administrativas. Sugere-se que a consagrada função de Direção seja renomeada como função de Execução. A justificativa para essa alteração é que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na Teoria Clássica propunha-se a divisão clara entre administradores e executores, divisão que é relativizada em nossos dias."
+    },
+    {
+     "letra": "B",
+     "texto": "se formou um consenso dentro dos estudos da Teoria da Administração que a função diretiva nunca foi relevante para a gestão de uma empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "o conceito de Execução é mais restritivo, menos abrangente e, portanto, mais preciso que o conceito de Direção."
+    },
+    {
+     "letra": "D",
+     "texto": "se percebeu que estratégias como coordenação, liderança e autodeterminação perderam espaço nos processos gestores contemporâneos."
+    },
+    {
+     "letra": "E",
+     "texto": "o enfraquecimento dos conceitos de autogestão e participação, que pressupunham a função diretiva, fez emergir a abordagem da Execução. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "20c866cbf62fc7de76f55e300a7c1b45de0463768c3f9db7d5c0e0d80c1cb930",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma característica exclusiva do modelo teórico de Administração Pública de tipo gerencial é mais bem apresentada em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a forte sobreposição entre a esfera pública e a esfera privada."
+    },
+    {
+     "letra": "B",
+     "texto": "os sistemas de gestão e controle centrados em resultados e não mais em procedimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "a codificação das atividades, estruturas e procedimentos em regras, visando à previsibilidade e à segurança jurídica nas decisões administrativas."
+    },
+    {
+     "letra": "D",
+     "texto": "os cargos públicos são providos por uma nobreza prebendária."
+    },
+    {
+     "letra": "E",
+     "texto": "uma cadeia de comando longa e clara, em que as decisões obedecem a uma lógica de hierarquia administrativa prescrita em regulamentos expressos, com reduzida autonomia do administrador. MPEMA-An. Min.-Administrador-B02 5"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "287799f10ef6c437cbf196df389b052a0b411665a6f5bb881a71d3ada214d52d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Seguem duas afirmações ligadas pelo conectivo explicativo “porque”:\n\nA “gestão pública empreendedora” é caracterizada como sendo uma gestão voltada para resultados\n\nPORQUE\n\nno Brasil, a persistente dificuldade do Estado em assegurar os direitos civis e sociais básicos, muito provavelmente, contribui para a forte desigualdade social e a exclusão que ainda marcam nossa sociedade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As duas afirmações são verdadeiras e a segunda justifica a primeira."
+    },
+    {
+     "letra": "B",
+     "texto": "As duas afirmações são verdadeiras e a segunda não justifica a primeira."
+    },
+    {
+     "letra": "C",
+     "texto": "A primeira afirmação é verdadeira e a segunda é falsa."
+    },
+    {
+     "letra": "D",
+     "texto": "A primeira afirmação é falsa e a segunda é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "As duas afirmações são falsas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "65103d84cb35d108a1e32e4e587e5750ad30679f77825bad5704272e0b383dcd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A chamada “administração do estoque agregado” envolve uma série de variáveis, EXCETO",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fluxos e tipos de estoques necessários."
+    },
+    {
+     "letra": "B",
+     "texto": "padrões de suprimento e demanda."
+    },
+    {
+     "letra": "C",
+     "texto": "funções desempenhadas pelo estoque."
+    },
+    {
+     "letra": "D",
+     "texto": "custos associados aos estoques."
+    },
+    {
+     "letra": "E",
+     "texto": "nível de estoque de itens finais. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "b3d25f37239ac5182b736654c3472de58afa6470cb1910c32ab8378557574d24",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A gestão de pessoal no Brasil pode ser dividida em cinco fases evolutivas, dispostas aqui em ordem alfabética: Administrativa, Contábil, Estratégica, Legal e Tecnicista. A tabela abaixo lista estas cinco fases e cinco características relacionadas a elas.\n\nFase Características\n1. Administrativa\nI. Aparecimento da função de chefe de pessoal.\nII. Também conhecida como “fase sindicalista”; busca a mudança de ênfase da gestão de pessoal, de procedimentos burocráticos e meramente operacionais para as responsabilidades de ordem mais humanística, voltadas para os indivíduos e suas relações.\n2. Contábil\nIII. Fase atual; marca a passagem do cargo de Gestão de RH da posição gerencial para o seu reconhecimento como diretoria, deixando o nível tático.\n3. Estratégica\nIV. A função de Recursos Humanos é alçada ao status de gerência; a área de RH passa a operacionalizar serviços como os de treinamento, recrutamento e seleção, cargos e salários etc.\n4. Legal\n5. Tecnicista\nV. Primeira fase; focada na relação entre contratação de pessoal e custos da organização.\n\nA alternativa que apresenta a correspondência correta entre cada uma das fases e suas características é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1-I; 2-IV; 3-II; 4-V; 5-III."
+    },
+    {
+     "letra": "B",
+     "texto": "1-V; 2-III; 3-I; 4-IV; 5-II."
+    },
+    {
+     "letra": "C",
+     "texto": "1-II; 2-V; 3-III; 4-I; 5-IV."
+    },
+    {
+     "letra": "D",
+     "texto": "1-III; 2-I; 3-IV; 4-II; 5-V."
+    },
+    {
+     "letra": "E",
+     "texto": "1-IV; 2-II; 3-V; 4-III; 5-I."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "24eded1542fb1c08684486123a418d76b5181040c9c0a56bb6507731b5c14e30",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No tocante à problemática da “qualidade na administração pública” no Brasil, considere as afirmações abaixo.\n\nI. Sua discussão está bastante enraizada no contexto de reforma do Estado brasileiro de meados dos anos 90.\n\nII. Toma por princípio a necessidade de separação entre metas de “qualidade” e de “participação” (dos servidores), pois entende que a busca simultânea destes dois objetivos levaria à dispersão de recursos e reduziria a consecução de resultados, no tocante aos ganhos de qualidade.\n\nIII. Traz como um de seus sustentáculos a definição de indicadores de desempenho para avaliação de resultados e de níveis de satisfação dos clientes internos e externos.\n\nIV. Relaciona-se com a busca da mudança de uma cultura administrativa de acento burocrático para uma cultura com orientação gerencial.\n\nEstá correto o que se afirma APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e IV. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "2a05ca9f86bc141a25a663aae5f01c01daa1a1ae857914e96ce04c12d1cefe04",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma importante diferença entre a administração pública e a administração privada é que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a finalidade principal das atividades de caráter privado é a sobrevivência em um ambiente de alta competitividade, enquanto os objetivos da atividade pública é a geração de um excedente público a ser distribuído de forma democrática entre os cidadãos."
+    },
+    {
+     "letra": "B",
+     "texto": "a preocupação em satisfazer o cliente no setor público deve estar alicerçada no interesse, enquanto no setor privado ela está baseada no dever."
+    },
+    {
+     "letra": "C",
+     "texto": "o cliente do setor privado remunera indiretamente a organização, pagando pelo bem ou serviço adquirido; o cliente atendido pelo setor público, paga diretamente pelos serviços através dos impostos, que mantêm total simetria de valor com os serviços adquiridos."
+    },
+    {
+     "letra": "D",
+     "texto": "os regimes de mercado em cada uma das esferas são distintos, predominando a livre-concorrência no setor público, ao passo que o setor privado assiste a uma forte oligopolização."
+    },
+    {
+     "letra": "E",
+     "texto": "as políticas que buscam “qualidade” no setor privado, em geral, referem-se a metas de competitividade no sentido da obtenção, manutenção e expansão de mercado; ao passo que no setor público, a meta é a busca da excelência no atendimento a todos os cidadãos, ao menor custo possível. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "3c84235bb47ac89e04129054466457d91bff8f8834be39d0e7f4d0f333b80d24",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conceito de “compensação” refere-se à recompensa que cada indivíduo recebe como retorno pela execução de tarefas organizacionais. Dentre as compensações descritas abaixo, a única que apresenta uma compensação financeira direta é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "hora extra."
+    },
+    {
+     "letra": "B",
+     "texto": "estabilidade no emprego."
+    },
+    {
+     "letra": "C",
+     "texto": "gorjeta."
+    },
+    {
+     "letra": "D",
+     "texto": "comissão."
+    },
+    {
+     "letra": "E",
+     "texto": "gratificação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "b08d5028a3db1252f2fd327d2faab30ac73be5938168cd35b300f0386afb57cf",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As práticas de gestão de pessoas perdem sentido se não levarmos em conta o contexto em que são engendradas. Assinale a alternativa que apresenta uma macrotendência contemporânea, que afeta diretamente os processos de seleção de pessoas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A redução da demanda por conhecimentos, uma vez que o avanço científico e tecnológico relega os saberes (puros e aplicados) à condição de rápida obsolescência."
+    },
+    {
+     "letra": "B",
+     "texto": "A percepção de uma defasagem entre as crescentes exigências do mercado de trabalho e a baixa capacitação gerada a partir da educação de massa, gerando a necessidade de sua complementação."
+    },
+    {
+     "letra": "C",
+     "texto": "O crescimento da contratação direta de empregados, em detrimento da terceirização, a fim de se estabelecer um maior controle sobre a qualidade dos produtos."
+    },
+    {
+     "letra": "D",
+     "texto": "A flexibilização da responsabilidade social das empresas e do respeito ao meio ambiente, com o intuito de se reduzirem custos produtivos."
+    },
+    {
+     "letra": "E",
+     "texto": "As restrições ao prolongamento da vida produtiva por causa das pressões demográficas advindas do crescimento populacional e do aumento da expectativa de vida. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "f6b8941fd8d06d65c71f49944e7ee25970f814fad03e01ebd4cc69455d2cda61",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da noção de “cultura organizacional” é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É um modelo de pressupostos básicos assimilados por um grupo, a partir do enfrentamento de seus problemas de adaptação interna e externa, que é considerado válido por sua eficácia resolutiva."
+    },
+    {
+     "letra": "B",
+     "texto": "É composta de valores, ritos, mitos e tabus."
+    },
+    {
+     "letra": "C",
+     "texto": "Sendo o resultado de um processo lento de construção de modos de pensar e agir, e de sedimentação de valores, não pode ser modificada."
+    },
+    {
+     "letra": "D",
+     "texto": "Abarca normas informais que orientam o comportamento dos membros de uma organização e que direcionam suas ações."
+    },
+    {
+     "letra": "E",
+     "texto": "Seu entendimento pode ajudar a explicar e prever o comportamento dos colaboradores dentro de uma organização. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "bae44250cad1a244bc58c366eb5672c6dbf176ebfa33bcdc351d800ada76c5d6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do conceito de “motivação” seguem cinco afirmações que deverão ser identificadas como verdadeiras (V) ou falsas (F).\n\nI. A motivação é um processo endógeno nos indivíduos.\n\nII. Toda liderança é transacional, isto é, sempre há um processo de troca entre líder e liderado.\n\nIII. Acredita-se que a motivação pode ter conteúdos (causas) diversos, como o ganho material, o reconhecimento social e a realização pessoal.\n\nIV. Não há indícios de ligação entre a motivação e as necessidades humanas.\n\nV. Segundo a teoria de Herzberg, a atuação de um líder pode afetar apenas os fatores motivacionais, mas não os fatores higiênicos.\n\nA alternativa que apresenta a sequência correta sobre as afirmações é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F, V, F, V, F."
+    },
+    {
+     "letra": "B",
+     "texto": "V, V, V, F, F."
+    },
+    {
+     "letra": "C",
+     "texto": "F, F, V, V, V."
+    },
+    {
+     "letra": "D",
+     "texto": "V, F, F, F, V."
+    },
+    {
+     "letra": "E",
+     "texto": "V, F, V, F, F. MPEMA-An. Min.-Administrador-B02"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "6033c2820bba0c303552887e7a908cd7b4105f340be6e7e7467f0d72fa0b2f17",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o fragmento que segue:\n\n[...] a ideia de equipe advém: da necessidade histórica do homem de somar esforços para alcançar objetivos que, isoladamente, não seriam alcançados ou seriam de forma mais trabalhosa ou inadequada; e da imposição que o desenvolvimento e a complexidade do mundo moderno têm imposto ao processo de produção, gerando relações de dependência e/ou complementaridade de conhecimentos e habilidades para o alcance dos objetivos. (Piancastelli; Faria; Silveira. O Trabalho em Equipe. Texto de apoio da Unidade Didática I. Estratégia brasileirinhas e brasileirinhos saudáveis. p. 45)\n\nSobre o trabalho em equipe, pode-se concluir que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se trata de uma característica natural do homem, não sofrendo influência da cultura."
+    },
+    {
+     "letra": "B",
+     "texto": "propicia uma forma de sinergia que faz com que as partes componentes da equipe sejam maiores que o todo."
+    },
+    {
+     "letra": "C",
+     "texto": "os avanços científicos e tecnológicos impactam as formas de organização e gestão do trabalho, demandando a conformação de equipes."
+    },
+    {
+     "letra": "D",
+     "texto": "se define como um agrupamento de pessoas que se aplicam a uma tarefa ou trabalho, independentemente de seus objetivos e da interação de suas competências."
+    },
+    {
+     "letra": "E",
+     "texto": "o funcionamento de uma equipe pode apresentar diferenças significativas em função do tipo de trabalho que está sendo executado. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9f8996efa8599256821cba27747e8345e6b818bfc1d9e30b3176545d47c2fab7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tabela abaixo lista em sua primeira coluna os três níveis de planejamento organizacional: Estratégico, Operacional e Tático. Em sua segunda coluna estão elencadas seis características associadas a esses três diferentes níveis.\n\nNível de Planejamento Características\nI. Planejamento de longo prazo.\nII. Envolve cada tarefa ou atividade\n1. Estratégico isoladamente e preocupa-se com o alcance de metas específicas.\nIII. Tem por objetivo otimizar determinada área de resultado e não a empresa como um todo.\nIV. Cria condições para a adequada\n2. Operacional realização dos trabalhos diários da organização.\nV. Busca a conformação de planos concretos, dentro das unidades da organização, preocupando-se em atingir os objetivos da unidade.\nVI. Macro-orientado, abarca a organi-\n3. Tático zação como um todo.\n\nA alternativa que apresenta a correspondência correta entre cada um dos níveis e suas características é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1-II e V; 2-I e VI; 3-III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "1-I e II; 2-III e V; 3-IV e VI."
+    },
+    {
+     "letra": "C",
+     "texto": "1-III e VI; 2-I e V; 3-II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "1-I e VI; 2-II e IV; 3-III e V."
+    },
+    {
+     "letra": "E",
+     "texto": "1-III e V; 2-II e VI; 3-I e IV. MPEMA-An. Min.-Administrador-B02 7"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "7f98e4474eff62ee006e71032163b6120d917556bfa9e9a3777e0abd40efd632",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da Comunicação Interpessoal na empresa pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é a relação da empresa, exclusivamente, com seu público interno."
+    },
+    {
+     "letra": "B",
+     "texto": "se realiza através do contato, mediado ou não, entre duas ou mais pessoas que podem ter seus papéis de receptor e emissor exercidos de modo recíproco."
+    },
+    {
+     "letra": "C",
+     "texto": "é um recurso de grande importância, mas não atinge o status de recurso estratégico de gestão, pois pouco tem a ver com a coesão do funcionamento da organização."
+    },
+    {
+     "letra": "D",
+     "texto": "se realiza somente quando uma área, divisão ou unidade relaciona-se com outra para a transmissão de dados ou troca de informações."
+    },
+    {
+     "letra": "E",
+     "texto": "se utiliza apenas de canais informais de comunicação. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "18e6bc3d9cf0544b8f371c42c0d4e239d91eb93c73d9b2c81fce0e62e04f9eda",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O “fluxo de processos” ou “fluxograma” na Administração é constituído por vários elementos que o estruturam e permitem sua completa visualização. A alternativa que apresenta um desses elementos corretamente descrito é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processos − são as várias etapas de análise e tomada de decisão; são determinados para receber as entradas sugeridas, e serem executados durante o fluxo."
+    },
+    {
+     "letra": "B",
+     "texto": "Entradas − são todos os documentos externos ao projeto, necessários para a realização do processo."
+    },
+    {
+     "letra": "C",
+     "texto": "Saídas − são os documentos produzidos pelas atividades realizadas durante o processo, ainda que não possam ser consideradas o resultado da execução do processo."
+    },
+    {
+     "letra": "D",
+     "texto": "Sequência e Sentido − norteiam o fluxo, demarcando a justificativa do processo de planejamento."
+    },
+    {
+     "letra": "E",
+     "texto": "Atualizações − definem os objetivos de planejamento e seus meios de controle. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "373c3f22b5c2638bc50fb48885695b0c7a418aa79cbabb557bfe2b4ed4663b93",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se o conceito de estrutura organizacional de uma empresa, analise as afirmações abaixo.\n\nI. O processo de organizar pode ser aplicado a qualquer conjunto de recursos, constituindo um processo decisório.\n\nII. Tomando-se a administração como um processo, a estrutura organizacional possui forte relação com os inputs (dados de entrada) e com o processo de organização, propriamente dito.\n\nIII. O organograma é a representação gráfica da estrutura organizacional.\n\nIV. Um organograma traz informações sobre a divisão do trabalho dentro da organização, sobre a autoridade e a hierarquia e sobre a comunicação entre as unidades de trabalho.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e IV, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "07b874e53ff8c72aec78cab09be82743dd956c24039695eed9f4320b3fb2405d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A “comunicação” transforma-se em variável chave na gestão de redes organizacionais, pois a organização em rede",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem por característica principal sua rigidez hierárquica."
+    },
+    {
+     "letra": "B",
+     "texto": "tende a reduzir o número de atores com interesses comuns."
+    },
+    {
+     "letra": "C",
+     "texto": "demanda ênfase no processo comunicacional, por meio do qual seus membros compartilham um conjunto de valores, conhecimentos e percepções dos problemas."
+    },
+    {
+     "letra": "D",
+     "texto": "desencadeia um processo de enfraquecimento da interdependência funcional entre atores na consecução das políticas públicas, ampliando a necessidade de uma boa comunicação."
+    },
+    {
+     "letra": "E",
+     "texto": "forma uma estrutura organizacional diferenciada, centrada no interesse racional e com menor plasticidade adaptativa se comparada às organizações tradicionais de mercado. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "a0035a9f334df041ebcbf1770335c48cd32620a0a84ddd54ce2b451aaec0fe7e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito dos conceitos de recursos materiais e recursos patrimoniais é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma instalação é um recurso material."
+    },
+    {
+     "letra": "B",
+     "texto": "o conjunto de bens, valores e direitos de uma pessoa jurídica compõe sua matriz de recursos materiais."
+    },
+    {
+     "letra": "C",
+     "texto": "produtos em processo são materiais, ao passo que produtos acabados são bens patrimoniais."
+    },
+    {
+     "letra": "D",
+     "texto": "a administração de recursos materiais engloba a sequência de operações que se inicia com a identificação do fornecedor e termina com a distribuição do produto acabado ao consumidor final, passando pela compra da matéria-prima, seu transporte e armazenagem."
+    },
+    {
+     "letra": "E",
+     "texto": "a administração de recursos patrimoniais trata da sequência de operações que, diferentemente da administração de recursos materiais, não se inicia pela identificação do fornecedor, ou pela compra de um bem, mas preocupa-se com sua conservação, manutenção e, eventual, alienação. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a2d5a8f28f0e25f7bb8f6d0dd7a9182a6ef71d004656dea05fb6e5a7894b5c6b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No tocante à avaliação de desempenho dos Recursos Humanos, em especial o chamado feedback, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve sustentar críticas pessoais, uma vez que é a essência do colaborador que está sendo avaliada."
+    },
+    {
+     "letra": "B",
+     "texto": "tem mera função informativa, não podendo ser condutor de mudanças por causa da subjetividade da avaliação."
+    },
+    {
+     "letra": "C",
+     "texto": "uma entrevista de feedback será mais bem conduzida se realizada em grupos, pois dilui o peso de uma avaliação negativa."
+    },
+    {
+     "letra": "D",
+     "texto": "se recomenda que o período abrangido pela avaliação seja o mais largo possível, pois proporciona um conjunto de dados mais consistentes."
+    },
+    {
+     "letra": "E",
+     "texto": "sua prática constante facilita o diálogo chefe-subordinado, sobretudo se adotado um sistema de gestão por metas, com compromissos recíprocos de resultados. 8 MPEMA-An. Min.-Administrador-B02"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "939f5ad715ee1c4aff5e9865697e014bfe356ea3627b8fd6ebc53fc0592b647b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Serviço de Atendimento ao Cliente (SAC) de uma empresa registra as reclamações recebidas por e-mail, telefone ou fax. Observando o número de reclamações diárias em um período de 20 dias, o SAC concluiu que o número de dias (Xi) em que ocorreram i reclamações (i = 0,1,2,3,4,5) é dado por:\n\n  0 i se 1, =     i\n\nX 3 i 1\n\nse\n\n1, i   = ≤ ≤ +     2 5 i 4 se 3, 5i i- ≤ ≤ + +  \n\nO valor da soma entre a mediana e a moda do número de reclamações (variável Xi) no período de 20 dias é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7,5."
+    },
+    {
+     "letra": "B",
+     "texto": "9."
+    },
+    {
+     "letra": "C",
+     "texto": "8,5."
+    },
+    {
+     "letra": "D",
+     "texto": "10."
+    },
+    {
+     "letra": "E",
+     "texto": "7. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "2e2295f0e9202c7cd21c0b9a1baaf6142c43163cce5950c3881816ce9dccaae5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os salários, em número de salários mínimos (s.m.), dos 60 funcionários do setor administrativo de uma empresa estão apresentados na tabela abaixo.\n\nFaixas de salários Frequência relativa 1 3 0,20 (em s.m.) 3 5 0,35 5 7 0,40 7 13 0,05\n\nO salário médio desses 60 funcionários, obtido por meio dessa tabela, calculado como se todos os valores de cada faixa etária coincidissem com o ponto médio da referida faixa, é, em número de salários mínimos, igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6,0."
+    },
+    {
+     "letra": "B",
+     "texto": "5,2."
+    },
+    {
+     "letra": "C",
+     "texto": "6,3."
+    },
+    {
+     "letra": "D",
+     "texto": "4,7."
+    },
+    {
+     "letra": "E",
+     "texto": "5,4. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "7cad5488547bdd55ce10ef6895ce6a26fa7e1ed51b022283b92e4a8fb16c4df0",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes informações:\n\nI. O histograma é um gráfico bem apropriado para representar os dados de uma variável contínua.\n\nII. Numa distribuição unimodal com assimetria positiva, a mediana é um valor superior ao valor da média.\n\nIII. O gráfico de setores só é apropriado para representar variáveis qualitativas.\n\nIV. O coeficiente de variação de um conjunto de valores numéricos é uma medida que expressa a razão entre o desvio padrão e a média desses valores.\n\nEstá correto o que se afirma APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "884b434ae5d3d11150f3fc8109d80444a8f6c1b34d09edb447eb3b7cd32ab719",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O princípio da universalidade estabelece que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as receitas e as despesas devem aparecer de forma discriminada, de tal forma que se possa saber, pormenorizadamente, as origens dos recursos e sua aplicação."
+    },
+    {
+     "letra": "B",
+     "texto": "nenhuma parcela da receita geral poderá ser reservada ou comprometida para atender a certos casos ou a determinado gasto."
+    },
+    {
+     "letra": "C",
+     "texto": "a Lei Orçamentária deve incorporar todas as receitas e despesas, ou seja, nenhuma instituição pública deve ficar fora do orçamento."
+    },
+    {
+     "letra": "D",
+     "texto": "o orçamento deveria compreender um período limitado de tempo para as estimativas de receita e fixação da despesa."
+    },
+    {
+     "letra": "E",
+     "texto": "cada esfera de governo deveria possuir apenas um orçamento, fundamentado em uma única política orçamentária e estruturado uniformemente. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "5907ff3f43c774e8998820eec031f7c1d6be2b995e931c0a42894ed4e83870c7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a Constituição Federal de 1988, no processo de orçamentação seriam vedados, EXCETO:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o início de programas ou projetos não incluídos na Lei Orçamentária Anual e a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais."
+    },
+    {
+     "letra": "B",
+     "texto": "a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais e a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes."
+    },
+    {
+     "letra": "C",
+     "texto": "o início de programas ou projetos não incluídos na Lei Orçamentária Anual e a instituição de fundos de qualquer natureza, sem prévia autorização legislativa."
+    },
+    {
+     "letra": "D",
+     "texto": "a compra ou venda de títulos de emissão do tesouro nacional pelo banco central, mesmo com o objetivo de regular a oferta de moeda ou a taxa de juros e a realização de depósito das eventuais disponibilidades de caixa da união no banco central."
+    },
+    {
+     "letra": "E",
+     "texto": "a instituição de fundos de qualquer natureza, sem prévia autorização legislativa e a concessão ou utilização de créditos ilimitados. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "842fdf10559f1b6a4b0729a2158a0a466faee89e459e5d2801426f2463e874aa",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei de Diretrizes Orçamentárias compreenderá as metas e prioridades da administração pública, incluindo as despesas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "capital para o exercício financeiro subsequente, orientará a elaboração da lei orçamentária anual, disporá sobre as alterações na legislação tributária e estabelecerá a política de aplicação das agências financeiras oficiais de fomento."
+    },
+    {
+     "letra": "B",
+     "texto": "custeio para o exercício financeiro atual, orientará a elaboração da Lei Orçamentária Bianual, disporá sobre as alterações na legislação previdenciária e estabelecerá a política de aplicação das agências financeiras de fomento."
+    },
+    {
+     "letra": "C",
+     "texto": "capital para o exercício financeiro atual, orientará a elaboração do plano plurianual e disporá sobre as alterações na legislação tributária."
+    },
+    {
+     "letra": "D",
+     "texto": "custeio para o exercício financeiro subsequente, orientará a elaboração do plano plurianual e estabelecerá a política de aplicação das agências financeiras oficiais de fomento."
+    },
+    {
+     "letra": "E",
+     "texto": "custeio para o exercício financeiro subsequente, orientará a elaboração dos planos de investimentos e de despesas de capital e estabelecerá a política de aplicação das agências financeiras de fomento. MPEMA-An. Min.-Administrador-B02 9"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "084f40709bf3de17356b20e9c1fe5cfc06d7d4a8cf4f1bd6506d5931a9e794e8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28598)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31247)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O plano plurianual estabelece, de forma regionalizada, as diretrizes, objetivos e metas a serem seguidos pelo governo, ao longo de um período de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "três anos e tem vigência a partir do primeiro ano de um mandato."
+    },
+    {
+     "letra": "B",
+     "texto": "quatro anos e tem vigência a partir do segundo ano de um mandato até o final do primeiro ano do mandato seguinte."
+    },
+    {
+     "letra": "C",
+     "texto": "quatro anos com vigência a partir do segundo ano para o primeiro mandato e de três anos com vigência a partir do segundo ano, no caso de reeleição."
+    },
+    {
+     "letra": "D",
+     "texto": "quatro anos com vigência a partir do primeiro ano de um mandato até o final do mandato."
+    },
+    {
+     "letra": "E",
+     "texto": "três anos com vigência a partir do segundo ano de um mandato. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28598.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28598"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31247.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31247"
+    }
+   ]
+  }
+ ]
+}

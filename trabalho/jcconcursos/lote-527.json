@@ -1,0 +1,1851 @@
+{
+ "lote": "lote-527",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "db98a0f9716de03da7b2dc53cbfd153f418eba6be8e664f0cd31b7aee803d385",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A arquitetura de computação em nuvem é baseada em camadas, sendo que cada uma delas trata de uma particularidade na disponibilização de recursos para as aplicações. Uma camada é uma divisão lógica de componentes de hardware e software. A camada de\n\n I\n\ncontém serviços como negociações de QoS, de cobrança, para verificar aceitação de requisições baseado no QoS e preço, de gerenciamento de virtualização.\n\n II contém as aplicações de usuários de computação em nuvem.  III contém ambientes com interfaces Web 2.0, marshups, componentes, recursos de programação concorrente e distribuída, suporte a workflows, bibliotecas de programação e linguagens de programação.\n\n IV contém datacenters, clusters, desktops e outros recursos de hardware, podendo ter recursos heterogêneos.\n\nAs camadas I, II, III e IV correspondem, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "core middleware, user level, user level middleware, infraestrutura."
+    },
+    {
+     "letra": "B",
+     "texto": "core middleware, user level middleware, user level, infraestrutura."
+    },
+    {
+     "letra": "C",
+     "texto": "infraestrutura, user level, user level middleware, core middleware."
+    },
+    {
+     "letra": "D",
+     "texto": "user level middleware, user level, core middleware, infraestrutura."
+    },
+    {
+     "letra": "E",
+     "texto": "user level middleware, user level, infraestrutura, core middleware."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d9305e79e5bc14aeb78f5280507860fb863d6509b725c0f9010c5ffa4924a1a1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao IPv4, é INCORRETO afirmar que o IPv6",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresenta mais flexibilidade por meio dos cabeçalhos adicionais."
+    },
+    {
+     "letra": "B",
+     "texto": "apresenta mais eficiência reduzindo o overhead do processamento dos pacotes."
+    },
+    {
+     "letra": "C",
+     "texto": "ainda mantém a limitação de não permitir pacotes maior do que 64 KB."
+    },
+    {
+     "letra": "D",
+     "texto": "adiciona mecanismo de suporte a mobilidade através do cabeçalho Routing."
+    },
+    {
+     "letra": "E",
+     "texto": "adiciona mecanismos de autenticação, de integridade e de confidencialidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "a2522b14a9052d48b43dfde0fab406a780a11d5476265c7930fb9a633453f3e5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as aplicações:\n\nI. Wireshark.\n\nII. Looking Glass.\n\nIII. NTOP (Network Traffic Probe).\n\nIV. ARGUS.\n\nV. Pchar.\n\nConsidere as funcionalidades:\n\nA. Analisa o tráfego de rede (sniffer) apresentando informação sobre a árvore de protocolos do pacote e o seu conteúdo.\n\nB. Diagnostica problemas na rede através da obtenção de informações sobre um roteador sem o acesso direto ao mesmo.\n\nC. Detalha a utilização da rede por host e protocolo, obtendo estatísticas sobre o tráfego, análise do tráfego IP e detecção de violações de segurança na rede.\n\nD. Monitora redes e sistemas, acompanhando e avaliando dados referentes à conectividade na rede, portas TCP/UDP e de aplicações como HTTP, SMTP e RADIUS.\n\nE. Avalia desempenho da rede, analisando largura de banda, latência e perda de conexões.\n\nA associação correta entre aplicação e sua respectiva funcionalidade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IV-A − V-B − III-C − I-D − II-E."
+    },
+    {
+     "letra": "B",
+     "texto": "I-A − III-B − II-C − V-D − IV-E."
+    },
+    {
+     "letra": "C",
+     "texto": "II-A − I-B − III-C − IV-D − V-E."
+    },
+    {
+     "letra": "D",
+     "texto": "I-A − II-B − III-C − IV-D − V-E."
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "afcb3cbac3adbe8280970be9f8d8bc2f31f6bf69e2a65ab659edc7927d03e2bf",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": "− IV-B − V-C − II-D − I-E.",
+   "enunciado": "Com o intuito de facilitar o processo de transição entre as duas versões do protocolo IP (IPv4 e IPv6), algumas técnicas foram desenvolvidas. Cada uma dessas técnicas apresenta uma característica específica, podendo ser utilizada individualmente ou em conjunto com outras técnicas, de modo a atender as necessidades de cada situação. As técnicas:\n\nI. Um nó IPv6/IPv4, ao se comunicar com um nó IPv6, se comporta como um nó IPv6 e na comunicação com um nó IPv4, se comporta como nó IPv4.\n\nII. Permite transmitir pacotes IPv6 através da infraestrutura IPv4 já existente, sem a necessidade de realizar qualquer mudança nos mecanismos de roteamento.\n\nIII. Possibilita roteamento transparente na comunicação entre nós que apresentem suporte apenas a uma versão do protocolo IP.\n\nReferem-se, respectivamente, a utilização da técnica de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pilha dupla − Tradução − Tunelamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Pilha dupla − Tunelamento − Tradução."
+    },
+    {
+     "letra": "C",
+     "texto": "Tradução − Tunelamento − Pilha dupla."
+    },
+    {
+     "letra": "D",
+     "texto": "Tradução − Pilha dupla − Tunelamento."
+    },
+    {
+     "letra": "E",
+     "texto": "Tunelamento − Pilha dupla − Tradução."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "f08a0fc3eaa7d42f49294897d1062d251c9e0d69aef9ec1a95d237e180fe65de",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No padrão 802.16",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a camada Física, considerando o MR-OSI, possui o mesmo suporte físico que os padrões 802.11 e 802.3."
+    },
+    {
+     "letra": "B",
+     "texto": "a área de cobertura do sinal é de aproximadamente 15.000 km2, sem necessidade de visada com a estação base."
+    },
+    {
+     "letra": "C",
+     "texto": "ocorre alocação dinâmica da largura de banda porém Uplink e o Donwlink utilizam o mesmo canal, em um modo half-duplex."
+    },
+    {
+     "letra": "D",
+     "texto": "não há nenhum tipo de mecanismo de segurança para controlar o acesso ao suporte físico para transferência de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "são empregados diferentes tipos de modulação do sinal em função da distância entre origem e destino dos dados."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "3df3239269b00fda1a8fb5dba2b2808f9981fc4ff7ec3dbf42e06d035a8bc2dd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NÃO se aplica durante o Site Survey em redes padrão 802.11",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "testar a análise de interferências de RF, níveis e condições de propagação do sinal."
+    },
+    {
+     "letra": "B",
+     "texto": "observar as facilidades quanto ao fornecimento de energia elétrica, condições de aterramento, ventilação, temperatura e umidade nos pontos de concentração de equipamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar testes de desempenho e contabilização de erros nos pacotes, detectados por erro de CRC e colisão de pacotes tratado pelo CSMA/CD, quando aplicado em uma rede instalada."
+    },
+    {
+     "letra": "D",
+     "texto": "averiguar a existência de equipamentos que causam interferências por utilizar a frequência de 2.4 GHz."
+    },
+    {
+     "letra": "E",
+     "texto": "verificar a instalação das antenas e do sistema de para-raios da edificação, quando aplicado em projeto outdoor."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "6e300f41ccd80083d579ef6d79c52de7df3348fae1fe6037bbb4fde149f476d2",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os sistemas passivos de distribuição de sinal que utilizam cabos irradiantes, também conhecidos como cabos fendidos\n\nI. Oferecem um confinamento da cobertura de RF menos controlado do que a solução baseada em antenas.\n\nII. Auxiliam na diminuição do overlap de cobertura entre access points adjacentes minimizando o risco de interferência.\n\nIII. São indicados para ambientes como túneis rodoviários e ferroviários, metrôs, minas, prédios corporativos, navios.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "9c5cd9102746de6f06df152250b10ab3a0a71bb77185d7b0965d7f9f5fa3244d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Virtualização de Redes utilizando Encapsulamento de Roteamento Genérico (NVGRE)\n\nI. Envolve a criação de topologias de rede virtuais de camada 2 e 3 sobre uma rede física arbitrária também de camadas 2 e 3.\n\nII. Proporciona conectividade entre redes virtuais por meio do tunelamento de quadros ethernet da rede virtual sobre o protocolo IP na rede física por meio do protocolo de encapsulamento de roteamento genérico, ou GRE (Generic Routing Encapsulation).\n\nIII. Identifica cada rede virtual de camada 2 por meio de um identificador de sub-rede virtual, ou VSID (Virtual Subnet Identifier) que representa um domínio de broadcast de camada 2.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 41,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "c67fa2d63c4b0ad3319e8c93d1e2ca4e12e7c28b3eb3e7f23510057ace3e9037",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": "− IV-B − V-C − II-D − I-E.",
+   "enunciado": "Considere o texto abaixo.\n\nO VaiComFé, que oferece um serviço gratuito de e-mail, teve uma pane e saiu do ar por aproximadamente duas horas no dia 18/02, deixando em torno de 10,2 milhões de usuários sem acesso às suas contas de e-mail. Segundo especulações, o problema ocorreu devido a uma alteração emergencial de um roteador de uma empresa parceira.\n\nConsidere os eventos:\n\nI. Serviço teve problemas técnicos e parou de funcionar.\n\nII. Investigar a fundo para identificar a causa raiz do problema que ocasionou a parada no serviço.\n\nIII. Alteração não prevista em um roteador importante no DataCenter parceiro.\n\nIV. Downtime por 110 minutos prejudicou vários usuários.\n\nDe acordo com o ITIL, as associações mais adequadas aos eventos acima são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "incidente − gerência de problemas − gestão de mudança − acordo nível de serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "acordo nível de serviço − gerência de problemas − gestão de mudança − incidente."
+    },
+    {
+     "letra": "C",
+     "texto": "incidente − gerência de problemas − acordo nível de serviço − gestão de mudança."
+    },
+    {
+     "letra": "D",
+     "texto": "gerência de problemas − incidente − gestão de mudança − acordo nível de serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "incidente − acordo nível de serviço − gerência de problemas − gestão de mudança."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "54e57c2a2148e0e29e5817a9ceaf0a9ef22c4f93735be6bdcd08f2bb19e17ab5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o MO Req − JUS\n\nI. Manter o registro de MTBF (Mean Time Between Failures), o MTTR (Mean Time To Repair) e MTBSI (Mean Time Between Service Incidents) para as memórias secundárias, bem como as datas de sua aquisição.\n\nII. Informar automaticamente ao administrador quando os dispositivos de armazenamento on-line atingirem níveis de alerta e níveis críticos de ocupação.\n\nIII. Os dispositivos de armazenamento devem suportar métodos de detecção de erros para leitura e escrita de dados e prover mecanismos automáticos de aviso ao administrador do sistema.\n\nIV. Utilizar suportes de armazenamento, recursos de hardware e de software que sejam estáveis no mercado e amplamente disponíveis e que contribuam para a padronização e uniformização da plataforma tecnológica do Judiciário brasileiro.\n\nReferem-se, respectivamente, aos requisitos de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Capacidade − Preservação − Efetividade − Durabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Efetividade − Durabilidade − Capacidade − Preservação."
+    },
+    {
+     "letra": "C",
+     "texto": "Preservação − Efetividade − Durabilidade − Capacidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Durabilidade − Capacidade − Efetividade − Preservação."
+    },
+    {
+     "letra": "E",
+     "texto": "Durabilidade − Preservação − Efetividade − Capacidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "224286e415017b0ee49f1947bf4c60adfb5c82566027415d837269a02725be8c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o MO Req JUS, é requisito de autoproteção do GestãoDoc",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garantir que os dados de segurança, quando replicados, sejam diferentes garantindo maior confidencialidade e sigilo."
+    },
+    {
+     "letra": "B",
+     "texto": "entrar em modo de manutenção, após falha ou descontinuidade do sistema, quando a recuperação automática não for possível."
+    },
+    {
+     "letra": "C",
+     "texto": "interromper parcialmente a interação com usuários, quando houver a impossibilidade de registro em trilha de auditoria."
+    },
+    {
+     "letra": "D",
+     "texto": "inibir o limite de tentativas de acesso, de maneira que quando esse valor for atingido, o acesso deve ser bloqueado."
+    },
+    {
+     "letra": "E",
+     "texto": "possuir pontos de recuperação oferecendo a possibilidade de restaurar o sistema para um estado futuro e isento de erros."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "0131677e4c7a58846414c5e30073b4b14c78759775d3094d792782cca6b41c09",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as afirmações abaixo.\n\nI. A scale up em um sistema de virtualização é dependente da arquitetura da aplicação que utilizará os recursos computacionais.\n\nII. A estratégia de como energizar e resfriar um datacenter independe do tipo de servidores virtualizados, se do tipo blade ou torre.\n\nIII. O desempenho, em ambientes de servidores virtualizados ou não, pode ser monitorado através de benchmarks orientados para throughput de CPU e/ou processamento de transações em sistemas de banco de dados.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "85c66584d2e9d75038a31b85ecc8fbfdbdeb4bc7f2cb25fa3480633edba8710a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NAT (Network Address Translation) permite esconder endereços IP privados por trás de um conjunto de endereços IP públicos. Isso ajuda a proteger a rede interna a partir de redes externas e a reduzir o número de endereços IP públicos. Infelizmente, a NAT convencional não funciona em pacotes IPsec porque quando o pacote passa através de um dispositivo NAT, o endereço de origem do pacote é alterado, invalidando-o. Quando isso acontece, a conexão VPN descarta o pacote e as negociações de conexão da VPN falham. Uma solução para este problema é o uso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "encapsulamento UDP."
+    },
+    {
+     "letra": "B",
+     "texto": "Proxy Reverso."
+    },
+    {
+     "letra": "C",
+     "texto": "DNS secundário."
+    },
+    {
+     "letra": "D",
+     "texto": "RTP."
+    },
+    {
+     "letra": "E",
+     "texto": "transmissão em modo full duplex."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "887e676bf7b2f8a8e49f3c6009acf4c6c3c78654f4656cc7dad75e0490befa9d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as afirmações abaixo.\n\nI. É possível encontrar dois tipos de firewall de filtragem de pacotes. O primeiro utiliza o que é conhecido como filtros estáticos, enquanto que o segundo é um pouco mais evoluído, utilizando filtros dinâmicos.\n\nII. Na filtragem estática, os dados são bloqueados ou liberados com base em regras, não importando a ligação que cada pacote tem com outro. Este tipo de abordagem garante segurança e baixo nível de manutenção, pois determinados serviços ou aplicativos podem depender de respostas ou requisições específicas para iniciar e manter a transmissão.\n\nIII. Na filtragem dinâmica, os filtros consideram o contexto em que os pacotes estão inseridos para \"criar\" regras que se adaptam ao cenário, permitindo que determinados pacotes trafeguem, mas somente quando necessário e durante o período correspondente.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "25901ac218ce6612f13495ba2e3320a3d5f46923fd46b020092c959e7a33ddad",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao modelo TCP/IP com 4 camadas (rfc 1122), os protocolos TELNET, ARP e 802.11h se enquadram, respectivamente, nas camadas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "transporte, aplicação e internet."
+    },
+    {
+     "letra": "B",
+     "texto": "enlace (link), transporte e internet."
+    },
+    {
+     "letra": "C",
+     "texto": "transporte, enlace (link) e aplicação."
+    },
+    {
+     "letra": "D",
+     "texto": "internet, transporte e enlace (link)."
+    },
+    {
+     "letra": "E",
+     "texto": "aplicação, internet e enlace (link)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "630f27528313c499c6837f9631423529287dc93313f1cd8f6c4f5d37a336aa7e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo OSI, as camadas Apresentação, Sessão e Rede são numeradas, respectivamente, com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1, 4 e 5."
+    },
+    {
+     "letra": "B",
+     "texto": "6, 5 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "7, 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "5, 2 e 1."
+    },
+    {
+     "letra": "E",
+     "texto": "3, 5 e 6."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "5a4b4ae7a4f21d2ddb162f52495d17ed34e93cdb28be1cfc1fbe827529aec787",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma comparação de velocidade nominal de transmissão entre os modelos Fast Ethernet e Gigabit Ethernet, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o padrão Gigabit Ethernet é mais rápido que o Fast Ethernet, porém com um aumento inferior a 10%."
+    },
+    {
+     "letra": "B",
+     "texto": "o padrão Fast Ethernet possui velocidade superior e melhor cancelamento de ruídos."
+    },
+    {
+     "letra": "C",
+     "texto": "ambos os padrões possuem a mesma velocidade, porém o padrão Fast Ethernet possui melhor proteção contra ruídos."
+    },
+    {
+     "letra": "D",
+     "texto": "o padrão GigaBit Ethernet proporciona um aumento na taxa de transmissão de 10 vezes."
+    },
+    {
+     "letra": "E",
+     "texto": "o padrão Fast Ethernet é mais rápido que o GigaBit Ethernet, porém não possui cancelamento de ruídos eletromagnéticos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "b1cbb064363b96d35f2cdc4ed9d72a5ce0bc74f0d9aee736cec0628e0dc7ba8a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as afirmações abaixo.\n\nI. Recebe um pacote de dados e transmite este pacote a todos os computadores conectados a ele.\n\nII. Recebe um pacote de dados e transmite este pacote somente ao destinatário do pacote. Os outros computadores conectados a ele não recebem essa informação.\n\nIII. Garante que os pacotes percorram um caminho mais eficiente até seu destino. Efetua uma análise dos cabeçalhos do pacote para esse procedimento.\n\nOs itens referem-se, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bridges, Gateways e Hubs."
+    },
+    {
+     "letra": "B",
+     "texto": "Gateways, Bridges e Hubs."
+    },
+    {
+     "letra": "C",
+     "texto": "Roteadores, Hubs e Bridges."
+    },
+    {
+     "letra": "D",
+     "texto": "Hubs, Switches e Roteadores."
+    },
+    {
+     "letra": "E",
+     "texto": "Roteadores, Gateways e Hubs."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "11d0414ec6f2fd7a9cf7bc791a7b2051e20259e54f5163b1e6ca94e6f0a7381a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a norma IEEE 802.11 (Redes Wireless), o campo BSSID identifica unicamente cada BSS (Basic Service Set). Este campo, que possui o mesmo formato de um endereço MAC (Mac Address IEEE 802), é formado por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "48 bits."
+    },
+    {
+     "letra": "B",
+     "texto": "16 bits."
+    },
+    {
+     "letra": "C",
+     "texto": "32 bits."
+    },
+    {
+     "letra": "D",
+     "texto": "64 bits."
+    },
+    {
+     "letra": "E",
+     "texto": "8 bits."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "11f4bb112d2111b27b5774b340a81950dc0b45e5d48ea8fc11bc655751ea3b6f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A operação de uma rede local virtual (Virtual Bridged Local Area Network), as pontes (Bridges) e as redes (LANS) que compõe esta rede incluem:\n\nI. Uma topologia física que inclui redes, pontes e portas (Bridge Ports). Uma porta interliga uma LAN a uma ponte e é capaz de prover conectividade bidirecional.\n\nII. Regras para a classificação de um frame de dados de usuário (MAC user data frame), que permite a cada ponte alocar, direta ou indiretamente, cada frame a múltiplas topologias ativas.\n\nIII. Configuração implícita ou explícita da informação de uma estação final (end station), identificando redes com estações finais anexadas e que necessitam receber frames de dados de usuários com o endereço de destino fornecido.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "f1af7338340f32ea372b42ba97f1705340e725f770e36a81a946845d0f659204",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para que o protocolo SMTP funcione é necessário uma implementação mínima para todos os receptores. Essa implementação requer que alguns comandos estejam presentes. É INCORRETO dizer que dentre estes comandos esteja o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DATA."
+    },
+    {
+     "letra": "B",
+     "texto": "HELO."
+    },
+    {
+     "letra": "C",
+     "texto": "MAIL."
+    },
+    {
+     "letra": "D",
+     "texto": "RCPT."
+    },
+    {
+     "letra": "E",
+     "texto": "LOOP."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "3241ea7b0a89d84b91fc0f181360d7e19ea2d3140a7caca495881081f5c4e523",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No protocolo HTTP/1.1, existem alguns campos de cabeçalho que possuem aplicabilidade geral tanto para a requisição quanto para a resposta de uma mensagem e que não se aplicam a entidade sendo transferida, mas sim a mensagem sendo transmitida. Um destes campos é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Host."
+    },
+    {
+     "letra": "B",
+     "texto": "Expect."
+    },
+    {
+     "letra": "C",
+     "texto": "Cache-Control."
+    },
+    {
+     "letra": "D",
+     "texto": "If-Match."
+    },
+    {
+     "letra": "E",
+     "texto": "Referer."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "59134c2c0ea68fb2f1065820f008302259a53508d71167bdf6878dd20110197a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cabeçalho 802.1p inclui um campo para priorização, que permite que pacotes sejam agrupados em várias classes. Este campo é formado por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 bits."
+    },
+    {
+     "letra": "B",
+     "texto": "256 bits."
+    },
+    {
+     "letra": "C",
+     "texto": "8 bits."
+    },
+    {
+     "letra": "D",
+     "texto": "16 bits."
+    },
+    {
+     "letra": "E",
+     "texto": "5 bits."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "7d3b0f6f6b20db7bb818fdefa36c9e50b7aa815267ba648baaf504488a9caca4",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A RFC 3550 (RTP − Transport Protocol for Real-Time Applications) descreve que se ambos áudio e vídeo forem utilizados em uma conferência, eles",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "serão transmitidos em uma sessão RTP com dois sockets."
+    },
+    {
+     "letra": "B",
+     "texto": "serão transmitidos em duas sessões RTP."
+    },
+    {
+     "letra": "C",
+     "texto": "serão transmitidos em uma sessão RTP com multicasting."
+    },
+    {
+     "letra": "D",
+     "texto": "devem ser multiplexados em um único canal."
+    },
+    {
+     "letra": "E",
+     "texto": "serão transmitidos no mesmo canal utilizando half-duplex."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "d7f6d46f3a88cfde8a62bf747bc30c19f8de9e656c1db2e4a7a4909307934abb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No protocolo ICMP, a não ser que sejam descritos por formatos individuais, os campos do cabeçalho internet (internet header) são:\n\nI. Versão.\n\nII. IHL (Internet Header Length).\n\nIII. Tipo de Serviço.\n\nIV. Tamanho Total.\n\nV. Tempo de Vida (Time To Live).\n\nVI. Protocolo.\n\nVII. Checksum.\n\nPode-se afirmar que fazem parte do internet header os campos descritos em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IV, V, VI e VII, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, V e VII, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II, V e VI, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II, III, IV, V, VI e VII."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III, V, VI e VII, apenas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "bdc1d893de4be3d7bb1198d94faf167f60452777a7f7a0c0acb4a54789e95788",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um serviço de nomes de domínios (DNS), tipos de campos são utilizados em registros de recursos. É correto afirmar que dentre estes tipos se inclua",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "MFD."
+    },
+    {
+     "letra": "B",
+     "texto": "NIL."
+    },
+    {
+     "letra": "C",
+     "texto": "QINFO."
+    },
+    {
+     "letra": "D",
+     "texto": "KWS."
+    },
+    {
+     "letra": "E",
+     "texto": "SOA."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 59,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9a313c2d48ecf21a7298ea4c6565d55c1fcf69b094db9976e33784b645425814",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28613)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Da perspectiva de um cliente DHCP, este serviço é uma extensão do mecanismo ...... . Este comportamento permite que clientes deste mecanismo interoperem com servidores DHCP sem requerer nenhuma mudança no software de inicialização dos clientes.\n\nA lacuna é corretamente preenchida por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "POE."
+    },
+    {
+     "letra": "B",
+     "texto": "INETD."
+    },
+    {
+     "letra": "C",
+     "texto": "BOOTP."
+    },
+    {
+     "letra": "D",
+     "texto": "NTP."
+    },
+    {
+     "letra": "E",
+     "texto": "PPPoE."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28613.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28613"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28613-prova-gabarito-fundacao-carlos-chagas-2013-28613-q60.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28613-prova-gabarito-fundacao-carlos-chagas-2013-28613-q60-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28613-prova-gabarito-fundacao-carlos-chagas-2013-28613-q60-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28613-prova-gabarito-fundacao-carlos-chagas-2013-28613-q60-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28613-prova-gabarito-fundacao-carlos-chagas-2013-28613-q60-5.png"
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "6aa03bf60179762dc6bff6631197cfc4b4e4f3593138b41ab08dee69f030b278",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O guia PMBoK define que um projeto é um esforço temporário empreendido para criar algo exclusivo. Ainda de acordo com o guia,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada projeto cria um produto, serviço ou resultado que pode servir a diferentes finalidades. Isso porque sempre são criados elementos repetitivos que estão presentes em algumas entregas do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "um projeto possui um início e um término definidos. Entretanto o término não será alcançado quando se concluir que os objetivos não serão ou não poderão ser atingidos e o projeto for encerrado, ou quando o mesmo não for mais necessário."
+    },
+    {
+     "letra": "C",
+     "texto": "um projeto pode criar um produto, que pode ser um item final ou um item componente de outro item ou uma capacidade de realizar um serviço, como funções de negócios que dão suporte à produção ou à distribuição, ou ainda um resultado, como um documento de pesquisa."
+    },
+    {
+     "letra": "D",
+     "texto": "temporário, significa necessariamente de curta duração. Além disso, geralmente o termo temporário se aplica ao produto, serviço ou resultado criado pelo projeto, embora alguns projetos possam criar um resultado duradouro."
+    },
+    {
+     "letra": "E",
+     "texto": "as tarefas de um projeto nunca são novas para a equipe de desenvolvimento, por isso o planejamento é mais rápido e requer menos dedicação do que outro trabalho da empresa. Além disso, os projetos são empreendidos apenas na área de TI, embora possam envolver múltiplas unidades organizacionais. MPEMA-An. Min.-Banco de Dados-K11 5 I direcionam investimentos em III"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "0a39082fa8cc7bc25e5b570944b07efd497f5ae55c5cd41fce64c098caeba1be",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": "Escopo Comunicações",
+   "enunciado": "Com relação aos Sistemas Gerenciadores de Bancos de Dados (SGBD), pode-se dizer que se constituem em um",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conjunto de dados armazenados em discos magnéticos."
+    },
+    {
+     "letra": "B",
+     "texto": "conjunto de programas de computador capaz de processar conjuntos de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicativo disponibilizado por alguns sistemas operacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "software destinado exclusivamente ao projeto dos modelos de bancos de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "software para apoio a programas de geração de cronogramas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28603-prova-gabarito-fundacao-carlos-chagas-2013-28603-q31.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28603-prova-gabarito-fundacao-carlos-chagas-2013-28603-q31-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28603-prova-gabarito-fundacao-carlos-chagas-2013-28603-q31-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28603-prova-gabarito-fundacao-carlos-chagas-2013-28603-q31-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28603-prova-gabarito-fundacao-carlos-chagas-2013-28603-q31-5.png"
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "b13e12bab9f3ec2e76c4e344d058c071c65e5fc2d62e46aeb4f86b574050a51c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte diagrama Entidade-Relacionamento, resultante da modelagem de um banco de dados relacional:\n\nLoja tem Depto possui Produto 1 N N M\n\nA partir desse diagrama, pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma loja não possui todos os produtos."
+    },
+    {
+     "letra": "B",
+     "texto": "uma loja possui um número par de departamentos."
+    },
+    {
+     "letra": "C",
+     "texto": "cada departamento pode possuir vários produtos."
+    },
+    {
+     "letra": "D",
+     "texto": "um mesmo produto não pode estar em mais de uma loja."
+    },
+    {
+     "letra": "E",
+     "texto": "o número de lojas é impar."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "c6f6ec187f8517044c7866f385c28b234dccfcb4b3c3ec6aa83abb40a2cffc27",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados relacionais, a geração de índices corresponde a criar uma estrutura adicional no banco de dados, cuja finalidade é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "melhorar o desempenho das consultas feitas ao banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "criptografar todas as tabelas do banco de dados, para efeito de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir a compilação de todos os gatilhos existentes no banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "armazenar todas as funções externas geradas no gerenciador de banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "realizar a cópia de segurança do banco de dados, de acordo com agendas preestabelecidas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "f8ac0f43a6675a29ab1b2cfa923921c18ad26900cd28644790fa949d6f25a7b9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das formas de impor restrições em um banco de dados relacional é por meio das chaves primárias, sobre as quais pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não se aplicam para conjuntos de entidades com menos de 5 atributos."
+    },
+    {
+     "letra": "B",
+     "texto": "o tamanho mínimo de seus atributos deve ser de 10 caracteres."
+    },
+    {
+     "letra": "C",
+     "texto": "devem ser formadas por, no mínimo, 3 atributos."
+    },
+    {
+     "letra": "D",
+     "texto": "os valores de seus atributos devem ser distintos para cada entidade de um conjunto de entidades."
+    },
+    {
+     "letra": "E",
+     "texto": "não podem conter atributos do tipo alfanumérico."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "aca4eda9b303489f3e3a632e3cfeabb64ec0f809e8ec17cd5098f907b893fafa",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados relacional, a atividade de normalizar suas tabelas tem como objetivo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "gerar os triggers especificados para o banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "eliminar, ou pelo menos diminuir redundâncias de dados desnecessárias nessas tabelas."
+    },
+    {
+     "letra": "C",
+     "texto": "impedir o acesso ao banco de dados, por parte de usuários desconhecidos."
+    },
+    {
+     "letra": "D",
+     "texto": "compilar todas as funções inseridas no banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "preparar todas as tabelas do banco de dados para um backup completo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "99e6335df2c0ee255fcebd90418ed99f328a754b98329fb5f5ed9f7fe2d8c942",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte definição sobre um banco de dados relacional: \"Uma relação R encontra-se nessa forma normal se todo atributo não primário (não for membro de alguma chave candidata) de R apresenta dependência funcional total da chave primária de R.\" Tal definição corresponde à",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "primeira forma normal."
+    },
+    {
+     "letra": "B",
+     "texto": "quarta forma normal."
+    },
+    {
+     "letra": "C",
+     "texto": "terceira forma normal."
+    },
+    {
+     "letra": "D",
+     "texto": "segunda forma normal."
+    },
+    {
+     "letra": "E",
+     "texto": "forma normal de boyce-codd."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "e7f9906c0c7dfacb61145d7ef25173ba16222bd730b3a2c16da8525802bd5cd9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando SQL para conceder o privilégio de leitura da tabela T5 a todos usuários do banco de dados é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GRANT READ FOR TABLE T5 FOR ALL"
+    },
+    {
+     "letra": "B",
+     "texto": "GRANT SELECT T5"
+    },
+    {
+     "letra": "C",
+     "texto": "GRANT READ T5 FOR MOST"
+    },
+    {
+     "letra": "D",
+     "texto": "GRANT READ INTEGRAL OF T5"
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "6f9933816db7648248ca71d1097d40a976dd1c787edee787436fe3f1ec79c814",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o seguinte comando em SQL:\n\nSELECT Objeto\n\nFROM T20\n\nWHERE Nome LIKE ‘C%s’\n\nOs valores que podem ser resultantes dessa consulta são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Camas − Canetas − Contas."
+    },
+    {
+     "letra": "B",
+     "texto": "Cômoda − Bonés − Portas."
+    },
+    {
+     "letra": "C",
+     "texto": "Casa − Cozinha − Quarto."
+    },
+    {
+     "letra": "D",
+     "texto": "Áreas − Sucos − Carros."
+    },
+    {
+     "letra": "E",
+     "texto": "Sacos − Coroa − Castiçal."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "44a5c7869bac09c15f48c632db2fe3264734c23429b8669c947ff9801389d3ef",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte consulta SQL em um banco de dados relacional:\n\nSELECT T1.CA, T2.CB\n\nFROM T1, T2\n\nWHERE T1.ID = T2.ID\n\nUma consulta equivalente a essa é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT T1.C1, T2.CB FROM T1 JOINED T2 HAVING T1.ID = T2.ID"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT T1.C1, T2.CB FROM T1 LEFT JOIN T2 FOR T1.ID = T2.ID"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT T1.C1, T2.CB FROM T1 INNER JOIN T2 ON T1.ID = T2.ID"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT T1.C1, T2.CB FROM T1 LIKE T2 ON T1.ID = T2.ID"
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a41d0323e8d35e0fd598a70610a82fac2cd7ad98af526a45dfdb6ad4d6eaf5cf",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem dimensional de um data warehouse voltado para vendas, o tipo de tabela fato que inclui pares de produtos adquiridos em uma mesma compra recebe a denominação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cesta de mercado."
+    },
+    {
+     "letra": "B",
+     "texto": "tabela de degeneração."
+    },
+    {
+     "letra": "C",
+     "texto": "data mart."
+    },
+    {
+     "letra": "D",
+     "texto": "outrigger."
+    },
+    {
+     "letra": "E",
+     "texto": "pacote de integralização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "0cb5e05c35019e105db0e49d899e817195ade6a31a27746c73de7726d4658560",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conceito de transações em um banco de dados relacional envolve algumas propriedades conhecidas e agrupadas sob o acrônimo ACID. A letra D nesse acrônimo significa Durabilidade, sendo que seu conceito indica que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todas as regras de consistência previamente programadas no banco de dados serão automaticamente excluídas."
+    },
+    {
+     "letra": "B",
+     "texto": "cada transação é independente das demais, não gerando influência nas demais transações eventualmente existentes."
+    },
+    {
+     "letra": "C",
+     "texto": "os tipos de dados definidos não dependem do sistema gerenciador de banco de dados utilizado."
+    },
+    {
+     "letra": "D",
+     "texto": "ao término de uma transação, eventuais alterações em valores das tabelas do banco de dados devem persistir, mesmo que ocorram falhas no sistema de banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "é necessário utilizar um sistema gerenciador de banco de dados capaz de implementar mecanismos de controle de concorrência."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "080bcc0ed796fc2c0f5feccf1bed20330f7daf7170c28d9f5b69ad558efb1060",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28603)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tipo de backup de um banco de dados conhecido como diferencial compreende salvar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os dados modificados nas últimas 24 horas, independentemente de outros backups realizados durante esse período."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas a lista dos usuários do banco de dados acompanhados de suas senhas."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas os dados que sofreram alteração depois do último backup do tipo completo."
+    },
+    {
+     "letra": "D",
+     "texto": "o banco de dados completo, independentemente de outros backups anteriormente realizados."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas o conteúdo do dicionário de dados do banco de dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28603.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28603"
+    }
+   ]
+  }
+ ]
+}

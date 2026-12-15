@@ -1,0 +1,1842 @@
+{
+ "lote": "lote-533",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "381dbe5f35dcf315ce478bd5101df51a2793ba0a9423080e1705a6bed234c41e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nO Art. 9o do Marco Civil da Internet trata sobra a neutralidade: o responsável pela transmissão, comutação ou roteamento tem o dever de tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicativo.\n\nAtendendo a interesses de grandes empresas de telecom, em Dubai aprovou-se uma resolução que foi gestada antes da reunião da União Internacional de Telecomunicações, sobre a Inspeção Profunda de Pacotes (DPI em Inglês), um mecanismo utilizado para poder rastrear o fluxo de informações que passa na rede das operadoras de telecom. Essa DPI mostra claramente que as empresas estão se preparando para quebrar a neutralidade da rede, interferir no fluxo de informação, e privilegiar o tráfego de dados para empresas que fizeram acordos.\n\nCom certeza, a quebra da neutralidade implica na quebra da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Disponibilidade, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "Disponibilidade e Confidencialidade, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "Integridade e Confidencialidade, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "Confidencialidade, apenas"
+    },
+    {
+     "letra": "E",
+     "texto": "Integridade, apenas. 10 MPEMA-An. Min.-Seg. da Informação-M13"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "4aa796aa4efb79ed12c11c6e0b826f946e6a56f7b4e27015280e1650bf85ac91",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Sistema de Investigação de Movimentações Bancárias (SIMBA) habilita o tráfego de dados bancários entre instituições financeiras e órgãos governamentais. O Ministério Público (MP) do Estado do Maranhão (MA) é um dos órgãos públicos conveniados e aptos a receber dados de sigilo bancário de forma segura via internet. Para utilizar o sistema deve ser acessada a Uniform Resource Locator (URL) https://simba.mp.ma.gov.br:8443. O protocolo de transporte utilizado é o TCP.\n\nÉ correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o protocolo TCP possui funcionalidades equivalentes ao HTTPS quando se trata de transmissão de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "o servidor do MP do MA recebe e transmite dados, respectivamente, através das portas 443 e 8433."
+    },
+    {
+     "letra": "C",
+     "texto": "o servidor do MP do MA recebe e transmite dados através da porta padrão HTTPS, que é a 433."
+    },
+    {
+     "letra": "D",
+     "texto": "o protocolo TCP garante a transmissão segura de dados, sem a necessidade de criptografia do HTTPS."
+    },
+    {
+     "letra": "E",
+     "texto": "os dados transmitidos pelo SIMBA são criptografados através do Transmission Layer Security (TLS). _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "e39dc4acdad9d42f6639b59ccf94efe330ce2c2b885087728cac966d4708f720",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As características técnicas:\n\nI. Assina cada pacote com um número de sequência evitando o ataque do tipo Replay prevention.\n\nII. Possui seu próprio mecanismo de filtragem de pacote evitando ataque do tipo DoS.\n\nIII. Utiliza o protocolo Internet Key Exchange (IKE) para trocar informações sobre mecanismos de segurança.\n\nIV. Baseia-se em políticas (policies) para determinar o tipo e o nível de segurança a ser utilizado.\n\nReferem-se ao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gateway de filtragem."
+    },
+    {
+     "letra": "B",
+     "texto": "IPSec."
+    },
+    {
+     "letra": "C",
+     "texto": "Firewall Statefull."
+    },
+    {
+     "letra": "D",
+     "texto": "Proxy Squid."
+    },
+    {
+     "letra": "E",
+     "texto": "IPv6. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "401187324ab4a9a58e276beb8a12beafe19ea97b6b26af988732f8ce7dae8def",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Utilizando o IPSec",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o modo tunnel criptografa o conteúdo do pacote IP com exceção do cabeçalho."
+    },
+    {
+     "letra": "B",
+     "texto": "o modo transporte é mais indicado em conexões WAN, mantendo maior nível de confidencialidade."
+    },
+    {
+     "letra": "C",
+     "texto": "todos os equipamentos envolvidos na comunicação, com exceção dos roteadores, usam uma chave comum."
+    },
+    {
+     "letra": "D",
+     "texto": "ao estabelecer o canal de comunicação evita-se ataque do tipo DDoS, deixando este canal vulnerável ao spoof em uma das pontas."
+    },
+    {
+     "letra": "E",
+     "texto": "o firewall de cada rede integrada precisa ter configurada política de segurança semelhante."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "2b978d070fad28f38addbdc462be9f170d50e3c6870e75c3ff838a02d1564632",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Usando a linha de comando, em ambiente operacional Linux, para criar uma regra em um firewall para rejeitar todos os pacotes ICMP provenientes do endereço loopback pode-se usar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ipchains -A output -s 192.168.1.0/24 -d 0.0.0.0/0 -j ACCEPT"
+    },
+    {
+     "letra": "B",
+     "texto": "ipchains -A input -s 127.0.0.1 -j DENY"
+    },
+    {
+     "letra": "C",
+     "texto": "ipchains -P output DENY"
+    },
+    {
+     "letra": "D",
+     "texto": "ipchains -A output -s 127.0.0.1 -j DENY"
+    },
+    {
+     "letra": "E",
+     "texto": "ipchains -A input -l -p icmp -d 200.10.15.1 -i eth0 -j"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "53d274043c85ad759c9ae8d4c60e02697226821f4cb56744ba1ffb75b5ea15f6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": "_________________________________________________________",
+   "enunciado": "Considere um servidor com duas placas de rede, eth0 para se conectar a internet através do IP 200.10.15.1 e eth1 para se conectar a rede interna através do IP 192.168.1.1, e mais 3 computadores conectados ao servidor para acessar a internet com os respectivos endereços IP: 192.168.1.2, 192.168.1.3, 192.168.1.4. Desconsidere configurações adicionais e considere um firewall com as regras:\n\nI. ipchains -A input -l -p tcp -d 200.10.15.1 80 -i eth0 -j REJECT\n\nII. ipchains -A input -l -p tcp -d 200.10.15.1 25 -i eth0 -j REJECT\n\nIII. ipchains -A input -l -p tcp -d 200.10.15.1 110 -i eth0 -j REJECT\n\nIV. ipchains -A input -l -p tcp -d 200.10.15.1 21 -i eth0 -j REJECT\n\nV. ipchains -A input -l -p udp -d 200.10.15.1 53 -i eth0 -j REJECT\n\nCaso estejam utilizando as portas padrão, os serviços indisponíveis aos usuários externos são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Web, SMTP, POP3, FTP, DNS."
+    },
+    {
+     "letra": "B",
+     "texto": "Web, POP3, SMTP, FTP, DNS."
+    },
+    {
+     "letra": "C",
+     "texto": "Web, SMTP, POP3, DNS, FTP."
+    },
+    {
+     "letra": "D",
+     "texto": "SMTP, POP3, Web, FTP, DNS."
+    },
+    {
+     "letra": "E",
+     "texto": "SMTP, Web, POP3, DNS, FTP. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "cbfff2f9010d8f63be71d4001c3799b70b78789f8d9ade155fbd362f029a53af",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": "_________________________________________________________",
+   "enunciado": "Quando uma máquina da rede local faz uma conexão com um host externo (internet), passa antes por uma máquina gateway que vai reescrever o cabeçalho do pacote. Dessa forma quem faz o acesso ao host externo é a máquina gateway. Quando o host externo responde enviando pacotes para máquina que fez a conexão, o gateway reescreve novamente o cabeçalho do pacote, para que ela o receba. Com isso, toda sua rede local fica conectada a internet e sendo controlada pela máquina gateway que irá fazer a ligação entre as redes.\n\nO texto descreve, respectivamente, o funcionamento do  I no ambiente operacional  II .\n\nAs lacunas I e II referem-se, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Packet Filter − Windows."
+    },
+    {
+     "letra": "B",
+     "texto": "IP Masquerading − Linux."
+    },
+    {
+     "letra": "C",
+     "texto": "NAT − Linux."
+    },
+    {
+     "letra": "D",
+     "texto": "DNS − Windows."
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ecab718b4d17bff76faacc7069bdb00c8c06dc390e80b28b8e9b313854683a4a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": "− Linux. MPEMA-An. Min.-Seg. da Informação-M13 11",
+   "enunciado": "Considere as afirmações abaixo.\n\nI. O pen test é uma ferramenta de auditoria de vulnerabilidades de sistemas e pode ser intrusivo em sua realização.\n\nII. Varredura de ping e de portas, consultas a serviços WHOIS e DNS podem ser utilizados em uma das etapas do pen test.\n\nIII. Validação de segurança física e engenharia social podem fazer parte do pen test.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "ca7549fe9ba85ee6526019e20e2d400954667ee8f2602808872946080bc3e776",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um equipamento servidor RADIUS pode",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "verificar as credenciais de seus usuários em bancos de dados proprietário e interno durante um processo de autenticação."
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o controle sobre permissões dos usuários, como por exemplo, os limites de acesso do usuário e tempo máximo de conexão antes da mesma expirar."
+    },
+    {
+     "letra": "C",
+     "texto": "responder diretamente as solicitações do usuário final em redes padrão 802.1x."
+    },
+    {
+     "letra": "D",
+     "texto": "realizar o monitoramento das chamadas efetuadas para a posterior cobrança pelos serviços de VoIP."
+    },
+    {
+     "letra": "E",
+     "texto": "atender determinadas requisições localmente ou atuar como proxy para outros servidores remotos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "11dd22389911353be1a952a9cb9c0fd2453b2e53e1529c313b4e6e0aa4976d7a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Por medida de segurança, recomenda-se que as redes wireless:\n\nI. Sejam consideradas untrusted por um firewall da rede interna.\n\nII. Tenham o seu Access Point (AP) conectado a um switch, não a um hub.\n\nIII. Utilizem o protocolo CSMA/CA para evitar ataques do tipo jamming.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "583931f021ebd63c271e58a71404281932414e981c6cdb783f8fe07b7db1a508",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para permitir que seja possível aplicar medidas de segurança na internet, é necessário que os serviços disponibilizados e as comunicações realizadas por este meio garantam alguns requisitos básicos, como Identificação, Autenticação e Autorização. A Autorização visa",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proteger uma informação contra acesso não autorizado."
+    },
+    {
+     "letra": "B",
+     "texto": "proteger a informação contra alteração não autorizada."
+    },
+    {
+     "letra": "C",
+     "texto": "determinar as ações que a entidade pode executar."
+    },
+    {
+     "letra": "D",
+     "texto": "evitar que uma entidade possa negar que foi ela quem executou uma ação."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir que um recurso esteja disponível sempre que necessário."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "be6db5dddde1c83bfe5d31a2345d407ef3f5f14f8c3f80a1900b514eb42db51d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A política de uso aceitável, também chamada de Termo de Uso ou Termo de Serviço, costuma ser disponibilizada na página Web e/ou ser apresentada no momento em que a pessoa passa a ter acesso aos recursos. Por exemplo, ao ser admitido em uma empresa, ao contratar um provedor de acesso ou ao utilizar serviços disponibilizados por meio da internet, como redes sociais e Webmail.\n\nAlgumas situações que geralmente são consideradas de uso abusivo (não aceitável) são:\n\nI. Compartilhamento de senhas e divulgação de informações confidenciais.\n\nII. Envio de boatos e mensagens contendo spam e códigos maliciosos e envio de mensagens com objetivo de difamar, caluniar ou ameaçar alguém.\n\nIII. Cópia e distribuição não autorizada de material protegido por direitos autorais e ataques a outros computadores.\n\nIV. comprometimento de computadores ou redes.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III e IV, apenas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "03e8ba62d330be2b136a5f4d1c8c774eb8c3c33db10fcbac6ffed29e0e0bbdc6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nI. Utiliza uma mesma chave tanto para codificar como para decodificar informações, sendo usada principalmente para garantir a confidencialidade dos dados.\n\nII. Utiliza duas chaves distintas: uma pública, que pode ser livremente divulgada, e uma privada. Quando uma informação é codificada com uma das chaves, somente a outra chave do par pode decodificá-la.\n\nOs itens acima descrevem, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assinatura digital e função de resumo."
+    },
+    {
+     "letra": "B",
+     "texto": "método de espalhamento e PKI."
+    },
+    {
+     "letra": "C",
+     "texto": "função de resumo e assinatura digital."
+    },
+    {
+     "letra": "D",
+     "texto": "criptografia de chave simétrica e de chave assimétrica."
+    },
+    {
+     "letra": "E",
+     "texto": "criptografia de chave pública e método de espalhamento. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "4d8f7e8755fa5dfbc1c322c929960d46ac7af090b42b2837542a246d9e4db9b6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A assinatura digital permite comprovar a ...... e a integridade de uma informação, ou seja, que ela foi realmente gerada por quem diz e que ela não foi alterada. A assinatura digital baseia-se no fato de que apenas o dono conhece a chave privada, garantindo deste modo que apenas ele possa ter efetuado a operação.\n\nA lacuna é preenchida corretamente por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "confidencialidade."
+    },
+    {
+     "letra": "B",
+     "texto": "velocidade."
+    },
+    {
+     "letra": "C",
+     "texto": "robustez."
+    },
+    {
+     "letra": "D",
+     "texto": "autenticidade."
+    },
+    {
+     "letra": "E",
+     "texto": "criptografia. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4844b0b8284a4a31d8551cc05c888c16577dd9a2181b23e738f827018dceff8a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um certificado digital pode ser comparado a um documento de identidade, por exemplo, ao passaporte, no qual constam dados pessoais e a identificação de quem o emitiu. No caso do passaporte, a entidade responsável pela emissão e pela veracidade dos dados é a Polícia Federal. No caso do certificado digital esta entidade é a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Autoridade Certificadora."
+    },
+    {
+     "letra": "B",
+     "texto": "Unidade de Registro de Domínios."
+    },
+    {
+     "letra": "C",
+     "texto": "Autoridade de Registro."
+    },
+    {
+     "letra": "D",
+     "texto": "Comissão Regional de Registros."
+    },
+    {
+     "letra": "E",
+     "texto": "Federação de Segurança. 12 MPEMA-An. Min.-Seg. da Informação-M13"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "270be2258cd72d8c76afc13ed99cfabedaf2a24a94ee38ae25bc172384a2cdfd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De forma geral, os dados básicos que compõem um certificado digital são:\n\n− versão e número de série do certificado. − dados que identificam quem emitiu o certificado. − dados que identificam o dono do certificado.\n\nÉ INCORRETO dizer que dentre estes dados também se inclua:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "validade do certificado."
+    },
+    {
+     "letra": "B",
+     "texto": "chave privada do dono do certificado."
+    },
+    {
+     "letra": "C",
+     "texto": "chave pública do dono do certificado."
+    },
+    {
+     "letra": "D",
+     "texto": "algoritmo de assinatura."
+    },
+    {
+     "letra": "E",
+     "texto": "requerente. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "61090e415674e653d38e54d01c04e2c92fbc8be43beba3cba1db8de1b160f870",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) é uma cadeia hierárquica e de confiança que viabiliza a emissão de certificados digitais para identificação virtual do cidadão. O ITI, além de desempenhar o papel de certificação, também tem o papel de credenciar e descredenciar os demais participantes da cadeia, supervisionar e fazer auditoria dos processos. Desse modo, observa-se que o modelo adotado pelo Brasil foi o de certificação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "presencial e remota."
+    },
+    {
+     "letra": "B",
+     "texto": "que utiliza RSA e SaaS."
+    },
+    {
+     "letra": "C",
+     "texto": "que utiliza Diffie-Hellman e SOA."
+    },
+    {
+     "letra": "D",
+     "texto": "por amostragem."
+    },
+    {
+     "letra": "E",
+     "texto": "com raiz única. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "0209d0d7fe4b3fb4f7d4a69fa77fc18458317f40a952317984a226e5b24e25ab",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O recebimento, validação, encaminhamento de solicitações de emissão ou revogação de certificados digitais e a identificação de forma presencial de seus solicitantes é de responsabilidade da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Unidade de Registro de Domínios."
+    },
+    {
+     "letra": "B",
+     "texto": "Autoridade Certificadora."
+    },
+    {
+     "letra": "C",
+     "texto": "Autoridade de Registro."
+    },
+    {
+     "letra": "D",
+     "texto": "Comissão Regional de Registros."
+    },
+    {
+     "letra": "E",
+     "texto": "Federação de Segurança. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "7be5cdf16371a49300e562d12e6f753b36fcf56686b817db12548adac7d173e8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Depois que o plano de continuidade de negócios é implementado, o monitoramento permanente e revisões periódicas devem ser implantados, incluindo exercícios para auferir a sua eficiência. Dentre tais exercícios estão:\n\nI. Lista para checagem das operações (checklist): garante que o plano contenha todas as atividades.\n\nII. Checagem passo a passo: garante que as atividades estão corretamente descritas no plano.\n\nIII. Redundância: garante alto nível de confiança sem a interrupção das operações regulares.\n\nAs desvantagens dos exercícios apresentados em I, II e III, são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não garante a eficácia do processo. Ineficaz para provar a capacidade de resposta. Alto custo."
+    },
+    {
+     "letra": "B",
+     "texto": "Ineficaz para provar a capacidade de resposta. Alto custo. Não garante a eficácia do processo."
+    },
+    {
+     "letra": "C",
+     "texto": "Alto custo. Não garante a eficácia do processo. Ineficaz para provar a capacidade de resposta."
+    },
+    {
+     "letra": "D",
+     "texto": "Ineficaz para provar a capacidade de resposta. Não garante a eficácia do processo. Alto custo."
+    },
+    {
+     "letra": "E",
+     "texto": "Alto custo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "aecdaf879521e9927d9a8351215594ab005beefa47869d9204617ad978217c20",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": "Ineficaz para provar a capacidade de resposta.\n\nNão garante a eficácia do processo.",
+   "enunciado": "A fase de planejamento do plano de continuidade de negócios é uma fase crítica no que se refere ao estabelecimento de objetivos estratégicos e princípios orientadores para o plano. Esses objetivos são a expressão da intenção da organização para tratar os riscos identificados e/ou cumprir os requisitos de necessidades organizacionais.\n\nOs objetivos de continuidade de negócios devem:\n\nI. levar em conta o nível máximo de produtos e serviços que seja aceitável para a organização atingir os seus objetivos;\n\nII. ser mensuráveis;\n\nIII. levar em conta os requisitos aplicáveis;\n\nIV. ser monitorados e atualizados de forma apropriada.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III e IV, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III e IV, apenas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "81485c0d98dd4a6a0af1550f21a7ac9dba1a6ff51411d15562d2cb2c68fbaf56",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o MoReq-Jus versão 1.0, a definição de Sistema de Informação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conjunto de procedimentos e operações técnicas, cuja interação permite a eficiência e a eficácia da gestão de processos e documentos do Judiciário brasileiro."
+    },
+    {
+     "letra": "B",
+     "texto": "Conjunto de procedimentos e operações técnicas referentes à produção, tramitação, uso, avaliação e arquivamento dos documentos em fase corrente e intermediária, visando sua eliminação ou seu recolhimento para a guarda permanente no Judiciário brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Conjunto organizado de políticas, procedimentos, pessoas, equipamentos e programas computacionais que produzem, processam, armazenam e proveem acesso à informação proveniente de fontes internas e externas para apoiar o desempenho das atividades do Judiciário brasileiro."
+    },
+    {
+     "letra": "D",
+     "texto": "Conjunto de tecnologias utilizadas para organização da informação não-estruturada das instituições do Judiciário brasileiro, que pode ser dividido nas seguintes funcionalidades: captura, gerenciamento, armazenamento e distribuição."
+    },
+    {
+     "letra": "E",
+     "texto": "Conjunto de tecnologias utilizadas para produzir, gerenciar a tramitação, receber, armazenar, dar acesso e destinar documentos no ambiente eletrônico do Judiciário brasileiro. Pode compreender um software particular, um determinado número de softwares integrados − adquiridos ou desenvolvidos − ou uma combinação desses. Envolve um conjunto de procedimentos e operações técnicas característicos deste sistema. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "2eb42356898cb5b4d86efa9ef1d32b52a67e5fdee6f458bcae219dbfe4bded43",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A formação e manutenção de processos no Judiciário, segundo o MoReq-Jus versão 1.0, obedecem as regras especificas que os diferenciam dos dossiês. O dossiê é entendido como um conjunto de documentos relacionados entre si, tratados como uma unidade, e agregados por se reportarem a um mesmo assunto. O processo diferenciase do dossiê, basicamente, por ser constituído de documentos oficialmente reunidos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na área de tecnologia e segurança da informação."
+    },
+    {
+     "letra": "B",
+     "texto": "por membros da equipe de redação oficial."
+    },
+    {
+     "letra": "C",
+     "texto": "no decurso de uma ação administrativa ou judicial."
+    },
+    {
+     "letra": "D",
+     "texto": "de forma automatizada, conforme descrito na metodologia de planejamento e implantação."
+    },
+    {
+     "letra": "E",
+     "texto": "por meios eletrônicos e que tenham sido avaliados pela equipe de segurança da informação. MPEMA-An. Min.-Seg. da Informação-M13 13"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "4a53f07131ce92e45524c334a7040aab5202a9b39c71a57700de713b50c5a1f4",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o MoReq-Jus versão 1.0, a metodologia de planejamento e implantação de um programa de gestão de processos e documentos estabelece passos, não necessariamente sequenciais, podendo ser desenvolvidos em diferentes estágios, interativa, parcial ou gradualmente, de acordo com as necessidades da instituição. O passo que consiste em identificar que documentos devem ser produzidos, determinar a forma documental que melhor satisfaça cada atividade desempenhada e definir quem está autorizado a produzir cada documento é chamado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Avaliação dos sistemas existentes."
+    },
+    {
+     "letra": "B",
+     "texto": "Identificação das exigências a serem cumpridas para a produção de documentos."
+    },
+    {
+     "letra": "C",
+     "texto": "Identificação das estratégias para satisfazer as exigências a serem cumpridas para a produção e armazenamento de documentos."
+    },
+    {
+     "letra": "D",
+     "texto": "Projeto e implementação do sistema de gestão de processos e documentos."
+    },
+    {
+     "letra": "E",
+     "texto": "Levantamento preliminar. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "21744ffcc7eabc0dba8bd6441348cfbe89060b93a1f059c8c29799e93a2a821a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A metodologia de planejamento e implantação de um programa de gestão de processos e documentos do MoReq-Jus versão 1.0 estabelece 8 passos. O passo de Monitoramento e Ajustes, consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "identificar que documentos devem ser produzidos, determinar a forma documental que melhor satisfaça cada atividade desempenhada e definir quem está autorizado a produzir cada documento."
+    },
+    {
+     "letra": "B",
+     "texto": "colocar em produção o objeto do projeto e da implementação por meio de procedimentos de carga de dados, conversão de dados e migração de sistemas."
+    },
+    {
+     "letra": "C",
+     "texto": "projetar um sistema de gestão que incorpore as estratégias selecionadas no passo anterior, que atenda às exigências identificadas e documentadas."
+    },
+    {
+     "letra": "D",
+     "texto": "identificar e avaliar o sistema de gestão de processos e documentos, bem como outros sistemas de informação e comunicação existentes."
+    },
+    {
+     "letra": "E",
+     "texto": "recolher, de forma sistemática, informação sobre o desempenho do sistema de gestão de processos e documentos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 59,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "8bb2aa041003ae3e29009bb4b95dc98f40289702b2de0f53a9ac911bb8638c79",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28614)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma função de resumo é um método criptográfico que, quando aplicado sobre uma informação, independente do tamanho que ela tenha, gera um resultado único e de tamanho fixo, chamado ...... . O código é gerado de tal forma que não é possível realizar o processamento inverso para se obter a informação original e que qualquer alteração na informação original produzirá um código distinto. Apesar de ser teoricamente possível que informações diferentes gerem códigos iguais, a probabilidade disto ocorrer é bastante baixa.\n\nA lacuna acima é corretamente preenchida por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "texto cifrado"
+    },
+    {
+     "letra": "B",
+     "texto": "chave autenticadora"
+    },
+    {
+     "letra": "C",
+     "texto": "bloco criptográfico"
+    },
+    {
+     "letra": "D",
+     "texto": "hash"
+    },
+    {
+     "letra": "E",
+     "texto": "chave pública"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28614.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28614"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28614-prova-gabarito-fundacao-carlos-chagas-2013-28614-q60.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28614-prova-gabarito-fundacao-carlos-chagas-2013-28614-q60-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28614-prova-gabarito-fundacao-carlos-chagas-2013-28614-q60-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28614-prova-gabarito-fundacao-carlos-chagas-2013-28614-q60-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-28614-prova-gabarito-fundacao-carlos-chagas-2013-28614-q60-5.png"
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "2f229ec1bcc9f75db229a4297b0b7a612aae7a1132f95e283c2b3f417f9bb66b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O guia PMBoK define que um projeto é um esforço temporário empreendido para criar algo exclusivo. Ainda de acordo com o guia,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada projeto cria um produto, serviço ou resultado que pode servir a diferentes finalidades. Isso porque sempre são criados elementos repetitivos que estão presentes em algumas entregas do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "um projeto possui um início e um término definidos. Entretanto o término não será alcançado quando se concluir que os objetivos não serão ou não poderão ser atingidos e o projeto for encerrado, ou quando o mesmo não for mais necessário."
+    },
+    {
+     "letra": "C",
+     "texto": "um projeto pode criar um produto, que pode ser um item final ou um item componente de outro item ou uma capacidade de realizar um serviço, como funções de negócios que dão suporte à produção ou à distribuição, ou ainda um resultado, como um documento de pesquisa."
+    },
+    {
+     "letra": "D",
+     "texto": "temporário, significa necessariamente de curta duração. Além disso, geralmente o termo temporário se aplica ao produto, serviço ou resultado criado pelo projeto, embora alguns projetos possam criar um resultado duradouro."
+    },
+    {
+     "letra": "E",
+     "texto": "as tarefas de um projeto nunca são novas para a equipe de desenvolvimento, por isso o planejamento é mais rápido e requer menos dedicação do que outro trabalho da empresa. Além disso, os projetos são empreendidos apenas na área de TI, embora possam envolver múltiplas unidades organizacionais. MPEMA-An. Min.-Teste e Qual. de Software-O15 5 I direcionam investimentos em III"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "01e3d9e8c2b81bed2d91029130b58bfe6b7d3424208631bc804c20d874d689ee",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos testes de software, analise:\n\nI. O teste orientado a objetos consiste em realizar sequências de envios de mensagens que devem ser escolhidas de maneira a explorar o maior número possível de estados que um objeto possa assumir e as transições entre eles.\n\nII. O propósito de um plano de testes é descrever o escopo, os recursos, a abordagem e o tempo alocado para as atividades de teste. Identifica os itens e funcionalidades a serem testados, os responsáveis e os riscos.\n\nIII. Se um software produz saídas corretas ele deve ser aprovado, pois isso significa que os testes foram rigorosamente realizados.\n\nIV. Normalmente o número de defeitos encontrados segue uma curva logarítmica que decresce com o tempo. Embora ainda possam existir falhas, as chances do usuário encontrá-las são menores.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 46,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2d9efb86457d7e5897ac6f1aea777ccbd0b8ab654bdb636afece362b4350d301",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 47 e 48 considere o texto abaixo.\n\nO UP preconiza que diferentes disciplinas sejam definidas, cada qual descrevendo uma possível abordagem ao problema de gerenciar o desenvolvimento de um sistema. As disciplinas do UP englobam diferentes atividades e papéis relacionados por área de especialidade e suas implementações variam de acordo com o número e a descrição dessas disciplinas. O RUP, particularmente, conta com 6 disciplinas de projeto e 3 disciplinas de suporte. Dentre as disciplinas de projeto estão a disciplina de Implementação e a disciplina de Teste.",
+   "enunciado": "No RUP, o tipo de teste que é tratado na disciplina de Implementação e não é tratado na disciplina de Teste é o teste de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "unidade."
+    },
+    {
+     "letra": "B",
+     "texto": "integração."
+    },
+    {
+     "letra": "C",
+     "texto": "regressão."
+    },
+    {
+     "letra": "D",
+     "texto": "sistema."
+    },
+    {
+     "letra": "E",
+     "texto": "aceitação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "745e4f82b62162fbbd408f46dbbe51e6b9cb2f7ad6c2fc43a5f703ea96ac1492",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No RUP, NÃO é um propósito da disciplina de Teste",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garantir que os defeitos tenham sido consertados, retestados e estancados."
+    },
+    {
+     "letra": "B",
+     "texto": "verificar se todos os componentes foram integrados adequadamente."
+    },
+    {
+     "letra": "C",
+     "texto": "verificar se os requisitos foram corretamente implementados."
+    },
+    {
+     "letra": "D",
+     "texto": "verificar a interação entre objetos."
+    },
+    {
+     "letra": "E",
+     "texto": "prover uma base para a estimação de custo e tempo de desenvolvimento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "71328a5ce26c55ad92b14be50b24779ec8c6b1e29396c046d5824982a27a1d34",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O teste de aceitação normalmente é realizado utilizando-se a interface final do sistema. Sobre esse tipo de teste pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é realizado pela equipe de desenvolvimento."
+    },
+    {
+     "letra": "B",
+     "texto": "assim como o teste de sistema, faz a verificação de defeitos do sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "tem como objetivo principal a validação do software quanto aos requisitos."
+    },
+    {
+     "letra": "D",
+     "texto": "os sistemas feitos sob medida (tailored) sempre devem ser testados por testes de aceitação alfa e beta."
+    },
+    {
+     "letra": "E",
+     "texto": "é realizado pelo programador para testar componentes individuais do sistema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "9753b810094cb855970026d971e28a706ff1884ac1a3176b6d092108e527a135",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as descrições dos tipos de teste:\n\nI. É feito para determinada quantidade de dados ou transações que deveriam ser típicos para um sistema e avalia o comportamento do sistema em termos de tempo para esses dados ou transações. Dessa forma, pode-se verificar se o sistema atende aos requisitos de performance estabelecidos e também se existem gargalos de performance para serem tratados.\n\nII. Procura-se levar o sistema ao limite máximo de funcionamento esperado, para verificar como ele se comporta. É feito para verificar se o sistema é suficientemente robusto em situações anormais de carga de trabalho.\n\nIII. É feito para verificar se o sistema consegue manter suas características de performance durante um longo período de tempo com uma carga nominal de trabalho. Deve ser verificado o uso da memória ao longo do tempo para garantir que não existam perdas acumulativas de memória e também se não existe degradação de performance após um substancial período de tempo em que o sistema opera com carga nominal ou acima dela.\n\nA associação correta entre o tipo de teste e a descrição é:\n\nI II III",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Teste caixa-branca Teste de estresse Teste de segurança"
+    },
+    {
+     "letra": "B",
+     "texto": "Teste de carga Teste de recuperação de falha Teste de instalação"
+    },
+    {
+     "letra": "C",
+     "texto": "Teste de recuperação de falha Teste de segurança Teste caixa-preta"
+    },
+    {
+     "letra": "D",
+     "texto": "Teste de carga Teste de estresse Teste de resistência"
+    },
+    {
+     "letra": "E",
+     "texto": "Teste caixa-branca Teste de recuperação de falha Teste de segurança"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c6e18add1a6985a4de561388d5d358226cdfdb8ba84298d3abf18f7cea587e5a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o algoritmo a seguir:\n\nAlgoritmo teste\n\nVar num, n1, n2, f, cont: inteiro\n\nInicio\n\nLeia (num)\n\nSe (num=0)\n\nEntão f  0\n\nSenão se (num = 1)\n\nEntão f  1\n\nSenão\n\nn1  0\n\nn2  1\n\ncont  1\n\nFaça\n\ncont  cont + 1\n\nf  n1 + n2\n\nn1 n2\n\nn2  f\n\nEnquanto (cont <=num)\n\nFim_se\n\nFim_se\n\nImprima (f)\n\nFim\n\nConsidere a tabela a seguir, montada a partir da observação do algoritmo apresentado:\n\nCaminho Entrada Saída esperada C1 num0 f0 C2 num1 f1 C3 num2 f2 C4 num3 f3 C5 num4 f5\n\nA tabela representa um exemplo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "teste de interface."
+    },
+    {
+     "letra": "B",
+     "texto": "teste de caminho crítico."
+    },
+    {
+     "letra": "C",
+     "texto": "teste de performance."
+    },
+    {
+     "letra": "D",
+     "texto": "caso de teste."
+    },
+    {
+     "letra": "E",
+     "texto": "complexidade ciclomática."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "6fad3acf1018e9ab330694f84049c249f6788559e52654d878712281e0d649fe",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Pedro trabalha como analista de teste de software na empresa ABC e foi designado por seu chefe a fazer o teste das estruturas de seleção if e case e das estruturas de repetição while e repeat de um programa em pelo menos duas situações: quando a condição é verdadeira e quando a condição é falsa. Foi incumbido também de testar as estruturas de repetição for quando a variável que limita o número de repetições assume um valor mínimo e quando ela assume um valor máximo.\n\nPara realizar o trabalho definido, Pedro deve utilizar um teste de  I , conduzido como um teste do tipo  II .\n\nAs lacunas I e II são preenchidas, correta e respectivamente, por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sistema − caixa-preta"
+    },
+    {
+     "letra": "B",
+     "texto": "unidade − caixa-branca"
+    },
+    {
+     "letra": "C",
+     "texto": "integração − beta"
+    },
+    {
+     "letra": "D",
+     "texto": "unidade − alfa"
+    },
+    {
+     "letra": "E",
+     "texto": "carga − caixa-preta"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "39c2d2b2e6efa391692886d139f5de5d220c317fc9ca0fb215a6212b82661c15",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Análise por Pontos de Função é uma técnica paramétrica para estimar o esforço para o desenvolvimento de software. Sobre esta técnica pode-se afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é aplicável apenas após os programas terem sido criados."
+    },
+    {
+     "letra": "B",
+     "texto": "não se baseia em requisitos, mas em linhas de código."
+    },
+    {
+     "letra": "C",
+     "texto": "as medidas obtidas por esta técnica são sempre dependentes da linguagem de programação e da tecnologia empregada."
+    },
+    {
+     "letra": "D",
+     "texto": "todo e qualquer requisito conta como função."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser aplicada para medir o tamanho de um sistema antes de desenvolvê-lo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "7717850cbc9c8ca963bd35137a71b4c66d885e105131f28e493afe53be0a4fb1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nE = esforço total do projeto.\n\nPFA = Pontos de função ajustados.\n\nIP = índice de produtividade da equipe.\n\nCusto = custo total do projeto.\n\nCustohora = custo médio da hora de um desenvolvedor.\n\nPara calcular o valor de E e IP utilizam-se, respectivamente:\n\nE IP",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PFA / IP PFA * E"
+    },
+    {
+     "letra": "B",
+     "texto": "PFA * Custo / IP Custohora + E"
+    },
+    {
+     "letra": "C",
+     "texto": "PFA * IP PFA / E"
+    },
+    {
+     "letra": "D",
+     "texto": "Custo / Custohora + IP Custo / Custohora - E"
+    },
+    {
+     "letra": "E",
+     "texto": "PFA / IP * Custo PFA / E * Custohora"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "4763709d072f315053672da73832c76e044c164792dc72a212dc1a3ed6b4ddf0",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise os seguintes critérios de qualidade:\n\nI. Os usuários reconhecem que o software é apropriado para suas necessidades.\n\nII. Os usuários facilmente entendem os conceitos chave do software e, assim, tornam-se competentes no seu uso.\n\nIII. O software é fácil de usar e controlar e foi projetado para evitar que o usuário cometa erros.\n\nIV. A interface do usuário proporciona prazer e uma interação satisfatória.\n\nOs itens I, II, III e IV estão associados à",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acessibilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "navegabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "conformidade."
+    },
+    {
+     "letra": "D",
+     "texto": "compatibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "usabilidade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "c74697dde18d42027e48681100c448b6769658494267ccb0d8f49ca7c01f3cb8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para entregar um Serviço de TI a um cliente, um Provedor de Serviços firmou um Acordo de Nível de Serviço (ANS) com esse cliente. Porém, para honrar esse acordo o Provedor de Serviços depende de serviços de uma área interna da empresa e de um fornecedor externo (terceiro). Para garantir a entrega do serviço acordado no ANS, o Provedor de Serviços firmou um  I com a área interna da qual é dependente e um  II com o fornecedor externo.\n\nDe acordo com a ITIL v3, as lacunas I e II são preenchidas, correta e respectivamente, com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Acordo de Nível Operacional − Contrato de Apoio"
+    },
+    {
+     "letra": "B",
+     "texto": "Contrato de Nível de Serviço − Contrato de Apoio"
+    },
+    {
+     "letra": "C",
+     "texto": "Contrato de Apoio − Acordo de Nível Operacional"
+    },
+    {
+     "letra": "D",
+     "texto": "Contrato de Nível de Serviço − Acordo de Nível Operacional"
+    },
+    {
+     "letra": "E",
+     "texto": "Contrato de Apoio − Contrato de Nível de Serviço"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "de12f4e12c907ce49fff1b37c5ea2aa5f1ad2fdf3052bc075595ec546a81e341",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processo da publicação Desenho de Serviços que mais faz uso dos dados fornecidos pelo processo de Gerenciamento da Demanda da publicação Estratégia de Serviços da ITIL v3 é o Gerenciamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da Disponibilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "de Catálogo de Serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "da Capacidade."
+    },
+    {
+     "letra": "D",
+     "texto": "da Continuidade de Serviços de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "de Nível de Serviço."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "d2bb92a9e40dcd7d24333eee18b8b40aa0647fe06a01897b73486ee51a84262b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos tipos de mudanças previstas na publicação Transição de Serviços da ITIL v3, analise:\n\nI. Uma mudança que não é prioritária ou padrão e que segue as etapas definidas do processo de Gerenciamento de Mudança.\n\nII. Mudança que deve ser implementada o mais rápido possível. É identificada como prioritária para reparar uma falha nos serviços e componentes de TI que cause impactos significativos no negócio.\n\nIII. Mudança pré-aprovada pelo Gerenciamento de Mudanças para a qual já há procedimentos de execução predefinidos e que possui baixo risco.\n\nA associação correta entre o tipo de mudança e a respectiva descrição é:\n\nI II III",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Normal Change Emergency Change Standard Change"
+    },
+    {
+     "letra": "B",
+     "texto": "Standard Change Urgent Change Normal Change"
+    },
+    {
+     "letra": "C",
+     "texto": "Complex Change Emergency Change Standard Change"
+    },
+    {
+     "letra": "D",
+     "texto": "Complex Change Urgent Change Normal Change"
+    },
+    {
+     "letra": "E",
+     "texto": "Normal Change Emergency Change Authorized Change"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "73456846aaad50d50097b2a9ccea7f2a727bd6321e228b772d719918396e3514",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28615)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a função Central de Serviço da ITIL v3, é INCORRETO afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é um ponto único de contato para os usuários dos serviços de TI em relação às Solicitações de Serviços e abertura de Registros de Incidentes."
+    },
+    {
+     "letra": "B",
+     "texto": "registra detalhes de incidentes e de requisições de serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "fornece investigação e diagnóstico em primeiro nível."
+    },
+    {
+     "letra": "D",
+     "texto": "encontra a causa raiz do problema e aplica uma solução definitiva para a resolução do mesmo."
+    },
+    {
+     "letra": "E",
+     "texto": "há 4 tipos de configuração para uma Central de Serviço: Local, Centralizada, Virtual e Siga o Sol."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28615.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28615"
+    }
+   ]
+  }
+ ]
+}

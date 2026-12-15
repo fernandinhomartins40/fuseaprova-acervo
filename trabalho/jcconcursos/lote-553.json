@@ -1,0 +1,1857 @@
+{
+ "lote": "lote-553",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31242.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "576d551475c905daf483d417319f4551bd7a7b25a336dd211d0e4a29b630a5b1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tecnologia Ethernet é um padrão dos mais utilizados em redes locais. Sobre esta tecnologia, considere:\n\nI. No padrão Ethernet o comprimento mínimo de um frame é 1024 bits ou 128 bytes.\n\nII. Cada estação em uma rede Ethernet tem seu próprio NIC (Network Interface Card) instalado dentro das estações e préconfigurado, de fábrica, com um endereço físico de 6 bytes.\n\nIII. Em um endereço físico Ethernet o bit menos significativo do último byte define o tipo de endereço. Se o bit for 1, o endereço é unicast; caso contrário, ele é multicast.\n\nIV. A implementação Ethernet 10Base-T usa uma topologia física em estrela. As estações são interligadas a um hub por intermédio de 2 pares de fios trançados.\n\nEstá correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e IV."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2733f1a82e848a803d1f54c361175116d09183a92218009734c59bbca52fb5ee",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere, abaixo, três dispositivos que podem ser usados na interconexão de redes de computadores:\n\nDispositivo 1 − Conecta os cabos provenientes de diferentes ramificações. Em uma LAN Ethernet com topologia estrela, esse dispositivo atua simplesmente como um ponto onde os sinais provenientes de diferentes estações colidem: é o ponto de colisão. Faz parte dos meios de transmissão; sua posição na arquitetura TCP/IP é abaixo da camada física.\n\nDispositivo 2 − Opera tanto na camada física como na camada de enlace de dados da arquitetura TCP/IP. Como um dispositivo da camada física, ele regenera o sinal que recebe. Ao atuar como dispositivo da camada de enlace de dados, ele pode verificar os endereços (MAC) físicos (origem e destino) contidos no frame. Possui capacidade de filtragem. É capaz de verificar o endereço de destino de um frame e decidir se ele deve ser encaminhado ou descartado. Possui uma tabela que é usada nas decisões de filtragem.\n\nDispositivo 3 − Normalmente é um computador que opera em todas as camadas da arquitetura TCP/IP ou do modelo OSI. Pega uma mensagem de aplicação, a lê e a interpreta. Isso significa que ele pode ser usado como um dispositivo de conexão entre duas redes que usam modelos diferentes (por exemplo, uma rede que usa o modelo OSI pode ser conectada a uma rede que usa a arquitetura TCP/IP). Pode também oferecer segurança quando usado para filtrar mensagens indesejadas na camada de aplicação.\n\nOs dispositivos 1, 2 e 3 são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "switch − repetidor − bridge."
+    },
+    {
+     "letra": "B",
+     "texto": "hub ativo − bridge − roteador."
+    },
+    {
+     "letra": "C",
+     "texto": "hub passivo − bridge − gateway."
+    },
+    {
+     "letra": "D",
+     "texto": "switch − bridge − roteador."
+    },
+    {
+     "letra": "E",
+     "texto": "hub passivo − repetidor − gateway."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "71b0ad966cd997edd8abfb1c4526fe941bf8a08152fa0e663106a373b5761d2e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A arquitetura TCP/IP especifica um conjunto de protocolos distribuídos pelas camadas de aplicação, transporte, rede, enlace e física. Na camada de transporte são usados alguns protocolos. O  I é um protocolo de transporte sem conexão (connectionless) e não confiável; o  II é orientado à conexão (connection-oriented) e confiável.\n\nAs lacunas I e II são preenchidas, correta e respectivamente, com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "UDP − TCP"
+    },
+    {
+     "letra": "B",
+     "texto": "TCP − ICMP"
+    },
+    {
+     "letra": "C",
+     "texto": "SCTP − UDP"
+    },
+    {
+     "letra": "D",
+     "texto": "UDP − SMTP"
+    },
+    {
+     "letra": "E",
+     "texto": "TCP"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "5cac3cdd85633336d51031557f0269de725f868a20c3a7de167c8ad60d4e6d67",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 26 e 27, utilize os códigos abaixo.\n\nArquivo Clientes.xml:\n\n<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?>\n\n<!DOCTYPE clientes[\n\n<!ELEMENT clientes (cliente+)>\n\n<!ELEMENT cliente (nome,telefone*,email?)>\n\n<!ELEMENT nome (#PCDATA)>\n\n<!ELEMENT telefone (#PCDATA)>\n\n<!ELEMENT email (#PCDATA)>\n\n]>\n\n I\n\n<clientes>\n\n<cliente>\n\n<nome>Pedro Henrique</nome>\n\n<email>ph@email.com.br</email>\n\n</cliente>\n\n<cliente>\n\n<nome>Ana Luiza Hossaka</nome>\n\n<telefone>5567-9087</telefone>\n\n<telefone>9.7865-9896</telefone>\n\n<email>mpfreitas@email.com.br</email>\n\n</cliente>\n\n<cliente>\n\n<nome>Maria Paula Freitas</nome>\n\n<telefone>9.4318-9432</telefone>\n\n<email>mpfreitas@email.com.br</email>\n\n</cliente>\n\n</clientes>\n\nArquivo exibe_dados.css:\n\nclientes{padding-left: 20px; width: 100%;text-align:left}\n\ncliente{display:block;width:100%;padding: 5px}\n\nnome{color: #000000;font-size: 15pt;text-decoration:underline}\n\ntelefone,email{display:block;margin-top: 5pt}\n\ntelefone{color: #27408B;font-size: 14pt}\n\nemail{color: #8B1A1A;font-size: 12pt;font-style:italic}",
+   "enunciado": "Para que o arquivo exibe_dados.css seja utilizado para formatar e exibir o conteúdo do arquivo Clientes.xml no navegador Internet Explorer, é necessário colocar na lacuna  I a instrução",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<link rel=\"stylesheet\" type=\"text/css\" href=\"exibe_dados.css\"/>"
+    },
+    {
+     "letra": "B",
+     "texto": "<@import type=\"text/css\" file=\"exibe_dados.css\"/>"
+    },
+    {
+     "letra": "C",
+     "texto": "<?xml-stylesheet type=\"text/css\" href=\"exibe_dados.css\"?>"
+    },
+    {
+     "letra": "D",
+     "texto": "<%@include type=\"text/css\" file=\"exibe_dados.css\"%>"
+    },
+    {
+     "letra": "E",
+     "texto": "<?stylesheet type=\"text/css\" import=\"exibe_dados.css\"?>"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "29fa514ed09b240d23d5cc6fb97cc8e6608b918031be365514bb0eb4d36f3fe3",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o uso do Internet Explorer para validar o código-fonte do arquivo XML apresentado, o sinal de ponto de interrogação (?) na definição da tag email significa que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode haver, no mínimo, uma ou muitas ocorrências do elemento email em cada ocorrência do elemento cliente."
+    },
+    {
+     "letra": "B",
+     "texto": "deve haver, obrigatoriamente, uma ocorrência do elemento email em cada ocorrência do elemento cliente."
+    },
+    {
+     "letra": "C",
+     "texto": "pode haver, no mínimo, zero ou muitas ocorrências do elemento email em cada ocorrência do elemento cliente."
+    },
+    {
+     "letra": "D",
+     "texto": "deve haver uma ou muitas ocorrências do elemento email no interior do elemento clientes."
+    },
+    {
+     "letra": "E",
+     "texto": "pode haver, no mínimo, zero e, no máximo, uma ocorrência do elemento email em cada ocorrência do elemento cliente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "dee9de39329cfafbba7559e52e25a0ad1f60b88a49447d40d3c176452a3209a6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere, abaixo, os métodos encontrados em classes de aplicações Java que acessam banco de dados.\n\nMétodo 1:\n\npublic int inserir(int varId, String varNome, double varRenda) {\n\nint retorno;\n\ntry {\n\nClass.forName(\"com.mysql.jdbc.Driver\");\n\nConnection conn = DriverManager.getConnection(\"jdbc:mysql://localhost:3306/bd007\", \"root\", \"1234\");\n\nPreparedStatement st = conn.prepareStatement(\"insert into cliente (id, nome, renda) values (?, ?, ?)\");\n\nst.setInt(1, varId);\n\nst.setString(2, varNome);\n\nst.setDouble(3, varRenda);\n\nretorno = st.executeUpdate();\n\n} catch (ClassNotFoundException ex) {\n\nretorno = 0;\n\n} catch (SQLException ex1) {\n\nretorno = 0;\n\n}\n\nreturn retorno;\n\n}\n\nMétodo 2:\n\npublic int inserir(int varId, String varNome, double varRenda) {\n\nint retorno;\n\ntry {\n\nClass.forName(\"com.mysql.jdbc.Driver\");\n\nConnection conn = DriverManager.getConnection(\"jdbc:mysql://localhost:3306/bd007\", \"root\", \"1234\");\n\nStatement st = conn.createStatement();\n\nretorno = st.executeUpdate(\"insert into cliente values (\" + varId + \",'\" + varNome + \"',\" + varRenda + \")\");\n\n} catch (ClassNotFoundException ex) {\n\nretorno = 0;\n\n} catch (SQLException ex1) {\n\nretorno = 0;\n\n}\n\nreturn retorno;\n\n}\n\nNas classes, nas quais estes métodos se encontram, foram importados todos os recursos necessários para a execução. O banco de dados, a tabela e o driver JDBC existem e funcionam corretamente.\n\nÉ correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Método 1 está incorreto, pois o método executeUpdate da interface PreparedStatement precisa receber como parâmetro a instrução SQL insert a ser executada."
+    },
+    {
+     "letra": "B",
+     "texto": "o Método 2 está incorreto, pois o método executeUpdate da interface Statement não pode receber parâmetros. A instrução insert passada como parâmetro nesse método deveria ser passada como parâmetro para o método createStatement da interface Connection."
+    },
+    {
+     "letra": "C",
+     "texto": "ambos os métodos estão corretos e executam a mesma operação, apresentando os mesmos resultados."
+    },
+    {
+     "letra": "D",
+     "texto": "ambos os métodos estão incorretos, pois o método presente tanto na interface Statement como na interface PreparedStatement para incluir dados na tabela do banco de dados é o método executeInsert e não executeUpdate."
+    },
+    {
+     "letra": "E",
+     "texto": "o Método 1 está incorreto, pois a instrução insert passada como parâmetro para o método PreparedStatement da interface Connection está incompleta. No lugar dos pontos de interrogação devem ser colocados os valores que devem ser incluídos nos campos id, nome e renda da tabela."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "8bff8e6e042f3d22c5a86fb6c49e7d9c29dfc250865276f8ea7750ca2b8549eb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as instruções abaixo encontradas em um arquivo de uma aplicação que utiliza JSF.\n\n<managed-bean>\n\n<managed-bean-name>func</managed-bean-name>\n\n<managed-bean-class>bean.Funcionario</managed-bean-class>\n\n<managed-bean-scope>session</managed-bean-scope>\n\n</managed-bean>\n\nEssas instruções indicam a existência de um bean gerenciado (classe Funcionario.java) no pacote bean que poderá ser referenciado nas páginas JSP por meio da palavra func. O arquivo correto no qual essas instruções são colocadas é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "context.xml."
+    },
+    {
+     "letra": "B",
+     "texto": "web-inf.xml."
+    },
+    {
+     "letra": "C",
+     "texto": "web.xml."
+    },
+    {
+     "letra": "D",
+     "texto": "faces-config.xml."
+    },
+    {
+     "letra": "E",
+     "texto": "config-bean.xml."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "3e7861ef81ae9b459fd403225a9a408c1d89908df8ca0857725f8c4d7c8049f7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a Norma ISO/IEC 12207:2008, considere:\n\nI. Possui relação direta com métodos, ferramentas, treinamentos, métricas ou tecnologias empregadas. Seus processos fundamentais são: Projeto, Desenvolvimento, Validação e Documentação.\n\nII. Estabelece uma arquitetura de alto nível do ciclo de vida de software que é construída a partir de um conjunto de processos e seus inter-relacionamentos. Os processos são descritos tanto em nível de propósito/saídas como em termos de atividades.\n\nIII. Estabelece um framework comum para os processos de ciclo de vida de software, com terminologia bem definida, que pode ser referenciada pela indústria de software.\n\nIV. Contém somente processos e atividades que devem ser aplicadas durante a aquisição de um produto ou serviço de software e durante o fornecimento, desenvolvimento, operação, manutenção e descarte de produtos de software. O termo software não inclui a parte de software de firmware.\n\nEstá correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "cb187bdd338fa46f60db27ebbd3eeff23a2e560deba1cad52cc2eba328204f85",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na programação orientada a objetos, as classes podem conter, dentre outros elementos, métodos e atributos. Os métodos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "devem receber apenas parâmetros do mesmo tipo."
+    },
+    {
+     "letra": "B",
+     "texto": "não podem ser sobrecarregados em uma mesma classe."
+    },
+    {
+     "letra": "C",
+     "texto": "precisam possuir corpo em interfaces e classes abstratas."
+    },
+    {
+     "letra": "D",
+     "texto": "podem ser sobrescritos em aplicações que possuem relação de herança."
+    },
+    {
+     "letra": "E",
+     "texto": "definidos como private só podem ser acessados de classes do mesmo pacote."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "782a87fcff1e3579c9cfb1c377cef03b237b9d369a678cf7575114ec96ad6c69",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "SCRUM é um framework baseado no modelo ágil. No SCRUM,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o scrum team é a equipe de desenvolvimento, necessariamente dividida em papéis como analista, designer e programador. Em geral o scrum team tem de 10 a 20 pessoas."
+    },
+    {
+     "letra": "B",
+     "texto": "as funcionalidades a serem implementadas em cada projeto (requisitos ou histórias de usuários) são mantidas em uma lista chamada de scrum board."
+    },
+    {
+     "letra": "C",
+     "texto": "o scrum master é um gerente no sentido dos modelos prescritivos. É um líder, um facilitador e um solucionador de conflitos. É ele quem decide quais requisitos são mais importantes."
+    },
+    {
+     "letra": "D",
+     "texto": "um dos conceitos mais importantes é o sprint, que consiste em um ciclo de desenvolvimento que, em geral, tem duração de 4 a 7 dias."
+    },
+    {
+     "letra": "E",
+     "texto": "o product owner tem, entre outras atribuições, a de indicar quais são os requisitos mais importantes a serem tratados em cada sprint. É responsável por conhecer e avaliar as necessidades dos clientes."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "94ead0e96b7ea683f2c6d8aa0a91f64f97993893efd8ddf32c59fd2e9986b134",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O CMMI é uma abordagem para a melhoria de processos. Existem duas representações do CMMI, a representação contínua e a representação por estágios. A representação contínua é projetada para permitir à empresa focar em processos específicos que deseja melhorar em função de suas prioridades. A avaliação pela representação contínua mede a capacidade da empresa em relação a um ou mais processos. Existem quatro níveis de capacidade, que são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0-Inicial − 1-Gerenciado − 2-Definido − 3-Em otimização."
+    },
+    {
+     "letra": "B",
+     "texto": "0-Incompleto − 1-Gerenciado − 2-Definido − 3-Otimizado."
+    },
+    {
+     "letra": "C",
+     "texto": "0-Incompleto − 1-Realizado − 2-Gerenciado − 3-Definido."
+    },
+    {
+     "letra": "D",
+     "texto": "0-Inicial − 1-Realizado − 2-Gerenciado − 3-Quantitativamente gerenciado."
+    },
+    {
+     "letra": "E",
+     "texto": "0-Inicial − 1-Definido − 2-Gerenciado − 3-Otimizado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "91654982779970f7e32ec12eec433bd7f9fc5f1e396b2c65424cc5e08b2861a9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O MPS.BR é um modelo de avaliação de empresas produtoras de software brasileiro criado através de uma parceria entre a SOFTEX, o governo federal e a academia (pesquisadores em geral). Apresenta 7 níveis de maturidade:\n\nA − Em otimização.\n\nB − Gerenciado quantitativamente.\n\nC − Definido.\n\nD − Largamente definido.\n\nE − Parcialmente definido.\n\nF − Gerenciado.\n\nG − Parcialmente gerenciado.\n\nSão processos do nível C:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GRE − Gerência de Requisitos, GPR − Gerência de Projetos, GDE − Gerência de Decisões e GRI − Gerência de Riscos."
+    },
+    {
+     "letra": "B",
+     "texto": "GRE − Gerência de Requisitos, GRU − Gerência de Reutilização, GRH − Gerência de Recursos Humanos, DFP − Definição do Processo Organizacional e AMP − Avaliação e Melhoria do Processo Organizacional."
+    },
+    {
+     "letra": "C",
+     "texto": "GRI − Gerência de Riscos, DRU − Desenvolvimento para Reutilização e GDE − Gerência de Decisões."
+    },
+    {
+     "letra": "D",
+     "texto": "GRP − Gerência de Projetos, GRE − Gerência de Requisitos e DRE − Desenvolvimento de Requisitos."
+    },
+    {
+     "letra": "E",
+     "texto": "MED − Medição, GQA − Garantia da Qualidade, GPP − Gerência de Portfólio de Projetos e GCO − Gerência de Configuração."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "261a2331c9cd868e5a2780717b01b1b2f5571d3339e57d42887d05017e63d7be",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O modelo de maturidade é uma forma de medir o quanto os processos de gerenciamento são capazes de medir a maturidade de uma empresa em relação ao estabelecimento e performance dos controles internos. Capacidade, cobertura e controle são as dimensões do processo de maturidade do CobiT 4.1, como ilustrado na figura abaixo.\n\nCOMO (capacidade) 1 2 3 4 5 III QUANTO (cobertura) 100% 0 O QUE (controle)\n\nOs direcionadores primários relativos às dimensões do processo de maturidade representados nas caixas I, II e III são, respectivamente:\n\nI II III",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Adquirir e Implementar Entregar e Suportar Monitorar e Avaliar"
+    },
+    {
+     "letra": "B",
+     "texto": "Processo Comparação Padrões e Normas"
+    },
+    {
+     "letra": "C",
+     "texto": "Controles de negócios Requisitos funcionais Requisitos de controle"
+    },
+    {
+     "letra": "D",
+     "texto": "Missão e objetivos de TI ROI e eficiência dos custos Risco e conformidade"
+    },
+    {
+     "letra": "E",
+     "texto": "Repetível, porém intuitivo Processo definido Gerenciado e mensurável"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "4682482f72ffcc1fc29214c9e9abb74c2f03c7f8823c11ee9fc00ffde2174af1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "10 TRT12-An.Jud.-Tec.Informação-E05 I II Direcionadores primários",
+   "enunciado": "O CobiT é orientado para os objetivos e escopo da governança de TI, assegurando que a metodologia de controle seja compreensiva e alinhada com os princípios de governança de organizações. Além disso,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o CobiT é baseado na análise e na harmonização dos padrões e boas práticas de TI existentes, adequando-se aos princípios de governança geralmente aceitos. Ele está posicionado em alto nível, direcionado por requisitos de negócios, abrange todas as atividades de TI e concentra-se em como atingir uma efetiva governança, gerenciamento e controle e não no que deveria ser obtido."
+    },
+    {
+     "letra": "B",
+     "texto": "o CobiT age como um modelo único que reúne todas as boas práticas de governança de TI e influencia a alta direção, gerências de negócios e de TI, profissionais de governança, avaliação e segurança e profissionais de auditoria de TI. É desenhado para ser independente de outros padrões."
+    },
+    {
+     "letra": "C",
+     "texto": "para atingir o alinhamento das boas práticas com os requisitos de negócios é recomendável que o CobiT seja utilizado em um alto nível, provendo uma metodologia de controle geral com base em um modelo de processos de TI que deve servir para toda a empresa. Práticas e padrões cobrindo áreas específicas podem ser mapeados com o CobiT, provendo, assim, um material de orientação."
+    },
+    {
+     "letra": "D",
+     "texto": "os padrões e boas práticas do CobiT só funcionam quando aplicados como uma política rígida de regras e princípios para produzir procedimentos genéricos. Para evitar que as práticas fiquem só no papel, a gerência e os funcionários devem entender o que fazer, como fazer e porque isso é importante."
+    },
+    {
+     "letra": "E",
+     "texto": "a implementação de boas práticas provindas de diferentes modelos sempre gera conflitos com a governança e o ambiente de controle da organização, devido às dificuldades de integração com outros métodos e práticas utilizadas. Assim, o CobiT provê uma solução que integra todos os padrões, gerando a efetividade desejada e dispensando a utilização de outros modelos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "905d7e379a88642a65acaa9a228f37f694a8f2566972cf2d3b256e961b439836",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o guia PMBoK 4a edição, a necessidade do Gerenciamento da Integração do projeto fica evidente em situações em que processos distintos interagem. Em relação ao Gerenciamento da Integração, é INCORRETO afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma estimativa de custos necessária para um plano de contingência envolve a integração dos processos nas áreas de conhecimentos de custos, tempo e riscos."
+    },
+    {
+     "letra": "B",
+     "texto": "o monitoramento é um aspecto do gerenciamento da integração que é executado ao término do projeto. Fornece à equipe uma compreensão clara da saúde final do projeto, identificando as áreas que requerem mudanças por terem inserido erros no projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "o grupo de processos de planejamento fornece ao grupo de processos de execução, um plano de gerenciamento do projeto documentado no início do projeto, facilitando as atualizações ao plano de gerenciamento, se mudanças ocorrerem durante o progresso do mesmo."
+    },
+    {
+     "letra": "D",
+     "texto": "as entregas do projeto podem precisar ser integradas às operações em progresso da organização executora ou da organização do cliente, ou ao planejamento estratégico de longo prazo que considera problemas ou oportunidades futuras."
+    },
+    {
+     "letra": "E",
+     "texto": "as atividades necessárias para gerenciar documentos e assegurar consistência no plano de gerenciamento do projeto e entregas envolvem o gerenciamento da integração."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ddc1b29c9872c6f6d04c7603176a8408d2de5780419433c80ce9ea63d39d0957",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Gerenciamento do Escopo do projeto inclui os processos necessários para assegurar que o projeto abrange todo o trabalho necessário, e apenas o necessário, para terminar o projeto com sucesso. Está de acordo com o guia PMBoK 4a edição afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no contexto do projeto, o termo escopo pode se referir ao escopo das funcionalidades, que descreve as características e funções de um produto e ao escopo de entrega, que se refere ao trabalho que precisa ser realizado para entregar um produto com as características e funções especificadas."
+    },
+    {
+     "letra": "B",
+     "texto": "os processos usados para gerenciar o escopo, assim como as ferramentas e técnicas de suporte, são os mesmos, independentemente da área de aplicação, e são definidos como parte do ciclo de vida do projeto. A declaração detalhada e aprovada do escopo do projeto é linha de base para os requisitos do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "o resultado do trabalho envolvido na execução dos 10 processos de gerenciamento do escopo é usado para se definir o processo “Desenvolver o plano de gerenciamento do projeto”, que produz um plano de gerenciamento do escopo fornecendo diretrizes sobre como o escopo do projeto será definido, documentado, verificado, gerenciado e controlado."
+    },
+    {
+     "letra": "D",
+     "texto": "coletar os requisitos é parte da definição do escopo. Estes requisitos se transformam no termo de abertura do projeto. O planejamento do custo, do cronograma e do escopo são todos construídos com base nesses requisitos. O desenvolvimento dos requisitos começa com uma análise da informação contida no escopo e no registro dos stakeholders."
+    },
+    {
+     "letra": "E",
+     "texto": "definir o escopo é o processo de desenvolvimento de uma descrição detalhada do projeto e do produto. A preparação detalhada da declaração do escopo é crítica para o sucesso e baseia-se nas entregas principais, premissas e restrições que são documentadas durante a iniciação do projeto. Durante o planejamento, o escopo é definido e descrito com maior especificidade, conforme as informações a respeito do projeto são conhecidas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "623ae5eb5736cdc205622e9a6ece4939ea01f3823186eaf18ad94337254a59d3",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Plano de Gerenciamento dos Custos (PGC) delimita o formato e estabelece critérios para o planejamento, estruturação, estimativa, orçamento e controle dos custos do projeto. Dentre estes critérios, considere:\n\nI. Unidades de medida. Cada unidade usada em medições (como horas e dias de pessoal, semanas ou preço global) é definida para cada um dos recursos.\n\nII. Software de gerenciamento de projetos. É definido um software de gerenciamento de projetos para agendamento, que fornece a habilidade de se rastrear datas planejadas versus datas reais e prever os efeitos de mudanças no cronograma.\n\nIII. Associações com procedimentos organizacionais. A Estrutura Analítica do Projeto (EAP) fornece a estrutura para o PGC, gerando consistência com as estimativas, orçamentos e controle de custos.\n\nIV. Custo da qualidade. É definido o custo da qualidade, que inclui todos os custos incorridos durante a vida do produto por investimentos na prevenção do não-cumprimento dos requisitos e na avaliação do produto ou serviço quanto ao cumprimento dos requisitos.\n\nV. Regras para medição do desempenho. As regras para medição do desempenho do Gerenciamento do Valor Agregado (GVA) são estabelecidas.\n\nVI. Formatos de relatórios. Os formatos e frequências para vários relatórios de custos são definidos.\n\nDe acordo com o guia PMBoK 4a edição, fazem parte do PGC APENAS os critérios",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e V."
+    },
+    {
+     "letra": "B",
+     "texto": "II, IV e VI."
+    },
+    {
+     "letra": "C",
+     "texto": "III, IV, V e VI."
+    },
+    {
+     "letra": "D",
+     "texto": "I, III, V e VI."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III, IV e V."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "d159fcf280a0f55f1def3ef6f0aebde7b55164aa3e4cf6549a1b6e836c91442e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processo “Realizar a análise qualitativa dos riscos” do Gerenciamento de Riscos do PMBoK 4a edição recomenda o uso de uma Matriz de probabilidade e impacto como a mostrada na figura abaixo.\n\nMatriz de probabilidade e impacto Probabilidade Ameaças Oportunidades 0,90 0,05 0,09 0,18 0,36 0,72 0,72 0,36 0,18 0,09 0,05 0,70 0,04 0,07 0,14 0,28 0,56 0,56 0,28 0,14 0,07 0,04 0,50 0,03 0,05 0,10 0,20 0,40 0,40 0,20 0,10 0,05 0,03 0,30 0,02 0,03 0,06 0,12 0,24 0,24 0,12 0,06 0,03 0,02 0,10 0,01 0,01 0,02 0,04 0,08 0,08 0,04 0,02 0,01 0,01 0,05 0,10 0,20 0,40 0,80 0,80 0,40 0,20 0,10 0,05\n\nSobre esta matriz, é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As regras de classificação de riscos são especificadas pela organização ao final do projeto no processo de “Finalizar a classificação dos riscos”. As definições dos níveis de probabilidade e impacto com base na matriz podem ser realizadas uma única vez, já que são iguais para diferentes projetos de uma mesma organização."
+    },
+    {
+     "letra": "B",
+     "texto": "Especifica as combinações de probabilidade e impacto que resultam em uma classificação dos riscos como de prioridade baixa, moderada ou alta. A área cinza escuro (com os números maiores) representa alto risco, a área cinza médio (com os números menores) representa baixo risco e a área cinza claro (com os números intermediários) representa risco moderado."
+    },
+    {
+     "letra": "C",
+     "texto": "As ameaças que têm um impacto forte nos objetivos, caso ocorram, e que estão na zona de alto risco (cinza escuro) da matriz podem exigir uma ação prioritária e estratégias agressivas de resposta."
+    },
+    {
+     "letra": "D",
+     "texto": "As ameaças que estão na zona de baixo risco (cinza médio) podem não exigir uma ação proativa de gerenciamento, além da inclusão em uma lista de observação ou do acréscimo de uma reserva para contingências."
+    },
+    {
+     "letra": "E",
+     "texto": "As oportunidades na zona de alto risco (cinza escuro) que podem ser obtidas mais facilmente e oferecem o maior benefício devem ser abordadas primeiro. As oportunidades na zona de baixo risco (cinza médio) devem ser monitoradas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "e408023c99b6c16693e846288ed8e27fdbc4446a856fde30a9f8135ad6423525",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 41 e 42, considere a figura abaixo que mostra os 5 estágios do ciclo de vida do serviço, de acordo com a ITIL v3.\n\ndo serviço Melhoria contínua do serviço Desenho do serviço Y do serviço Melhoria contínua do serviço",
+   "enunciado": "O estágio referenciado como X na figura é responsável por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "garantir que serviços novos, modificados ou obsoletos atendam às expectativas do negócio como documentado nas etapas de transição de serviço e desenho de serviço do ciclo de vida."
+    },
+    {
+     "letra": "B",
+     "texto": "definir a perspectiva, a posição, os planos e os padrões que um provedor de serviço precisa executar para atender aos resultados de negócio de uma organização."
+    },
+    {
+     "letra": "C",
+     "texto": "fornecer e manter o catálogo de serviço e por garantir que esteja disponível àqueles autorizados a acessá-lo."
+    },
+    {
+     "letra": "D",
+     "texto": "validar e testar um serviço de TI novo ou modificado, garantindo que o serviço de TI cumpra com sua especificação de desenho e que atenda às necessidades do negócio."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir que todos os processos do gerenciamento de serviço de TI, acordos de nível operacional e contratos de apoio, sejam adequados para as metas de nível de serviço acordadas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fbb2f01efb71023217a913843b7564e7ae3849975393c0008be0ed7a53990d4f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O estágio referenciado como Y\n\nI. tem como objetivo entregar aos clientes e usuários os níveis de serviço acordados e gerenciar as aplicações, tecnologia e infraestrutura que suportam a entrega do serviço. Este é o único estágio em que os serviços efetivamente entregam valor ao cliente, uma vez que para o cliente o valor está no serviço de TI em produção.\n\nII. possui como processo o Gerenciamento de Mudanças, cujo objetivo é assegurar que mudanças sejam feitas de forma controlada e sejam avaliadas, priorizadas, planejadas, testadas, implantadas e documentadas.\n\nIII. possui como processo o Gerenciamento de Incidentes, cujo propósito é restaurar o serviço ao normal o mais rápido possível, além de minimizar o impacto dos incidentes no negócio.\n\nIV. tem como função a Central de Serviços (Service Desk), uma unidade funcional que trabalha como ponto único de contato para usuários dos serviços no dia a dia. Esta unidade tem como foco principal restabelecer o serviço ao normal o mais rápido possível.\n\nEstá correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "e7b2059625b5a0aae6017ba411e2e91112e9022f0b3c23d7a8489a61bc31916a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "TRT12-An.Jud.-Tec.Informação-E05 13 Melhoria contínua X Transição do serviço Melhoria contínua",
+   "enunciado": "De acordo com a Instrução Normativa 04 da Secretaria de Logística e Tecnologia da Informação do MPOG, de 12 de novembro de 2010, a fase de Planejamento da Contratação consiste nas seguintes etapas:\n\nI. Análise de Viabilidade da Contratação.\n\nII. Plano de Sustentação.\n\nIII. Estratégia da Contratação.\n\nIV. Análise de Riscos.\n\nV. Termo de Referência ou Projeto Básico.\n\nAs atividades:\n\n− entrega de versões finais dos produtos e da documentação;\n\n− transferência final de conhecimentos sobre a execução e a manutenção da Solução de Tecnologia da Informação;\n\n− devolução de recursos;\n\n− revogação de perfis de acesso;\n\n− eliminação de caixas postais.\n\npertencem à etapa",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V."
+    },
+    {
+     "letra": "B",
+     "texto": "I."
+    },
+    {
+     "letra": "C",
+     "texto": "IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II."
+    },
+    {
+     "letra": "E",
+     "texto": "III."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "79f4198ac87e49cb254de3de8957d98b66f841241dfcda51919fe7a7d56d8cb6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O PCN − Plano de Continuidade de Negócios deve ser planejado antes da ocorrência de desastres, de forma a diminuir ou mitigar o impacto causado pelos mesmos. Desastres se referem a qualquer situação que afeta os processos estratégicos considerados críticos para o funcionamento de uma organização. Ao criar o PCN, as variáveis ETIPI devem ser devidamente consideradas. ETIPI se refere a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Eletricidade − Terminais − Informações − Prédios − Intranet."
+    },
+    {
+     "letra": "B",
+     "texto": "Elaboração − Treinamento − Infraestrutura − Planejamento − Implantação."
+    },
+    {
+     "letra": "C",
+     "texto": "Energia − Telecomunicações − Infraestrutura − Pessoas − Informática."
+    },
+    {
+     "letra": "D",
+     "texto": "Eletricidade − Transportes − Informações − Produtos − Internet."
+    },
+    {
+     "letra": "E",
+     "texto": "Energia − Transmissões − Intranet − Processos − Internet."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "c7ab4d419196d1143388a86d67a7cc684ebecf99b6eeccc4bcf67fdb62a58d98",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das principais funções da Classificação da Informação é definir e atribuir responsabilidades relacionadas à segurança às diversas pessoas dentro de uma organização. Esses papéis e responsabilidades variam de acordo com a relação que a pessoa tem com a informação em questão. Considere as definições de responsabilidades abaixo.\n\nI. Responde pela ação de grupos de usuários, pela ação dos visitantes e prestadores de serviços que fazem o uso de informações da organização. Além disso, realiza a solicitação, transferência e revogação de IDs de acesso para os seus funcionários.\n\nII. Faz uso constante das informações e o que mais tem contato com elas. Deve seguir as recomendações de segurança para uso das informações.\n\nIII. Atribui os níveis de classificação que uma informação demanda. Define a classificação/reclassificação/desclassificação das informações, define requisitos de proteção para cada nível de classificação, autoriza pedidos de acesso a informações de sua propriedade e autoriza a divulgação de informações.\n\nIV. Desenvolve, implementa e monitora as estratégias de segurança que atendem aos objetivos da organização, sendo responsável pela avaliação e seleção de controles apropriados para oferecer às informações os níveis de proteção exigidos por cada classificação. Deve, ainda, procurar conscientizar os usuários a respeito do seu uso, além de verificar se todos na organização colaboram com as medidas.\n\nV. Zela pelo armazenamento e preservação de informações que não lhe pertencem.\n\nAs definições de responsabilidades I, II, III, IV e V são, correta e respectivamente, associadas aos papéis:\n\nI II III IV V",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gerente de usuários Usuário final Proprietário da informação Equipe de segurança Custodiante"
+    },
+    {
+     "letra": "B",
+     "texto": "Proprietário da informação Gerente de usuários Equipe de segurança Custodiante Usuário final"
+    },
+    {
+     "letra": "C",
+     "texto": "Usuário final Gerente de usuários Custodiante Proprietário da informação Equipe de segurança"
+    },
+    {
+     "letra": "D",
+     "texto": "Equipe de segurança Custodiante Gerente de usuários Proprietário da informação Usuário final"
+    },
+    {
+     "letra": "E",
+     "texto": "Custodiante Usuário final Proprietário da informação Gerente de usuários Equipe de segurança"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "f1ec28fb843bb1482acd85bcd009d9b5ab0e6cc5c18cf57fd581182c1f187fec",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "TRT12-An.Jud.-Tec.Informação-E05 13 Melhoria contínua X Transição do serviço Melhoria contínua",
+   "enunciado": "Considere a figura abaixo.\n\nEm relação aos detalhes mostrados na figura acima, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a assinatura digital é gerada com base no fato de que apenas o dono conhece a chave pública e que, se ela foi usada para codificar a informação, então apenas seu dono poderia ter feito isto. A verificação da assinatura é feita com o uso da chave privada, pois se o texto foi codificado com a chave pública, somente a chave privada correspondente pode decodificá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "para contornar a baixa eficiência característica da criptografia de chaves assimétricas, a codificação é feita sobre o conteúdo em si e não sobre o hash gerado, pois é mais rápido codificar a informação que o código hash."
+    },
+    {
+     "letra": "C",
+     "texto": "se trata de um processo que gera um certificado digital autoassinado utilizando criptografia simétrica com função hash, no qual o dono e o emissor não são a mesma entidade."
+    },
+    {
+     "letra": "D",
+     "texto": "se trata de um processo que gera uma assinatura digital utilizando criptografia assimétrica com função hash."
+    },
+    {
+     "letra": "E",
+     "texto": "se trata de um processo que gera uma assinatura digital utilizando criptografia simétrica com função hash."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q46.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q46-2.png"
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c221fdfd7f8667399e78a2ffb848ff2f76d332db2d4efb182c09cbc25ed14270",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Luiza trabalha em uma empresa com 500 funcionários. A empresa tem centenas de computadores com placas de rede conectando-os. A empresa também tem uma ou mais conexões de alta velocidade com a internet. Luiza foi contratada para evitar que um hacker possa sondar esses computadores, tentar estabelecer conexões FTP com eles, fazer conexões telnet e assim por diante. Ainda, se um funcionário cometer um erro e deixar uma vulnerabilidade na segurança, Luiza deve evitar que os hackers possam chegar nessa máquina e explorar essa fraqueza.\n\nPara evitar esta situação de risco, Luiza deve instalar na rede um",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sistema de criptografia assimétrica."
+    },
+    {
+     "letra": "B",
+     "texto": "firewall em cada conexão com a internet."
+    },
+    {
+     "letra": "C",
+     "texto": "filtro de conteúdo de e-mails."
+    },
+    {
+     "letra": "D",
+     "texto": "poderoso antivírus."
+    },
+    {
+     "letra": "E",
+     "texto": "sistema de criptografia simétrica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4fea61235ae7c1af5bde5d3943cba4f7992dec30cc0af0e554ddd5ff64a5f188",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A técnica de diagramação no modelo de Entidade-Relacionamento é bem simples. Utiliza basicamente um losango para representar  I e um retângulo para representar  II .\n\nAs lacunas I e II são preenchidas, correta e respectivamente, por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "relacionamentos − entidades"
+    },
+    {
+     "letra": "B",
+     "texto": "atributos − relacionamentos"
+    },
+    {
+     "letra": "C",
+     "texto": "entidades − relacionamentos"
+    },
+    {
+     "letra": "D",
+     "texto": "entidades − atributos"
+    },
+    {
+     "letra": "E",
+     "texto": "atributos − entidades"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "d43695b4b94367ca5a02e72f4a940496ae715b7bae14c64dbcd77170459d9f77",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo de Entidade-Relacionamento, após termos identificado os atributos de cada um dos objetos, pode-se, sob o ponto de vista de classificação quanto a sua finalidade, enquadrá-los em 3 grandes grupos: descritivo, normativo e",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "referencial."
+    },
+    {
+     "letra": "B",
+     "texto": "analítico."
+    },
+    {
+     "letra": "C",
+     "texto": "objetivo."
+    },
+    {
+     "letra": "D",
+     "texto": "complementar."
+    },
+    {
+     "letra": "E",
+     "texto": "indicativo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "650da55e05f94c18c1831a4f0bf382f94b6c84d0b5240dd0f3243a0b32a65213",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A instrução SQL em PostgreSQL abaixo está mal formulada.\n\nCREATE VIEW vista AS SELECT 'Hello World';\n\nIsto aconteceu, porque",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a criação de uma visualização requer a utilização da cláusula WHERE para a restrição dos dados."
+    },
+    {
+     "letra": "B",
+     "texto": "não é possível criar uma VIEW sem a identificação do tipo de dado e sem a determinação da quantidade de registros selecionados."
+    },
+    {
+     "letra": "C",
+     "texto": "o comando CREATE VIEW deve utilizar a cláusula FROM para o nome da tabela."
+    },
+    {
+     "letra": "D",
+     "texto": "a criação de uma visualização (VIEW) requer a definição de um gatilho (trigger) correspondente ao nome da coluna."
+    },
+    {
+     "letra": "E",
+     "texto": "por padrão, o tipo de dado será considerado indefinido (unknown) e a coluna irá utilizar o nome padrão ?column?."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 50,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "c79c2e2208d92f15989d49599e3ca0b3224781698afadb350221ae73ddef9310",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "TRT12-An.Jud.-Tec.Informação-E05 13 Melhoria contínua X Transição do serviço Melhoria contínua",
+   "enunciado": "Considere o trecho do comando em SQL abaixo.\n\nCREATE USER MAPPING FOR\n\nEste comando é utilizado para a criação de um mapeamento do usuário para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um trecho de pesquisa específico."
+    },
+    {
+     "letra": "B",
+     "texto": "uma tabela remota."
+    },
+    {
+     "letra": "C",
+     "texto": "um banco de dados do tipo cluster."
+    },
+    {
+     "letra": "D",
+     "texto": "uma visualização (VIEW)."
+    },
+    {
+     "letra": "E",
+     "texto": "um servidor estrangeiro (foreign server)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "875eb2947a3ceb983f83e714054da6746840a139f4391fa29614a9b8a88a183f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": "TRT12-An.Jud.-Tec.Informação-E05 13 Melhoria contínua X Transição do serviço Melhoria contínua",
+   "enunciado": "Considere o trecho em PostgreSQL abaixo.\n\nINSERT INTO products (product_no, name, price) VALUES (1, 'Cheese', 9.99),(2,'Bread',1.99), (3,'Milk', 2.99);\n\nConsiderando a existência prévia da tabela products contendo as colunas product_no, name e price, e desconsiderando os tipos de dados, esse trecho irá resultar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na adição de 3 novas colunas na tabela products."
+    },
+    {
+     "letra": "B",
+     "texto": "na adição de 3 novas linhas na tabela products."
+    },
+    {
+     "letra": "C",
+     "texto": "em erro, pois não é possível múltiplas inserções em um único comando SQL."
+    },
+    {
+     "letra": "D",
+     "texto": "em erro, pois para se realizar múltiplas inserções é necessário a utilização da cláusula SELECT."
+    },
+    {
+     "letra": "E",
+     "texto": "em erro, pois múltiplas inserções são possíveis somente com a utilização de colchetes para a limitação dos registros."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "c66552fcc8403eb98a19a6dd7e641b63d36a84911de602c331f44d428e867cfd",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando em SQL capaz de serializar dados de uma tabela para um arquivo em disco, ou efetuar a operação contrária, transferindo dados de um arquivo em disco para uma tabela de um banco de dados, é o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "COPY."
+    },
+    {
+     "letra": "B",
+     "texto": "TRANSFER."
+    },
+    {
+     "letra": "C",
+     "texto": "SERIALIZE."
+    },
+    {
+     "letra": "D",
+     "texto": "FILE TRANSFER."
+    },
+    {
+     "letra": "E",
+     "texto": "EXPORT."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "6750c08323cfe169ce7ba6ea497c04477f49b147751a277e1b6428dd66826851",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os comandos em PL/SQL utilizados para remover todas as linhas de uma tabela, remover linhas de uma tabela com a possibilidade de utilização de um critério para a seleção das linhas que serão removidas e remover uma tabela de um banco de dados são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DELETE, ERASE, TRUNCATE."
+    },
+    {
+     "letra": "B",
+     "texto": "TRUNCATE, DELETE, DROP."
+    },
+    {
+     "letra": "C",
+     "texto": "ERASE, TRUNCATE, DELETE."
+    },
+    {
+     "letra": "D",
+     "texto": "DROP, TRUNCATE, ERASE."
+    },
+    {
+     "letra": "E",
+     "texto": "DELETE, DROP, ERASE."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "1d6e73d4eda5a358d43d65d685c7740d0ef691e8dea90eb4678304935f8ebf3c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em PL/SQL operações lógicas podem ser efetuadas com os operadores OR, AND e NOT. Considere operações lógicas, abaixo.\n\nI. FALSE AND NULL\n\nII. TRUE AND NULL\n\nEssas operações resultarão, respectivamente, em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FALSE e FALSE."
+    },
+    {
+     "letra": "B",
+     "texto": "FALSE e TRUE."
+    },
+    {
+     "letra": "C",
+     "texto": "NULL e NULL."
+    },
+    {
+     "letra": "D",
+     "texto": "NULL e TRUE."
+    },
+    {
+     "letra": "E",
+     "texto": "FALSE e NULL."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "c5ea23cd3be1e7713d397f056a3fd86c6bca11c5000cd8fe88e0f5ec8f20bffe",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em PostgreSQL, se uma função de um gatilho (trigger) executar comandos SQL, existe a possibilidade destes comandos também executarem outros gatilhos. Este processo é conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cascading triggers."
+    },
+    {
+     "letra": "B",
+     "texto": "recursive triggers."
+    },
+    {
+     "letra": "C",
+     "texto": "sub-triggers."
+    },
+    {
+     "letra": "D",
+     "texto": "indented triggers."
+    },
+    {
+     "letra": "E",
+     "texto": "multi-trigger."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "de92187d854c7605427e8c67e45cd36c0c2a735e0a709e53e72bfd366fcb3609",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Localização refere-se ao fato de uma aplicação respeitar as preferências culturais sobre alfabetos, classificação, formatação de números etc. PostgreSQL usa o padrão ISO C e POSIX fornecidos pelo sistema operacional do servidor para aplicar as regras de localização. O suporte à localização é automaticamente inicializado quando um cluster de banco de dados é criado usando o comando",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "create cluster."
+    },
+    {
+     "letra": "B",
+     "texto": "create database."
+    },
+    {
+     "letra": "C",
+     "texto": "initdb."
+    },
+    {
+     "letra": "D",
+     "texto": "ccluster."
+    },
+    {
+     "letra": "E",
+     "texto": "locale init."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "d67217c4658d4a4211fcba87655d716a66ff813dab10089333d9e562c04157c0",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em GED (Gerenciamento Eletrônico de Documentos), a tecnologia, também conhecida como Gerenciamento Corporativo de Relatórios, que possibilita que os relatórios sejam gerados e gerenciados na forma digital, na qual também é possível efetuar anotações sobre estes relatórios sem afetar o documento original, é chamada de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Document Imaging."
+    },
+    {
+     "letra": "B",
+     "texto": "RIM."
+    },
+    {
+     "letra": "C",
+     "texto": "Workflow."
+    },
+    {
+     "letra": "D",
+     "texto": "COLD/ERM."
+    },
+    {
+     "letra": "E",
+     "texto": "Forms Processing."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d69c43131de0ced1778d12a25edbe1e4a81b2df1243f3335d811d1c77d1fa2d0",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O banco de dados Oracle possui características especiais para trabalhar com Data Warehouse. A cláusula ...... permite que sejam especificadas fórmulas complexas ao mesmo tempo que traz a facilidade de não serem necessárias a utilização de múltiplas cláusulas JOIN e UNION. Ela suporta queries OLAP, como compartilhamento de períodos de comparação e também provê blocos de construção para orçamentos, previsões e aplicações estatísticas.\n\nA lacuna é preenchida corretamente com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "UPSERT"
+    },
+    {
+     "letra": "B",
+     "texto": "MODEL"
+    },
+    {
+     "letra": "C",
+     "texto": "REGION"
+    },
+    {
+     "letra": "D",
+     "texto": "CUBE"
+    },
+    {
+     "letra": "E",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4ad0b42b6f2ad600b28ba21c2948f6b11fe790656caa4abd86d691d127fe39b9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31236)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre as diferenças cruciais entre o modelo tradicional de uso de bancos de dados OLTP (Online Transaction Processing) e o modelo voltado para Data Warehousing (DW) está",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o nível de armazenamento de dados, muito mais sumarizado no caso de DW."
+    },
+    {
+     "letra": "B",
+     "texto": "a quantidade de cláusulas JOIN, utilizadas em maior número para DW."
+    },
+    {
+     "letra": "C",
+     "texto": "a necessidade de normalização para as bases OLAP, o que não é necessário em OLTP."
+    },
+    {
+     "letra": "D",
+     "texto": "a utilização de dados derivados e agregados em OLTP, o que não ocorre no ambiente de DW."
+    },
+    {
+     "letra": "E",
+     "texto": "o número de índices necessários, muito maior no caso de DW."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31236.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31236"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q60.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q60-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q60-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q60-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-31236-prova-gabarito-fundacao-carlos-chagas-2013-31236-q60-5.png"
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "19c165aa4c1de808285dbce088720ba2dfe5f99ccc0eaa75890f091f073a416f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31242)"
+   ],
+   "textoApoio": "Atenção: O texto abaixo refere-se às questões de números 5 e 6.\n\nQuando os jornalistas são questionados, eles respondem de fato: “nenhuma pressão é feita sobre mim, escrevo o que quero”. E isso é verdade. Apenas deveríamos acrescentar que, se eles assumissem posições contrárias às normas dominantes, não escreveriam mais seus editoriais. Não se trata de uma regra absoluta, é claro. Eu mesmo sou publicado na mídia norte-americana. Os Estados Unidos não são um país totalitário. (...) Com certo exagero, nos países totalitários, o Estado decide a linha a ser seguida e todos se devem conformar. As sociedades democráticas funcionam de outra forma: a linha jamais é anunciada como tal; ela é subliminar. Realizamos, de certa forma, uma “lavagem cerebral em liberdade”. Na grande mídia, mesmo os debates mais apaixonados se situam na esfera dos parâmetros implicitamente consentidos – o que mantém na marginalidade muitos pontos de vista contrários. (Adaptado de: Revista Le Monde Diplomatique Brasil, ago. 2007 − texto de entrevista com Noam Chomsky)",
+   "enunciado": "É correto afirmar que Chomsky considera que a mídia não é totalmente livre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "porque depende das tendências de cada jornalista."
+    },
+    {
+     "letra": "B",
+     "texto": "porque realiza uma “lavagem cerebral” na própria mídia."
+    },
+    {
+     "letra": "C",
+     "texto": "por desobedecer a parâmetros impostos pela democracia."
+    },
+    {
+     "letra": "D",
+     "texto": "por ter padrões que são subliminarmente consentidos."
+    },
+    {
+     "letra": "E",
+     "texto": "porque ela serve de veículo às ideias democráticas. ALERN-Conhecimentos Gerais2 3"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31242.pdf",
+     "numero": 5,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31242"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "f221bd1192db9870be292aaece24676b657ee85e87d76244735b4d84c208a687",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31242)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O uso correto da concordância nominal e verbal está em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A surpresa é os prêmios e era preciso a coragem para descartar as grandes emoção e as lágrimas."
+    },
+    {
+     "letra": "B",
+     "texto": "Os falsos poetas perceberam que haviam muitas estruturas poéticas que ainda desconheciam."
+    },
+    {
+     "letra": "C",
+     "texto": "Aos poetas, foi-lhe penoso participar daquelas concentrações monstros na frente da academia."
+    },
+    {
+     "letra": "D",
+     "texto": "As artistas com seus trajes amarelo-laranja, haviam horas que aguardavam para se apresentarem."
+    },
+    {
+     "letra": "E",
+     "texto": "Eu mesma, na qualidade de defensora do meu cargo de programador, busco criatividade. ALERN-Conhecimentos Gerais2"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31242.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31242"
+    }
+   ]
+  }
+ ]
+}

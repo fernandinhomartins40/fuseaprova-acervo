@@ -12,6 +12,12 @@
    "ano": 2013,
    "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
    "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
   }
  },
  "questoes": [
@@ -932,7 +938,8 @@
    "numero": 21,
    "chave": "ff8ef29ead21a0e9c02c92908463fa5cd222dde412eaf4c114ca1275a1f71c64",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "JavaServer Faces (JSF) é um framework utilizado para construir aplicações web baseadas na tecnologia Java utilizando o padrão MVC. Uma aplicação JSF típica inclui",
@@ -970,6 +977,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -977,7 +992,8 @@
    "numero": 22,
    "chave": "271ebf6cc20fdd9b2f8fce39fd77b016291222d67c48e16476864b65f6d66d0e",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "No Java EE 6 os métodos doPost e doGet podem ser sobrescritos em uma servlet criada na aplicação para receberem as requisições vindas de páginas HTML. Quando sobrescritos na servlet, eles substituem seus métodos ancestrais existentes na classe abstrata",
@@ -1015,6 +1031,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1022,7 +1046,8 @@
    "numero": 23,
    "chave": "1455fb5a7d440a9905733b8c2d0638c6ddb709cefa3e5623378adc8b2215613b",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Em uma aplicação web desenvolvida utilizando a plataforma Java EE 6, há a seguinte classe Java:\n\npackage dados;\n\npublic class Cliente { private String nome; public Cliente() { } public String getNome() { return nome; } public void setNome(String nome) { this.nome = nome; } }\n\nEm uma página JSP da mesma aplicação, para instanciar um objeto desta classe pode-se utilizar a tag",
@@ -1060,6 +1085,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1067,7 +1100,8 @@
    "numero": 24,
    "chave": "af26440149707391e56eadd9b0f0168ee2ac49ef2ae38f6288b3afb3b35f70cd",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Analise a classe Java a seguir (note que a numeração de linhas é simbólica e não faz parte da declaração da Classe):\n\n1 import javax.swing.JOptionPane; 2 public class Principal { 3 public static void main(String[ ] args) { 4 int vet[ ] = new int[10]; 5 int num, p, u, a; 6 String dados=\"\"; 7 for (p = 0; p <= 9; p++) { 8 num = Integer.parseInt(JOptionPane.showInputDialog(\"Digite um valor:\")); 9 vet[p] = num; 10 } 11 p = 0; 12 u = 9; 13 while (u != 1) { 14 while (p != u) { 15 if (vet[p] > vet[p + 1]) { 16 a = vet[p]; 17 vet[p] = vet[p + 1]; 18 vet[p + 1] = a; 19 } 20 p = p + 1; 21 } 22 p = 0; 23 u = u - 1; 24 } 25 for (p = 9; p >= 0; p--) { 26 dados=dados + vet[p] + \" \"; 27 } 28 JOptionPane.showMessageDialog(null, dados); 29 } 30 }\n\nPode-se afirmar corretamente que",
@@ -1105,6 +1139,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1112,7 +1154,8 @@
    "numero": 25,
    "chave": "a4dc4e3e733ad94d67a8173d2bdefcef574f2b02da544d4ba7d633cf98c98c2e",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "No desenvolvimento orientado a objetos, uma das metodologias usadas na modelagem e projeto de sistemas de informação,",
@@ -1150,6 +1193,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1157,7 +1208,8 @@
    "numero": 26,
    "chave": "5219e3f1c3e956b75ffb08d4014866be7d671088e3dd2395cba7bdd5275acb41",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Analise o código-fonte da página HTML a seguir:\n\n<!DOCTYPE html> <html> <head> <script type=\"text/javascript\"> function incluir() { document.getElementById('nome'). I = \"Ana Maria\"; document.getElementById('cidade'). II = \"Rio de Janeiro\"; } </script> </head> <body> <a id=\"incluir\" href=\"#\" onclick=\"incluir();\">Incluir</a> <form method=\"post\"> <label> Nome: <input type=\"text\" id=\"nome\" /> </label> </form> <p id=\"cidade\"></p> </body> </html>\n\nAo clicar no link “Incluir”, para que o nome “Ana Maria” seja inserido no campo do formulário e a cidade “Rio de Janeiro” seja inserida no parágrafo, as lacunas I e II devem ser preenchidas correta e, respectivamente, por",
@@ -1195,6 +1247,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1202,7 +1262,8 @@
    "numero": 27,
    "chave": "2ba760dfc3ad23dc165acaa06d77fdedf52e912d5faaed10784c18fc78203a42",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Metodologias estruturadas podem ser utilizadas para documentar, analisar e projetar sistemas de informação. Quando se utiliza essas metodologias, a ferramenta primária para representar os processos componentes de um sistema e as interfaces entre eles é o Diagrama de",
@@ -1240,6 +1301,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1247,7 +1316,8 @@
    "numero": 28,
    "chave": "8d975613a3d4d257735be0e0239bd4f774f47d435ea5d8f92d0e01dee6da08d3",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Há diversos métodos que podem ser utilizados na construção de sistemas de informação. Sobre eles, analise:\n\nI. O desenvolvimento é feito em estágios formais, que devem evoluir em sequência e ter resultados definidos. Cada um precisa ser formalmente aprovado antes que o próximo se inicie. É indicado para grandes projetos que exijam especificações formais e rígido controle administrativo sobre cada estágio do desenvolvimento.\n\nII. Consiste em desenvolver um sistema experimental de maneira rápida e barata para que os usuários finais interajam com ele e o avaliem. Esse sistema é refinado e aperfeiçoado até que os usuários sintam que ele atende às suas necessidades, podendo ser usado como modelo para criar o sistema final.\n\nOs itens I e II referem-se, respectivamente,",
@@ -1285,6 +1355,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 38,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1292,7 +1370,8 @@
    "numero": 29,
    "chave": "a950940d9ad2520613697ee98a36840a2b7da59fd8f5b5b8d6bf4dea1106923b",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "A especificação UML 2.5 define dois tipos principais de diagramas UML: structure diagrams e behavior diagrams. Behavior diagrams mostram o comportamento dinâmico dos objetos em um sistema, que pode ser descrito como uma série de mudanças no sistema no decorrer do tempo. São exemplos de Behavior diagrams os diagramas de",
@@ -1330,6 +1409,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1337,7 +1424,8 @@
    "numero": 30,
    "chave": "618f6af8f5ff7f413d0bcadfc8031621a6037e273d66151098fdb0439821dc19",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Em um sistema orientado a objetos desenvolvido na plataforma Java, a interface",
@@ -1375,6 +1463,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1382,7 +1478,8 @@
    "numero": 31,
    "chave": "0afc46a8ed5f589e35e66257d6b39e8f180d457f373696da47f6dba0e02aac61",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Uma aplicação criada a partir da combinação (ou orquestração) de serviços é chamada de ...... (que sob um determinado ponto de vista, implementa um processo de negócio). É desse modo que o uso de SOA possibilita flexibilizar a implementação e a manutenção de processos de negócios. Em última instância é um meio que permite traduzir para a área de tecnologia os objetivos e necessidades das áreas de negócios. Ao criar um novo sistema, o TI verifica os serviços já existentes e quais novos serviços devem ser criados para suportar o novo processo de negócios.\n\nA lacuna da frase acima é preenchida, corretamente, por",
@@ -1420,6 +1517,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1427,7 +1532,8 @@
    "numero": 32,
    "chave": "c78a8e54cf3fded362b65c0f7702aa56fec6357348c15cfa739702aacb918d3d",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Web Services são aplicações modulares que podem ser acessadas por meio de uma rede, em geral, a World Wide Web. A arquitetura dos Web Services descrevem três papéis: service provider, service requester e service broker, e três operações básicas:",
@@ -1465,6 +1571,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1472,7 +1586,8 @@
    "numero": 33,
    "chave": "193f01f9bd43bab7894a2fb310dea61c9ad8eef9f31f05e279aa639491f1e42e",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Com relação aos tipos de testes de software, considere:\n\nI. Testes baseados em requisitos são uma abordagem sistemática para projeto de casos de teste em que se considera cada requisito e deriva-se um conjunto de testes para eles. São mais uma validação do que um teste de defeitos.\n\nII. Testes de release são feitos pela própria equipe de desenvolvimento e devem centrar-se na descoberta de bugs no sistema, nos quais os casos de teste são projetados para expor os defeitos.\n\nIII. Testes de desenvolvimento incluem testes unitários, nos quais se testa objetos e métodos específicos; testes de componentes, em que se testa diversos grupos de objetos; e testes de sistema, nos quais se testa sistemas parciais ou completos.\n\nIV. Teste beta é um tipo de teste de usuário em que os usuários do software trabalham com a equipe de desenvolvimento para testar o software no local do desenvolvedor.\n\nEstá correto o que se afirma APENAS em",
@@ -1510,6 +1625,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1517,7 +1640,8 @@
    "numero": 34,
    "chave": "31be6b3625c6645437b4a056e2ed123d7080d86741c3fbe6d14ecb34fbc769b7",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Uma métrica de software é uma característica de um sistema de software, documentação de sistema ou processo de desenvolvimento que pode ser objetivamente medido. Sobre as métricas de software é correto afirmar que",
@@ -1555,6 +1679,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1562,7 +1694,8 @@
    "numero": 35,
    "chave": "0de5fe8e8bdd83bd33411964bdbef49d455139cd7b2a5885bcdd26bfdaa8f979",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "A técnica de Análise por Pontos de Função − APF",
@@ -1600,6 +1733,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1607,7 +1748,8 @@
    "numero": 36,
    "chave": "939266cd794252f396e7b3c193eac5c4a20160899e74ffa4371a35708622e0e1",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "O primeiro modelo de desenvolvimento de software a ser publicado foi derivado de processos mais gerais da engenharia de sistemas. Por causa do encadeamento entre uma fase e outra, esse modelo é conhecido como modelo em cascata ou ciclo de vida de software. Dentre seus principais estágios se encontram a análise e definição de requisitos, o projeto de sistema e software e",
@@ -1645,6 +1787,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1652,7 +1802,8 @@
    "numero": 37,
    "chave": "5e8f5fe037a565dbdf3e862ddb2f9a48443a57bddf29d0a726326d7754a64aee",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "No modelo ER − Entidade-Relacionamento, observa-se que os atributos compostos e multivalorados podem ser aninhados de uma maneira arbitrária. Podemos representar essa organização arbitrária agrupando os componentes de um atributo composto entre parênteses, separando os componentes por meio de vírgulas e mostrando os atributos multivalorados entre chaves. Esses atributos são chamados de",
@@ -1690,6 +1841,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1697,7 +1856,8 @@
    "numero": 38,
    "chave": "5bf2756f3bd61382e72d2fc737a9192c7dc6115d74565e19ef5218432a8d9595",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "No modelo ER − Entidade-Relacionamento, em alguns casos, determinada entidade pode não ter um valor aplicável a um atributo. Por exemplo, o atributo Apartamento de um endereço se aplica apenas a endereços que estão em edifícios de apartamentos, e não a outros tipos de residências, como as casas. Para essas situações é criado um valor especial chamado",
@@ -1735,6 +1895,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1742,7 +1910,8 @@
    "numero": 39,
    "chave": "d322f0557fd13bed6e909f21f29f61c2ea6bbfc2cbf1604f4a8700093780e9db",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "Um dos conceitos básicos de orientação a objetos é o fato de um objeto, ao tentar acessar as propriedades de outro objeto, deve sempre fazê-lo por uso de métodos do objeto ao qual se deseja atribuir ou requisitar uma informação, mantendo ambos os objetos isolados. A essa propriedade da orientação a objetos se dá o nome de",
@@ -1780,6 +1949,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   },
@@ -1787,7 +1964,8 @@
    "numero": 40,
    "chave": "181bc1e658b6742fcf34670186c80dcd8c4da7dddb12dfad16111529e03db4de",
    "cargos": [
-    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)"
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28589)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31237)"
    ],
    "textoApoio": null,
    "enunciado": "José foi incumbido de modelar as classes do sistema que a empresa estava desenvolvendo. Ele se deparou com as seguintes classes:\n\nClasse 1, que possui os atributos data de nascimento, nome, sexo e um método para calcular a idade no calendário Gregoriano.\n\nClasse 2, que possui os atributos data de nascimento, nome, sexo, telefone e um método para calcular a idade no calendário Chinês.\n\nClasse 3, que possui os atributos data de nascimento, nome, sexo e um método para calcular a idade no calendário Juliano.\n\nPor ser conhecedor de técnicas de orientação a objetos, ele propôs que fosse criada uma classe com os atributos comuns e o método de cálculo da idade. Sugeriu que fossem criadas classes baseadas nessa primeira e que apenas alterassem o que não fosse comum, como a inclusão do atributo telefone e diferentes tipos de implementação para o método do cálculo da idade. Deste modo ele utilizou, respectivamente, as técnicas de",
@@ -1825,6 +2003,14 @@
      "anulada": false,
      "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
      "certame": "fundacao-carlos-chagas-28589"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31237.pdf",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31237"
     }
    ]
   }

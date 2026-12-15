@@ -1,0 +1,1960 @@
+{
+ "lote": "lote-541",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "ano": 2013,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2013",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "b2e2cfda4e3a5e694b5db02208ffd171765ae579352b99947814c5857269556c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O diagrama de classes da UML descreve os tipos de objetos presentes no sistema e os vários tipos de relacionamentos estáticos existentes entre eles. Mostram também as propriedades e as operações de uma classe e as restrições que se aplicam à maneira como os objetos estão conectados. Em relação aos termos utilizados no desenho do diagrama de classes, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Agregação é uma forma de associação em que um objeto agregado é composto de partes constituintes. O agregado é semanticamente um objeto estendido, tratado como uma unidade em muitas operações, embora fisicamente ele seja composto por vários objetos menores. Por exemplo, um carro consiste em rodas, motor, lataria etc. Carro para motor é uma agregação."
+    },
+    {
+     "letra": "B",
+     "texto": "As classes abstratas permitem definir métodos em um local para serem usadas por várias subclasses. Todos os métodos em uma classe abstrata devem ter corpo (não somente a assinatura), mesmo aqueles que serão implementados pelas subclasses."
+    },
+    {
+     "letra": "C",
+     "texto": "Multiplicidade é uma restrição sobre a cardinalidade de um conjunto. Ela se aplica a associações, porém, não se aplica a atributos. A multiplicidade para uma associação restringe o número de objetos relacionados a determinado objeto."
+    },
+    {
+     "letra": "D",
+     "texto": "A herança múltipla permite que uma superclasse tenha mais de uma subclasse e que essas subclasses herdem todas as características da superclasse. As subclasses, por sua vez, não podem estar associadas a mais de uma superclasse."
+    },
+    {
+     "letra": "E",
+     "texto": "Composição é uma forma de associação em que uma parte constituinte pode pertencer a várias classes de montagem. No diagrama de classes a notação para a composição é um pequeno losango vazio ao lado da classe de montagem."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "3261dc2fefd1a0ff7f8037806c8a2ca40f9924339232d4ecf7c6cd6bcb8a2910",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ITIL V3 reúne as melhores práticas para o gerenciamento de serviços de TI utilizando práticas testadas e comprovadas. Seu núcleo é composto por 5 publicações que possuem diversos processos cada. A seguir são descritos três desses processos:\n\nI. Visa governar os investimentos em gerenciamento de serviços através da empresa e gerenciá-los para que adicionem valor ao negócio. Este processo estabelece que há duas categorias de serviço: os serviços de negócio (definidos pelo próprio negócio) e os serviços de TI (fornecidos pela TI ao negócio, mas que este não reconhece como dentro de seus domínios).\n\nII. Visa manter e melhorar a qualidade dos serviços de TI através de um ciclo contínuo de atividades, envolvendo planejamento, coordenação, elaboração, estabelecimento de acordo de metas de desempenho e responsabilidade mútuas, monitoramento e divulgação de níveis de serviço (em relação aos clientes), de níveis operacionais (em relação a fornecedores internos) e de contratos de apoio com fornecedores de serviços externos.\n\nIII. Abrange o gerenciamento do tratamento de um conjunto de mudanças em um serviço de TI, devidamente autorizadas (incluindo atividades de planejamento, desenho, construção, configuração e teste dos itens de software e hardware), visando criar um conjunto de componentes finais e implantá-los em bloco em um ambiente de produção, de forma a adicionar valor ao cliente, em conformidade com os requisitos estabelecidos na estratégia e no desenho do serviço.\n\nA relação correta entre a descrição do processo e o nome do processo e da publicação que o contém é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I. Gerenciamento do Catálogo de Serviços, da publicação Desenho do Serviço.\nII. Gerenciamento do Nível de Serviço, da publicação Desenho do Serviço.\nIII. Gerenciamento de Mudanças, da publicação Transição do Serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "I. Gerenciamento do Portfólio de Serviços, da publicação Estratégia de Serviço.\nII. Gerenciamento do Nível de Serviço, da publicação Desenho do Serviço.\nIII. Gerenciamento de Mudanças, da publicação Operação do Serviço."
+    },
+    {
+     "letra": "C",
+     "texto": "I. Gerenciamento do Catálogo de Serviços, da publicação Estratégia de Serviço.\nII. Gerenciamento de Ativos de Serviço, da publicação Desenho do Serviço.\nIII. Gerenciamento da Liberação e da Distribuição, da publicação Transição do Serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "I. Gerenciamento do Portfólio de Serviços, da publicação Estratégia de Serviço.\nII. Gerenciamento do Nível de Serviço, da publicação Desenho do Serviço.\nIII. Gerenciamento da Liberação e da Implantação, da publicação Transição do Serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "I. Gerenciamento do Catálogo de Serviços, da publicação Estratégia de Serviço."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "7b4eea0eef238498c327e321428330f9000f9373a5983620dc88d7da551b0f66",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": "II. Gerenciamento de Ativos de Serviço, da publicação Transição do Serviço.\n\nIII. Gerenciamento de Mudanças, da publicação Melhoria Contínua do Serviço.",
+   "enunciado": "A ISO/IEC 12207 objetiva criar um framework que possibilite uma linguagem comum para a criação e o gerenciamento do software. Essa norma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é aplicada para certificação de processos em um esquema formal e é imposta por diversos governos, dentre eles, do Brasil e dos Estados Unidos, como condição para realizar negócios com empresas privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "descreve os processos para a criação e gerenciamento de software e ainda especifica como implementar e desempenhar as atividades e tarefas incluídas nos processos."
+    },
+    {
+     "letra": "C",
+     "texto": "define no processo fundamental de fornecimento as atividades do comprador (a organização que adquire o sistema, produto de software ou serviço de software) e compreende as seguintes atividades: iniciação, preparação do request for proposal, preparação de contrato, monitoramento do fornecedor e aceitação do produto ou serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "cobre o ciclo de vida do software, desde a sua concepção até o seu descarte, os processos para aquisição e suprimento de produtos de software e serviços, assim como os processos para controle e melhoria."
+    },
+    {
+     "letra": "E",
+     "texto": "define como processos do Grupo de Processos Fundamentais: Documentação, Gerência de Configuração, Garantia da Qualidade, Verificação, Validação, Revisão Conjunta, Treinamento, Auditoria e Resolução de Problemas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e5b533fb1319452935249e999d96a37b92bb65af28000347543f6579565e5a02",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os modelos de processos tradicionais surgiram em um cenário muito diferente do atual, baseado em mainframes e terminais remotos. Já os modelos de processos ágeis são adequados para situações atuais nas quais a mudança de requisitos é frequente. Dentre os modelos de processos ágeis mais comuns temos: Extreme Programming (XP), Scrum e Feature Driven Development (FDD).\n\nAlgumas das práticas e características desses modelos de processo são descritas a seguir:\n\nI. Programação em pares, ou seja, a implementação do código é feita em dupla.\n\nII. Desenvolvimento dividido em ciclos iterativos de até 30 dias chamados de sprints.\n\nIII. Faz uso do teste de unidades como sua tática de testes primária.\n\nIV. A atividade de levantamento de requisitos conduz à criação de um conjunto de histórias de usuários.\n\nV. O ciclo de vida é baseado em três fases: pre-game phase, game-phase, post-game phase.\n\nVI. Tem como único artefato de projeto os cartões CRC.\n\nVII. Realiza reuniões diárias de acompanhamento de aproximadamente 15 minutos.\n\nVIII. Define seis marcos durante o projeto e a implementação de uma funcionalidade: walkthroughs do projeto, projeto, inspeção do projeto, codificação, inspeção de código e progressão para construção.\n\nIX. Os requisitos são descritos em um documento chamado backlog e são ordenados por prioridade.\n\nA relação correta entre o modelo de processo ágil e a prática/característica é:\n\nXP Scrum FDD",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II, V e VII II, IV e VIII VII e IX"
+    },
+    {
+     "letra": "B",
+     "texto": "I, III, IV e VI II, V, VII e IX VIII"
+    },
+    {
+     "letra": "C",
+     "texto": "II, VII e VIII III, IV, VI e IX I e V"
+    },
+    {
+     "letra": "D",
+     "texto": "II, VII e VIII I, III, IV e V VI e IX"
+    },
+    {
+     "letra": "E",
+     "texto": "I, III, IV e VI II, VIII, VII e IX V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "f56be0680dcca375cd1ff5d346d3f35f958dc4a3666190b344c6ff20687b2f21",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O CMMI fornece diretrizes baseadas em práticas para melhoria dos processos e habilidades organizacionais, cobrindo o ciclo de vida de produtos e serviços completos. Suas abordagens envolvem a avaliação da maturidade da organização, baseada em 5 níveis de maturidade. Para atingir cada nível, um conjunto de áreas de processo precisa ser desenvolvido.\n\nPara uma empresa atingir o nível de maturidade 2 (Gerenciado) é preciso desenvolver áreas de alguns processos, dentre eles,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gestão do Desempenho Organizacional e Análise e Resolução de Causas."
+    },
+    {
+     "letra": "B",
+     "texto": "Desenvolvimento de Requisitos e Gestão de Riscos."
+    },
+    {
+     "letra": "C",
+     "texto": "Desempenho do Processo Organizacional e Gestão Quantitativa do Projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Definição do Processo Organizacional e Foco no Processo Organizacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Gestão de Requisitos e Gestão da Configuração."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "ddaf216121ede9856fdc9f507dc2b58d40529a1f9f3e9abca7ff560b79eddfc8",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere clientes um objeto List que contém um conjunto de registros retornados de uma tabela do banco de dados por meio da execução de uma query SQL em uma aplicação web desenvolvida com Java utilizando o Hibernate. Considere também a existência de uma classe de entidade chamada Cliente que faz o mapeamento objeto-relacional com a tabela cliente do banco de dados. Nessas condições, considere os fragmentos de código abaixo:\n\nExemplo 1:\n\nfor (int indice=0; indice<clientes.size();indice++) {\n\nCliente cli = (Cliente) clientes.get(indice);\n\nout.println(cli.getNomCli());\n\n}\n\nExemplo 2:\n\nIterator it = clientes.iterator();\n\nwhile (it.hasNext()) {\n\nCliente cli = (Cliente) it.next();\n\nout.println(cli.getNomCli());\n\n}\n\nExemplo 3:\n\nfor (Object objeto_cliente:clientes) {\n\nCliente cli = (Cliente) objeto_cliente;\n\nout.println(cli.getNomCli());\n\n}\n\nÉ correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Exemplo 2 está incorreto, pois não existe o método get na interface List, apenas na interface Set. O Exemplo 3 também está incorreto, pois a instrução for precisa de três parâmetros (início, limite e incremento/decremento) e, no exemplo, só recebe um."
+    },
+    {
+     "letra": "B",
+     "texto": "O Exemplo 2 está incorreto, pois o método next da classe Iterator necessita de um parâmetro inteiro, indicando qual será o incremento ou salto na lista. Por exemplo, se for passado o parâmetro 1, o apontador de operações da lista salta uma posição a frente."
+    },
+    {
+     "letra": "C",
+     "texto": "Apesar do Exemplo 3 não acusar erro de compilação, o cast do objeto_cliente do tipo Object para o objeto cli do tipo Cliente não é necessário, pois a conversão de tipos, nesse caso, é automática. Além disso, este laço repete o mesmo elemento da lista infinitamente, pois não tem um incremento."
+    },
+    {
+     "letra": "D",
+     "texto": "O Exemplo 2 está incorreto, pois o método iterator precisa receber como parâmetro o tamanho da lista. Como esse valor não foi passado como parâmetro, haverá um erro na compilação."
+    },
+    {
+     "letra": "E",
+     "texto": "os três exemplos, quando executados em condições adequadas, terão o mesmo resultado, percorrendo a lista até o final. A cada passagem pelo interior do laço, um elemento da lista é colocado em um objeto da classe Cliente e, em seguida, o nome do cliente é exibido."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "18aef054b0e47c8475ee924ed6ae770c2ada752dde83514276e7b5560b0e665f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O JBoss Seam é um framework para desenvolvimento de aplicações Java EE que integra diversas tecnologias, principalmente da plataforma Java EE. Foi desenvolvido para eliminar a complexidade em níveis de arquitetura e API. A figura a seguir mostra a Integração do framework JBoss Seam em uma arquitetura Java EE.\n\nAs lacunas I, II, III e IV são preenchidas, correta e, respectivamente, por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "HTML, AJAX, JBoss Seam e EJB."
+    },
+    {
+     "letra": "B",
+     "texto": "HTML, Servlet, Seam e JDBC."
+    },
+    {
+     "letra": "C",
+     "texto": "AJAX, Servlet, EJB 3 e Seam."
+    },
+    {
+     "letra": "D",
+     "texto": "Facelets, JSF, Seam e EJB 3."
+    },
+    {
+     "letra": "E",
+     "texto": "JSTL, Seam, JSF e JDBC."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 54,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 54,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "a29136e4c2d58d1efbe01e21e30f1e9633526c1a179b4498674ddf05e4d0ba47",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a página a seguir que utiliza HTML versão 5 e CSS versão 3.\n\n<!DOCTYPE html>\n\n<html>\n\n<head>\n\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n\n<title>Teste</title>\n\n<style type=\"text/css\">\n\ntable.formato_tabela tr td:not(:last-child) {background: #0f0;}\n\n</style>\n\n</head>\n\n<body>\n\n<table class=\"formato_tabela\" border=\"1\">\n\n<tr>\n\n<td>Célula 1.1</td>\n\n<td>Célula 1.2</td>\n\n<td>Célula 1.3</td>\n\n</tr>\n\n<tr>\n\n<td>Célula 2.1</td>\n\n<td>Célula 2.2</td>\n\n<td>Célula 2.3</td>\n\n</tr>\n\n<tr>\n\n<td>Célula 3.1</td>\n\n<td>Célula 3.2</td>\n\n<td>Célula 3.3</td>\n\n</tr>\n\n</table>\n\n</body>\n\n</html>\n\nA instrução CSS no interior da tag <style>",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "está incorreta, pois não pode ter dois pontos dentro do parêntese, antecedendo o valor last-child."
+    },
+    {
+     "letra": "B",
+     "texto": "oculta a última coluna da tabela e coloca cor de fundo vermelha nas duas primeiras colunas."
+    },
+    {
+     "letra": "C",
+     "texto": "coloca a cor de fundo verde na última linha da tabela, que contém os valores Célula 3.1, Célula 3.2 e Célula 3.3."
+    },
+    {
+     "letra": "D",
+     "texto": "está incorreta, pois a tag <td> não suporta o valor not(:last-child)."
+    },
+    {
+     "letra": "E",
+     "texto": "coloca cor de fundo verde em todas as colunas da tabela, exceto na última, que contém os valores Célula 1.3, Célula 2.3 e Célula 3.3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "5910fcff3c5428f873e9ebe7d27845d03ee93fa4c10314b684a32e313dc48f87",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": "Atenção: Considere o texto a seguir para responder as questões de números 56 a 60.\n\nDecember 12, 2012 If It’s for Sale, His Lines Sort It By MARGALIT FOX\n\nIt was born on a beach six decades ago, the product of a pressing need, an intellectual spark and the sweep of a young man’s fingers through the sand. The result adorns almost every product of contemporary life, including groceries, wayward luggage and, if you are a traditionalist, the newspaper you are holding. The man on the beach that day was a mechanical-engineer-in-training named N. Joseph Woodland. With that transformative stroke of his fingers − yielding a set of literal lines in the sand − Mr. Woodland, who died on Sunday at 91, conceived the modern bar code. Mr. Woodland was a graduate student when he and a classmate, Bernard Silver, created a technology, based on a printed series of wide and narrow striations, that encoded consumer-product information for optical scanning. Their idea, developed in the late 1940s and patented 60 years ago this fall, turned out to be ahead of its time, and the two men together made only $15,000 from it, when they sold their patent to Philco. But the curious round symbol they devised would ultimately give rise to the universal product code, or U.P.C., as the staggeringly prevalent rectangular bar code (it graces tens of millions of different items) is officially known. 6 10\n\nHere is part of the story behind the invention: To represent information visually, he realized, he would need a code. The only code he knew was the one he had learned in the Boy Scouts. What would happen, Mr. Woodland wondered one day, if Morse code, with its elegant simplicity and limitless combinatorial potential, were adapted graphically? He began trailing his fingers idly through the sand. “What I’m going to tell you sounds like a fairy tale,” Mr. Woodland told Smithsonian magazine in 1999. “I poked my four fingers into the sand and for whatever reason − I didn’t know − I pulled my hand toward me and drew four lines. I said: ‘Golly! Now I have four lines, and they could be wide lines and narrow lines instead of dots and dashes.’ ” That consequential pass was merely the beginning. “Only seconds later,” Mr. Woodland continued, “I took my four fingers − they were still in the sand − and I swept them around into a full circle.” Mr. Woodland favored the circular pattern for its omnidirectionality: a checkout clerk, he reasoned, could scan a product without regard for its orientation. But that method − a variegated bull’s-eye of wide and narrow bands −, which depended on an immense scanner equipped with a 500-watt light, was expensive and unwieldy, and it languished for years. The two men eventually sold their patent to Philco for $15,000 − all they ever made from their invention. By the time the patent expired at the end of the 1960s, Mr. Woodland was on the staffof I.B.M., where he worked from 1951 until his retirement in 1987. Over time, laser scanning technology and the advent of the microprocessor made the bar code viable. In the early 1970s, an I.B.M. colleague, George J. Laurer, designed the familiar black-and-white rectangle, based on the Woodland-Silver model and drawing on Mr. Woodland’s considerable input. (Adapted from http://www.nytimes.com/2012/12/13/business/n-joseph-woodland-inventor-of-the-bar-code-dies-at-91.html?nl=todaysheadlines &emc=edit_th_20121214&_r=0) TRT9R-An.Jud.-Tec.Informação-E05 19",
+   "enunciado": "O pronome “It”, no início do texto, refere-se a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bar code."
+    },
+    {
+     "letra": "B",
+     "texto": "young man."
+    },
+    {
+     "letra": "C",
+     "texto": "beach."
+    },
+    {
+     "letra": "D",
+     "texto": "sand."
+    },
+    {
+     "letra": "E",
+     "texto": "luggage."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "f38708e2ecf1dcfc5268f801a3453d349887e3b7feac2a308670e7f71ff80735",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ideia de Woodland e Silver foi patenteada em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1960."
+    },
+    {
+     "letra": "B",
+     "texto": "1940."
+    },
+    {
+     "letra": "C",
+     "texto": "1952."
+    },
+    {
+     "letra": "D",
+     "texto": "2000."
+    },
+    {
+     "letra": "E",
+     "texto": "2012."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 57,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "0ae1ca2a0aa2931b30f483419583ed8aa8e34b2754869e31191bb9cd34585f4d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": "Atenção: Considere o texto a seguir para responder as questões de números 56 a 60.\n\nDecember 12, 2012 If It’s for Sale, His Lines Sort It By MARGALIT FOX\n\nIt was born on a beach six decades ago, the product of a pressing need, an intellectual spark and the sweep of a young man’s fingers through the sand. The result adorns almost every product of contemporary life, including groceries, wayward luggage and, if you are a traditionalist, the newspaper you are holding. The man on the beach that day was a mechanical-engineer-in-training named N. Joseph Woodland. With that transformative stroke of his fingers − yielding a set of literal lines in the sand − Mr. Woodland, who died on Sunday at 91, conceived the modern bar code. Mr. Woodland was a graduate student when he and a classmate, Bernard Silver, created a technology, based on a printed series of wide and narrow striations, that encoded consumer-product information for optical scanning. Their idea, developed in the late 1940s and patented 60 years ago this fall, turned out to be ahead of its time, and the two men together made only $15,000 from it, when they sold their patent to Philco. But the curious round symbol they devised would ultimately give rise to the universal product code, or U.P.C., as the staggeringly prevalent rectangular bar code (it graces tens of millions of different items) is officially known. 6 10\n\nHere is part of the story behind the invention: To represent information visually, he realized, he would need a code. The only code he knew was the one he had learned in the Boy Scouts. What would happen, Mr. Woodland wondered one day, if Morse code, with its elegant simplicity and limitless combinatorial potential, were adapted graphically? He began trailing his fingers idly through the sand. “What I’m going to tell you sounds like a fairy tale,” Mr. Woodland told Smithsonian magazine in 1999. “I poked my four fingers into the sand and for whatever reason − I didn’t know − I pulled my hand toward me and drew four lines. I said: ‘Golly! Now I have four lines, and they could be wide lines and narrow lines instead of dots and dashes.’ ” That consequential pass was merely the beginning. “Only seconds later,” Mr. Woodland continued, “I took my four fingers − they were still in the sand − and I swept them around into a full circle.” Mr. Woodland favored the circular pattern for its omnidirectionality: a checkout clerk, he reasoned, could scan a product without regard for its orientation. But that method − a variegated bull’s-eye of wide and narrow bands −, which depended on an immense scanner equipped with a 500-watt light, was expensive and unwieldy, and it languished for years. The two men eventually sold their patent to Philco for $15,000 − all they ever made from their invention. By the time the patent expired at the end of the 1960s, Mr. Woodland was on the staffof I.B.M., where he worked from 1951 until his retirement in 1987. Over time, laser scanning technology and the advent of the microprocessor made the bar code viable. In the early 1970s, an I.B.M. colleague, George J. Laurer, designed the familiar black-and-white rectangle, based on the Woodland-Silver model and drawing on Mr. Woodland’s considerable input. (Adapted from http://www.nytimes.com/2012/12/13/business/n-joseph-woodland-inventor-of-the-bar-code-dies-at-91.html?nl=todaysheadlines &emc=edit_th_20121214&_r=0) TRT9R-An.Jud.-Tec.Informação-E05 19",
+   "enunciado": "Infere-se do texto que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o formato digital do jornal atrai os tradicionalistas."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoas conservadoras lêem o jornal em formato impresso."
+    },
+    {
+     "letra": "C",
+     "texto": "cada vez mais pessoas estão voltando a ler o jornal impresso."
+    },
+    {
+     "letra": "D",
+     "texto": "um dos motivos para não se ler jornal no formato impresso é o fato de sujar as mãos."
+    },
+    {
+     "letra": "E",
+     "texto": "apesar da comodidade de se ler as notícias em formato digital, o jornal impresso ainda conta com um público maior."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "917ae9dc98249753dec23f256ac09bc56c2263da9986dfd545674d2cdd455447",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentro do contexto, a tradução correta para o significado de “it languished for years” é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não saiu do papel por anos."
+    },
+    {
+     "letra": "B",
+     "texto": "foi aprimorado ao longo dos anos."
+    },
+    {
+     "letra": "C",
+     "texto": "passou por revisões durante anos."
+    },
+    {
+     "letra": "D",
+     "texto": "foi resgatado há alguns anos."
+    },
+    {
+     "letra": "E",
+     "texto": "foi superado após alguns anos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "9330fc015e76672cda17686df311700a988da23ade156abce3b1908c863c5c55",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28587)",
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-31233)"
+   ],
+   "textoApoio": "Atenção: Considere o texto a seguir para responder as questões de números 56 a 60.\n\nDecember 12, 2012 If It’s for Sale, His Lines Sort It By MARGALIT FOX\n\nIt was born on a beach six decades ago, the product of a pressing need, an intellectual spark and the sweep of a young man’s fingers through the sand. The result adorns almost every product of contemporary life, including groceries, wayward luggage and, if you are a traditionalist, the newspaper you are holding. The man on the beach that day was a mechanical-engineer-in-training named N. Joseph Woodland. With that transformative stroke of his fingers − yielding a set of literal lines in the sand − Mr. Woodland, who died on Sunday at 91, conceived the modern bar code. Mr. Woodland was a graduate student when he and a classmate, Bernard Silver, created a technology, based on a printed series of wide and narrow striations, that encoded consumer-product information for optical scanning. Their idea, developed in the late 1940s and patented 60 years ago this fall, turned out to be ahead of its time, and the two men together made only $15,000 from it, when they sold their patent to Philco. But the curious round symbol they devised would ultimately give rise to the universal product code, or U.P.C., as the staggeringly prevalent rectangular bar code (it graces tens of millions of different items) is officially known. 6 10\n\nHere is part of the story behind the invention: To represent information visually, he realized, he would need a code. The only code he knew was the one he had learned in the Boy Scouts. What would happen, Mr. Woodland wondered one day, if Morse code, with its elegant simplicity and limitless combinatorial potential, were adapted graphically? He began trailing his fingers idly through the sand. “What I’m going to tell you sounds like a fairy tale,” Mr. Woodland told Smithsonian magazine in 1999. “I poked my four fingers into the sand and for whatever reason − I didn’t know − I pulled my hand toward me and drew four lines. I said: ‘Golly! Now I have four lines, and they could be wide lines and narrow lines instead of dots and dashes.’ ” That consequential pass was merely the beginning. “Only seconds later,” Mr. Woodland continued, “I took my four fingers − they were still in the sand − and I swept them around into a full circle.” Mr. Woodland favored the circular pattern for its omnidirectionality: a checkout clerk, he reasoned, could scan a product without regard for its orientation. But that method − a variegated bull’s-eye of wide and narrow bands −, which depended on an immense scanner equipped with a 500-watt light, was expensive and unwieldy, and it languished for years. The two men eventually sold their patent to Philco for $15,000 − all they ever made from their invention. By the time the patent expired at the end of the 1960s, Mr. Woodland was on the staffof I.B.M., where he worked from 1951 until his retirement in 1987. Over time, laser scanning technology and the advent of the microprocessor made the bar code viable. In the early 1970s, an I.B.M. colleague, George J. Laurer, designed the familiar black-and-white rectangle, based on the Woodland-Silver model and drawing on Mr. Woodland’s considerable input. (Adapted from http://www.nytimes.com/2012/12/13/business/n-joseph-woodland-inventor-of-the-bar-code-dies-at-91.html?nl=todaysheadlines &emc=edit_th_20121214&_r=0) TRT9R-An.Jud.-Tec.Informação-E05 19",
+   "enunciado": "De acordo com o texto,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Woodland trabalhava na I.B.M. quando criou sua invenção."
+    },
+    {
+     "letra": "B",
+     "texto": "Woodland e Silver lucraram US$15.000 cada um com sua invenção."
+    },
+    {
+     "letra": "C",
+     "texto": "o código de barras atual tem o mesmo formato da criação de Woodland e Silver."
+    },
+    {
+     "letra": "D",
+     "texto": "George J. Laurer patenteou um novo código de barras em 1970."
+    },
+    {
+     "letra": "E",
+     "texto": "Woodland se inspirou no código Morse para criar seu método."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28587.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28587"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31233.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-31233"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "c8b6bfad11b463aff87dd57604d55a19ea4de46306cd8dbe1f870bc858c24eb9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": "Direito do Trabalho",
+   "enunciado": "Em relação ao trabalho temporário, com fundamento na legislação aplicável, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A empresa de trabalho temporário é a pessoa física ou jurídica, urbana ou rural, cuja atividade consiste em colocar à disposição de outras empresas, temporariamente, trabalhadores devidamente qualificados, por ela remunerados e assistidos."
+    },
+    {
+     "letra": "B",
+     "texto": "Será nula de pleno direito qualquer cláusula de reserva, proibindo a contratação do trabalhador pela empresa tomadora ou cliente ao fim do prazo em que tenha sido colocado à sua disposição pela empresa de trabalho temporário."
+    },
+    {
+     "letra": "C",
+     "texto": "O contrato entre a empresa de trabalho temporário e a empresa tomadora ou cliente, com relação a um mesmo empregado, não poderá exceder de seis meses, salvo mediante autorização do Ministério do Trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "O contrato de trabalho celebrado entre a empresa de trabalho temporário e cada um dos assalariados colocados à disposição da empresa tomadora ou cliente poderá ser celebrado verbalmente ou por escrito, sendo vedada a modalidade de contrato tácito."
+    },
+    {
+     "letra": "E",
+     "texto": "A jornada normal de trabalho do temporário não poderá exceder de 6 horas diárias, remuneradas as horas extras com adicional de 20% sobre o valor da hora normal. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4cef3974deb1833671859c474dbb8d9e23267acd11f48f8f80e6cabddd3d2846",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as previsões da CLT sobre rescisão do contrato de trabalho, é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No caso de morte do empregador constituído em empresa individual, é facultado ao empregado rescindir o contrato de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "No caso de paralisação temporária ou definitiva do trabalho, motivada por ato de autoridade municipal, estadual ou federal, ou pela promulgação de lei ou resolução que impossibilite a continuação da atividade, prevalecerá o pagamento da indenização, que ficará a cargo do governo responsável."
+    },
+    {
+     "letra": "C",
+     "texto": "Havendo culpa recíproca no ato que determinou a rescisão do contrato de trabalho, não há que se falar em recebimento de indenização."
+    },
+    {
+     "letra": "D",
+     "texto": "Nos contratos que tenham termo estipulado, o empregador que, sem justa causa, despedir o empregado, será obrigado a pagar-lhe, a título de indenização, e por metade, a remuneração a que teria direito até o término do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "Aos contratos por prazo determinado que contiverem cláusula assecuratória do direito recíproco de rescisão antes de expirado o termo ajustado, aplicam-se, caso seja exercido tal direito por qualquer das partes, os princípios que regem a rescisão dos contratos por prazo indeterminado. TRT9R-An.Jud.-Exec.Mandados-B02 7"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ed14c9af1798c4752d12cec335dd48ef16b1ed67bc4528719dd13b1d01567b0e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às estabilidades provisórias no emprego, considere as proposições:\n\nI. A estabilidade é assegurada ao dirigente sindical eleito como titular e ao eleito como suplente.\n\nII. A estabilidade da gestante estende-se desde a confirmação da gravidez até 6 meses após o parto.\n\nIII. A estabilidade do dirigente sindical vai desde o registro da candidatura até um ano após o término do mandato.\n\nIV. O empregado eleito para o cargo de direção de comissões internas de prevenção de acidentes tem estabilidade desde a eleição até um ano após o término do mandato.\n\nV. O empregado acidentado no trabalho tem garantida, pelo prazo mínimo de 12 meses, a manutenção do seu contrato de trabalho na empresa, após a cessação do auxílio-doença acidentário, independentemente de percepção de auxílio-acidente.\n\nEstá correto APENAS o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III e V."
+    },
+    {
+     "letra": "B",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e V."
+    },
+    {
+     "letra": "D",
+     "texto": "II, IV e V."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "dd0e1f5fe20a40c8ef996e1518a7249feb6fe88ef42bdeb921670e1df070e9c3",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao intervalo para repouso e alimentação, é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Em qualquer trabalho contínuo cuja duração exceda de seis horas, é obrigatória a concessão de um intervalo de no mínimo uma hora e, salvo acordo escrito ou contrato coletivo em contrário, de no máximo duas horas."
+    },
+    {
+     "letra": "B",
+     "texto": "Não excedendo de seis horas o trabalho, será obrigatório um intervalo de quinze minutos quando a duração ultrapassar de quatro horas."
+    },
+    {
+     "letra": "C",
+     "texto": "A não concessão do intervalo para repouso e alimentação implica em mera sanção administrativa, com imposição de multa ao empregador."
+    },
+    {
+     "letra": "D",
+     "texto": "Os intervalos para repouso e alimentação previstos na Consolidação das Leis do Trabalho não serão computados na duração do trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "O trabalho em horas extras pelos empregados impede a redução do intervalo dos mesmos para período inferior a uma hora. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "ad8b0f5f655b9f903ce0c60398d233bdc70c6080c97190dca3983ed1078ce148",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com fundamento nas disposições celetistas sobre jornada extraordinária e jornada noturna, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os empregados sob o regime de tempo parcial poderão prestar horas extras, desde que autorizados expressamente pelo sindicato."
+    },
+    {
+     "letra": "B",
+     "texto": "O adicional noturno equivale a 30% (trinta por cento), pelo menos, sobre a hora diurna."
+    },
+    {
+     "letra": "C",
+     "texto": "Como forma de proteção da saúde e da integridade física dos trabalhadores, a prorrogação da jornada de trabalho deve ser prevista em convenção ou acordo coletivo de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "As horas extras são remuneradas com adicional de, no mínimo, 25% (vinte e cinco por cento) sobre o valor da hora normal de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "Nos horários mistos, assim entendidos os que abrangem períodos diurnos e noturnos, em relação às horas trabalhadas no período considerado noturno aplica-se a redução da hora e deve ser pago o respectivo adicional."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "95d07bf1d5959424e2eb051cdd292887d37ccb1962851868b7880d439e2f8976",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a legislação aplicável, o 13o salário",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "será pago entre os meses de fevereiro e outubro de cada ano."
+    },
+    {
+     "letra": "B",
+     "texto": "é um direito assegurado aos empregados urbanos, rurais, domésticos e não aos trabalhadores avulsos."
+    },
+    {
+     "letra": "C",
+     "texto": "será proporcional na extinção dos contratos a prazo, exceto os de safra, ainda que a relação de emprego haja findado antes de dezembro."
+    },
+    {
+     "letra": "D",
+     "texto": "será proporcional na cessação da relação de emprego resultante da aposentadoria do trabalhador, ainda que verificada antes de dezembro."
+    },
+    {
+     "letra": "E",
+     "texto": "deverá ser pago como antecipação na proporção de 40% a todos os empregados no mesmo mês. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "7f9e532cf3adb633c5a6469aa6197fbb4cda8dc5f8174717053b581d1843c51c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com fundamento na legislação aplicável ao FGTS, a conta vinculada do trabalhador NÃO poderá ser movimentada na hipótese de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "falecimento do trabalhador."
+    },
+    {
+     "letra": "B",
+     "texto": "dispensa indireta."
+    },
+    {
+     "letra": "C",
+     "texto": "culpa recíproca."
+    },
+    {
+     "letra": "D",
+     "texto": "aposentadoria concedida pela Previdência Social."
+    },
+    {
+     "letra": "E",
+     "texto": "pedido de demissão. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "d736ed9d4ed560358c2ca6dac4ddc931b52098755462bd7709760d0cd2aa041d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as proposições:\n\nI. Atividades ou operações insalubres são aquelas que, por sua natureza, condições ou métodos de trabalho, exponham os empregados a agentes nocivos à saúde, acima dos limites de tolerância fixados em razão da natureza e da intensidade do agente e do tempo de exposição aos seus efeitos.\n\nII. A eliminação ou neutralização da insalubridade ocorrerá com a adoção de medidas que conservem o ambiente de trabalho dentro dos limites de tolerância e com a utilização pelo trabalhador de EPI's que diminuam a intensidade do agente agressivo a limites de tolerância.\n\nIII. O trabalho em condições de periculosidade assegura ao empregado um adicional de 30% (trinta por cento) sobre o salário, com os acréscimos resultantes de gratificações, prêmios ou participações nos lucros da empresa.\n\nIV. A caracterização e a classificação da insalubridade e da periculosidade far-se-ão através de perícias, ficando a primeira a cargo de Médico do Trabalho e a segunda a cargo de Engenheiro do Trabalho, registrado no Ministério do Trabalho.\n\nV. O adicional de insalubridade e o adicional de periculosidade incorporam-se ao salário do empregado, não podendo deixar de ser pagos mesmo que tenha havido a cessação do risco à saúde ou a integridade física do mesmo.\n\nEstá correto APENAS o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, IV e V."
+    },
+    {
+     "letra": "B",
+     "texto": "II, III e V."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II."
+    },
+    {
+     "letra": "D",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e V. 8 TRT9R-An.Jud.-Exec.Mandados-B02"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "a75d7b38b0873c67b0ae697544dae288a23824389419091ecfd3d0b7de0a17e5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A associação em sindicatos constitui um dos elementos decorrentes da liberdade sindical. O ordenamento jurídico brasileiro, no entanto, impõe a associação sindical a partir da formação de categorias, que podem ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "profissionais diferenciadas: aquelas formadas a partir da similitude de condições de vida oriunda da profissão ou trabalho em comum, em situação de emprego na mesma atividade econômica ou em atividades econômicas similares ou conexas."
+    },
+    {
+     "letra": "B",
+     "texto": "profissionais: aquelas formadas a partir da similitude de condições de vida oriunda da profissão ou trabalho em comum, em situação de emprego na mesma atividade econômica ou em atividades econômicas similares ou conexas."
+    },
+    {
+     "letra": "C",
+     "texto": "econômicas: aquelas formadas a partir da similitude de condições de vida dos trabalhadores, oriunda da profissão ou trabalho em comum dos mesmos, definindo, em consequência, a atividade econômica preponderante das empresas."
+    },
+    {
+     "letra": "D",
+     "texto": "econômicas: as que se formam a partir do exercício de profissões ou funções diferenciadas em relação aos demais empregados, definindo, em consequência, a atividade econômica preponderante das empresas."
+    },
+    {
+     "letra": "E",
+     "texto": "profissionais diferenciadas: as que se formam a partir da solidariedade de interesses econômicos dos trabalhadores que trabalham em atividades idênticas, similares ou conexas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "eb40102b81c61e2df89f3c8fac37cd8ad624e1db814589b6007be302e3301c8e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o previsto na Lei no 7.783/89 (Lei de Greve), em relação à greve em serviços ou atividades essenciais, é INCORRETA a afirmação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São considerados serviços ou atividades essenciais, entre outros, transporte coletivo; captação e tratamento de esgoto e lixo; telecomunicações; processamento de dados ligados a serviços essenciais."
+    },
+    {
+     "letra": "B",
+     "texto": "Os sindicatos, os empregadores e os trabalhadores ficam obrigados de comum acordo, a garantir, durante a greve, a prestação dos serviços indispensáveis ao atendimento das necessidade inadiáveis da comunidade."
+    },
+    {
+     "letra": "C",
+     "texto": "São considerados serviços ou atividades essenciais, entre outros: assistência médica e hospitalar; funerário; controle de tráfego aéreo; compensação bancária."
+    },
+    {
+     "letra": "D",
+     "texto": "As entidades sindicais ou os trabalhadores, conforme o caso, ficam obrigados a comunicar a decisão aos empregadores e aos usuários com antecedência mínima de 48 horas da paralisação."
+    },
+    {
+     "letra": "E",
+     "texto": "São necessidades inadiáveis da comunidade aquelas que, não atendidas, coloquem em perigo iminente a sobrevivência, a saúde ou a segurança da população."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ea983a1c394951de528f36d552e80b7c884023823ab1362b3a45770d31a8f123",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": "Direito Processual do Trabalho",
+   "enunciado": "Conforme normas legais aplicáveis à organização da Justiça do Trabalho, incluindo o Tribunal Superior do Trabalho, os Tribunais Regionais do Trabalho e as Varas do Trabalho, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Conselho Superior da Justiça do Trabalho funcionará junto ao Tribunal Superior do Trabalho, cabendo-lhe exercer, na forma da lei, a supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de primeiro e segundo graus, como órgão central do sistema, cujas decisões terão efeito vinculante."
+    },
+    {
+     "letra": "B",
+     "texto": "o Tribunal Superior do Trabalho compor-se-á de 17 Ministros, togados e vitalícios, escolhidos dentre brasileiros com mais de 35 e menos de 60 anos, nomeados pelo Presidente da República, após aprovação pelo Congresso Nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "dentre os Ministros do Tribunal Superior do Trabalho, 11 serão escolhidos dentre juízes dos Tribunais Regionais do Trabalho, integrantes da carreira da magistratura trabalhista, três dentre advogados e três dentre membros do Ministério Público do Trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "em cada Estado e no Distrito Federal haverá pelo menos um Tribunal Regional do Trabalho, e a lei instituirá as Varas do Trabalho, podendo, nas comarcas onde não forem instituídas, atribuir sua jurisdição aos juízes de direito, sendo que nesse caso os recursos são julgados diretamente pelo Tribunal Superior do Trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "os Tribunais Regionais do Trabalho compõem-se de, no mínimo, 11 juízes, recrutados, quando possível, na respectiva região, e nomeados pelo Presidente do Tribunal Superior do Trabalho dentre brasileiros com mais de 30 e menos de 65 anos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "3563964aaea82b8c1071e8cd99c2fe9d8167ea21f330fe04a8d55e1dddf2f52b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Athenas, residente na cidade de Apucarana, foi contratada em Londrina para trabalhar como secretária da Diretoria Comercial da Empresa de Turismo Semideuses Ltda., cuja matriz está sediada em Cascavel. Após dois anos de contrato prestado na filial da empresa em Curitiba, foi dispensada, embora tenha avisado o seu empregador que estava grávida. Athenas decidiu ajuizar ação reclamatória trabalhista postulando a sua reintegração por estabilidade de gestante. No presente caso, a Vara do Trabalho competente para processar e julgar a demanda é a do município de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cascavel, em razão de ser a matriz da empresa empregadora que é ré na ação."
+    },
+    {
+     "letra": "B",
+     "texto": "Curitiba, porque nesse caso a comarca competente é a Capital do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "Apucarana, por ser o local da residência da trabalhadora."
+    },
+    {
+     "letra": "D",
+     "texto": "Curitiba, por ser o local da prestação dos serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "Londrina, porque foi o local da contratação da trabalhadora. TRT9R-An.Jud.-Exec.Mandados-B02 9"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "fdea5edc5653c5ff9b3f8cf69c5801763cb89bbb1e87aff9047a7325115a1fa7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Consolidação das Leis do Trabalho prevê disposições específicas sobre atos, termos e prazos processuais a serem observados nos dissídios individuais trabalhistas. A esse respeito é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os atos processuais serão públicos, salvo quando o contrário determinar o interesse social, e realizar-se-ão nos dias úteis das 8 às 18 horas."
+    },
+    {
+     "letra": "B",
+     "texto": "os dissídios individuais ou coletivos submetidos à apreciação da Justiça do Trabalho serão sempre sujeitos à conciliação, que deverá ocorrer até o encerramento do juízo conciliatório."
+    },
+    {
+     "letra": "C",
+     "texto": "nos casos omissos, o direito processual comum será fonte subsidiária do direito processual do trabalho, exceto naquilo em que for incompatível com as normas do processo judiciário do trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "os prazos processuais que se vencerem em sábado, domingo ou feriado, não serão prorrogados para o primeiro dia útil seguinte."
+    },
+    {
+     "letra": "E",
+     "texto": "uma vez constituído advogado pelas partes, apenas esses procuradores, poderão consultar, com ampla liberdade, os processos nos cartórios ou secretarias. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "dc5e7f049be871eb488c11cd2923b95e26a7dd83e0f63eaa721fa68659a7cf43",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme dispositivos da Consolidação das Leis do Trabalho relativos às nulidades e exceções processuais, é INCORRETO afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se a parte recusante houver praticado algum ato pelo qual haja consentido na pessoa do Juiz, não mais poderá alegar exceção de suspeição, salvo sobrevindo novo motivo."
+    },
+    {
+     "letra": "B",
+     "texto": "nos processos sujeitos à apreciação da Justiça do Trabalho, só haverá nulidade quando resultar dos atos inquinados manifesto prejuízo às partes litigantes."
+    },
+    {
+     "letra": "C",
+     "texto": "as nulidades não serão declaradas, como regra, senão mediante provocação das partes, as quais deverão argui-las à primeira vez em que tiverem de falar em audiência ou nos autos."
+    },
+    {
+     "letra": "D",
+     "texto": "dentre os motivos, em relação à pessoa das partes, em que o Juiz é obrigado a dar-se por suspeito, e pode ser recusado estão a inimizade pessoal e a amizade íntima."
+    },
+    {
+     "letra": "E",
+     "texto": "a nulidade sempre será pronunciada, mesmo quando for possível suprir-lhe a falta ou repetir o ato, diante do princípio da irretroatividade dos atos processuais. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2f96fcfca7a887f0c58b368ffde8081353392cbd0930258b3db8dad48446ac83",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre os princípios norteadores do Processo do Trabalho estão a oralidade e a concentração dos atos em audiência. Nessa seara, conforme previsão legal,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o depoimento das partes e testemunhas que não souberem falar a língua nacional será feito por meio de intérprete nomeado pelo juiz e as despesas correrão por conta da parte vencida no processo."
+    },
+    {
+     "letra": "B",
+     "texto": "se, até 30 minutos após a hora marcada, o Juiz não houver comparecido, os presentes poderão retirarse, devendo o ocorrido constar do livro de registro das audiências."
+    },
+    {
+     "letra": "C",
+     "texto": "o Juiz manterá a ordem nas audiências, mas não poderá mandar retirar do recinto os assistentes que a perturbarem em razão da publicidade das audiências na Justiça do Trabalho, sendo que nesse caso deverá adiar a sessão."
+    },
+    {
+     "letra": "D",
+     "texto": "as audiências dos órgãos da Justiça do Trabalho serão públicas e realizar-se-ão em dias úteis previamente fixados, entre 8 e 18 horas, não podendo ultrapassar 5 horas seguidas, salvo quando houver matéria urgente."
+    },
+    {
+     "letra": "E",
+     "texto": "as audiências dos órgãos da Justiça do Trabalho serão públicas e realizar-se-ão na sede do Juízo ou Tribunal não podendo ser designado outro local para a realização das audiências."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "5d094985f6164dcbbebfe563dbfd1176d32db41d046ecb4e3e6967b92d7e6122",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em todo processo judicial, o conjunto probatório é fundamental para a solução do litígio. A Consolidação das Leis do Trabalho possui regras específicas sobre as provas judiciais, sendo assim,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as testemunhas não poderão sofrer qualquer desconto pelas faltas ao serviço, ocasionadas pelo seu comparecimento para depor, quando devidamente arroladas ou convocadas."
+    },
+    {
+     "letra": "B",
+     "texto": "as testemunhas comparecerão à audiência independentemente de notificação ou intimação, sendo que as que não comparecerem não serão ouvidas, ainda que seja requerido pela parte a intimação das ausentes."
+    },
+    {
+     "letra": "C",
+     "texto": "o juiz nomeará perito em caso de haver matéria técnica, não sendo facultado às partes indicação de assistentes técnicos em razão da celeridade processual que deve ser aplicada ao Processo do Trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas a testemunha que for parente até o segundo grau civil ou amigo íntimo de qualquer das partes, não prestará compromisso, e seu depoimento valerá como simples informação."
+    },
+    {
+     "letra": "E",
+     "texto": "o documento oferecido para prova só será aceito se estiver no original ou em certidão autêntica, não podendo ser declarado autêntico pelo próprio advogado, diante da sua parcialidade. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "676f4337bd51fd3c13f962923855507bcad28b89d550684cc1fa5a725f3ce406",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Hidra pretende ajuizar uma reclamatória trabalhista em face da sua empregadora Matrix S/A, postulando o pagamento de horas extraordinárias, totalizando o valor equivalente a 10 (dez) salários mínimos à época do ajuizamento da ação. Nesse caso, o procedimento processual que deve tramitar a reclamatória trabalhista e a quantidade máxima de testemunhas que cada parte pode indicar, respectivamente, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ordinário e três testemunhas."
+    },
+    {
+     "letra": "B",
+     "texto": "sumaríssimo e duas testemunhas."
+    },
+    {
+     "letra": "C",
+     "texto": "inquérito judicial e seis testemunhas."
+    },
+    {
+     "letra": "D",
+     "texto": "ordinário e cinco testemunhas."
+    },
+    {
+     "letra": "E",
+     "texto": "sumaríssimo e três testemunhas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "d7ecc8179cc7a666c3a7e6c801a3e75e19dc26b0fdbc8c2807421b239a443ad9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A legislação processual do trabalho regulamenta o trâmite de dissídios individuais, criando regras sobre a forma de reclamação e a notificação do reclamado. Segundo tais normas, a reclamação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "recebida e protocolada será remetida a segunda via da petição ao reclamado, notificando-o ao mesmo tempo, para comparecer à audiência de julgamento, que será a primeira desimpedida, depois de 48 horas."
+    },
+    {
+     "letra": "B",
+     "texto": "será, preliminarmente, sujeita a distribuição nas localidades em que houver apenas uma Vara do Trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá ser apresentada pelos empregados e empregadores, pessoalmente, ou por seus representantes e pelos sindicatos de classe."
+    },
+    {
+     "letra": "D",
+     "texto": "será feita por notificação via oficial de justiça, não sendo admitida a notificação por edital nos processos que tramitam pelo rito ordinário."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá ser acumulada num só processo com outros, quando houver identidade de matéria, desde que sejam empregados da mesma profissão e região metropolitana."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "3bbb36a4fa253bf6aa344b7a6029c36949d31209e7e0e4f41540236ee67c3f7b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em se tratando de dissídio individual, a norma processual trabalhista prevê, como regra, a realização de audiência UNA, ou seja, em um determinado ato processual será realizada a tentativa de conciliação, a instrução processual e o julgamento. Nesse sentido,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "terminada a defesa, seguir-se-á a instrução do processo, sendo ouvidas as testemunhas, os peritos e os técnicos, se houver, e após será efetuado o interrogatório dos litigantes."
+    },
+    {
+     "letra": "B",
+     "texto": "caso o reclamante não compareça na audiência inaugural, mesmo presente seu advogado, deverá necessariamente ser adiada a sessão."
+    },
+    {
+     "letra": "C",
+     "texto": "é facultado ao empregador fazer-se substituir pelo gerente, ou qualquer outro preposto que tenha conhecimento do fato, mas cujas declarações não obrigarão o proponente."
+    },
+    {
+     "letra": "D",
+     "texto": "aberta a audiência, o Juiz proporá a conciliação, sendo que se não houver acordo, o reclamado poderá apresentar defesa oral no tempo máximo de 10 (dez) minutos."
+    },
+    {
+     "letra": "E",
+     "texto": "deverão estar presentes o reclamante e o reclamado na audiência de julgamento, independentemente do comparecimento de seus representantes. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "efc5c2fdd2a0fb04b222e82fe5b71dd565f58a527a26da4b150a59497406f79b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A fase de execução no processo trabalhista possui regramentos próprios e típicos, conforme previsões contidas na Consolidação das Leis do Trabalho, sendo correto afirmar sobre essa fase que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a matéria de defesa nos embargos do executado será restrita às alegações de cumprimento da decisão ou do acordo, quitação ou prescrição da divida, não cabendo produção de prova testemunhal."
+    },
+    {
+     "letra": "B",
+     "texto": "requerida a execução, o Juiz mandará expedir mandado de citação do executado para que faça o pagamento em 15 (quinze) dias ou garanta a execução, sob pena de penhora."
+    },
+    {
+     "letra": "C",
+     "texto": "o executado que não pagar a importância reclamada poderá nomear bens à penhora, não havendo qualquer ordem preferencial a ser observada."
+    },
+    {
+     "letra": "D",
+     "texto": "garantida a execução ou penhorados os bens, terá a empresa executada 5 (cinco) dias para apresentar embargos, cabendo igual prazo ao exequente para impugnação."
+    },
+    {
+     "letra": "E",
+     "texto": "serão julgados em sentenças distintas os embargos e as impugnações à liquidação apresentadas pelos credores trabalhista e previdenciário, para possibilitar recursos parciais. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "f4e04b8d2498b93607318fae3f8a37e71535607f7725d8322f4fb198c6e5f06d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": "Direito Civil e Processual Civil",
+   "enunciado": "Em relação à interpretação do negócio jurídico, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quaisquer negócios jurídicos onerosos interpretamse estritamente."
+    },
+    {
+     "letra": "B",
+     "texto": "na vontade declarada atender-se-á mais à intenção das partes do que à literalidade da linguagem."
+    },
+    {
+     "letra": "C",
+     "texto": "a renúncia interpreta-se ampliativamente."
+    },
+    {
+     "letra": "D",
+     "texto": "o silêncio da parte importa sempre anuência ao que foi requerido pela outra parte."
+    },
+    {
+     "letra": "E",
+     "texto": "como regra geral, não subsiste a manifestação da vontade se o seu autor houver feito a reserva mental de não querer o que manifestou. TRT9R-An.Jud.-Exec.Mandados-B02"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "6d8ee2c74bb57f48a2900045712b0e7d41aa166b2bfd72faa6d8998f90f7c370",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No tocante aos direitos da personalidade,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nenhuma pessoa pode ser constrangida a submeterse, com risco de vida, a tratamento médico ou intervenção cirúrgica."
+    },
+    {
+     "letra": "B",
+     "texto": "é irrevogável o ato de disposição gratuita do próprio corpo, no todo ou em parte, para depois da morte."
+    },
+    {
+     "letra": "C",
+     "texto": "a ameaça ou a lesão a eles não se estendem aos mortos, por serem personalíssimas."
+    },
+    {
+     "letra": "D",
+     "texto": "como regra geral, os direitos da personalidade são passíveis de livre transmissão e renúncia."
+    },
+    {
+     "letra": "E",
+     "texto": "é sempre possível a comercialização de partes do próprio corpo, se com a disposição não houver diminuição permanente da integridade física do doador. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "39c0986ae76eb6b0af0ac0c6a8823a52b46e20954ceef10d2e295baf88120c12",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto à compra e venda,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o preço da coisa deve ser fixado sempre em dinheiro, vedado que se o estabeleça à taxa de mercado ou de bolsa, em certo e determinado dia e lugar."
+    },
+    {
+     "letra": "B",
+     "texto": "só pode ter por objeto coisa atual, vedada a transação sobre coisas futuras."
+    },
+    {
+     "letra": "C",
+     "texto": "uma vez estabelecida, automaticamente transfere o domínio da coisa ao comprador, que se obriga ao pagamento do preço em dinheiro."
+    },
+    {
+     "letra": "D",
+     "texto": "é válido o contrato se for deixada ao arbítrio exclusivo de uma das partes a fixação do preço, desde que as partes sejam maiores e capazes."
+    },
+    {
+     "letra": "E",
+     "texto": "quando pura, o contrato respectivo considerar-se-á consumado, obrigatório e perfeito, desde que as partes acordarem no objeto e no preço. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d4c6d840874b3fda1921d12d06b2eb15cd7fe9a2248019a593db44467f1379e1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No tocante à capacidade processual e postulatória,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a citação de um dos cônjuges é sempre suficiente, não havendo hipóteses em que ambos devam ser citados para a demanda."
+    },
+    {
+     "letra": "B",
+     "texto": "o cônjuge necessitará do consentimento do outro para propor ações que versem sobre direitos pessoais e imobiliários."
+    },
+    {
+     "letra": "C",
+     "texto": "o juiz dará curador especial ao réu preso, bem como ao revel citado por edital ou com hora certa."
+    },
+    {
+     "letra": "D",
+     "texto": "dada a igualdade jurídica entre homem e mulher, não existe situação jurídica na qual seja necessária autorização conjugal para qualquer demanda."
+    },
+    {
+     "letra": "E",
+     "texto": "a herança jacente ou vacante é representada judicialmente pelo inventariante. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "e9bc4877db5537fdd7daf30ac5cf10b7a5495eb933941cc94182e60a57b479eb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Das modalidades seguintes, não se caracteriza como intervenção de terceiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a nomeação à autoria."
+    },
+    {
+     "letra": "B",
+     "texto": "a oposição."
+    },
+    {
+     "letra": "C",
+     "texto": "o litisconsórcio."
+    },
+    {
+     "letra": "D",
+     "texto": "a denunciação à lide."
+    },
+    {
+     "letra": "E",
+     "texto": "o chamamento ao processo. TRT9R-An.Jud.-Exec.Mandados-B02 11"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "986a0819160c36519de2e532212b83a36ca63b03d896178c9eda3942e886d08b",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": "Direito Civil e Processual Civil",
+   "enunciado": "No que se refere à competência:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é ela determinada no momento em que a ação é proposta, como regra, mostrando-se irrelevantes as modificações do estado de fato ou de direito ocorridas posteriormente."
+    },
+    {
+     "letra": "B",
+     "texto": "cabe à autoridade judiciária estrangeira proceder a inventário e partilha de bens, mesmo que situados no Brasil, se o autor da herança for estrangeiro e houver residido fora do território nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "a ação fundada em direito pessoal e a ação fundada em direito real sobre bens móveis serão, em regra, propostas no foro do domicílio do autor."
+    },
+    {
+     "letra": "D",
+     "texto": "sendo incerto ou desconhecido o domicílio do réu, será ele demandado na capital do Estado da federação em que houvera residido com endereço certo."
+    },
+    {
+     "letra": "E",
+     "texto": "a territorial é absoluta e levanta-se por meio de preliminar na defesa apresentada pelo réu. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "95d8fa0e7c2956761fef455131808c241751b756840599700757d6da47bc31fb",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2013 (fundacao-carlos-chagas-28582)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Compete ao juiz:\n\nI. Assegurar às partes igualdade de tratamento e tentar conciliá-las a qualquer tempo.\n\nII. Ter os autos sob sua guarda e responsabilidade, não permitindo que saiam de cartório, exceto nas hipóteses permitidas por lei.\n\nIII. Prevenir ou reprimir qualquer ato contrário à dignidade da justiça.\n\nSão efetivamente da competência do juiz o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28582.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2013",
+     "certame": "fundacao-carlos-chagas-28582"
+    }
+   ]
+  }
+ ]
+}
