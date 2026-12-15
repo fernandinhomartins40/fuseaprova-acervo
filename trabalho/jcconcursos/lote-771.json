@@ -1,0 +1,1973 @@
+{
+ "lote": "lote-771",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf": {
+   "cargo": "Analista de Sistemas",
+   "ano": 2013,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28090.pdf": {
+   "cargo": "Assessor Técnico Legislat ivo",
+   "ano": 2013,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28092.pdf": {
+   "cargo": "Assistente de Imprensa",
+   "ano": 2013,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf": {
+   "cargo": "Contador",
+   "ano": 2013,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf": {
+   "cargo": "Analista de Sistemas",
+   "ano": 2013,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "681ba4d57fb44be7112cee6abce7ccd2a2b7e488e3e7fb1551fe6fb8c6fc3f22",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A partir do Windows Server 2008, o Active Directory (AD) fornece suas funcionalidades por meio de papéis diferentes que podem ser adicionados separadamente no servidor. Estes papéis são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CS, DS, FS, LDS e RMS."
+    },
+    {
+     "letra": "B",
+     "texto": "DHCP, DNS e WINS."
+    },
+    {
+     "letra": "C",
+     "texto": "NTFS, FAT e UDF."
+    },
+    {
+     "letra": "D",
+     "texto": "LDAP, SSL e TLS."
+    },
+    {
+     "letra": "E",
+     "texto": "UDDI e IIS."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d0fce107cb6226e21f59010687a0aafe2b680d6df664e3e6796b625509c78ef1",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No servidor central de uma rede corporativa existe uma aplicação em execução na porta TCP 8090 que é acessada por todas as filiais. No entanto, um tráfego desconhecido foi detectado na porta TCP 1569 entre o servidor e uma das filiais. O procedimento para impedir o tráfego desconhecido, e evitar a existência de novas ocorrências sem afetar a disponibilidade da aplicação, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bloquear as conexões na porta TCP 1569."
+    },
+    {
+     "letra": "B",
+     "texto": "bloquear as conexões em todas as portas, exceto na porta TCP 8090."
+    },
+    {
+     "letra": "C",
+     "texto": "filtrar as conexões na porta TCP 1569 do servidor e encaminhá-las para o servidor de redundância."
+    },
+    {
+     "letra": "D",
+     "texto": "rejeitar as conexões nas portas que estejam no intervalo de TCP 1024 a TCP 65535."
+    },
+    {
+     "letra": "E",
+     "texto": "rejeitar as conexões na porta TCP 8090."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "0c25d3709996129d796faca0f976bb33559bdf3e12649a1e03cd577d0889151e",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na gerência de memória de um computador, a alocação estática de memória é uma decisão tomada quando um dado programa for",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compilado."
+    },
+    {
+     "letra": "B",
+     "texto": "executado."
+    },
+    {
+     "letra": "C",
+     "texto": "relocado."
+    },
+    {
+     "letra": "D",
+     "texto": "alocado."
+    },
+    {
+     "letra": "E",
+     "texto": "editado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "9f6f33cae96af8906acba07cc3acb305b3378ac8b5e33e09302b8844d44b04a0",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em ambientes de virtualização, é possível que haja comunicação TCP/IP entre a máquina hospedeira (host) e a máquina virtual (guest) mesmo que a máquina hospedeira não possua uma interface de rede física. Para tanto, é necessário que seja utilizada uma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "unidade de disco virtual."
+    },
+    {
+     "letra": "B",
+     "texto": "interface de loopback."
+    },
+    {
+     "letra": "C",
+     "texto": "porta serial virtual."
+    },
+    {
+     "letra": "D",
+     "texto": "controladora USB virtual."
+    },
+    {
+     "letra": "E",
+     "texto": "pasta compartilhada. 14 CMSC1301/007-AnSistemas-Manhã w"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "f6607b128705c65d66abc3b8568d1142085fba645e1ad0af008fa8694e972b71",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": "O texto a seguir será utilizado para responder às questões de números 56 e 57. A firewall is a software program or piece of hardware that helps screen out hackers, viruses, and worms that try to reach your computer over the Internet. If you can’t start Windows Firewall or you are getting an error, use our free tool to diagnose and fix problems. • \u0007If you use a computer at home, the most effective and important first step you can take to help protect your computer is to turn on a firewall. • \u0007Windows 8, Windows 7, Windows Vista, and Windows XP SP2 or higher have a firewall built-in and turned on by default. (Note: Support for Windows XP ends in April 2014.) • \u0007If you have more than one computer connected in the home, or if you have a small-office network, it is important to protect every computer. You should have a hardware firewall (such as a router) to protect your network, but you should also use a software firewall on each computer to help prevent the spread of a virus in your network if one of the computers becomes infected. • \u0007If your computer is part of a business, school, or other organizational network, you should follow the policy established by the network administrator. [Extraído de: Microsoft – Safety & Security Center - What is a firewall? http://www.microsoft.com/security/pc-security/firewalls-whatis.aspx]",
+   "enunciado": "Interpretando-se o texto, é correto afirmar que o firewall",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ajuda a impedir que hackers penetrem no seu computador."
+    },
+    {
+     "letra": "B",
+     "texto": "destrói vírus e worms que contaminam um computador mesmo que desconectado da internet."
+    },
+    {
+     "letra": "C",
+     "texto": "do Windows requer uma ferramenta específica para ser instalado."
+    },
+    {
+     "letra": "D",
+     "texto": "é um programa que depende de um hardware específico."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ocasionar erros caso uma versão gratuita seja instalada."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "7b05c7371e206634711ddd53dccab71115d313e5a38b08c770d97810e14a91d2",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos computadores do usuário, caso eles",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estejam associados a uma escola, deve-se avisar as autoridades policiais se eles forem invadidos."
+    },
+    {
+     "letra": "B",
+     "texto": "estejam instalados em uma casa, deve-se utilizar apenas um firewall por software para protegê-los."
+    },
+    {
+     "letra": "C",
+     "texto": "possuam o sistema operacional Windows XP, o suporte ao uso do firewall foi prorrogado para além de abril de 2014."
+    },
+    {
+     "letra": "D",
+     "texto": "sejam protegidos apenas por um roteador utilizado como firewall, vírus não conseguirão infectar toda a rede."
+    },
+    {
+     "letra": "E",
+     "texto": "sejam utilizados em casa, ligar o firewall é um passo eficaz na sua proteção."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "fd57b4b2adfc6d008944ba7df145bc1f4c507fdb3f6d10d131899a80414c76a1",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": "O texto a seguir será utilizado para responder às questões de números 58 a 60. TCP/IP (Transmission Control Protocol/Internet Protocol) is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an intranet or an extranet). When you are set up with direct access to the Internet, your computer is provided with a copy of the TCP/IP program just as every other computer that you may send messages to or get information from also has a copy of TCP/IP. TCP/IP is a two-layer program. The higher layer, Transmission Control Protocol, manages the assembling of a message or file into smaller packets that are transmitted over the Internet and received by a TCP layer that reassembles the packets into the original message. The lower layer, Internet Protocol, handles the address part of each packet so that it gets to the right destination. Each gateway computer on the network checks this address to see where to forward the message. Even though some packets from the same message are routed differently than others, they’ll be reassembled at the destination. TCP/IP uses the client/server model of communication in which a computer user (a client) requests and is provided a service (such as sending a Web page) by another computer (a server) in the network. TCP/IP communication is primarily point-to-point, meaning each communication is from one point (or host computer) in the network to another point or host computer. TCP/IP and the higher-level applications that use it are collectively said to be “stateless” because each client request is considered a new request unrelated to any previous one (unlike ordinary phone conversations that require a dedicated connection for the call duration). Being stateless frees network paths so that everyone can use them continuously. (Note that the TCP layer itself is not stateless as far as any one message is concerned. Its connection remains in place until all packets in a message have been received.) [Extraído de: SearchNetworking - “TCP/IP (Transmission Control Protocol/Internet Protocol)”. http://searchnetworking.techtarget.com/ definition/TCP-IP]",
+   "enunciado": "De acordo com o texto, em uma rede TCP/IP, a verificação do endereço para o encaminhamento de uma mensagem é efetuada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "por cada computador que atua como gateway."
+    },
+    {
+     "letra": "B",
+     "texto": "por todos os computadores presentes na rede."
+    },
+    {
+     "letra": "C",
+     "texto": "por um computador que atua na camada inferior."
+    },
+    {
+     "letra": "D",
+     "texto": "por um computador que atua na camada superior."
+    },
+    {
+     "letra": "E",
+     "texto": "pelos computadores presentes na camada superior e inferior. w"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d9753c684e8d3d7efcf9ea143cc1ecc581a0c73d341e525745179dd3ee948363",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": "O texto a seguir será utilizado para responder às questões de números 58 a 60. TCP/IP (Transmission Control Protocol/Internet Protocol) is the basic communication language or protocol of the Internet. It can also be used as a communications protocol in a private network (either an intranet or an extranet). When you are set up with direct access to the Internet, your computer is provided with a copy of the TCP/IP program just as every other computer that you may send messages to or get information from also has a copy of TCP/IP. TCP/IP is a two-layer program. The higher layer, Transmission Control Protocol, manages the assembling of a message or file into smaller packets that are transmitted over the Internet and received by a TCP layer that reassembles the packets into the original message. The lower layer, Internet Protocol, handles the address part of each packet so that it gets to the right destination. Each gateway computer on the network checks this address to see where to forward the message. Even though some packets from the same message are routed differently than others, they’ll be reassembled at the destination. TCP/IP uses the client/server model of communication in which a computer user (a client) requests and is provided a service (such as sending a Web page) by another computer (a server) in the network. TCP/IP communication is primarily point-to-point, meaning each communication is from one point (or host computer) in the network to another point or host computer. TCP/IP and the higher-level applications that use it are collectively said to be “stateless” because each client request is considered a new request unrelated to any previous one (unlike ordinary phone conversations that require a dedicated connection for the call duration). Being stateless frees network paths so that everyone can use them continuously. (Note that the TCP layer itself is not stateless as far as any one message is concerned. Its connection remains in place until all packets in a message have been received.) [Extraído de: SearchNetworking - “TCP/IP (Transmission Control Protocol/Internet Protocol)”. http://searchnetworking.techtarget.com/ definition/TCP-IP]",
+   "enunciado": "Nas aplicações de nível superior que usam TCP/IP, cada solicitação do cliente é considerada um novo pedido. No texto, o(s) termo(s) que expressa(m) essa ideia é(são)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "stateless."
+    },
+    {
+     "letra": "B",
+     "texto": "higher-level applications."
+    },
+    {
+     "letra": "C",
+     "texto": "two-layer program."
+    },
+    {
+     "letra": "D",
+     "texto": "client/server."
+    },
+    {
+     "letra": "E",
+     "texto": "dedicated connection."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "d788e751126a1943bde4cae5619aa082b0690d043723cb2e7cb6e69c2cdc903c",
+   "cargos": [
+    "Analista de Sistemas (vunesp-28070)",
+    "Analista de Sistemas (vunesp-31007)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao protocolo TCP/IP, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as conexões são similares às chamadas telefônicas."
+    },
+    {
+     "letra": "B",
+     "texto": "cada comunicação é de um ponto na rede para outro ponto."
+    },
+    {
+     "letra": "C",
+     "texto": "ele segue o modelo clássico de sete camadas."
+    },
+    {
+     "letra": "D",
+     "texto": "em redes privadas esse protocolo não é recomendado."
+    },
+    {
+     "letra": "E",
+     "texto": "requer conexões dedicadas em cada conexão."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/31007.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-31007"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28070.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "vunesp-28070"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "70b01ee91b2f6f73a5c4d10757540e6f4a535bded614c22976af1b98a63c30dc",
+   "cargos": [
+    "Assessor Técnico Legislat ivo (vunesp-28090)",
+    "Assistente de Imprensa (vunesp-28092)",
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 01 a 03. Mídia influencia satisfação corporal Um estudo com 159 estudantes universitários aponta que o padrão de beleza veiculado pela mídia pode causar insatisfação com o próprio corpo entre os jovens brasileiros. A pesquisa foi realizada no Departamento de Psicologia da USP de Ribeirão Preto, pela nutricionista Maria Fernanda Laus. A nutricionista explica que estudos do mesmo tipo realizados em outros países já haviam relacionado “distúrbios da imagem corporal, mais precisamente a insatisfação, com exposição de imagens idealizadas pela mídia”. Assim, ela verificou essa relação em uma pequena amostra da população brasileira. De acordo com a pesquisadora, a literatura especializada sugere que a “insatisfação com o próprio corpo é resultado de uma discrepância entre a aparência autopercebida e a silhueta considerada ideal pela pessoa”. Com essas informações, e usando fotografias, a pesquisadora dividiu os jovens em dois grupos: um experimental, ao qual foram apresentadas fotos de modelos que representam ideais de beleza, e outro de controle, cujos participantes foram expostos a fotos de objetos neutros. Os resultados mostraram que “a exposição às imagens idealizadas pela mídia contribui para um aumento na insatisfação com o próprio corpo”. Antes de observar as imagens dos modelos de beleza, o índice de satisfação corporal dos grupos, tanto o experimental quanto o de controle, era praticamente o mesmo. Após a exposição aos estímulos, 37,50% das mulheres e 58,97% dos homens do grupo experimental selecionaram uma silhueta diferente da escolhida como desejada antes da visualização. Dentre estes, 80% das mulheres e 60,87% dos homens optaram por uma figura mais magra. As escolhas do grupo de controle permaneceram inalteradas. (Marília Caliari, Agência USP de Notícias, www.usp.br, 10.06.2013. Adaptado)",
+   "enunciado": "De acordo com o texto, a pesquisa da nutricionista Maria Fernanda Laus consistiu em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comparar o ideal de beleza veiculado pela mídia brasileira com imagens idealizadas pela mídia de outros países."
+    },
+    {
+     "letra": "B",
+     "texto": "observar o comportamento de jovens que alteram sua aparência para se ajustarem ao ideal de beleza presente na mídia."
+    },
+    {
+     "letra": "C",
+     "texto": "propor alternativas para tratar os distúrbios relativos à insatisfação do jovem brasileiro com sua aparência."
+    },
+    {
+     "letra": "D",
+     "texto": "entrevistar jovens que se sentem satisfeitos com sua aparência e ignoram a mídia, no que se refere aos estereótipos de beleza."
+    },
+    {
+     "letra": "E",
+     "texto": "avaliar o índice de satisfação corporal entre jovens e sua relação com imagens idealizadas pela mídia."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28092.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente de Imprensa",
+     "certame": "vunesp-28092"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28090.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assessor Técnico Legislat ivo",
+     "certame": "vunesp-28090"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "4e4e7916e6634c9ba08cd9a01cea547de18a85a210fa13defe01a1c9c05a1f86",
+   "cargos": [
+    "Assessor Técnico Legislat ivo (vunesp-28090)",
+    "Assistente de Imprensa (vunesp-28092)",
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A (...) escolheu, na terça-feira [07.05.2013], o primeiro latino-americano para comandar a entidade, substituindo o francês Pascal Lamy na direção-geral do órgão a partir de 31 de agosto. O brasileiro Roberto Azevedo, considerado o diplomata do Itamaraty com maior conhecimento sobre a (...), venceu o mexicano Hermínio Blanco com forte apoio dos países emergentes, um reflexo da capacidade negociadora do Brasil nos acordos e da imagem de um dos países mais atuantes do órgão. (http://www.cartacapital.com.br/internacional/brasil-na-..., 08.05.2013. Adaptado) Esse brasileiro passará a chefiar a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FAO – Organização das Nações Unidas para a Alimentação e a Agricultura."
+    },
+    {
+     "letra": "B",
+     "texto": "OIT – Organização Internacional do Trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "OMC – Organização Mundial do Comércio."
+    },
+    {
+     "letra": "D",
+     "texto": "OMS – Organização Mundial da Saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "UNESCO – Organização das Nações Unidas para a Educação, a Ciência e a Cultura."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28092.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente de Imprensa",
+     "certame": "vunesp-28092"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28090.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assessor Técnico Legislat ivo",
+     "certame": "vunesp-28090"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "a90534d2a54246df494c6620bae6510806e6937024e76b3a9a7791320d8eaa64",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica o nome correto do ícone a seguir, retirado do grupo Ilustrações, da guia Inserir, do MS-Word 2010, em sua configuração padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Imagem."
+    },
+    {
+     "letra": "B",
+     "texto": "Clip-Art."
+    },
+    {
+     "letra": "C",
+     "texto": "WordArt."
+    },
+    {
+     "letra": "D",
+     "texto": "Figuras."
+    },
+    {
+     "letra": "E",
+     "texto": "SmartArt. 10 CMSC1301/011-Contador-Manhã"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "8087dd3a451e3fc1d91d67ebcfd91661e66c0048a0f5bb8a5c3a08ba1ac5f8f3",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": "Conhecimentos Específicos",
+   "enunciado": "A contabilidade é uma ciência social que tem como objeto o patrimônio das entidades, sejam privadas ou públicas. Nesse sentido, assinale a alternativa que define o que é um conjunto de bens, direitos e obrigações vinculados à entidade econômica, e que constitui um meio indispensável para que a entidade realize seus objetivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São as riquezas pelas quais a entidade gerará receitas."
+    },
+    {
+     "letra": "B",
+     "texto": "São contas de natureza credoras e devedoras."
+    },
+    {
+     "letra": "C",
+     "texto": "É o resultado ou a geração de riqueza da entidade."
+    },
+    {
+     "letra": "D",
+     "texto": "É o Patrimônio."
+    },
+    {
+     "letra": "E",
+     "texto": "São os mecanismos de geração de caixa."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "19a0c802c606fbc8eb2400f6bde6db6d42b2be14616f53dbb6c0c4d1a8e1d451",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito dos conceitos contábeis, especificamente quanto ao relatório contábil e suas informações qualitativas, ao se deparar com a preparação das demonstrações contábeis de uma entidade, o contador deverá levar em consideração vários fatores qualitativos de forma que o leitor dessas demonstrações tenha condição de fazer uma leitura crítica quanto ao comportamento de valores apresentados, tendências do segmento, entre outras informações contábeis e financeiras importantes. Nesse caso, há uma característica qualitativa que permite que os usuários identifiquem e compreendam similaridades dos itens e diferenças entre eles. Diferentemente de outras características qualitativas, esta não está relacionada com um único item, ou seja, para a leitura se necessita de dois itens. Portanto, considerando essas afirmativas, o contador deverá ter uma atenção para a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tempestividade de informações."
+    },
+    {
+     "letra": "B",
+     "texto": "comparabilidade de informações."
+    },
+    {
+     "letra": "C",
+     "texto": "compreensibilidade de informações."
+    },
+    {
+     "letra": "D",
+     "texto": "verificabilidade de informações."
+    },
+    {
+     "letra": "E",
+     "texto": "materialidade das informações."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "8a797154e7576881921dcb2954e1b8e494d749d6d94e8dd1db55fed1bd4cab29",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Estatística, como ciência exata, é um conjunto de métodos e processos quantitativos que serve para estudar e medir os fenômenos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estatísticos."
+    },
+    {
+     "letra": "B",
+     "texto": "individuais."
+    },
+    {
+     "letra": "C",
+     "texto": "coletivos."
+    },
+    {
+     "letra": "D",
+     "texto": "massivo."
+    },
+    {
+     "letra": "E",
+     "texto": "físicos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "05887568348a44b6a75fd89454bef577e6363543877c409b13c5517683f11907",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Trata-se da estatística que tem as atribuições de obtenção, organização, redução e representação de dados estatísticos, bem como a obtenção de algumas informações que auxiliam na descrição de um fenômeno observado. Esta estatística é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Coletora."
+    },
+    {
+     "letra": "B",
+     "texto": "Celetista."
+    },
+    {
+     "letra": "C",
+     "texto": "Populacional."
+    },
+    {
+     "letra": "D",
+     "texto": "Amostral."
+    },
+    {
+     "letra": "E",
+     "texto": "Descritiva."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c8e1347871746bb27ca07dadab8c5ebd6bb2d7238ee0e829497f7f19658f289c",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": "Conhecimentos Específicos",
+   "enunciado": "É o sistema de reconhecimento da perda de poder aquisitivo, bem como dos efeitos da inflação nas demonstrações contábeis. Seu conceito inclui a atualização dos valores históricos dos elementos patrimoniais e de resultados inseridos nas demonstrações financeiras para uma determinada e única data, tendo como base o conceito da utilização de uma moeda forte, sem prejuízo dos procedimentos relativos à correção monetária oficial ou de balanço. O texto trata",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da contabilidade em moeda constante."
+    },
+    {
+     "letra": "B",
+     "texto": "da demonstração financeira em moeda estrangeira."
+    },
+    {
+     "letra": "C",
+     "texto": "do USGAAP."
+    },
+    {
+     "letra": "D",
+     "texto": "da correção monetária."
+    },
+    {
+     "letra": "E",
+     "texto": "da contabilidade de reposição."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "d42c17ea7c8a460832d90cf1547938ba6101d4559edb56af89e574b72460fd53",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Toda atividade econômica desenvolvida por uma entidade deve ser registrada pela contabilidade para que esta possa acumular, analisar, estudar, criticar, interpretar e controlar os fenômenos ocorridos entre ativos e passivos, substancialmente com o objetivo de fornecer informações e orientação, aos seus usuários, sobre a composição desses ativos e passivos, num determinado período. Para a contabilidade, esses fenômenos são chamados de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "variações patrimoniais."
+    },
+    {
+     "letra": "B",
+     "texto": "fatos qualitativos e quantitativos."
+    },
+    {
+     "letra": "C",
+     "texto": "lançamentos contábeis."
+    },
+    {
+     "letra": "D",
+     "texto": "registros contábeis."
+    },
+    {
+     "letra": "E",
+     "texto": "variações econômicas e financeiras."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "dcfb5e1883aaae78e8331ecf4d0dc4c44a97ba142fc26b48c391dceccd5bb811",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As demonstrações contábeis normalmente são elaboradas tendo como premissa que a entidade está em atividade e irá manter-se em operação por tempo indeterminado. Desse modo, parte-se do pressuposto de que a entidade não tem a intenção, nem tampouco a necessidade, de entrar em processo de liquidação ou de reduzir materialmente a escala de suas operações. Nesse pressuposto, considera-se conceito de ativo como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a característica essencial para a existência de passivo ou que a entidade tenha uma obrigação presente."
+    },
+    {
+     "letra": "B",
+     "texto": "a capacidade de geração de despesas e receitas, objetivando geral valor agregado ao patrimônio da entidade."
+    },
+    {
+     "letra": "C",
+     "texto": "o benefício econômico futuro incorporado e o seu potencial em contribuir, direta ou indiretamente, para o fluxo de caixa ou equivalentes de caixa para a entidade."
+    },
+    {
+     "letra": "D",
+     "texto": "a contrapartida do passivo e fomentador de receita, além de contribuir para os bens e direitos de uma entidade."
+    },
+    {
+     "letra": "E",
+     "texto": "bens de natureza operacional, que são utilizados para a manutenção do equilíbrio patrimonial de uma entidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "6270852de1a45ebb864ff5767a3406352e3c6e898d53742a335612af1b17b4f2",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Índice do quociente de liquidez geral.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1,48."
+    },
+    {
+     "letra": "B",
+     "texto": "1,56."
+    },
+    {
+     "letra": "C",
+     "texto": "1,68."
+    },
+    {
+     "letra": "D",
+     "texto": "1,71."
+    },
+    {
+     "letra": "E",
+     "texto": "1,90."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8bb6af0b2810e68b1e9db41b2468971780f755f8e583c44c76e84e5a79d1f553",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Índice do quociente de liquidez corrente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1,77."
+    },
+    {
+     "letra": "B",
+     "texto": "1,89."
+    },
+    {
+     "letra": "C",
+     "texto": "1,91."
+    },
+    {
+     "letra": "D",
+     "texto": "2,00."
+    },
+    {
+     "letra": "E",
+     "texto": "2,17."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "62943efbe6f191e7578319751003452a3d7a111e05800c1257fcd933af226f1f",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Margem líquida do resultado da empresa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "9,35%"
+    },
+    {
+     "letra": "B",
+     "texto": "10,35%"
+    },
+    {
+     "letra": "C",
+     "texto": "10,65%"
+    },
+    {
+     "letra": "D",
+     "texto": "11,00%"
+    },
+    {
+     "letra": "E",
+     "texto": "11,12%"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d0eb1e22c563938b895461140533fdcfc50117f40175348ebfbe012d1596ec58",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Lucro bruto, em R$, apresentado na data.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "319.000"
+    },
+    {
+     "letra": "B",
+     "texto": "256.000"
+    },
+    {
+     "letra": "C",
+     "texto": "198.000"
+    },
+    {
+     "letra": "D",
+     "texto": "167.000"
+    },
+    {
+     "letra": "E",
+     "texto": "130.000"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "75d6fe46973bf64a03db689213b2e6c5342e77901dc87fd1bbf71723e95e0e96",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Lucro antes do imposto de renda e da contribuição social sobre o lucro, em R$, apresentado na data.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "34.000"
+    },
+    {
+     "letra": "B",
+     "texto": "38.500"
+    },
+    {
+     "letra": "C",
+     "texto": "39.500"
+    },
+    {
+     "letra": "D",
+     "texto": "44.000"
+    },
+    {
+     "letra": "E",
+     "texto": "47.500"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "59fcb06432163462ee31bb7b264c0faf557df4c967f39d44f0df848cc94db55b",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em 30 de junho de 2013, a empresa Faz Tudo Ltda. apresentava um Patrimônio Líquido, em reais, de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "90.000"
+    },
+    {
+     "letra": "B",
+     "texto": "205.000"
+    },
+    {
+     "letra": "C",
+     "texto": "280.000"
+    },
+    {
+     "letra": "D",
+     "texto": "314.000"
+    },
+    {
+     "letra": "E",
+     "texto": "329.000"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "0bda10a7c5151ef039a9b44d9bcb17650d220daa62948bed82897d1fd1c34a33",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Resolução do Conselho Federal de Contabilidade n.º 1.133/08, as demonstrações contábeis das entidades definidas no campo da Contabilidade Aplicada ao Setor Público são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Balanço Patrimonial; Balanço Financeiro; Demonstração das Variações Patrimoniais; Demonstração dos Fluxos de Caixa; Demonstração das Mutações do Patrimônio Líquido; e Demonstração do Valor Adicionado."
+    },
+    {
+     "letra": "B",
+     "texto": "Balanço Patrimonial; Balanço Orçamentário; Balanço Financeiro; Demonstração das Variações Patrimoniais; Demonstração dos Fluxos de Caixa; Demonstração das Mutações do Patrimônio Líquido; e Notas Explicativas."
+    },
+    {
+     "letra": "C",
+     "texto": "Balanço Patrimonial; Balanço Orçamentário; Demonstração das Variações Patrimoniais; Demonstração dos Fluxos de Caixa; Demonstração das Mutações do Patrimônio Líquido; e Demonstração do Valor Adicionado."
+    },
+    {
+     "letra": "D",
+     "texto": "Balanço Patrimonial; Balanço Orçamentário; Balanço Financeiro; Demonstração das Variações Patrimoniais; Demonstração das Origens e Aplicações de Recursos; Demonstração das Mutações do Patrimônio Líquido; e Notas Explicativas."
+    },
+    {
+     "letra": "E",
+     "texto": "Balanço Patrimonial; Demonstração das Variações Patrimoniais; Demonstração dos Fluxos de Caixa e das origens e aplicações de recursos; Demonstração das Mutações do Patrimônio Líquido; e Notas Explicativas. No que tange à formalidade de escrituração, a entidade do setor público deve manter procedimentos uniformes de registros contábeis, por meio de processo manual, mecanizado ou eletrônico, em rigorosa ordem cronológica, como suporte às informações. O registro da informação contábil no setor público observará os princípios e as Normas Brasileiras Aplicadas ao Setor Público. Baseado nessas afirmações, bem como na Resolução CFC n.º 1.132/08 do Conselho Federal de Contabilidade, responda às questões de números 46 e 47."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "889364a7e0a80d0ea305d2d9d4a8fe6aedacab55b21ef63c201ec69d0988ca9e",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O princípio em que o registro deve representar a realidade dos fenômenos patrimoniais em função de critérios técnicos contábeis preestabelecidos em normas ou com base em procedimentos adequados, sem que incidam preferências individuais que provoquem distorções na informação produzida, é o da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetividade."
+    },
+    {
+     "letra": "B",
+     "texto": "tempestividade."
+    },
+    {
+     "letra": "C",
+     "texto": "compreensibilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "materialidade."
+    },
+    {
+     "letra": "E",
+     "texto": "comparabilidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "08719c0f91b1907944910f7880d892658ce759ae682020d42b2c261a6b47aa70",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": "Conhecimentos Específicos",
+   "enunciado": "Os registros contábeis e as informações devem observar critérios padronizados e contínuos de identificação, classificação, mensuração, avaliação e evidenciação, de modo que fiquem compatíveis, mesmo que geradas por diferentes entidades. Esse atributo permite a interpretação e a análise das informações, levando-se em consideração a possibilidade de se comparar a situação econômico-financeira de uma entidade do setor público em distintas épocas de sua atividade. O texto trata do princípio da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "representatividade."
+    },
+    {
+     "letra": "B",
+     "texto": "utilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "visibilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "integridade."
+    },
+    {
+     "letra": "E",
+     "texto": "uniformidade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 47,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "af66c6bf736cef74b6b44921a884f019f4e819915f20cd8cf9565a5f4d82d194",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Empresa Já Era Ltda. adquiriu em 1 de julho de 2012 um veículo que será incorporado ao seu ativo imobilizado. Sabe-se que o bem custou para a empresa o valor líquido de R$ 80.000,00 e que seu valor de realização será de R$ 10.000,00, ao final de sua vida útil. Sabe-se ainda que a empresa adota para efeitos societários, a depreciação de acordo com a vida útil estabelecida para os bens, que neste caso é de 3 anos. Considerando essas informações, qual o valor em R$ da depreciação acumulada desse bem em específico em 31 de dezembro de 2012, para efeitos societários?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7.000"
+    },
+    {
+     "letra": "B",
+     "texto": "8.000"
+    },
+    {
+     "letra": "C",
+     "texto": "11.666"
+    },
+    {
+     "letra": "D",
+     "texto": "12.666"
+    },
+    {
+     "letra": "E",
+     "texto": "13.200"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "13473d973a59a92462d978b81a0f37fd4c8eeb240aa536d630c8e0bb2c66dcb5",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa de serviços de manutenção de equipamentos de informática Conserta Tudo Ltda., que optou pelo regime de tributação pelo lucro presumido, registrou no primeiro trimestre de 2013 uma receita de vendas no montante de R$ 1.500.000,00. Baseado nessas informações, calcule o imposto de renda e o respectivo adicional do imposto de renda",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 72.000,00 e R$ 42.000,00"
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 75.000,00 e R$ 44.000,00"
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 83.000,00 e R$ 51.000,00"
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 114.000,00 e R$ 42.000,00"
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 114.000,00 e R$ 72.000,00"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "6817e19a1e68f6762ac67f1bbc01c9ef922197f760f67a448d2a878f45651ce1",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei Complementar n.º 116/03, artigo 5.º, contribuinte é o (a)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sujeito ativo da obrigação tributária."
+    },
+    {
+     "letra": "B",
+     "texto": "pessoa jurídica distinta."
+    },
+    {
+     "letra": "C",
+     "texto": "prestador do serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "pessoa física."
+    },
+    {
+     "letra": "E",
+     "texto": "responsável legal pelo recolhimento devido."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "ebb095e450aa218ef7332b3f55539ba4037b4fd7f9e54d4a2a6f56449e68a9ef",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O fato gerador da Contribuição para o Financiamento da Seguridade Social - COFINS, com a incidência não-cumulativa é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o faturamento mensal, ou seja, o total das receitas auferidas pela pessoa jurídica decorrente de sua operação principal de acordo com seu objeto social, inclusive venda de imobilizados."
+    },
+    {
+     "letra": "B",
+     "texto": "o resultado mensal, assim entendido o total das receitas auferidas no mês decorrente exclusivamente de sua operação principal."
+    },
+    {
+     "letra": "C",
+     "texto": "o resultado mensal, isto é, o total das receitas auferidas pela pessoa jurídica, independentemente de sua denominação ou classificação contábil."
+    },
+    {
+     "letra": "D",
+     "texto": "toda e qualquer entrada de recursos, independente de sua origem, exceto as de origens financeiras."
+    },
+    {
+     "letra": "E",
+     "texto": "o faturamento mensal, assim entendido o total das receitas auferidas pela pessoa jurídica, independentemente de sua denominação ou classificação contábil."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "5eefc1e85cf17b1cfc4b8c920b2cd273754eee7803f40cc955768417f80941e1",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as informações a seguir, calcule o valor do Pis e da Cofins de uma empresa tributada pelo lucro real, pelo sistema não cumulativo.\nI. Receita: R$ 1.450.000\nII. Bens adquiridos para revenda: R$ 300.000\nIII. Bens e serviços utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda: R$ 100.000\nIV. Energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos de unidades produtivas da pessoa jurídica: R$ 40.000\nV. Energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos de unidades produtivas da pessoa jurídica: R$ 10.000\nVI. Material de escritório utilizado pelo escritório central (área administrativa) R$ 15.000\nVII. Material de publicidade e propaganda utilizado pela área de marketing: R$ 20.000",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 16.665 e R$ 76.760"
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 16.500 e R$ 76.000"
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 15.922,50 e R$ 73.340"
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 6.565 e R$ 30.300"
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 6.500 e R$ 30.000"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "31abc641cad4e78419dedcda54553205d7a687e5b16a688b7895e7b5fdffe8c2",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Complete a frase com a alternativa correta. Para fins de apuração do lucro real, pessoa jurídica poderá deduzir os juros pagos ou creditados individualizadamente a titular, sócios ou acionistas, a título de , calculados sobre as contas do patrimônio líquido e limitados à variação, pro rata dia, da Taxa de Juros de Longo Prazo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "remuneração do capital próprio"
+    },
+    {
+     "letra": "B",
+     "texto": "resultado de equivalência patrimonial"
+    },
+    {
+     "letra": "C",
+     "texto": "remuneração sobre o capital não integralizado"
+    },
+    {
+     "letra": "D",
+     "texto": "lucros distribuídos"
+    },
+    {
+     "letra": "E",
+     "texto": "dividendos propostos 14 CMSC1301/011-Contador-Manhã"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "39253e194abff4a92231a783e9c8e3684b5ad185c1df1b5fc8552a6993ab03a2",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o regulamento do Imposto de Renda, Decreto n.º 3.000/99, art. 340, observado ainda o disposto nos parágrafos 1.º a 6.º desse artigo, as perdas no recebimento de créditos decorrentes das atividades da pessoa jurídica poderão ser deduzidas como despesas para determinação do(a)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "base de cálculo do lucro contábil."
+    },
+    {
+     "letra": "B",
+     "texto": "base de cálculo do lucro líquido."
+    },
+    {
+     "letra": "C",
+     "texto": "lucro presumido."
+    },
+    {
+     "letra": "D",
+     "texto": "lucro real."
+    },
+    {
+     "letra": "E",
+     "texto": "base de cálculo do lucro presumido."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 54,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "e1421bf496f17c9d7d18b1f834e375a12a926aa44e1eda0079bfe27951c44783",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": "Conhecimentos Específicos",
+   "enunciado": "De acordo com o art. 11, parágrafo 1.º, da Lei n.º 4.320/64, são receitas correntes",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "oriundas de contribuições, patrimonial, agropecuária, industrial, de serviços financeiros recebidos de outras pessoas de direito público ou privado, quando destinadas a atender despesas classificáveis em Despesas de Capital."
+    },
+    {
+     "letra": "B",
+     "texto": "tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras e, ainda, as provenientes de recursos financeiros recebidos de outras pessoas de direito público ou privado, quando destinadas a atender despesas classificáveis em Despesas Correntes."
+    },
+    {
+     "letra": "C",
+     "texto": "provenientes da realização de recursos financeiros oriundos de constituição de dívidas; da conversão, em espécie, de bens e direitos; os recursos recebidos de outras pessoas de direito público ou privado, destinados a atender despesas classificáveis em Despesas de Capital e, ainda, o superávit do Orçamento Corrente."
+    },
+    {
+     "letra": "D",
+     "texto": "decorrentes da realização de recursos tributários oriundos de constituição de dívidas ativas; da conversão em recursos financeiros, de bens e direitos; os recursos recebidos de outras pessoas de direito público ou privado, destinados a atender despesas classificáveis em Despesas Correntes."
+    },
+    {
+     "letra": "E",
+     "texto": "provenientes de dotações para cobrir despesas às quais não corresponda contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à manifestação de outras entidades de direito público ou privado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "7815c33014fb9b4d643b41623ed0d1bc57ed5f3278daf504cade8d4175b9f7be",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o previsto no art. 40 da Lei n.º 4.320/64, são créditos adicionais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as autorizações de despesa não computadas ou insuficientemente dotadas na Lei de Orçamento."
+    },
+    {
+     "letra": "B",
+     "texto": "as autorizações suplementares e especiais que serão autorizados por lei e abertos por decreto executivo."
+    },
+    {
+     "letra": "C",
+     "texto": "as autorizações suplementares, destinadas a reforço de dotação orçamentária executiva."
+    },
+    {
+     "letra": "D",
+     "texto": "extraordinários, os destinados a despesas urgentes e imprevistas, em caso de guerra, comoção intestina ou calamidade pública."
+    },
+    {
+     "letra": "E",
+     "texto": "ordinários, os destinados a despesas urgentes e previstas em caso de calamidade pública."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "b6b976673b9fcb6956ae29e60cda7c2207c9985386ad2fc47203bd9b031c2d18",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei n.º 4.320/64, em seu art.12, classifica como Despesas de Custeio as dotações",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "para criação de serviços públicos, inclusive as destinadas a atender a obras de conservação e adaptação de bens urbanos."
+    },
+    {
+     "letra": "B",
+     "texto": "para manutenção de serviços anteriormente criados, inclusive as destinadas a atender a obras de conservação e adaptação de bens imóveis."
+    },
+    {
+     "letra": "C",
+     "texto": "para despesas as quais não corresponda contraprestação direta em bens ou serviços, inclusive para contribuições e subvenções destinadas a atender à manifestação de outras entidades de direito público ou privado."
+    },
+    {
+     "letra": "D",
+     "texto": "para despesas as quais corresponda vinculação direta em serviços, inclusive para contribuições destinadas a atender à solicitação de outras entidades de direito privado."
+    },
+    {
+     "letra": "E",
+     "texto": "que se destinem a instituições públicas ou privadas de caráter assistencial ou cultural, sem finalidade lucrativa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "c4180f341715e22cbdb2e0efab84200a70a35d0e6b61266a66d9112ea758c963",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei Complementar n.º 101/00, em seu artigo 17, considera obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixe para o ente a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "obrigação legal de sua autorização por um período superior a quatro exercícios."
+    },
+    {
+     "letra": "B",
+     "texto": "expectativa de sua execução legal por um período superior a dois exercícios."
+    },
+    {
+     "letra": "C",
+     "texto": "obrigação legal de sua execução por um período superior a dois exercícios."
+    },
+    {
+     "letra": "D",
+     "texto": "expectativa de sua execução legal por um período superior a quatro exercícios."
+    },
+    {
+     "letra": "E",
+     "texto": "obrigação legal de sua execução por um período não superior a quatro exercícios. Complete corretamente a frase a seguir com o contido nas alternativas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 58,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "2d0fbb126157cfb3630df64f33300b8e383eab943ad28d2c6970b22513ceb346",
+   "cargos": [
+    "Contador (vunesp-28113)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à programação da Execução Orçamentária e do Cumprimento das Metas, conforme seção IV, art. 8 da Lei Complementar n.º 101, de 2000, o Poder Executivo estabelecerá a programação financeira e o cronograma de execução mensal de desembolso em até dias após a publicação dos orçamentos, nos termos em que dispuser a lei de diretrizes orçamentárias e observado o disposto na alínea c do inciso I do art. 4.º dessa Lei Complementar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "30"
+    },
+    {
+     "letra": "B",
+     "texto": "45"
+    },
+    {
+     "letra": "C",
+     "texto": "60"
+    },
+    {
+     "letra": "D",
+     "texto": "90"
+    },
+    {
+     "letra": "E",
+     "texto": "120"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28113.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "vunesp-28113"
+    }
+   ]
+  }
+ ]
+}
