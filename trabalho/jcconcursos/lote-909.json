@@ -1,0 +1,1813 @@
+{
+ "lote": "lote-909",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf": {
+   "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+   "ano": 2012,
+   "orgao": "TRE DF",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "fe4dfc166e8ae2c12114213e4e4ec98cce255edf3721afb8cb2f18d33ce484bd",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A elaboração dos regulamentos de que trata a Lei no 11.416/2006",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve contar obrigatoriamente com a participação de 25% da população através de consulta pública."
+    },
+    {
+     "letra": "B",
+     "texto": "pode contar com a participação das entidades sindicais."
+    },
+    {
+     "letra": "C",
+     "texto": "deve contar obrigatoriamente com a participação de 10% dos funcionários públicos efetivos do Poder Público."
+    },
+    {
+     "letra": "D",
+     "texto": "é privativa do órgão público competente, vedada qualquer participação particular."
+    },
+    {
+     "letra": "E",
+     "texto": "deve contar obrigatoriamente com a participação de 10% da população através de consulta pública."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 20,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "768b1bbbd79c5db55a2f3d176b42ac13bb61f3af5809824cdbdf91078935aa0a",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a variável idade declarada no método main de uma classe Java, com a seguinte instrução:\n\nint idade=12;\n\nAnalise:\n\nI. System.out.println (idade<18?\"Menor de idade\":\"Maior de idade\");\n\nII. if(idade<18) {System.out.println(\"Menor de idade\");} else {System.out.println(\"Maior de idade\");}\n\nIII. if(idade<18) {System.out.println(\"Menor de idade\");} else if (idade>=18) {System.out.println(\"Maior de idade\");}\n\nIV. switch(idade) {case<18: System.out.println(\"Menor de idade\"); break; case>=18: System.out.println(\"Maior de idade\");}\n\nContém uma instrução correta que exibirá na tela a frase \"Menor de idade\":",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "ceead16fbc21ffe6b5bc491df57efe34a5efb1cb9f8e74f1ee66501c4230c77c",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": "Atenção: A classe Java a seguir deve ser utilizada para responder as questões 22 e 23.\n\npublic class Calculo { public static double soma(double n1, double n2){ return n1 + n2; }\n\npublic static double soma(double n1, double n2, double n3){\n\nreturn n1 + n2 + n3; } }",
+   "enunciado": "Para chamar o método soma da classe Calculo, e mostrar na tela o retorno desse método, é correto utilizar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Calculo c = new Calculo(); System.out.println (c.soma(10, 20, 30)); ou System.out.println (Calculo.soma(10, 20));"
+    },
+    {
+     "letra": "B",
+     "texto": "Exclusivamente as instruções Calculo c = new Calculo(); System.out.println (c.soma(10, 20));"
+    },
+    {
+     "letra": "C",
+     "texto": "Exclusivamente a instrução System.out.println (Calculo.soma(10, 20, 50));"
+    },
+    {
+     "letra": "D",
+     "texto": "Exclusivamente as instruções Calculo c = new Calculo(); double r = c.soma(10, 20); System.out.println(r);"
+    },
+    {
+     "letra": "E",
+     "texto": "Calculo c = Calculo.soma(10,20,30); System.out.println (c); ou System.out.println (Calculo.soma(10, 20));"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "ef3f21ee8881cf8c552972d4a795ec403debe6eb52e202961f76703fbb6aa68e",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": "Atenção: A classe Java a seguir deve ser utilizada para responder as questões 22 e 23.\n\npublic class Calculo { public static double soma(double n1, double n2){ return n1 + n2; }\n\npublic static double soma(double n1, double n2, double n3){\n\nreturn n1 + n2 + n3; } }",
+   "enunciado": "O método soma representa um exemplo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sobrescrita de métodos."
+    },
+    {
+     "letra": "B",
+     "texto": "herança de parâmetros."
+    },
+    {
+     "letra": "C",
+     "texto": "recursividade."
+    },
+    {
+     "letra": "D",
+     "texto": "encapsulamento."
+    },
+    {
+     "letra": "E",
+     "texto": "sobrecarga de métodos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "9df3df20b868e0569a8b424a7506f23729fb691051040ded0dc2c6dc5015eb83",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a herança na programação orientada a objetos com Java, é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma subclasse herda os métodos da superclasse, entretanto, pode ter seus próprios métodos."
+    },
+    {
+     "letra": "B",
+     "texto": "Quando se instancia um objeto da subclasse, podem ser passados valores para os atributos da superclasse."
+    },
+    {
+     "letra": "C",
+     "texto": "Um objeto da subclasse pode ser um objeto da superclasse."
+    },
+    {
+     "letra": "D",
+     "texto": "Em uma superclasse, para acessar métodos da subclasse deve ser usada a instrução super."
+    },
+    {
+     "letra": "E",
+     "texto": "Para definir que a subclasse herda as características da superclasse utiliza-se a instrução extends na declaração da subclasse."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "775c012635c043dd68f7db4fc42edd5cf3cb467d91588a5d29d696d57e275056",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma linguagem de programação, considere um tipo de dado inteiro que utiliza 2 bytes de memória para seu armazenamento. Quantos valores únicos diferentes é possível colocar nesse espaço no decorrer da execução de um programa?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "256."
+    },
+    {
+     "letra": "B",
+     "texto": "32768."
+    },
+    {
+     "letra": "C",
+     "texto": "65536."
+    },
+    {
+     "letra": "D",
+     "texto": "16777216."
+    },
+    {
+     "letra": "E",
+     "texto": "4294967296."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "3a2208560c12bedecce40e5901db04a687a860b4355a71736d74a7c50665a8a0",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os mecanismos de segurança do banco de dados Oracle é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Como os papéis permitem o gerenciamento mais fácil e mais eficaz dos privilégios, eles podem ser concedidos a outros papéis."
+    },
+    {
+     "letra": "B",
+     "texto": "A única forma de atribuir privilégios a um usuário é por meio de papéis."
+    },
+    {
+     "letra": "C",
+     "texto": "Privilégios para criar um tablespace ou para excluir linhas de qualquer tabela do banco de dados não são considerados privilégios de sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "Todo usuário de um banco de dados pode acessar qualquer esquema desse banco, sem restrições."
+    },
+    {
+     "letra": "E",
+     "texto": "Um domínio de segurança no Oracle permite determinar papéis e privilégios para um usuário, entretanto, não permitem definir cotas de tablespaces e limite de recursos da CPU."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "5f701f2b3b8bd34a9a4b11747c10fe78f857a2da68be0c338a059fc2a14b01fb",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre backup e recuperação do banco de dados Oracle é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As informações dos arquivos de controle do banco de dados não podem ser usadas para orientar a progressão automatizada da recuperação porque não trazem dados sobre a estrutura de arquivos e o número atual de sequência do registro que está sendo gravado."
+    },
+    {
+     "letra": "B",
+     "texto": "O backup de datafiles e dos arquivos de controle do banco de dados só poderá ser feito quando o banco de dados estiver fechado ou o tablespace estiver off-line."
+    },
+    {
+     "letra": "C",
+     "texto": "O backup dos datafiles de um tablespace individual ou o de um arquivo de controle são exemplos de backups completos."
+    },
+    {
+     "letra": "D",
+     "texto": "Os backups completos são executados quando o banco de dados está aberto e disponível para uso."
+    },
+    {
+     "letra": "E",
+     "texto": "O registro redo é um conjunto de arquivos que protegem os dados alterados do banco de dados alojados na memória e que não foram gravados nos datafiles."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "484da3a7963c95026d1b91468099cc409f0925dec273af972ef57ad753f203b8",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre Bancos de Dados, analise:\n\nI. PL/SQL combina a facilidade e flexibilidade da SQL com a funcionalidade de procedimentos de uma linguagem de programação estruturada, tal como IF...THEN, WHILE e LOOP.\n\nII. As declarações DML permitem que um usuário conceda a outros os privilégios, ou direitos, de acesso ao banco de dados e a objetos específicos dentro do banco de dados.\n\nIII. Os triggers de banco de dados podem ser usados para automatizar a geração de dados, fazer auditoria das modificações, implantar as restrições complexas de integridade e personalizar as autorizações complexas de segurança.\n\nIV. As restrições de integridade são definidas com uma tabela e armazenadas como parte dessa tabela, de forma centralizada no dicionário de dados de um banco de dados, de modo que todos os aplicativos devem obedecer ao mesmo conjunto de regras.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, III e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III e IV, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "c46f7fca85d39d4f1197a3d4afd8abb2b714f8d53b70000fbab2bffe9d41b349",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre visões (views) em Bancos de Dados Oracle, é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A definição de uma tabela é armazenada no dicionário como um texto que contém os comandos SQL usados para sua criação. Quando uma visão é referida por um comando SQL, o Oracle mescla esse comando com aquele de definição da visão para retornar os dados."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma visão é criada por uma consulta que usa tabelas de origem ou tabelas base para extrair os dados. As tabelas base podem ser tabelas ou outras visões."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma visão pode ser definida como uma tabela virtual, ou seja, ela não existe fisicamente como aquelas cujos campos são utilizados para sua criação."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma visão pode conter colunas de diferentes tabelas e apenas aquelas linhas que satisfaçam alguma condição."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma visão Join é aquela que possui mais de uma tabela especificada em sua cláusula from e dispõe das seguintes cláusulas: DISTINCT, AGGREGATION, GROUP BY, START WITH, CONNECT BY, ROWNUM e as operações (UNION ALL, INTERSECT etc.)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 29,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "dff5ea3d2e46d5a367141a884a5aef407a670f7cfcf37593d369f755356dd7b0",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a tabela EMP em um banco de dados Oracle, contendo os campos ID, NOME, CARGO e SALARIO. Considere ainda que a procedure seguinte tem a intenção de reajustar o salário de todos os funcionários em 20%:\n\nCREATE OR REPLACE PROCEDURE aumento BEGIN UPDATE EMP SET SALARIO = SALARIO * 1.2; END;\n\nPara que o procedure seja considerado correto é necessário",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "retirar a instrução OR REPLACE, pois de outra forma, ocorrerá um erro de sintaxe."
+    },
+    {
+     "letra": "B",
+     "texto": "trocar a palavra-chave SET por VALUE."
+    },
+    {
+     "letra": "C",
+     "texto": "trocar a palavra-chave BEGIN por { e END por }."
+    },
+    {
+     "letra": "D",
+     "texto": "acrescentar a palavra-chave IS imediatamente antes da instrução BEGIN."
+    },
+    {
+     "letra": "E",
+     "texto": "acrescentar a palavra-chave START imediatamente após a instrução BEGIN."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "413c43b5fa07e8382ba284ad53ebfd332e903cc184ecccdf60cba8e33695adde",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre pilhas é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma lista LIFO (Last-In/First-Out) é uma estrutura estática, ou seja, é uma coleção que não pode aumentar e diminuir durante sua existência."
+    },
+    {
+     "letra": "B",
+     "texto": "Os elementos na pilha são sempre removidos na mesma ordem em que foram inseridos."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma pilha suporta apenas duas operações básicas, tradicionalmente denominadas push (insere um novo elemento no topo da pilha) e pop (remove um elemento do topo da pilha)."
+    },
+    {
+     "letra": "D",
+     "texto": "Cada vez que um novo elemento deve ser inserido na pilha, ele é colocado no seu topo e, em qualquer momento, apenas aquele posicionado no topo da pilha pode ser removido."
+    },
+    {
+     "letra": "E",
+     "texto": "Sendo P uma pilha e x um elemento qualquer, a operação Push(P,x) diminui o tamanho da pilha P, removendo o elemento x do seu topo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "65c8694b16347f6f30d934f80af48b098e9bfed6d7e0c3c6b0a4a842315b38d3",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a estrutura de repetição seguinte:\n\npublic static void main(String[] args) { int cont=1,r=0; cont=1; do { r=r+cont; cont+=4; } while (cont<=5); System.out.println(r); System.out.println(cont); }\n\nA saída na tela será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15 e 6."
+    },
+    {
+     "letra": "B",
+     "texto": "1 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "0 e 1."
+    },
+    {
+     "letra": "D",
+     "texto": "6 e 9."
+    },
+    {
+     "letra": "E",
+     "texto": "9 e 7."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "1e1cd7b6470d1873b48b98607fc6d591af61ff42a5248b94dac456a00751a7b2",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o algoritmo seguinte:\n\nalgoritmo A001 var res, cont, x, n:inteiro início cont←1 res←0 x←2 n←4 enquanto (cont>=n) faça res← res * x cont←cont+1 imprima(res) fim_enquanto imprima(res) fim A saída na tela será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0."
+    },
+    {
+     "letra": "B",
+     "texto": "2, 4, 8, 16 e 16."
+    },
+    {
+     "letra": "C",
+     "texto": "2, 4, 8 e 8."
+    },
+    {
+     "letra": "D",
+     "texto": "1."
+    },
+    {
+     "letra": "E",
+     "texto": "0, 0, 0, 0 e 0."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "cc96f3a588bc269b2cbefc9fbe5ce70767351f9c2d7ff28cf490ec1343d91825",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a árvores binárias é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma árvore binária é uma coleção finita de n>0 nodos que não pode ser nula."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma árvore binária, cuja raiz armazena o elemento R, é denominada árvore de busca binária se todo elemento armazenado na subárvore esquerda é menor que R, nenhum elemento armazenado na subárvore direita é menor que R e as subárvores esquerda e direita também são árvores de busca binária."
+    },
+    {
+     "letra": "C",
+     "texto": "É um caso especial de árvore em que nenhum nodo tem grau superior a 2, isto é, nenhum nodo tem mais que dois filhos."
+    },
+    {
+     "letra": "D",
+     "texto": "Existe um nodo especial denominado raiz e os demais nodos são particionados em T1 e T2 estruturas disjuntas de árvores binárias. T1 é denominado subárvore esquerda e T2 subárvore direita da raiz."
+    },
+    {
+     "letra": "E",
+     "texto": "É uma árvore que pode ser nula."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "e60f5f9382c8b9f30bab79158601c50d4b80cf82360ba0941f88fbde9145b2e7",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o fragmento de código Java a seguir:\n\ndouble a, b, c, d, e, f, r1, r2; boolean r3; a = 2; b = 3; c = 5; d = 3; e = 10; f = 1; r1 = Math.pow(b, a) - e / (a + b) * d + a * c + d; r2 = Math.sqrt(r1) * b + e - c * a; r3 = r1 + b != r2 + d; Os valores que serão armazenados nas variáveis r1, r2 e r3 são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "15.0, 11.61 e true."
+    },
+    {
+     "letra": "B",
+     "texto": "16.0, 12.0 e true."
+    },
+    {
+     "letra": "C",
+     "texto": "16.0, 12.0 e false."
+    },
+    {
+     "letra": "D",
+     "texto": "16.0, 34 e true."
+    },
+    {
+     "letra": "E",
+     "texto": "15.0, 12.0 e false."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "fc160ed59ea668166c38868ca79952c64fe89efb957c3948c670d8587df54d43",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação Java que acessa banco de dados, as interfaces Connection, Statement e ResultSet devem ser importadas do pacote",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "java.jdbc."
+    },
+    {
+     "letra": "B",
+     "texto": "java.beans."
+    },
+    {
+     "letra": "C",
+     "texto": "javax.jdbc."
+    },
+    {
+     "letra": "D",
+     "texto": "java.sql."
+    },
+    {
+     "letra": "E",
+     "texto": "javax.sql."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "add5236d11023717e93906e3b4bbe010b71cddc9a55026897cc97f7369526f5f",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre Python é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É uma linguagem compilada, ou seja, o código-fonte de um programa é lido pelo compilador, que cria um arquivo binário, executável diretamente pelo hardware."
+    },
+    {
+     "letra": "B",
+     "texto": "É uma linguagem fortemente tipada, ou seja, é preciso declarar variáveis e seus tipos."
+    },
+    {
+     "letra": "C",
+     "texto": "Suporta funcionalidades comuns na orientação a objetos: herança, herança múltipla, polimorfismo, reflexão e introspecção."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma lista em Python é um conjunto de valores acessados por um índice numérico, inteiro, começando em 1. Assim como em outras linguagens, a lista pode armazenar apenas valores de um mesmo tipo."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma String Python á uma sequência imutável, alocada estaticamente, com restrição de tamanho."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "7bbb84aad91556c15a64375cd1bcbaec346d8cd22b2a95d6cb44b89b276fb3f7",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tecnologia Java Servlet é baseada na construção de classes servlet que executam no servidor recebendo dados de requisições do cliente, processando esses dados, opcionalmente acessando recursos externos como bancos de dados, e respondendo ao cliente com conteúdo no formato HTML.\n\nCom relação ao tema, analise as asserções a seguir:\n\nEmbora as servlets sejam muito boas no que fazem, tornou-se difícil responder ao cliente com conteúdo no formato HTML.\n\nPORQUE\n\nGeralmente quem trabalha com o conteúdo HTML é o web designer que normalmente não é programador Java experiente. Ao misturar HTML dentro de uma servlet, torna-se muito difícil separar as funções de web designer e desenvolvedor Java. Além disso, é difícil fazer alterações no conteúdo HTML, pois para cada mudança, uma recompilação da servlet tem que acontecer. Para contornar as limitações da tecnologia Java Servlet a Sun Microsystems criou a tecnologia JavaServer Pages (JSP).\n\nAcerca dessas asserções, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tanto a primeira quanto a segunda asserções são proposições falsas."
+    },
+    {
+     "letra": "B",
+     "texto": "A primeira asserção é uma proposição verdadeira e a segunda uma proposição falsa."
+    },
+    {
+     "letra": "C",
+     "texto": "A primeira asserção é uma proposição falsa e a segunda uma proposição verdadeira."
+    },
+    {
+     "letra": "D",
+     "texto": "As duas asserções são proposições verdadeiras, mas a segunda não é a justificativa correta da primeira."
+    },
+    {
+     "letra": "E",
+     "texto": "As duas asserções são proposições verdadeiras e a segunda é a justificativa correta da primeira."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "5e11161b560006874cf22e90a918edb72052c45ce58581d933a4c0ceaaa49045",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao framework Hibernate é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Permite fazer a persistência automatizada dos objetos em uma aplicação Java para as tabelas de um banco de dados relacional, utilizando metadados (descrição dos dados) que descrevem o mapeamento entre os objetos e o banco de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "É uma boa opção apenas para sistemas que fazem muito uso de stored procedures, triggers ou que implementam a maior parte da lógica da aplicação no banco de dados vai se beneficiar mais com o uso do Hibernate."
+    },
+    {
+     "letra": "C",
+     "texto": "Permite enviar unidirecionalmente uma representação de dados de um banco de dados relacional para um modelo de objeto utilizando um esquema baseado exclusivamente em Hibernate Query Language (HQL)."
+    },
+    {
+     "letra": "D",
+     "texto": "A Java Persistence API (JPA) implementa o Hibernate, que é parte do Enterprise JavaBeans 4.0."
+    },
+    {
+     "letra": "E",
+     "texto": "Em uma aplicação criada com Hibernate, para cada classe de persistência é necessário criar um arquivo de mapeamento XML que deve ser salvo obrigatoriamente com o nome da classe seguido pelo sufixo .map.xml."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "c27bbbed8eaf8af883f6c701bd3db6601bad61812227da2482142e601d091160",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A UML fornece um conjunto considerável de diagramas que ajudam a definir uma aplicação. Com relação a esses diagramas, analise:\n\nI. Na atividade de análise de requisitos, pode ser utilizado para descrever como as pessoas interagem com o sistema.\n\nII. Descreve os tipos de objeto presentes no sistema e os vários tipos de relacionamento existente entre eles. Também mostra as propriedades e operações de uma classe e as restrições que se aplicam à maneira como os objetos estão conectados.\n\nIII. Normalmente captura o comportamento de um único cenário e mostra vários exemplos de objetos e mensagens que são passadas entre esses objetos dentro de um caso de uso.\n\nIV. São uma técnica para descrever a lógica de procedimentos, processo de negócio e fluxo de trabalho. Suportam comportamento paralelo, ao contrário dos fluxogramas.\n\nOs itens I, II, III e IV descrevem, respectivamente, os diagramas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Caso de Uso, Comunicação, Componentes e Atividade."
+    },
+    {
+     "letra": "B",
+     "texto": "Componentes, Objetos, Sequência e Atividade."
+    },
+    {
+     "letra": "C",
+     "texto": "Atividade, Classe, Objetos e Sequência."
+    },
+    {
+     "letra": "D",
+     "texto": "Caso de Uso, Objeto, Estados e Atividade."
+    },
+    {
+     "letra": "E",
+     "texto": "Caso de Uso, Classe, Sequência e Atividade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "7d48a364c2ed2d7092963491f3368c581a93716930d5eeddcc2b0baa620f97fd",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre as redes de computadores, analise:\n\nI. Uma rede Bluetooth é uma rede ad roc, o que significa que é formada espontaneamente; os dispositivos, algumas vezes chamados de gadgets, se localizam e criam uma rede chamada piconet.\n\nII. O IEEE definiu as especificações para a implementação de redes LAN sem fio (WLAN), sob a recomendação IEEE 802.11 que abrange as camadas física e de enlace.\n\nIII. WANs consistem em muitas LANs e conectam muitos computadores a grandes distâncias; a maior das WANs é a Internet. Em geral empregam uma topologia em malha, funcionam a velocidades mais baixas do que as LANs e suas taxas de erro são mais altas porque têm de interagir com várias LANs e WANs, que muitas vezes são heterogêneas.\n\nIV. LAN é uma rede de alcance geográfico limitado projetada para otimizar taxas de transferência de dados entre seus nodos. Interconecta recursos usando caminhos de comunicação de alta velocidade com protocolos de rede otimizados para ambientes de áreas locais.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "bd666299677dd5750a44e1668b7a8abffb053756341931b3ea62765362c4a137",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a pilha de protocolos TCP/IP são definidas diversas camadas da comunicação em rede. A camada que fornece os protocolos HTTP e FTP e a que fornece os protocolos TCP e UDP são, respectivamente, as camadas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rede e de enlace."
+    },
+    {
+     "letra": "B",
+     "texto": "transporte e de rede."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicação e de transporte."
+    },
+    {
+     "letra": "D",
+     "texto": "aplicação e de enlace."
+    },
+    {
+     "letra": "E",
+     "texto": "apresentação e de transporte."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2461ea143f924ea636d6579df5de91a61fa8ff947a4b98475aef00b793052cc1",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os protocolos TCP e UDP é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O TCP reduz o tráfego na rede em relação ao UDP pela ausência de ACKs, apresentações, retransmissões etc."
+    },
+    {
+     "letra": "B",
+     "texto": "O TCP trata controle de erro, controle de congestionamento e retransmissão, permitindo que protocolos como HTTP e FTP enviem informações por uma rede de um modo tão simples e confiável como escrever para um arquivo em um computador local."
+    },
+    {
+     "letra": "C",
+     "texto": "O UDP oferece controle de fluxo e controle de congestionamento mantendo uma janela de UDP para o transmissor e o receptor."
+    },
+    {
+     "letra": "D",
+     "texto": "O TCP tem pouca sobrecarga porque seus cabeçalhos são pequenos; eles não precisam carregar as informações que o UDP carrega para garantir a confiabilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "UDP é um protocolo que deve ser utilizado por aplicações fim-a-fim que necessitam de garantia que os datagramas alcançarão o destino e chegarão na sua ordem original."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "71b66460aa4c516867345e813d44d62aa13da56aaed75b865dbd0fd3e271650e",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A camada de rede da pilha de protocolos TCP/IP recebe dados da camada de transporte e é responsável por enviar os dados (denominados datagramas) ao próximo ponto de parada em direção ao destino, por meio de um processo conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "clustering."
+    },
+    {
+     "letra": "B",
+     "texto": "virtualização."
+    },
+    {
+     "letra": "C",
+     "texto": "sincronização."
+    },
+    {
+     "letra": "D",
+     "texto": "roteamento."
+    },
+    {
+     "letra": "E",
+     "texto": "sequenciamento."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "9cb9e4f1f9185b2995e19ad1a034fcc7bbde43f598fdfd7cec0626c7ec7ad428",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre DMZ é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O desenho e implementação de uma DMZ estão intimamente ligados à utilização de sistemas de firewall."
+    },
+    {
+     "letra": "B",
+     "texto": "Caso um invasor consiga ter acesso à DMZ por conta de uma vulnerabilidade de algum serviço, ele normalmente permanece sem acesso à rede interna, uma vez que um firewall pode estar configurado para proteger a rede interna."
+    },
+    {
+     "letra": "C",
+     "texto": "A implementação padrão de DMZ utiliza normalmente dois firewalls, um separando a rede WAN da DMZ e outro separando a DMZ da rede interna."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma DMZ separa os serviços e os usuários da rede interna de um possível ataque vindo de uma rede insegura, como a Internet."
+    },
+    {
+     "letra": "E",
+     "texto": "É recomendável colocar serviços como Exchange, DNS interno ou servidores de aplicativos que necessitam acessar um banco de dados e transitar informações sensíveis dentro da DMZ."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a4d103a9214516bdb1a78228e5a8c9e042dcc3873a83998e153aa792561a2a1d",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre segurança da informação, analise:\n\nI. É obtida a partir da implementação de um conjunto de controles adequados, incluindo políticas, processos, procedimentos, estruturas organizacionais e funções de software e hardware.\n\nII. A interconexão de redes públicas e privadas e o compartilhamento de recursos de informação aumentam a dificuldade de se controlar o acesso. A tendência da computação distribuída aumenta a eficácia da implementação de um controle de acesso centralizado.\n\nIII. Os controles de segurança precisam ser estabelecidos, implementados, monitorados, analisados criticamente e melhorados, onde necessário, para garantir que os objetivos do negócio e de segurança da organização sejam atendidos. Convém que isto seja feito em conjunto com outros processos de gestão do negócio.\n\nIV. É importante para os negócios, tanto do setor público como do setor privado, e para proteger as infraestruturas críticas. Em ambos os setores, a função da segurança da informação é viabilizar os negócios como o governo eletrônico (e-gov) ou o comércio eletrônico (e-business), e evitar ou reduzir os riscos relevantes.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, III e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 46,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "1930c605c241f9f3e2d7fc67f8f1070fb89454e70592f4effb281a94f00932e5",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a NBR ISO/IEC 27002:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A análise/avaliação de riscos não deve ser feita periodicamente para não impactar nos custos dos projetos de software ou hardware."
+    },
+    {
+     "letra": "B",
+     "texto": "A seleção de controles de segurança da informação depende das decisões da organização, baseadas nos critérios para ignorar o risco, nas opções para tratamento do risco e no enfoque geral da gestão de risco aplicado à organização. Convém que esteja sujeito apenas às legislações e regulamentações nacionais relevantes."
+    },
+    {
+     "letra": "C",
+     "texto": "A gestão de riscos geralmente inclui a análise/avaliação de riscos, o tratamento de riscos e a comunicação de riscos. Não inclui aceitação de riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "Convém que a análise/avaliação de riscos inclua um enfoque sistemático de estimar a magnitude do risco (análise de riscos) e o processo de comparar os riscos estimados contra os critérios de risco para determinar a significância do risco (avaliação do risco)."
+    },
+    {
+     "letra": "E",
+     "texto": "O escopo de uma análise/avaliação de riscos deve ser sempre em toda a organização, pois todas as áreas estão sujeitas aos riscos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "46e3370acfbac9771aab273c47afba6902c52c41e662baae41ab14dffc8ba5e5",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A propriedade que garante que nem o emissor nem o destinatário das informações possam negar a sua transmissão, recepção ou posse é conhecida como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autenticidade."
+    },
+    {
+     "letra": "B",
+     "texto": "integridade."
+    },
+    {
+     "letra": "C",
+     "texto": "irretratabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "confidenciabilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "acessibilidade."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "666047a7a6b8cd8216245164c84d1a113f19b73a89884c11142570edd49e55ce",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No processo de assinatura digital, após gerar o K KI , ele deve ser criptografado através de um sistema de KK II , para garantir a K K III e a K KIV . O autor da mensagem deve usar sua KK V para assinar a mensagem e armazenar o K KVI criptografado junto à mensagem original.\n\nAs lacunas I, II, III, IV, V e VI são preenchidas correta e respectivamente por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "hash, chave pública, autenticação, irretratabilidade, chave privada e hash"
+    },
+    {
+     "letra": "B",
+     "texto": "digest, criptografia, confidencialidade, autenticidade, chave privada e digest"
+    },
+    {
+     "letra": "C",
+     "texto": "resumo, encriptação, autenticidade, integridade, chave privada e resumo"
+    },
+    {
+     "letra": "D",
+     "texto": "algoritmo, embaralhamento, irretratabilidade, integridade, chave privada e hash"
+    },
+    {
+     "letra": "E",
+     "texto": "hash, chave privada, autenticação, irretratabilidade, chave pública e hash"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "9f6d808764c050a9c685397f9ff080bae2a984c9293f155d6efe076b2fed0d87",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre criptografia é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na criptografia/descriptografia simétrica, a chave privada que é usada para criptografia é diferente da chave pública usada para decriptografia. A chave pública está disponível ao público geral; a chave privada fica disponível apenas para um indivíduo."
+    },
+    {
+     "letra": "B",
+     "texto": "Na criptografia de chave assimétrica, a mesma chave é usada pelo emissor (para criptografia) e pelo receptor (para descriptografia). A chave é compartilhada."
+    },
+    {
+     "letra": "C",
+     "texto": "A cifra de César é uma cifra de substituição que troca um símbolo por outro na mensagem, mantendo a mesma posição."
+    },
+    {
+     "letra": "D",
+     "texto": "Embora o algoritmo RSA possa ser usado para criptografar e descriptografar mensagens reais, é muito lento se a mensagem for longa. É, portanto, útil para mensagens curtas como pequeno resumo de mensagem ou uma chave simétrica a ser usada para um criptosistema de chave simétrica."
+    },
+    {
+     "letra": "E",
+     "texto": "Em uma cifra de transposição, há substituição de caracteres mas as posições não mudam."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "e2b7fe894c16a9dc09b727270994d8d4ed59a6227e5682e0a42333db381454f8",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A análise de requisitos no desenvolvimento de sistemas especifica as funcionalidades (requisitos funcionais) e as propriedades (requisitos não-funcionais). É considerado um requisito não-funcional",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma informação na interface de entrada."
+    },
+    {
+     "letra": "B",
+     "texto": "a notificação de inconsistência de dado na tela."
+    },
+    {
+     "letra": "C",
+     "texto": "um histograma na interface gráfica do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "a emissão de relatórios fiscais."
+    },
+    {
+     "letra": "E",
+     "texto": "a disponibilidade do sistema."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "d758f1bf47c5d497f2fc090db31b2c467ecda56ac5957186d9f928a0a123a25d",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O modelo IDEF0 é uma forma de representar sistemas por meio de uma rede de funções interconectadas e interfaces entre essas atividades. O principal conceito representado pelo IDEF0 é o modelo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "variação temporal do comportamento do sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "estrutura e semântica da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "funções, atividades e processos."
+    },
+    {
+     "letra": "D",
+     "texto": "interface de usuário para representação do processo."
+    },
+    {
+     "letra": "E",
+     "texto": "obtenção de informação sobre o funcionamento de um sistema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "1ada33040d4194a31e4dca571bfa25da3d5a609a1a217a7cf7d9ebe8895b6a38",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em UML, os diagramas de Caso de Uso tem por objetivo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "representar os atributos e operações de uma classe ou objeto."
+    },
+    {
+     "letra": "B",
+     "texto": "mostrar o fluxo de mensagens de uma atividade do sistema para outra."
+    },
+    {
+     "letra": "C",
+     "texto": "capturar funcionalidades e requerimentos do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "exibir uma interação entre um conjunto de objetos e seus relacionamentos."
+    },
+    {
+     "letra": "E",
+     "texto": "representar o estado ou situação em que um objeto pode se encontrar no decorrer da execução de processos de um sistema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "085df79f27461ba62cfd8aa343deac5273ca6e63d5fe5d58526c5125612aa1fc",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre conceitos em programação orientada a objetos (OOP), analise:\n\nI. No polimorfismo ad-hoc, métodos com o mesmo nome e pertencentes à mesma classe, podem receber argumentos distintos, consequentemente alterando a assinatura do método.\n\nII. No polimorfismo paramétrico é possível determinar o método como atributos de objetos são acessados por outros objetos, protegendo o acesso direto aos mesmos através de operações.\n\nIII. Na restrição de multiplicidade é possível determinar o número de atributos e operações que uma classe pode herdar de uma superclasse.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "472d2150bf643ede6c6b0c3c950ec56b5302ca000cf60cc7bdcb6c854877a064",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos pontos da metodologia Scrum é o Daily Scrum, que consiste em uma reunião diária com aproximadamente 15 minutos de duração onde são tratados assuntos relacionados ao projeto. Nessa reunião são feitas 3 perguntas a cada membro do time de desenvolvimento, constando o que foi feito desde a última reunião, o que será feito até a próxima reunião e qual",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "modelo de testes está sendo utilizado pela tarefa atual."
+    },
+    {
+     "letra": "B",
+     "texto": "o tempo restante para finalização da tarefa."
+    },
+    {
+     "letra": "C",
+     "texto": "a relação da tarefa atual com o outro membro da equipe."
+    },
+    {
+     "letra": "D",
+     "texto": "a tarefa que está sendo executada no momento."
+    },
+    {
+     "letra": "E",
+     "texto": "obstáculo impede o desenvolvedor de prosseguir com a tarefa."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "8991adab58aa227b6551ff7bf6463d21611944c7350e698abe0f26e693a9a5ee",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o ITIL V3, as definições de processos descrevem ações, dependências e sequência. Em relação às suas características, os processos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "definem papéis e as autoridades e responsabilidades associadas ao desempenho e resultado específico deste papel."
+    },
+    {
+     "letra": "B",
+     "texto": "devem permanecer dentro dos limites estabelecidos no processo de ciclo de vida. É esperado que não excedam o orçamento e alcancem a meta de retorno de investimento."
+    },
+    {
+     "letra": "C",
+     "texto": "podem ser medidos, entregam resultados específicos, possuem um cliente e respondem a um evento específico."
+    },
+    {
+     "letra": "D",
+     "texto": "tendem a otimizar os métodos de trabalho localmente para focar nos resultados associados a ele."
+    },
+    {
+     "letra": "E",
+     "texto": "são autocontidos, com capacidades e recursos necessários para seu desempenho e resultado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "9060b5fb7e3572d092cf2b2acc6895f40cbbe9bb2242658d12795f056e25816f",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os fundamentos da Operação de Serviços no ITIL V3, analise:\n\nI. O objetivo é coordenar e executar as atividades e processos requeridos para entregar e gerenciar serviços de acordo com o combinado com usuários e clientes.\n\nII. É responsável pelo gerenciamento contínuo da tecnologia que é utilizada para entregar e manter os serviços.\n\nIII. Inclui a execução de todas as atividades em curso necessárias para entregar e manter os serviços.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "fcf209ca0b9073efc54d85be5a135159e533e948caa7a6399bd472897cd53802",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a definição de PMBOK sobre Gerenciamento de Portfólios, é INCORRETO o que consta em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um portfólio refere-se a um conjunto de projetos ou programas e outros trabalhos."
+    },
+    {
+     "letra": "B",
+     "texto": "O sucesso é medido pela qualidade dos projetos e produtos e grau de satisfação do cliente."
+    },
+    {
+     "letra": "C",
+     "texto": "Se refere ao gerenciamento centralizado de um ou mais portfólios."
+    },
+    {
+     "letra": "D",
+     "texto": "Se concentra em garantir que os projetos e programas sejam analisados a fim de priorizar a alocação de recursos."
+    },
+    {
+     "letra": "E",
+     "texto": "Os projetos ou programas do portfólio podem não ser necessariamente interdependentes ou diretamente relacionados."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "633500f6a257a3ccf46b71b993d9c2b12fe53a05be0df982b7fed04aebf57195",
+   "cargos": [
+    "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas (fundacao-carlos-chagas-18073)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo PMBOK, em relação a estrutura genérica de um ciclo de vida do projeto, analise:\n\nI. Os níveis de custo e de pessoal são baixos no início, atingem um valor máximo enquanto o projeto é executado e caem rapidamente conforme o projeto é finalizado.\n\nII. A influência das partes interessadas, os riscos e as incertezas são maiores no início do projeto.\n\nIII. A capacidade de influenciar as características finais do produto do projeto, sem impacto significativo sobre os custos, é mais alta na metade do ciclo e torna-se cada vez menor conforme o projeto progride para o seu término.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18073.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Judiciário Área Apoio Especializado Especialidade Programação de Sistemas",
+     "certame": "fundacao-carlos-chagas-18073"
+    }
+   ]
+  }
+ ]
+}

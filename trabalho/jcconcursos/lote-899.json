@@ -1,0 +1,1964 @@
+{
+ "lote": "lote-899",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "ano": 2012,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "ano": 2012,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf": {
+   "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "ano": 2012,
+   "orgao": "Prova / Gabarito Fundação Carlos Chagas 2012",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "45813d5b09f99fd108993705d2cd68310e38cd907567685eae5c2fc1b5d1de6e",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o texto:\n\nNa compilação, a análise consiste em três fases. Em uma das fases, os caracteres ou tokens são agrupados hierarquicamente em coleções aninhadas com significado coletivo. Essa fase envolve o agrupamento dos tokens do programa fonte em frases gramaticais, que são usadas pelo compilador, a fim de sintetizar a saída. Usualmente, as frases gramaticais do programa fonte são representadas por uma árvore gramatical.\n\nA fase citada no texto é conhecida como análise",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sintática."
+    },
+    {
+     "letra": "B",
+     "texto": "semântica."
+    },
+    {
+     "letra": "C",
+     "texto": "léxica."
+    },
+    {
+     "letra": "D",
+     "texto": "binária."
+    },
+    {
+     "letra": "E",
+     "texto": "linear. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2f753c66749234e7b915183f22f15080bcca9e4d61d1d70650dac77e78734e98",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere a estruturas de dados é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Numa fila dupla, os elementos podem ser inseridos e removidos de qualquer um dos extremos da fila."
+    },
+    {
+     "letra": "B",
+     "texto": "Em qualquer situação é possível usar uma única fila dupla para representar duas filas simples."
+    },
+    {
+     "letra": "C",
+     "texto": "A implementação de uma fila dupla normalmente é mais eficiente com uma lista duplamente encadeada que com uma encadeada simples."
+    },
+    {
+     "letra": "D",
+     "texto": "Pela definição de fila, se os elementos são inseridos por um extremo da lista linear, eles só podem ser removidos pelo outro."
+    },
+    {
+     "letra": "E",
+     "texto": "Numa lista singularmente encadeada, para acessar o último nodo é necessário partir do primeiro e ir seguindo os campos de ligação até chegar ao final da lista. 8 TRESP-Anal. Jud-Anal. Sistemas-G07"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "0dfe433d72758db3519be4894f6ff675ae258a7448cf231c9710698b873d0d3a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao SOAP, analise:\n\nI. Envelope: É o elemento raiz do documento XML. Pode conter declarações de namespaces e também atributos adicionais como o que define o estilo de codificação (encoding style).\n\nII. Header: É um cabeçalho que carrega informações adicionais, como por exemplo, se a mensagem deve ser processada por um determinado nó intermediário. Deve ser o primeiro elemento do Envelope.\n\nIII. Body: Contém o payload, ou a informação a ser transportada para o seu destino final.\n\nIV. Fault: Contém as informações dos erros ocorridos no envio da mensagem.\n\nSão elementos obrigatórios em uma mensagem SOAP o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II, III e IV. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "3a4dea34ae96a351ced24b903731437f8db1a05b3450d771d63fe051bc019877",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre herança na orientação a objetos com Java é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um erro de compilação ocorre se um construtor de subclasse chamar um de seus construtores de superclasse com argumentos que não correspondem exatamente ao número e tipos de parâmetros especificados em uma das declarações de construtor de superclasse."
+    },
+    {
+     "letra": "B",
+     "texto": "Com a herança, as variáveis de instância comuns e os métodos de todas as classes na hierarquia são declarados em uma subclasse. Quando as alterações são requeridas para esses recursos comuns, os desenvolvedores só precisam fazer as alterações na subclasse − as superclasses herdam as alterações."
+    },
+    {
+     "letra": "C",
+     "texto": "É aconselhável utilizar o modificador de acesso public quando uma superclasse precisar fornecer um método somente para suas subclasses e outras classes do mesmo pacote, mas não para outros clientes."
+    },
+    {
+     "letra": "D",
+     "texto": "Não é adequado sobrescrever na subclasse métodos da superclasse para fornecer versões que são mais apropriadas para os objetos da subclasse."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando um programa cria um objeto da superclasse, o construtor da superclasse imediatamente chama o construtor da subclasse (explicitamente, via super ou implicitamente)."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "22fcc702e2ebb196b1ed2e22487c58ca0f76cdf721f777be7ed0d49235d4751a",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a fase inicial do ciclo de vida do desenvolvimento de sistemas, na etapa de investigação, a tarefa que determina a probabilidade de sucesso do sistema proposto e propicia uma avaliação superficial da área técnica, econômica e comportamental do projeto, sendo decisivamente importante para o processo do desenvolvimento de sistemas é chamada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "estudo de caso."
+    },
+    {
+     "letra": "B",
+     "texto": "análise de requisitos."
+    },
+    {
+     "letra": "C",
+     "texto": "análise de equilíbrio."
+    },
+    {
+     "letra": "D",
+     "texto": "estudo de viabilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "design lógico do sistema. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "2f5c1f00e84865914ab3e37f7716e35ea9815f8f61a22b2081f4b42365379f88",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Enquanto a definição de requisitos para um novo sistema é desenvolvida, uma melhor compreensão da necessidade dos usuários é alcançada, e é esperado que haja uma evolução nos requisitos do sistema para acomodar este novo entendimento das necessidades dos usuários. A partir dessa perspectiva de evolução, os requisitos são divididos em duas classes, permanentes e voláteis. Sobre a divisão dos requisitos voláteis, considere:\n\nI. Requisitos mutáveis surgem à medida que a compreensão do cliente sobre o sistema aumenta, tornando-o apto a sugerir e requisitar mudanças.\n\nII. Requisitos consequentes estão diretamente ligados a introdução de sistemas de computação na empresa, que podem modificar processos e criar novos métodos de trabalho.\n\nIII. Requisitos emergentes são os requisitos relativamente estáveis, que derivam da atividade principal da organização e se relacionam diretamente com o domínio do sistema.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2d5b6de100322ea502331ba8ae2cabe1ed011741f40e1c7f46459303bd005ec5",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre gerência de projetos, é INCORRETO afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não existe necessariamente uma relação direta entre o valor cobrado por um sistema e o custo de seu desenvolvimento."
+    },
+    {
+     "letra": "B",
+     "texto": "o tempo necessário para a finalização de um projeto é sempre proporcional ao número de pessoas alocadas a ele."
+    },
+    {
+     "letra": "C",
+     "texto": "entre os fatores que alteram a produtividade de um software estão o ambiente de trabalho e o processo de desenvolvimento."
+    },
+    {
+     "letra": "D",
+     "texto": "o preço de um software frequentemente é adequado para se fechar um contrato com o cliente e as funcionalidades oferecidas são, então, ajustados para se adaptar a esse preço."
+    },
+    {
+     "letra": "E",
+     "texto": "existem diversas técnicas de estimativa de custos de sistema e, ao se preparar a estimativa de custo, diversas técnicas devem ser utilizadas. TRESP-Anal. Jud-Anal. Sistemas-G07 9"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "b25c2e6da5c210b360cd6f38bd17eb47c571bc6f12c404a1a85dbf3b143da4ea",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o MPS.BR, a capacidade do processo é representada por um conjunto de atributos de processos descritos em termos de resultados esperados. A capacidade do processo expressa o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "patamar de evolução de processos e estágios de melhoria da implementação."
+    },
+    {
+     "letra": "B",
+     "texto": "objetivo geral a ser atingido durante a execução do processo."
+    },
+    {
+     "letra": "C",
+     "texto": "grau de refinamento e institucionalização com que o processo é executado."
+    },
+    {
+     "letra": "D",
+     "texto": "quanto os produtos de trabalho produzidos pelo processo são gerenciados apropriadamente."
+    },
+    {
+     "letra": "E",
+     "texto": "quanto um processo padrão é mantido para apoiar a implementação do processo definido. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "0fb86afcb14f4d1af053b2f1bbbdcf99358801dbacd5eeb54fd73c767dfb1bad",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre BPMN, considere:\n\nI. Elementos de modelagem utilizados para controlar como a sequência do fluxo interage dentro de um processo ao convergir e divergir.\n\nII. Representa um trabalho que será executado em um processo de negócio.\n\nIII. O elemento utilizado para sua representação é um círculo com borda dupla.\n\nI, II e III referem-se, respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mensagem, entidade e decisão."
+    },
+    {
+     "letra": "B",
+     "texto": "evento, tarefa e processamento."
+    },
+    {
+     "letra": "C",
+     "texto": "mensagem, processo e swimlane."
+    },
+    {
+     "letra": "D",
+     "texto": "pool, swimlane e raia."
+    },
+    {
+     "letra": "E",
+     "texto": "gateway, atividade e evento intermediário. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "5fc77bac16a20769921d7fab72faafd19343cad88dc2f15013d7bca9d550362f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos conceitos de orientação a objetos, K KI é uma estrutura composta por K KII que descrevem suas propriedades e também por K K III que moldam seu comportamento. K KIV são KK V dessa estrutura e só existem em tempo de execução.\n\nPara completar corretamente o texto as lacunas devem ser preenchidas, respectivamente, por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objeto, métodos, assinaturas, Classes, cópias."
+    },
+    {
+     "letra": "B",
+     "texto": "polimorfismo, funções, métodos, Herança, cópias."
+    },
+    {
+     "letra": "C",
+     "texto": "classe, atributos, operações, Objetos, instâncias."
+    },
+    {
+     "letra": "D",
+     "texto": "multiplicidade, símbolos, números, Classes, herdeiros."
+    },
+    {
+     "letra": "E",
+     "texto": "domínio, diagramas, casos de caso, Diagramas de classe, exemplos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "d5436b4c6ecdbea932750daea5551ed37b9ff2de6d9093b0d022b06ac1e0a765",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A UML 2.0 divide os diagramas em duas categorias, estruturais e de comportamento. São exemplos de diagramas estruturais e de comportamento, respectivamente, os diagramas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "classe e atividades."
+    },
+    {
+     "letra": "B",
+     "texto": "comunicação e sequência."
+    },
+    {
+     "letra": "C",
+     "texto": "componentes e objetos."
+    },
+    {
+     "letra": "D",
+     "texto": "máquinas de estado e casos de uso."
+    },
+    {
+     "letra": "E",
+     "texto": "casos de uso e sequência. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "94242d10a6a7d85b0b7d1a5ed8740e695e974bca3ee98b4da6b373f513ad2df1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a análise de pontos por função, considere:\n\nI. É um método de contagem padrão capaz de medir as funcionalidades de um sistema sobre o ponto de vista do desenvolvedor.\n\nII. A contagem sem ajustes (UFPC − unadjusted function point count) reflete as funcionalidades contáveis específicas disponibilizadas pelo sistema ou aplicação para o usuário.\n\nIII. É uma ferramenta para ajudar usuários a determinar os benefícios de um pacote de aplicativos para sua empresa por meio de contagem das funcionalidades que especificamente atendem seus requerimentos.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "2af2a41c27d0552ef589276ca7c55d55920bc925ade09838a6b9c2d22f74a213",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei no 8.666, de 21/06/1993 (e alterações posteriores), determina em seu Art. 7o que as licitações para a execução de obras e para a prestação de serviços obedecerão ao disposto neste artigo e, em particular, à respectiva sequência,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "projeto de recuperação, projetos emergenciais e prestação de serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "prestação de serviços, projetos de recuperação e projeto executivo."
+    },
+    {
+     "letra": "C",
+     "texto": "execução das obras e serviços, projeto executivo e projetos emergenciais."
+    },
+    {
+     "letra": "D",
+     "texto": "projeto básico, projeto executivo e execução das obras e serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "projetos emergenciais, projetos de recuperação e demais projetos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "5116e79aaca7228c2668d728ab61b29d59e25c7a6415b0829cb9bbf8c8f7a8cc",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No tocante a auditoria de TI, principalmente aos fundamentos de controles internos, considere:\n\nI. Os principais objetivos de um sistema geral de controle, entre outros, são salvaguardar o ativo de uma organização, manter a integridade, correção e confiabilidade dos registros contábeis.\n\nII. A gerência por objetivos, procedimentos e tomada de decisões deve manter um controle que a capacite a uma supervisão efetiva dentro do ambiente de tecnologia da informação.\n\nIII. As responsabilidades e ocupações compatíveis devem estar segregadas de maneira a minimizar as possibilidades de perpetuação de fraudes e até de suprimir erro e irregularidade na operação normal.\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III. 10 TRESP-Anal. Jud-Anal. Sistemas-G07"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "67816279c7baada5271519dd947cd0f0145e51b60f19e57d3b9998621c414af6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à terceirização de serviços de TI, é INCORRETO afirmar que dentre os riscos associados a esse procedimento, pode-se enquadrar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a irreversibilidade da decisão de terceirização, possíveis quebras de contrato pelo fornecedor ou a incapacidade de entregar o produto."
+    },
+    {
+     "letra": "B",
+     "texto": "a negligência de um fornecedor, quando ele deliberadamente tem um desempenho abaixo do esperado e reivindica pagamento integral."
+    },
+    {
+     "letra": "C",
+     "texto": "o uso indevido de uma aplicação desenvolvida estrategicamente para um cliente e posteriormente oferecendo essa aplicação a outros clientes."
+    },
+    {
+     "letra": "D",
+     "texto": "a renegociação de preços oportunista (ou \"holdup\"), quando o fornecedor, ao possuir contrato de longo prazo com o cliente, cobra abusivamente aprimoramentos não previstos."
+    },
+    {
+     "letra": "E",
+     "texto": "a concentração no desenvolvimento, a execução de atividades básicas do negócio, a delegação do desenvolvimento em TI (design, produção e a aquisição) e responsabilidade operacional aos fornecedores. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "b587a19fb872a7764105d9a8c15f974ced175c7d9724268adae23db6bf940b2d",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para se estabelecer as cláusulas do nível de serviço (SLA) em uma empresa, ao se projetar os detalhes dos níveis de serviço, é essencial definir",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os indicadores de qualidade."
+    },
+    {
+     "letra": "B",
+     "texto": "a linguagem de desenvolvimento do sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "o percentual de incidentes resolvidos, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "a listagem de incidentes resolvidos e não resolvidos."
+    },
+    {
+     "letra": "E",
+     "texto": "a quantidade de distribuições (releases) do sistema. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "f3c91765eda00a0804d2bfb5dcf2f5f75128f88572ebd3d1f3ec076090378635",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os objetivos globais referentes à auditoria de sistemas aplicativos NÃO incluem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "integridade e privacidade."
+    },
+    {
+     "letra": "B",
+     "texto": "confidencialidade e disponibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "acuidade e auditabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "versatilidade e manutenibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "irreversibilidade e retratabilidade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "60dead97861e4d8b0cf6ba36ba23ade8f8f79b60c4341d4038da8d32bf25dbe7",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em termos de organização e arquitetura de computadores, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quando o controlador de E/S usa o DMA para ler ou escrever dados de ou para a memória, ele não necessita de intervenção da CPU."
+    },
+    {
+     "letra": "B",
+     "texto": "para ler ou escrever dados de ou para a memória, usando o DMA, o controlador necessita executar uma rotina de interrupção para avisar a CPU que iniciará essa tarefa."
+    },
+    {
+     "letra": "C",
+     "texto": "em geral a CPU tem precedência sobre o controlador de E/S na utilização do barramento."
+    },
+    {
+     "letra": "D",
+     "texto": "o processo denominado roubo de ciclo consiste em a CPU apropriar-se de ciclos do barramento que estão em execução para atender dispositivos de E/S."
+    },
+    {
+     "letra": "E",
+     "texto": "o barramento EISA, além de contar com uma conexão dedicada com o controlador de memória, sem prejudicar o tráfego CPU−memória, também conecta na outra extremidade periféricos de alta largura de banda. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "4c4a37677b13e75190de48e53e465e14be5d6cdd2d2254759a74b5ed1483c484",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O paralelismo tem sido uma das formas mais utilizadas na busca de maior velocidade nos computadores e pode ser introduzido em diferentes níveis, do mais baixo até o mais alto. O paralelismo, no qual uma instrução ou uma sequência de instruções emite múltiplas operações que podem ser executadas em paralelo por diferentes unidades funcionais, pode ser definido como de nível",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "baixo e fracamente acoplado."
+    },
+    {
+     "letra": "B",
+     "texto": "baixo e fortemente acoplado."
+    },
+    {
+     "letra": "C",
+     "texto": "intermediário e fracamente acoplado."
+    },
+    {
+     "letra": "D",
+     "texto": "alto e fortemente acoplado."
+    },
+    {
+     "letra": "E",
+     "texto": "alto e fracamente acoplado. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "4d922363e2cbd4bf430450640cdd1a59979728578cb20b1c8aaf491f8cded661",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto das tecnologias de redes de transmissão, considere:\n\nI. Na transferência de um arquivo entre dois computadores em uma rede que tende a perder pacotes, a melhor estratégia a ser adotada é a de confirmar cada pacote separadamente e, em caso de perda, os pacotes perdidos poderão ser retransmitidos.\n\nII. O envio de uma única confirmação no fim da transferência inteira de um arquivo não é recomendável, mesmo em uma rede altamente confiável, já que pacotes perdidos podem não ser recuperados, além de ocorrer maior consumo de largura de banda.\n\nIII. Células pequenas de tamanho fixo podem ser roteadas por switches com rapidez e completamente em hardware, como também, tornam mais fácil a criação de hardware capaz de tratar muitas células em paralelo.\n\nEstá correto o que consta, APENAS, em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 52,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "33fd40c39b94725aa4b8cb9f865eb9a7eed7258514c6ceb76417330bfd615563",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os diodos emissores de luz (LED) e os lasers semicondutores são dois tipos de fontes de luz usadas para fazer a sinalização na tecnologia de transmissão em fibras ópticas, segundo as propriedades de cada um. Nesse sentido é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no LED a taxa de dados é alta, enquanto no laser semicondutor é baixa."
+    },
+    {
+     "letra": "B",
+     "texto": "ambos os tipos admitem o uso de fibras multimodo e monomodo."
+    },
+    {
+     "letra": "C",
+     "texto": "o laser semicondutor é utilizado para distâncias curtas e o LED para distâncias longas."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas o LED pode ser utilizado em fibras monomodo."
+    },
+    {
+     "letra": "E",
+     "texto": "enquanto no LED a sensibilidade à temperatura é insignificante, no laser semicondutor ela é substancial. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "839b97dd9b75dfe2dbb02abd45211f761e5e2ba6574dc628cbab6abb874e6a67",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": "(E) Determinar como um recurso é compartilhado é tarefa do sistema operacional, por meio do gerenciamento do tempo e do espaço. TRESP-Anal. Jud-Anal. Sistemas-G07",
+   "enunciado": "Em relação aos switches é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O switch store-and-forward armazena cada quadro de entrada em sua totalidade, antes de examiná-lo e encaminhá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "Tão logo identifique o endereço de destino, um switch cut-through começa a encaminhar o quadro de entrada antes que ele chegue em sua totalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Depois que o quadro inteiro chega, o switch storeand-forward examina sua integridade; se o quadro estiver danificado, ele será imediatamente descartado."
+    },
+    {
+     "letra": "D",
+     "texto": "O switch cut-through procede o total de verificação na medida em que recebe e transmite cada quadro."
+    },
+    {
+     "letra": "E",
+     "texto": "No que se refere ao tratamento de quadros danificados, o switch store-and-forward leva vantagem sobre o switch cut-through. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "3d82e163ec2afdc4165ee0cbbf5f9e7bd9cceae78e74b90099aec5f231311894",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo de referência OSI,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dividir o fluxo dos bits transmitidos em quadros é tarefa típica da camada de Enlace de Dados."
+    },
+    {
+     "letra": "B",
+     "texto": "determinar a rota através da sub-rede que será usada é função da camada de Rede."
+    },
+    {
+     "letra": "C",
+     "texto": "não há distinção clara sobre as diferenças entre serviço, interface e protocolo."
+    },
+    {
+     "letra": "D",
+     "texto": "a camada pode usar os protocolos que quiser, desde que eles forneçam os serviços oferecidos."
+    },
+    {
+     "letra": "E",
+     "texto": "a interface especifica quais são os parâmetros e os resultados a serem esperados, mas não revela o funcionamento interno da camada. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "227b149020d508d4a4933413c9438125de9add3e8e5b329fcaf99887318454c0",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NÃO é uma assertiva válida para o protocolo TCP:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "TCP pode acumular dados de várias gravações em um único segmento."
+    },
+    {
+     "letra": "B",
+     "texto": "O segmento pode começar com um cabeçalho de formato variável, mas não aceitar segmentos sem quaisquer dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando envia um segmento, o transmissor também dispara um timer, que ao expirar antes da confirmação ser recebida provocará a retransmissão do segmento."
+    },
+    {
+     "letra": "D",
+     "texto": "Cada rede tem uma unidade máxima de transferência (MTU) e cada segmento deve caber na respectiva MTU."
+    },
+    {
+     "letra": "E",
+     "texto": "TCP pode dividir os dados de uma única gravação em vários segmentos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c0cf85fb530275111952d5b1c249e5c6a33c6601da73ececd5c9f97b3eee40d1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "É o modelo de dados que eliminou o conceito de hierarquia, permitindo que um mesmo registro estivesse envolvido em várias associações. Os registros, organizados em grafos, permitem o tipo de associação que define uma relação 1:N entre os tipos de registros proprietário e membro. Assim, para dois relacionamentos 1:N entre os registros A e D e entre os registros C e D é possível construir um relacionamento M:N entre A e D. Trata-se do modelo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em rede."
+    },
+    {
+     "letra": "B",
+     "texto": "relacional."
+    },
+    {
+     "letra": "C",
+     "texto": "hierárquico."
+    },
+    {
+     "letra": "D",
+     "texto": "orientado a objetos."
+    },
+    {
+     "letra": "E",
+     "texto": "distribuído."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "f4623af1bbf23bedadb9d4f631e368de662afb579ba44f24679cb9773b980f78",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nN N Fornecedor Pedido Produto Cod-Prod Cod-Forn Cod-Forn Quantidade Cod-Prod Preço É correto afirmar que o Diagrama Entidade-Relacionamento acima, apresenta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4 atributos chaves."
+    },
+    {
+     "letra": "B",
+     "texto": "4 atributos compostos."
+    },
+    {
+     "letra": "C",
+     "texto": "2 atributos multivalorados."
+    },
+    {
+     "letra": "D",
+     "texto": "2 atributos derivados."
+    },
+    {
+     "letra": "E",
+     "texto": "6 atributos derivados. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "0e15d086907bb156d0fb14ca7bbd46d4254b21ee8aa20d9047808cc07f61c7a1",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18078)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre outras funcionalidades, uma Stored Procedure pode melhorar a performance de um banco de dados e criar tarefas agendadas. Em SQL, são exemplos de procedimentos armazenados:\n\nI. Procedimentos Temporários Locais, que devem começar com # e Globais, que devem começar com ##\n\nII. Procedimentos de Sistema, que são armazenados no banco de dados padrão do SQL Server e executam as tarefas administrativas, podendo ser executadas a partir de qualquer banco de dados.\n\nIII. Procedimentos Estendidos são executados fora do SGBD SQL Server e são identificados com o prefixo xp, (procedimentos de sistema recebem a sigla SP) e recebem a extensão .dll\n\nEstá correto o que consta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18078.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18078"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "6be9b34704e4ff73302c0686a8e2f3c4ec42126ba0c2f7a2ed2521c49e8bfded",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "O cronista ressalta aspectos contrastantes do caso de Saquarema, tal como se observa na relação entre estas duas expressões:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "drama da baleia encalhada e três dias se debatendo na areia."
+    },
+    {
+     "letra": "B",
+     "texto": "em quinze minutos estava toda retalhada e foram disputadas as toneladas da vítima."
+    },
+    {
+     "letra": "C",
+     "texto": "se esfalfar em vão na luta pela sobrevivência e levar pastéis e empadinhas para vender com ágio."
+    },
+    {
+     "letra": "D",
+     "texto": "o filhote de jubarte conseguiu ser devolvido ao mar e lá se foi, espero que salva, a baleia de Saquarema."
+    },
+    {
+     "letra": "E",
+     "texto": "Até que enfim chegou uma traineira da Petrobrás e Logo uma estatal, ó céus. 2 TRESP-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "3c3f37d74955f55065590f5ba8b1ad8881a43b0025c6bf59a0ef9f03fd6370ba",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Atente para as seguintes afirmações sobre o texto:\n\nI. A analogia entre a baleia e a União Soviética insinua, entre outros termos de aproximação, o encalhe dos gigantes.\n\nII. As reações dos envolvidos no episódio da baleia encalhada revelam que, acima das diferentes providências, atinham-se todos a um mesmo propósito.\n\nIII. A expressão Tudo é símbolo prende-se ao fato de que o autor aproveitou o episódio da baleia encalhada para também figurar o encalhe de um país imobilizado pela alta inflação.\n\nEm relação ao texto, está correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 2,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 2,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "d4f9a16dfd55a9a1cb304f8610c9d763314413d1236e99077a1faa59488a7e45",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Foram irrelevantes para a salvação da baleia estes dois fatores:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o necrológio da União Soviética e os serviços da traineira da Petrobrás."
+    },
+    {
+     "letra": "B",
+     "texto": "o prestígio dos valores ecológicos e o empenho no lúcido objetivo comum."
+    },
+    {
+     "letra": "C",
+     "texto": "o fato de a jubarte ser um animal de sangue frio e o prestígio dos valores ecológicos."
+    },
+    {
+     "letra": "D",
+     "texto": "o fato de a Petrobrás ser uma empresa estatal e as iniciativas que couberam a uma traineira."
+    },
+    {
+     "letra": "E",
+     "texto": "o aproveitamento comercial da situação e a força descomunal empregada pela jubarte. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "1b897dfd1a8fdae3ae089c7ee176dc06877183ccd076582f9f3c4c1fd644a7ee",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Considerando-se o contexto, traduz-se adequadamente o sentido de um segmento em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em necrológio eufórico (1o parágrafo) = em façanha mortal."
+    },
+    {
+     "letra": "B",
+     "texto": "Comum, vírgula (2o parágrafo) = Geral, mas nem tanto."
+    },
+    {
+     "letra": "C",
+     "texto": "que se desse por perdida a batalha (2o parágrafo) = que se imaginasse o efeito de uma derrota."
+    },
+    {
+     "letra": "D",
+     "texto": "estabeleceu uma trégua entre todos nós (3o parágrafo) = derrogou uma imunidade para nós todos."
+    },
+    {
+     "letra": "E",
+     "texto": "é preciso dar provas da eficácia (4o parágrafo) = convém explicitar os bons propósitos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 4,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 4,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "bdec67c32ed2854dc3d7b7111c1ff7731d556f398c46bca976e316be7c03b55c",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Estão plenamente observadas as normas de concordância verbal em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "À noite, davam-se aos trabalhos de poucos e à diversão de muitos uma trégua oportuna, para tudo recomeçar na manhã seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "Aos esforços brutais da jubarte não correspondiam qualquer efeito prático, nenhum avanço obtinha o gigante encalhado na areia."
+    },
+    {
+     "letra": "C",
+     "texto": "Sempre haverá de aparecer aqueles que, diante de um espetáculo trágico, logram explorá-lo como oportunidade de comércio."
+    },
+    {
+     "letra": "D",
+     "texto": "Como se vê, cabe aos bons princípios ecológicos estimular a salvação das baleias, seja no alto-mar, seja na areia da praia."
+    },
+    {
+     "letra": "E",
+     "texto": "Da baleia encalhada em 1966 não restou, lembranos o autor, senão as postas em que a cruel voracidade dos presentes retalhou o animal."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 5,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 5,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "8f244aa3a926657ef5a4bd2a977b68d9768f206dc6e67a015a0028bf29a2c514",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Está clara e correta a redação deste livre comentário sobre o último parágrafo do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apesar de tratar do drama ocorrido com uma baleia, o cronista não deixa de aludir a circunstâncias nacionais, como o impulso para as privatizações e os custos da alta inflação."
+    },
+    {
+     "letra": "B",
+     "texto": "Mormente tratando de uma jubarte encalhado, o cronista não obsta em tratar de assuntos da pauta nacional, como a inflação ou o processo empresarial das privatizações."
+    },
+    {
+     "letra": "C",
+     "texto": "Vê-se que um cronista pode assumir, como aqui ocorreu, o papel tanto de um repórter curioso como analisar fatos oportunos, qual seja a escalada inflacionária ou a privatização."
+    },
+    {
+     "letra": "D",
+     "texto": "O incidente da jubarte encalhado não impediu de que o cronista se valesse de tal episódio para opinar diante de outros fatos, haja vista a inflação nacional ou a escalada das privatizações."
+    },
+    {
+     "letra": "E",
+     "texto": "Ao bom cronista ocorre associar um episódio como o da jubarte com a natureza de outros, bem distintos, sejam os da economia inflacionada, sejam o crescente prestígio das privatizações. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 6,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 6,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "bf96c7d2521f993295cd97ec125dced50ee562688d7d8850ed7ab16ea58f26b9",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Analisando-se aspectos sintáticos de frases do texto, é correto afirmar que em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima as formas verbais sublinhadas têm um mesmo sujeito."
+    },
+    {
+     "letra": "B",
+     "texto": "todos se empenhavam no lúcido objetivo comum configura-se um caso de indeterminação do sujeito."
+    },
+    {
+     "letra": "C",
+     "texto": "uma tripulação de camelôs anunciava umas bugigangas a voz verbal é ativa, sendo umas bugigangas o objeto direto."
+    },
+    {
+     "letra": "D",
+     "texto": "eu já podia recolher a minha aflição não há a possibilidade de transposição para outra voz verbal."
+    },
+    {
+     "letra": "E",
+     "texto": "Logo uma estatal, ó céus o elemento sublinhado exerce a função de adjunto adverbial de tempo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "73e2d07c86074f7aab931e2a714e7b95cd09bc7028896161e637d26713cf3747",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "Português\n\nAtenção: As questões de números 1 a 8 referem-se à crônica abaixo, publicada em 28/08/1991.\n\nBom para o sorveteiro\n\nPor alguma razão inconsciente, eu fugia da notícia. Mas a notícia me perseguia. Até no avião, o único jornal abria na minha cara o drama da baleia encalhada na praia de Saquarema. Afinal, depois de quase três dias se debatendo na areia da praia e na tela da televisão, o filhote de jubarte conseguiu ser devolvido ao mar. Até a União Soviética acabou, como foi dito por locutores especializados em necrológio eufórico. Mas o drama da baleia não acabava. Centenas de curiosos foram lá apreciar aquela montanha de força a se esfalfar em vão na luta pela sobrevivência. Um belo espetáculo. À noite, cessava o trabalho, ou a diversão. Mas já ao raiar do dia, sem recursos, com simples cordas e as próprias mãos, todos se empenhavam no lúcido objetivo comum. Comum, vírgula. O sorveteiro vendeu centenas de picolés. Por ele a baleia ficava encalhada por mais duas ou três semanas. Uma santa senhora teve a feliz ideia de levar pastéis e empadinhas para vender com ágio. Um malvado sugeriu que se desse por perdida a batalha e se começasse logo a repartir os bifes. Em 1966, uma baleia adulta foi parar ali mesmo e em quinze minutos estava toda retalhada. Muitos se lembravam da alegria voraz com que foram disputadas as toneladas da vítima. Essa de agora teve mais sorte. Foi salva graças à religião ecológica que anda na moda e que por um momento estabeleceu uma trégua entre todos nós, animais de sangue quente ou de sangue frio. Até que enfim chegou uma traineira da Petrobrás. Logo uma estatal, ó céus, num momento em que é preciso dar provas da eficácia da empresa privada. De qualquer forma, eu já podia recolher a minha aflição. Metáfora fácil, lá se foi, espero que salva, a baleia de Saquarema. O maior animal do mundo, assim frágil, à mercê de curiosos. À noite, sonhei com o Brasil encalhado na areia diabólica da inflação. A bordo, uma tripulação de camelôs anunciava umas bugigangas. Tudo fala. Tudo é símbolo.\n\n(Otto Lara Resende, Folha de S. Paulo)",
+   "enunciado": "Está inadequada a correlação entre tempos e modos verbais no seguinte caso:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Muitos se lembrariam da alegria voraz com que eram disputadas as toneladas da vítima."
+    },
+    {
+     "letra": "B",
+     "texto": "Foi salva graças à religião ecológica que andava na moda e que por um momento estabelecera uma trégua entre todos."
+    },
+    {
+     "letra": "C",
+     "texto": "Um malvado sugere que se dê por perdida a batalha e comecemos logo a repartir os bifes."
+    },
+    {
+     "letra": "D",
+     "texto": "Depois de se haver debatido por três dias na areia da praia a jubarte acabara sendo salva por uma traineira que vinha socorrê-la."
+    },
+    {
+     "letra": "E",
+     "texto": "Já informado do salvamento da baleia, o cronista teve um sonho em que o animal lhe surgiu com a força de um símbolo. TRESP-Conhecimentos Básicos1 3 Atenção: As questões de números 9 a 15 referem-se ao texto abaixo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "2fa5e907675400b75bf5044049cfb4495ff1e8184ccc98a0da9d219bbf4ba7e6",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "A razão do mérito e a do voto\n\nUm ministro, ao tempo do governo militar, irritado com a campanha pelas eleições diretas para presidente da República, buscou minimizar a importância do voto com o seguinte argumento: − Será que os passageiros de um avião gostariam de fazer uma eleição para escolher um deles como piloto de seu voo? Ou prefeririam confiar no mérito do profissional mais abalizado? A perfídia desse argumento está na falsa analogia entre uma função eminentemente técnica e uma função eminentemente política. No fundo, o ministro queria dizer que o governo estava indo muito bem nas mãos dos militares e que estes saberiam melhor que ninguém prosseguir no comando da nação. Entre a escolha pelo mérito e a escolha pelo voto há necessidades muito distintas. Num concurso público, por exemplo, a avaliação do mérito pessoal do candidato se impõe sobre qualquer outra. A seleção e a classificação de profissionais devem ser processos marcados pela transparência do método e pela adequação aos objetivos. Já a escolha da liderança de uma associação de classe, de um sindicato deve ocorrer em conformidade com o desejo da maioria, que escolhe livremente seu representante. Entre a especialidade técnica e a vocação política há diferenças profundas de natureza, que pedem distintas formas de reconhecimento. Essas questões vêm à tona quando, em certas instituições, o prestígio do \"assembleísmo\" surge como absoluto. Há quem pretenda decidir tudo no voto, reconhecendo numa assembleia a \"soberania\" que a qualifica para a tomada de qualquer decisão. Não por acaso, quando alguém se opõe a essa generalização, lembrando a razão do mérito, ouvem-se diatribes contra a \"meritocracia\". Eis aí uma tarefa para nós todos: reconhecer, caso a caso, a legitimidade que tem a decisão pelo voto ou pelo reconhecimento da qualificação indispensável. Assim, não elegeremos deputado alguém sem espírito público, nem votaremos no passageiro que deverá pilotar nosso avião. (Júlio Castanho de Almeida, inédito)",
+   "enunciado": "Deve-se presumir, com base no texto, que a razão do mérito e a razão do voto devem ser consideradas, diante da tomada de uma decisão,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "complementares, pois em separado nenhuma delas satisfaz o que exige uma situação dada."
+    },
+    {
+     "letra": "B",
+     "texto": "excludentes, já que numa votação não se leva em conta nenhuma questão de mérito."
+    },
+    {
+     "letra": "C",
+     "texto": "excludentes, já que a qualificação por mérito pressupõe que toda votação é ilegítima."
+    },
+    {
+     "letra": "D",
+     "texto": "conciliáveis, desde que as mesmas pessoas que votam sejam as que decidam pelo mérito."
+    },
+    {
+     "letra": "E",
+     "texto": "independentes, visto que cada uma atende a necessidades de bem distintas naturezas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 9,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 9,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "57f2384490a63e2e8c2b6e3197689a117c627b6d20018b743f85109fa3d9f810",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "A razão do mérito e a do voto\n\nUm ministro, ao tempo do governo militar, irritado com a campanha pelas eleições diretas para presidente da República, buscou minimizar a importância do voto com o seguinte argumento: − Será que os passageiros de um avião gostariam de fazer uma eleição para escolher um deles como piloto de seu voo? Ou prefeririam confiar no mérito do profissional mais abalizado? A perfídia desse argumento está na falsa analogia entre uma função eminentemente técnica e uma função eminentemente política. No fundo, o ministro queria dizer que o governo estava indo muito bem nas mãos dos militares e que estes saberiam melhor que ninguém prosseguir no comando da nação. Entre a escolha pelo mérito e a escolha pelo voto há necessidades muito distintas. Num concurso público, por exemplo, a avaliação do mérito pessoal do candidato se impõe sobre qualquer outra. A seleção e a classificação de profissionais devem ser processos marcados pela transparência do método e pela adequação aos objetivos. Já a escolha da liderança de uma associação de classe, de um sindicato deve ocorrer em conformidade com o desejo da maioria, que escolhe livremente seu representante. Entre a especialidade técnica e a vocação política há diferenças profundas de natureza, que pedem distintas formas de reconhecimento. Essas questões vêm à tona quando, em certas instituições, o prestígio do \"assembleísmo\" surge como absoluto. Há quem pretenda decidir tudo no voto, reconhecendo numa assembleia a \"soberania\" que a qualifica para a tomada de qualquer decisão. Não por acaso, quando alguém se opõe a essa generalização, lembrando a razão do mérito, ouvem-se diatribes contra a \"meritocracia\". Eis aí uma tarefa para nós todos: reconhecer, caso a caso, a legitimidade que tem a decisão pelo voto ou pelo reconhecimento da qualificação indispensável. Assim, não elegeremos deputado alguém sem espírito público, nem votaremos no passageiro que deverá pilotar nosso avião. (Júlio Castanho de Almeida, inédito)",
+   "enunciado": "Atente para as seguintes afirmações:\n\nI. A argumentação do ministro, referida no primeiro parágrafo, é rebatida pelo autor do texto por ser falaciosa e escamotear os reais interesses de quem a formula.\n\nII. O autor do texto manifesta-se francamente favorável à razão do mérito, a menos que uma situação de real impasse imponha a resolução pelo voto.\n\nIII. A conotação pejorativa que o uso de aspas confere ao termo \"assembleísmo\" expressa o ponto de vista dos que desconsideram a qualificação técnica.\n\nEm relação ao texto, está correto SOMENTE o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "6ab446048dfecc1b3b0e3c80bc39edf9756bfafffd871036de91e9d07e010bbf",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se o contexto, são expressões bastante próximas quanto ao sentido:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fazer uma eleição e confiar no mérito do profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "especialidade técnica e vocação política."
+    },
+    {
+     "letra": "C",
+     "texto": "classificação de profissionais e escolha da liderança."
+    },
+    {
+     "letra": "D",
+     "texto": "avaliação do mérito e reconhecimento da qualificação."
+    },
+    {
+     "letra": "E",
+     "texto": "transparência do método e desejo da maioria. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "ded41e574d5f0c948b8130cc1e8f18a76cdf024967bd2b51170396724862d492",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O verbo indicado entre parênteses deverá flexionar-se numa forma do plural para preencher de modo adequado a lacuna da seguinte frase:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As acusações que ...... (promover) quem defende o \"assembleísmo\" baseiam-se na decantada \"soberania\" das assembleias."
+    },
+    {
+     "letra": "B",
+     "texto": "Não ...... (convir) aos radicais da meritocracia admitir que pode haver boas resoluções obtidas pelo critério do voto."
+    },
+    {
+     "letra": "C",
+     "texto": "Por que ...... (haver) de caber a um simples passageiro as responsabilidades do comando de uma aeronave?"
+    },
+    {
+     "letra": "D",
+     "texto": "O que aos bons políticos não ...... (poder) faltar, sobretudo nos momentos de decisão, é o espírito público."
+    },
+    {
+     "letra": "E",
+     "texto": "Não ...... (caber) às associações de classe, em assembleias, avaliar o mérito técnico, julgar a qualificação profissional de alguém. 4 TRESP-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "ea4844b8bb7462784f70c0b1215b730db015cf74c7e0c619d5a0491cd6486e7f",
+   "cargos": [
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18076)",
+    "Prova / Gabarito Fundação Carlos Chagas 2012 (fundacao-carlos-chagas-18089)"
+   ],
+   "textoApoio": "A razão do mérito e a do voto\n\nUm ministro, ao tempo do governo militar, irritado com a campanha pelas eleições diretas para presidente da República, buscou minimizar a importância do voto com o seguinte argumento: − Será que os passageiros de um avião gostariam de fazer uma eleição para escolher um deles como piloto de seu voo? Ou prefeririam confiar no mérito do profissional mais abalizado? A perfídia desse argumento está na falsa analogia entre uma função eminentemente técnica e uma função eminentemente política. No fundo, o ministro queria dizer que o governo estava indo muito bem nas mãos dos militares e que estes saberiam melhor que ninguém prosseguir no comando da nação. Entre a escolha pelo mérito e a escolha pelo voto há necessidades muito distintas. Num concurso público, por exemplo, a avaliação do mérito pessoal do candidato se impõe sobre qualquer outra. A seleção e a classificação de profissionais devem ser processos marcados pela transparência do método e pela adequação aos objetivos. Já a escolha da liderança de uma associação de classe, de um sindicato deve ocorrer em conformidade com o desejo da maioria, que escolhe livremente seu representante. Entre a especialidade técnica e a vocação política há diferenças profundas de natureza, que pedem distintas formas de reconhecimento. Essas questões vêm à tona quando, em certas instituições, o prestígio do \"assembleísmo\" surge como absoluto. Há quem pretenda decidir tudo no voto, reconhecendo numa assembleia a \"soberania\" que a qualifica para a tomada de qualquer decisão. Não por acaso, quando alguém se opõe a essa generalização, lembrando a razão do mérito, ouvem-se diatribes contra a \"meritocracia\". Eis aí uma tarefa para nós todos: reconhecer, caso a caso, a legitimidade que tem a decisão pelo voto ou pelo reconhecimento da qualificação indispensável. Assim, não elegeremos deputado alguém sem espírito público, nem votaremos no passageiro que deverá pilotar nosso avião. (Júlio Castanho de Almeida, inédito)",
+   "enunciado": "Está correto o emprego de ambos os elementos sublinhados na frase:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A argumentação na qual se valeu o ministro baseava-se numa analogia em cuja pretendia confundir função técnica com função política."
+    },
+    {
+     "letra": "B",
+     "texto": "As funções para cujo desempenho exige-se alta habilitação jamais caberão a quem se promova apenas pela aclamação do voto."
+    },
+    {
+     "letra": "C",
+     "texto": "Para muitos, seria preferível uma escolha baseada no consenso do voto do que a promoção pelo mérito onde nem todos confiam."
+    },
+    {
+     "letra": "D",
+     "texto": "A má reputação de que se imputa ao \"assembleísmo\" é análoga àquela em que se reveste a \"meritocracia\"."
+    },
+    {
+     "letra": "E",
+     "texto": "A convicção de cuja não se afasta o autor do texto é a de que a adoção de um ou outro critério se faça segundo à natureza do caso. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18076.pdf",
+     "numero": 13,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18076"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2012/18089.pdf",
+     "numero": 13,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Prova / Gabarito Fundação Carlos Chagas 2012",
+     "certame": "fundacao-carlos-chagas-18089"
+    }
+   ]
+  }
+ ]
+}
