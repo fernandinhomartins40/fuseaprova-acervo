@@ -1,0 +1,1797 @@
+{
+ "lote": "lote-074",
+ "provas": {
+  "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf": {
+   "cargo": "Analista de Tecnologia da Informação",
+   "ano": 2019,
+   "orgao": "Prova Analista de Tecnologia da Informação - IF Sul Rio-Grandense - 2019",
+   "banca": "IF Sul Rio-Grandense"
+  },
+  "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf": {
+   "cargo": "Analista Técnico",
+   "ano": 2019,
+   "orgao": "Prova Analista Técnico - Contabilidade e Finanças - MPE-SP - 2019",
+   "banca": "VUNESP"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "314aee6cbf6a3e155b3dcf38a43f705d3e77def445f3d4cd14ccf04e036d4878",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte pseudo-código: X[1] <- 10 X[2] <- X[1] + 20 * 2 X[3] <- 100 Y <- X[2] SE X[1] = 10 ENTAO X[1] <- X[3] + X[1] + 50 Z <- Y + X[1] + x[2] Ao final da execução do código acima, qual é o valor da variável Z? 260",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "220"
+    },
+    {
+     "letra": "B",
+     "texto": "230"
+    },
+    {
+     "letra": "C",
+     "texto": "200"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "5fdf936d103ae124542ad1b0e646512611c136940c2dd620be7f29785e54ea1a",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os comandos para criação de tabelas e relacionamentos em um banco de dados fazem parte de que grupo de comandos? SQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DDL."
+    },
+    {
+     "letra": "B",
+     "texto": "DQL."
+    },
+    {
+     "letra": "C",
+     "texto": "DML."
+    },
+    {
+     "letra": "D",
+     "texto": "As questões 3, 4 e 5 são baseadas nos diagramas de dados abaixo:"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 2,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "dcafb7cb613dc5cab514414f97d43f1fcf8e709f6c9de04a5faa435de3d364df",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando SQL que lista as vendas da uf de nome \"Sergipe\" é SELECT * FROM VENDAS WHERE NOMEUF = \"Sergipe\";",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT * FROM VENDAS,UF WHERE SIGLA = SIGLAUF;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT VENDAS.* FROM UF,VENDAS WHERE SIGLAUF = SIGLA AND NOMEUF ="
+    },
+    {
+     "letra": "C",
+     "texto": "\"Sergipe\"; SELECT VENDAS.* FROM UF,VENDAS WHERE UF=\"Sergipe\";"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 3,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "6516176378dbcb5e99b89acfee480115dcbd7fd535862dd73b6726aa7b7634ff",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando SQL que lista os nomes dos representantes e suas respectivas médias de vendas é SELECT NOMEREPRESENTANTE, SUM(VALORVENDA) FROM VENDA;",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT NOMEREPRESENTANTE, AVG(VALORVENDA) FROM VENDA,"
+    },
+    {
+     "letra": "B",
+     "texto": "REPRESENTANTE GROUP BY NOMEREPRESENTANTE; SELECT NOMEREPRESENTANTE, AVG(VALORVENDA) FROM REPRESENTANTE INNER JOIN"
+    },
+    {
+     "letra": "C",
+     "texto": "VENDA ON REPRESENTANTE.IDREPRESENTANTE = VENDA.IDREPRESENTANTE GROUP BY NOMEREPRESENTANTE; SELECT NOMEREPRESENTANTE, AVG(VALORVENDA) FROM REPRESENTANTE, VENDA"
+    },
+    {
+     "letra": "D",
+     "texto": "GROUP BY NOMEREPRESENTANTE;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "af5bed0bd09196fa5f1680724feffd6b84136f3ff0a3901bdb9c0a741c84f89f",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando SQL que lista as siglas das uf que NÃO possuem representantes é SELECT * FROM UF, REPRESENTANTES WHERE REPRESENTANTES IS NULL;",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT SIGLAUF FROM REPRESENTANTES, AREAATUACAO WHERE"
+    },
+    {
+     "letra": "B",
+     "texto": "AREAATUACAO.IDREPRESENTANTE = AREAATUACAO.IDREPRESENTANTE; SELECT SIGLAUF FROM REPRESENTANTES LEFT JOIN AREAATUACAO ON"
+    },
+    {
+     "letra": "C",
+     "texto": "REPRESENTANTE.IDREPRESENTANTE = AREAATUACAO.IDREPRESENTANTE WHERE AREAATUACAO.IDREPRESENTANTES IS NULL; SELECT UF. SIGLA FROM UF LEFT JOIN AREAATUACAO ON"
+    },
+    {
+     "letra": "D",
+     "texto": "UF.SIGLA = AREAATUACAO.SIGLAUF WHERE AREAATUACAO.SIGLAUF IS NULL;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "ea33d4acc8f9e19c0631d82478393d6972e5aa9551c3b27af9cb625050405221",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as afirmações sobre o modelo relacional e suas características: I. Podem ser estabelecidos mais de um relacionamento entre entidades, de acordo com a regra de negócio a ser representada. II. No modelo relacional, é possível definir uma relação entre um conjunto de tuplas não ordenadas. III. A ordem dos valores dentro de uma tupla é relevante, a menos que se estabeleça uma correspondência entre esses valores e os atributos definidos. Está(ão) correta(s) a(s) afirmativa(s) I, apenas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "7979fcf939ffc29364e1fcdf1a16a7241bdfac95469a873d1309f240602608a3",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No modelo Entidade-Relacionamento (ER), uma característica importante, que tipifica um relacionamento, é a quantidade de ocorrências de uma entidade que podem estar associadas a um determinado relacionamento. Essa propriedade é chamada de dependência funcional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "normalização."
+    },
+    {
+     "letra": "B",
+     "texto": "cardinalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "generalização/especialização."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "7d6da16b1c3d1c488e21a270ff61a067bdf96ff112df913025b33fe215befc46",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação às características da linguagem Python, é correto afirmar que deve ser usada, exclusivamente, para programação web.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tem suporte à herança múltipla."
+    },
+    {
+     "letra": "B",
+     "texto": "tem tipagem fraca e dinâmica."
+    },
+    {
+     "letra": "C",
+     "texto": "apresenta a tupla, que é um tipo mutável."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 8,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "a7e314dc9a910fa8e049820cc17dc1cbee6b416884dd5adc63d4095645f4cc58",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à cláusula INNER JOIN, é correto afirmar: É possível fazer um INNER JOIN de uma tabela para ela mesma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente os registros da tabela à esquerda do relacionamento INNER JOIN serão"
+    },
+    {
+     "letra": "B",
+     "texto": "retornados. Somente os registros da tabela à direita do relacionamento INNER JOIN serão retornados."
+    },
+    {
+     "letra": "C",
+     "texto": "Para utilizar a cláusula INNER JOIN não é necessário especificar critérios."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "93e3f09573b10785d3b1f7045a73c3f107ac64db1881b67eda559a299651380a",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a variável s = ' IFSUL', utilizando a linguagem Python, qual a instrução que exibe 'SU'? print (s[-3:-1])",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "print (s[3:4])"
+    },
+    {
+     "letra": "B",
+     "texto": "print (s.substr(3,4))"
+    },
+    {
+     "letra": "C",
+     "texto": "print (s[-3:-4])"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ],
+   "figuras": [
+    "figuras/estudegratis/estudegratis-prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019-analista-q10.png",
+    "figuras/estudegratis/estudegratis-prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019-analista-q10-2.png",
+    "figuras/estudegratis/estudegratis-prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019-analista-q10-3.png"
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "50b5f8a05ae7b2498177918884f7637f0e046931aaaf062a5372a6df4e596891",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": "Leia o código HTML abaixo, para responder às questões 11 e 12.",
+   "enunciado": "Qual das instruções CSS 3 abaixo torna o texto \"IFSUL\" azul? div.c1 > div.i2 > p#c3 { color: blue; }",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "div#i1 > p#i3 { color: blue; }"
+    },
+    {
+     "letra": "B",
+     "texto": "div.i2 + p.c3 { color: blue; }"
+    },
+    {
+     "letra": "C",
+     "texto": "div.c1 p#i3 { color: blue; }"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "4ba302c98c0a54a554836db2df7733e98f1cc217c1b71474c2b2a856ff70c43c",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": "Leia o código HTML abaixo, para responder às questões 11 e 12.",
+   "enunciado": "Avaliando as instruções Javascript abaixo, qual instrução substitui o texto \"IFSUL\" por \"IF\"? document.getElementById(\"i3\").html = \"IF\";",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "document.getElementsByTagName(\"c3\").innerHTML = \"IF\";"
+    },
+    {
+     "letra": "B",
+     "texto": "document.getElementsByClassName(\"c3\").text = \"IF\";"
+    },
+    {
+     "letra": "C",
+     "texto": "document.getElementsByTagName(\"p\")[0].innerHTML = \"IF\";"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 12,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b8ae732db81b4da34d9a105707b729930ba1b12bba22caa8bac0e0ec8819f248",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o framework Django, avalie as afirmações que seguem: I. É possível definir seus modelos de dados com classes em Python, porém não podemos gerar automaticamente o SQL correspondente e executá-lo no banco de dados a ser utilizado. II. O único banco de dados que o Django suporta é o SQLite, que vem incluído no Python. III. O Django contém um sistema de templates que busca separar o html do código em Python. IV. O framework tem suporte à internacionalização. Estão corretas apenas as afirmativas\n\nI, II e IV.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 13,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "b40aed488f18b007124520bc8d39e13661e6f3801692ad4253b522bfc998b667",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o sistema de pacotes do Debian 8, analise as seguintes afirmações: I. O programa dpkg manipula arquivos com extensão rpm, notavelmente extraindo, analisando, e desempacotando os mesmos. II. apt-get e aptitude são atalhos para o programa apt. III. Ao digitarmos a linha de comando “aptitude why nome_do_pacote”, é possível descobrir por que um pacote foi automaticamente instalado no sistema. IV. O comando “apt update” atualiza todos os programas instalados no computador através do sistema de pacotes. Estão INCORRETAS apenas as afirmativas I, II e III.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 14,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "acb6166d263c8ad95b96a7ade9cbf119a408643d0e76264c5426eb985f71acae",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O cron é o daemon responsável por executar comandos agendados e recorrentes. A crontab é onde ficam armazenadas essas informações. Se for do nosso interesse fazer com que o sistema seja reiniciado todas as segundas-feiras às 23:59, qual linha deve ser adicionada na crontab? 23 59 * * 1 /sbin/reboot",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "23 59 * * 2 /sbin/reboot"
+    },
+    {
+     "letra": "B",
+     "texto": "59 23 * * 1 /sbin/reboot"
+    },
+    {
+     "letra": "C",
+     "texto": "59 23 * * 2 /sbin/reboot"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "830e145f62db72558bd36d74be82fe0d293cdfbbf64438e0f9cfafdb80d6c814",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As afirmativas abaixo se referem ao banco de dados Postgresql. I. A instalação padrão do Postgresql utiliza a porta 6543 do protocolo para receber conexões. II. O programa usado comumente para carregar cópias de uma base de dados a partir de um arquivo de texto é o psql. III. Para especificar que uma base de dados deve tentar ser recuperada em uma única transação, é possível passar o parâmetro “-1”. IV. Ao recuperar uma base de dados, se for encontrado um erro de SQL, o comportamento padrão do utilitário psql é perguntar ao usuário o que ele deseja fazer. Estão corretas apenas as afirmativas I e IV.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 16,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "8630d7fbaec2d64310d77b1a3837ae69123dfb6c72de5ca4ac46674de8b9bb8c",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere 4 hosts A, B, C e D conectados em uma mesma rede. D está rodando o software Postgresql servidor, e os demais possuem um cliente instalado. Suponha que os hosts A, B e C têm os respectivos IPs 192.168.0.1, 192.168.10.2 e 192.168.10.3 que o servidor D tem IP 192.168.0.254 e que todos eles estão em uma mesma DMZ, sem nenhum firewall entre os hosts. Considere que as linhas abaixo mostram o conteúdo do arquivo pg_hba.conf usado pelo servidor da máquina D e que as bases de dados b0, b1 e b2 foram criadas bem como os usuários u0, u1 e u2. Foi feito um teste na máquina D e localmente todos os usuários conseguiram realizar consultas com sucesso em todas as bases mencionadas.\n\n# Início do arquivo pg_hba.conf # TYPE DATABASE USER ADDRESS METHOD\n\nlocal all all trust local b0 all trust host b1 all 192.168.10.0/24 trust host b2 u2 192.168.10.0/24 md5 host b2 u2 192.168.10.3/32 reject # Fim do arquivo pg_hba.conf A Partir do exposto, analise as seguintes afirmações: I. Com o usuário u0 usando a senha correta, é possível se autenticar na base b0 a partir do host B. II. Com o usuário u1 usando a senha correta, é possível se autenticar na base b1 a partir do host A. III. Com o usuário u2 não usando senha, não é possível se autenticar na base b2 a partir do host C. IV. Com o usuário u2 usando a senha correta, é possível se autenticar na base b2 a partir do host C. V. Com o usuário u2 usando a senha correta, não é possível se autenticar na base b2 a partir do host A. Estão corretas apenas as afirmativas: I e II.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III e V."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 17,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "18e1cc49437c50d0755bc525688d8625a1461eac5c61c9a7ae6c83110061a9bb",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um aspecto da administração de sistemas ao qual o administrador deve estar sempre atento é verificar o uso das partições do sistema. Qual é o comando utilizado para verificar quanto de espaço em disco está disponível nas partições do sistema? df",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "free"
+    },
+    {
+     "letra": "B",
+     "texto": "top"
+    },
+    {
+     "letra": "C",
+     "texto": "fdisk"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "1a152524a85c0be203373f6542ec0097f9e63d8e0c393e4b14cad0c0506a0912",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe a função print do código escrito em Python 2.7 a seguir: Qual o resultado impresso por essa função? 4",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "16"
+    },
+    {
+     "letra": "B",
+     "texto": "24"
+    },
+    {
+     "letra": "C",
+     "texto": "20"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 19,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ],
+   "figuras": [
+    "figuras/estudegratis/estudegratis-prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019-analista-q19.png"
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c01f83014c63d0d28c4af02e384b468dc4fac07f2375f1e120bb2d81fe996dcb",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre Django Framework, é INCORRETO afirmar que é um framework para desenvolvimento web, e seus Models permitem uma abstração do banco de dados ao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "utilizar o objeto Queryset. desenvolvimento web, software livre e de código aberto."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolvimento web organizado em Models, Views e Controllers."
+    },
+    {
+     "letra": "C",
+     "texto": "desenvolvimento web desenvolvido na linguagem Python."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 20,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "90016aa34ec60f2e4663e013109d7129931756d26ce34be1d47eb412bcafd52a",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o banco de dados MongoDB, é INCORRETO afirmar: MongoDB é um banco de dados orientado a documentos com estrutura semelhante a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetos do tipo JSON. As operações no MongoDB são feitas através da execução de funções."
+    },
+    {
+     "letra": "B",
+     "texto": "No MongoDB, os schemas são dinâmicos, sendo possível em um mesmo documento ter"
+    },
+    {
+     "letra": "C",
+     "texto": "dados com diferentes campos. No MongoDB, pode ser utilizada a linguagem SQL para fazer consultas de dados."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "db77692a4e2b1f5260af0ee13f31d4bcdd6fad9ed1b004273a7cb8b9e18176dd",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe o código fonte abaixo, escrito em linguagem Python 2.7. a = (1, 2, 3) b = [2, 3, 4] c = {\"1\": 1, \"2\": 2, \"3\": 3} A sintaxe INCORRETA para listas, tuplas e dicionários é c[\"tres\"] = b",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "b[0] = [i for i in a]"
+    },
+    {
+     "letra": "B",
+     "texto": "a[] = b[0]"
+    },
+    {
+     "letra": "C",
+     "texto": "b = a[::]"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "1943511fa7f2d4f6f61370660f1d9fa6aefa735ab96a8e4801f0018efba4389a",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a biblioteca Jquery, é INCORRETA a seguinte afirmação É um framework client-side desenvolvido na linguagem Java para a manipulação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "elementos HTML. Possui com um conjunto de funções presentes no objeto JQuery e que geralmente é"
+    },
+    {
+     "letra": "B",
+     "texto": "utilizado ao atribuí-lo ao caractere \"$\". Permite fazer a comunicação, chamada AJAX(Asynchronous Javascript and XML), entre"
+    },
+    {
+     "letra": "C",
+     "texto": "cliente e servidor sem a necessidade de recarregar a página web por completo. Permite manipular o CSS de uma página web dinamicamente em tempo de execução."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2b7406e1982258081a649a2044cd92fe4fbbb8d8ecf0b0f93a37deb17b84c5e9",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O padrão MVC é utilizado em muitos projetos devido à arquitetura que possui, o que possibilita a divisão do projeto em camadas muito definidas: o Model, o Controller e a View. Dentre os benefícios do uso deste padrão, citam-se I. Na camada de controle (Controller), teremos a manipulação dos inputs do usuário, sua interpretação e execução das tarefas correspondentes. II. A camada de visualização (View) deve ser responsável somente pela visualização, exercendo qualquer tipo de controle no fluxo de execução da aplicação. III. Permite ao desenvolvedor reutilizar um mesmo objeto de modelo em diversas visualizações diferentes. Estão corretas as afirmativas I e II, apenas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "bc7dc27279db87a31bea6f74aef0a03e8ea9ff6329df1d59be4296396daffe30",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Bootstrap é uma estrutura popular de HTML, CSS e JavaScript para o desenvolvimento de websites responsivos e móveis. São classes do Bootstrap para estilizar botões button-success, button-info.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "btn , btn-default."
+    },
+    {
+     "letra": "B",
+     "texto": "btn-warning, button-danger."
+    },
+    {
+     "letra": "C",
+     "texto": "button-link, btn-primary."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "2a0f6d19471cbc19ffb2b535a77e44275a665b390fb8b4a305016b00dafc5fc8",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "PHP é uma das linguagens de programação mais populares para desenvolvimento web. No PHP, podemos utilizar funções de ordenação para I. ordenar array por ordem descendente. II. ordenar array associativas em ordem crescente, de acordo com o valor. III. ordenar array associativas em ordem descendente, de acordo com o valor. As funções que fazem o que está descrito em I, II e III respectivamente são: dsort(), asort(), arsort()",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rsort(), asort(), vsort()"
+    },
+    {
+     "letra": "B",
+     "texto": "sort(), ksort(), arsort()"
+    },
+    {
+     "letra": "C",
+     "texto": "rsort(), asort(), arsort()"
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "3c1c1a8e703ff7a0c88e14d014a57fe8a4cffd840b2d9c5722c2340e11ebac13",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Avalie as afirmações a seguir, referentes ao primeiro parágrafo do texto, marcando (V), para as verdadeiras, e (F), para as falsas. ( ) Embora nos atenhamos a viver discretamente, não somos isentos da crítica de outrem. ( ) Influencers são celebridades do meio virtual que apontam tendências e estilos, desnudam suas vidas em redes sociais e outorgam a felicidade. ( ) Em “gostam de gostar”, há uma expressão pleonástica viciosa, cuja redundância tem por objetivo enfatizar o hábito estimulado pelas redes sociais de apreciar, adorar, prezar. ( ) A exposição constante em redes sociais provoca autocensura, sob pena de delações dos lapsos. A ordem correta, de cima para baixo, é\nV – F – F – V.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "af5a321848a6401454f62bf783cde3992545c04259214e04140ee419cf3b400a",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere ao emprego da pontuação, considere as afirmativas a seguir: I. Em “A possibilidade de ser conhecido nunca foi tão acessível como agora, e os usuários anônimos que cada dia dedicam mais tempo a ser observados...” (1º parágrafo), utiliza-se a vírgula para separar orações com sujeitos distintos. II. Em “Parte de nossa identidade – especialmente na puberdade e na adolescência – é configurada pela relação com nossos pares.” (2º parágrafo), empregam-se travessões para transcrever discurso alheio. III. Em “As novas tecnologias nos oferecem a possibilidade de desenhar um novo eu, o digital, que podemos idealizar e controlar: escolhemos o que mostrar, que imagem dar.” (2º parágrafo), inserem-se dois pontos para incluir explicação que amplia a ideia exposta na sentença. IV. Em “Precisamos de seguidores. O verdadeiro valor do ‘curtir’ é confirmar que nossas ações são observadas e avaliadas positivamente.” (2º parágrafo), as aspas estão destacando termo coloquial/informal. V. Em “Cada nova curtida reforça um comportamento que nos leva a repeti-la; precisamos de mais e mais e mais...” (3º parágrafo), emprega-se o ponto e vírgula para separar orações com estrutura paralela. Estão corretas apenas as afirmativas I, II e III.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II, III e V."
+    },
+    {
+     "letra": "C",
+     "texto": "II, IV e V."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "fd9d8afed53b2dbf1813ab2708b66eb0c821c2018f8438518dacc4fabf8a0bd3",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com base nas convenções próprias do registro formal escrito, leia as afirmações a seguir, marcando (V), para as verdadeiras, e (F), para as falsas. ( ) Em “...os usuários anônimos que cada dia dedicam mais tempo a ser observados, admirados e valorizados já se contam aos milhões.” (1º parágrafo), a presença do “se” sinaliza caso de indeterminação do sujeito, tornando imprópria a flexão do verbo que o segue. ( ) Em “Mas a criação e a manutenção dessa aparência tem um preço...” (2º parágrafo), o verbo destacado está flexionado adequadamente, uma vez que o sujeito é constituído por um único núcleo. ( ) Em “Para que nossa imagem digital corresponda ao que desejamos ser, só se tem de fazer isso...” (3º parágrafo), o emprego do pronome em destaque corresponde a um adequado recurso de coesão referencial. ( ) Em “...tendem a estabelecer regras sobre as coisas cujo conteúdo mais ‘curtimos’.” (6º parágrafo), o pronome relativo destacado é compatível com a estrutura frasal empregada, dada a relação de posse entre os termos “conteúdo” e “as coisas”. A ordem correta, de cima para baixo, é\nV – V – V – F.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – F – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "1b034714dc03ef75b77204f0de3a544ce2ab689c5607a98387e22ec09da777ee",
+   "cargos": [
+    "Analista de Tecnologia da Informação (prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmações feitas sobre a palavra destacada nas frases a seguir. I. Em “...de acordo com a forma como nos sentimos conosco...” (2° parágrafo), a palavra destacada funciona como um pronome relativo, podendo ser substituída por “pela qual”. II. Em “E isso acaba funcionando como uma droga.” (2° parágrafo), a palavra destacada é uma conjunção adverbial conformativa e pode ser substituída por “conforme”. III. Em “Como gerenciar e controlar esse vício?” (6° parágrafo), a palavra em estaque possui função adverbial de modo. Está(ão) correta(s) apenas a(s) afirmativa(s) I e II.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III."
+    },
+    {
+     "letra": "D",
+     "texto": "LEGISLAÇÃO"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação",
+     "certame": "prova-analista-de-tecnologia-da-informacao-if-sul-rio-grandense-2019"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "79a59c5838f950ea6ebde17b9238521ba938344e4218a8d9ca187e8e0ca339cd",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 01 a 07. Progresso, enfim Em atraso nas grandes reformas da Previdência Social e do sistema de impostos, o Brasil tem obtido avanços em uma agenda que, tomada em seu conjunto, mostra-se igualmente essencial – a da melhora do ambiente de negócios. Trata-se de objetivos tão diferentes quanto facilitar a criação de empresas, reduzir o custo de licenças ou ampliar o acesso ao crédito. Grande parte dessas providências não depende de votações no Congresso, mas sim do combate persistente a empecilhos burocráticos e ineficiências do setor público. A boa notícia é que o país subiu 16 posições no mais conhecido ranking dessa modalidade, divulgado a cada ano pelo Banco Mundial. A má é que a 109a colocação, num total de 190 nações consideradas, permanece vergonhosa. O progresso ocorreu, basicamente, em quatro indicadores – fornecimento de energia elétrica, prazo para abertura de empresa com registro eletrônico, acesso à informação de crédito e certificação eletrônica de origem para importações. Pela primeira vez em 16 anos de publicação do relatório, o desempenho brasileiro se destacou na América Latina. Os países mais bem posicionados da região, casos de México (54o lugar), Chile (56o) e Colômbia (65o), apresentaram pouca ou nenhuma melhora. Numa perspectiva mais ampla, o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. A edição mais recente do ranking catalogou número recorde de 314 reformas realizadas em 128 economias desenvolvidas e emergentes no período 2017/2018. Fica claro, no documento, que o maior atraso relativo do Brasil se dá no pagamento de impostos, dados a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo. Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking. O caminho óbvio a seguir nesse caso é uma reforma ambiciosa, que racionalize essa modalidade de taxação. Mesmo que não seja possível abrir mão de receitas, a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. (Editorial, Folha de S.Paulo, 06.11.2018. Adaptado)",
+   "enunciado": "As informações do editorial indicam que o Brasil",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conseguiu um tímido desempenho no ambiente de negócios, que só não foi melhor porque muitas providências estavam atreladas a votações no Congresso."
+    },
+    {
+     "letra": "B",
+     "texto": "obteve um progresso considerável no ranking do Banco Mundial, o que fez o país aproximar-se de seus vizinhos com bom desempenho na América Latina."
+    },
+    {
+     "letra": "C",
+     "texto": "contrariou o ambiente de negócios que vem se desenhando na maior parte do mundo, pois, assim como outros países da América Latina, não apresentou nenhuma melhora."
+    },
+    {
+     "letra": "D",
+     "texto": "manteve uma colocação desonrosa no ranking do Banco Mundial, considerando-se que no país não foram registradas reformas que melhorassem seu desempenho."
+    },
+    {
+     "letra": "E",
+     "texto": "está em uma colocação vexatória no ranking do Banco Mundial, apesar de o país ter subido 16 posições e se destacado na América Latina pelo seu desempenho."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "0edd5290597124b2670d054ef745a7eb4d4f14df55daa736875e730290fd36ad",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 01 a 07. Progresso, enfim Em atraso nas grandes reformas da Previdência Social e do sistema de impostos, o Brasil tem obtido avanços em uma agenda que, tomada em seu conjunto, mostra-se igualmente essencial – a da melhora do ambiente de negócios. Trata-se de objetivos tão diferentes quanto facilitar a criação de empresas, reduzir o custo de licenças ou ampliar o acesso ao crédito. Grande parte dessas providências não depende de votações no Congresso, mas sim do combate persistente a empecilhos burocráticos e ineficiências do setor público. A boa notícia é que o país subiu 16 posições no mais conhecido ranking dessa modalidade, divulgado a cada ano pelo Banco Mundial. A má é que a 109a colocação, num total de 190 nações consideradas, permanece vergonhosa. O progresso ocorreu, basicamente, em quatro indicadores – fornecimento de energia elétrica, prazo para abertura de empresa com registro eletrônico, acesso à informação de crédito e certificação eletrônica de origem para importações. Pela primeira vez em 16 anos de publicação do relatório, o desempenho brasileiro se destacou na América Latina. Os países mais bem posicionados da região, casos de México (54o lugar), Chile (56o) e Colômbia (65o), apresentaram pouca ou nenhuma melhora. Numa perspectiva mais ampla, o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. A edição mais recente do ranking catalogou número recorde de 314 reformas realizadas em 128 economias desenvolvidas e emergentes no período 2017/2018. Fica claro, no documento, que o maior atraso relativo do Brasil se dá no pagamento de impostos, dados a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo. Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking. O caminho óbvio a seguir nesse caso é uma reforma ambiciosa, que racionalize essa modalidade de taxação. Mesmo que não seja possível abrir mão de receitas, a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. (Editorial, Folha de S.Paulo, 06.11.2018. Adaptado)",
+   "enunciado": "Considere as passagens: • \u0007... combate persistente a empecilhos burocráticos e ineficiências do setor público. (2o parágrafo) • \u0007Numa perspectiva mais ampla, o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. (6o parágrafo) • \u0007... dados a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo. (7o parágrafo) Conforme o contexto em que ocorrem, as expressões em destaque significam, correta e respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "intermitente; justo; grupo restrito; que têm efeitos."
+    },
+    {
+     "letra": "B",
+     "texto": "fortuito; amistoso; conjunto ordenado; que se refletem."
+    },
+    {
+     "letra": "C",
+     "texto": "continuado; favorável; mistura confusa; que recaem."
+    },
+    {
+     "letra": "D",
+     "texto": "ocasional; sentimental; ajuntamento incoerente; que amenizam."
+    },
+    {
+     "letra": "E",
+     "texto": "frequente; harmonioso; compilação minuciosa; que se revertem."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 2,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "260d81fa4cb0e8e2942ba4030a78eae3dbb6647340e4d053aa0c8e499634cd93",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 01 a 07. Progresso, enfim Em atraso nas grandes reformas da Previdência Social e do sistema de impostos, o Brasil tem obtido avanços em uma agenda que, tomada em seu conjunto, mostra-se igualmente essencial – a da melhora do ambiente de negócios. Trata-se de objetivos tão diferentes quanto facilitar a criação de empresas, reduzir o custo de licenças ou ampliar o acesso ao crédito. Grande parte dessas providências não depende de votações no Congresso, mas sim do combate persistente a empecilhos burocráticos e ineficiências do setor público. A boa notícia é que o país subiu 16 posições no mais conhecido ranking dessa modalidade, divulgado a cada ano pelo Banco Mundial. A má é que a 109a colocação, num total de 190 nações consideradas, permanece vergonhosa. O progresso ocorreu, basicamente, em quatro indicadores – fornecimento de energia elétrica, prazo para abertura de empresa com registro eletrônico, acesso à informação de crédito e certificação eletrônica de origem para importações. Pela primeira vez em 16 anos de publicação do relatório, o desempenho brasileiro se destacou na América Latina. Os países mais bem posicionados da região, casos de México (54o lugar), Chile (56o) e Colômbia (65o), apresentaram pouca ou nenhuma melhora. Numa perspectiva mais ampla, o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. A edição mais recente do ranking catalogou número recorde de 314 reformas realizadas em 128 economias desenvolvidas e emergentes no período 2017/2018. Fica claro, no documento, que o maior atraso relativo do Brasil se dá no pagamento de impostos, dados a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo. Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking. O caminho óbvio a seguir nesse caso é uma reforma ambiciosa, que racionalize essa modalidade de taxação. Mesmo que não seja possível abrir mão de receitas, a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. (Editorial, Folha de S.Paulo, 06.11.2018. Adaptado)",
+   "enunciado": "Mantendo-se o sentido original e em conformidade com a norma-padrão, a frase final do texto – Mesmo que não seja possível abrir mão de receitas, a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. – está corretamente reescrita em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Por mais que não se possa dispensar receitas, uma decorrência natural da simplificação seria ganhos substanciais em eficiência ao setor produtivo."
+    },
+    {
+     "letra": "B",
+     "texto": "Conquanto seja impossível desistir de receitas, já haveria ganhos substanciais em eficiência ao setor produtivo com a simplificação."
+    },
+    {
+     "letra": "C",
+     "texto": "Como não é possível dispensar receitas, é com a simplificação que se trará ganhos substanciais em eficiência ao setor produtivo."
+    },
+    {
+     "letra": "D",
+     "texto": "Enquanto não for possível limitar receitas, a simplificação já trará ganhos substanciais em eficiência ao setor produtivo."
+    },
+    {
+     "letra": "E",
+     "texto": "Não obstante a impossibilidade de abandonar receitas, já ocorreria ganhos substanciais em eficiência no setor produtivo, se houvesse a simplificação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 3,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "f580dccb1317e4a3596f9ae24164991cb74bcf0e52adc4334a12eb5f106eaeaf",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa em que as formas destacadas expressam, correta e respectivamente, ideia de progressão e de hipótese.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "... o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. / ... a simplificação já traria ganhos substanciais em eficiência ao setor produtivo."
+    },
+    {
+     "letra": "B",
+     "texto": "O caminho óbvio a seguir nesse caso é uma reforma ambiciosa... / Os países mais bem posicionados da região [...] apresentaram pouca ou nenhuma melhora."
+    },
+    {
+     "letra": "C",
+     "texto": "... o Brasil tem obtido avanços em uma agenda que... / Trata-se de objetivos tão diferentes quanto facilitar a criação de empresas..."
+    },
+    {
+     "letra": "D",
+     "texto": "O progresso ocorreu, basicamente, em quatro indicadores... / ... o maior atraso relativo do Brasil se dá no pagamento de impostos..."
+    },
+    {
+     "letra": "E",
+     "texto": "Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking. / Grande parte dessas providências não depende de votações no Congresso..."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "4cdc2992221473ac0b5d0b1680bafcf67a3a0aa790c02eef91bdc257c5b4d66a",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Há termo empregado em sentido figurado na passagem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "... mostra-se igualmente essencial – a da melhora do ambiente de negócios."
+    },
+    {
+     "letra": "B",
+     "texto": "A edição mais recente do ranking catalogou número recorde de 314 reformas..."
+    },
+    {
+     "letra": "C",
+     "texto": "... o maior atraso relativo do Brasil se dá no pagamento de impostos..."
+    },
+    {
+     "letra": "D",
+     "texto": "Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking."
+    },
+    {
+     "letra": "E",
+     "texto": "... a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. 4 MPSP1701/002-AnTécCientífico-Contador"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 5,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "43374c28ba9bca86c191d0d0d778c8208a492d91269a995d082615607498b7a7",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 01 a 07. Progresso, enfim Em atraso nas grandes reformas da Previdência Social e do sistema de impostos, o Brasil tem obtido avanços em uma agenda que, tomada em seu conjunto, mostra-se igualmente essencial – a da melhora do ambiente de negócios. Trata-se de objetivos tão diferentes quanto facilitar a criação de empresas, reduzir o custo de licenças ou ampliar o acesso ao crédito. Grande parte dessas providências não depende de votações no Congresso, mas sim do combate persistente a empecilhos burocráticos e ineficiências do setor público. A boa notícia é que o país subiu 16 posições no mais conhecido ranking dessa modalidade, divulgado a cada ano pelo Banco Mundial. A má é que a 109a colocação, num total de 190 nações consideradas, permanece vergonhosa. O progresso ocorreu, basicamente, em quatro indicadores – fornecimento de energia elétrica, prazo para abertura de empresa com registro eletrônico, acesso à informação de crédito e certificação eletrônica de origem para importações. Pela primeira vez em 16 anos de publicação do relatório, o desempenho brasileiro se destacou na América Latina. Os países mais bem posicionados da região, casos de México (54o lugar), Chile (56o) e Colômbia (65o), apresentaram pouca ou nenhuma melhora. Numa perspectiva mais ampla, o ambiente de negócios vai se tornando mais amigável na maior parte do mundo. A edição mais recente do ranking catalogou número recorde de 314 reformas realizadas em 128 economias desenvolvidas e emergentes no período 2017/2018. Fica claro, no documento, que o maior atraso relativo do Brasil se dá no pagamento de impostos, dados a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo. Nesse quesito em particular, o país ocupa um trágico 184o lugar no ranking. O caminho óbvio a seguir nesse caso é uma reforma ambiciosa, que racionalize essa modalidade de taxação. Mesmo que não seja possível abrir mão de receitas, a simplificação já traria ganhos substanciais em eficiência ao setor produtivo. (Editorial, Folha de S.Paulo, 06.11.2018. Adaptado)",
+   "enunciado": "Assinale a alternativa em que a reescrita de passagem do texto está correta quanto à norma-padrão de pontuação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Brasil, segundo a boa notícia, subiu 16 posições no ranking do Banco Mundial; se bem que, ainda está na 109a colocação, num total de 190 nações consideradas."
+    },
+    {
+     "letra": "B",
+     "texto": "Quanto ao pagamento de impostos em particular, o Brasil, conforme o documento do Banco Mundial, ocupa o 184o lugar no ranking, que abrange 190 nações."
+    },
+    {
+     "letra": "C",
+     "texto": "México, Chile e Colômbia, apresentaram pouca ou nenhuma melhora mas são os países mais bem posicionados da América Latina."
+    },
+    {
+     "letra": "D",
+     "texto": "Considerando-se: a carga elevada e o emaranhado de regras dos tributos incidentes sobre o consumo; o ranking do Banco Mundial deixa claro, que o maior atraso relativo do Brasil se dá no pagamento de impostos."
+    },
+    {
+     "letra": "E",
+     "texto": "O progresso brasileiro ocorreu, em quatro indicadores; fornecimento de energia elétrica, prazo para abertura de empresa com registro eletrônico, acesso à informação de crédito e certificação eletrônica de origem para importações."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 6,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "57330344628e89214dd2139eb85eb14de43fec27ef82ccc91da607fc3948b3dc",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta quanto à colocação pronominal, de acordo com a norma-padrão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se vê, pelos dados do ranking do Banco Mundial, que o Brasil destacou-se basicamente em quatro indicadores."
+    },
+    {
+     "letra": "B",
+     "texto": "O ambiente de negócios atualmente tem tornado- -se mais amigável, o que vê-se pelas reformas realizadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Ainda que se tenha destacado o desempenho do Brasil no relatório do Banco Mundial, sabe-se que o país precisa avançar nos negócios."
+    },
+    {
+     "letra": "D",
+     "texto": "Deve racionalizar-se quanto aos pagamentos de impostos para que não condenem-se os países a um retrocesso econômico."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando analisa-se o ranking do Banco Mundial, se constata que alguns países da América Latina apresentaram pouca ou nenhuma melhora."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "6fe573840a563256274b40029387551215848ce3add3222a6c978b9231005d4c",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Muitas das vezes, os investidores vão à procura de opiniões que corroborem sua, quando o que deviam era procurar, sobretudo, opiniões contrárias. Quando encontram opiniões que divergem sua, os investidores tendem a descredibilizá-las ou a lê-las na diagonal, processo exatamente oposto que ocorre quando descobrem opiniões coincidentes deles, que leem com muita atenção, veneração, quase que procurando um reforço positivo que lhes dê o empurrão que faltava para validar a sua posição. (www.jornaldenegocios.pt. Adaptado) Em conformidade com a norma-padrão, as lacunas do enunciado devem ser preenchidas, respectivamente, com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na ... à ... à ... às"
+    },
+    {
+     "letra": "B",
+     "texto": "com a ... da ... a ... à"
+    },
+    {
+     "letra": "C",
+     "texto": "na ... com a ... o ... das"
+    },
+    {
+     "letra": "D",
+     "texto": "a ... da ... ao ... com as"
+    },
+    {
+     "letra": "E",
+     "texto": "com a ... com a ... com o ... com as"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "5c2acafe71ef53bb4990c853405696d214181f56c3b724a5302daecce55403a8",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 09 e 10. É muito comum o brasileiro sofrer com o acento grave, sinal que serve para indicar crase, ou seja, a fusão de “a + a”. Ele é apenas um sinalzinho com inclinação à esquerda, tem seus encantos, porém deixa muita gente boa em situação delicada. Quando alguém me pergunta como faz para aprender a “crasear”, digo para começar pelo avesso: primeiro aprenda a não colocar o acento em lugar proibido. Há certas construções em que ele não cabe, pois falta metade: um dos “a + a” não comparece. Por exemplo, o artigo definido feminino “a” não pode ser usado em determinadas situações, o que, por exclusão, nos leva ao raciocínio de que o “a” da construção é apenas a preposição “a”. (Dica do professor João Bolognesi, texto editado por Talita Abrantes. Em: https://exame.abril.com.br)",
+   "enunciado": "Analisando as informações textuais, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o uso do sinal grave para indicar a crase, que gera dúvidas até para bons conhecedores da língua, ocorre em um contexto marcado pela presença obrigatória de preposição e artigo definido."
+    },
+    {
+     "letra": "B",
+     "texto": "o conhecimento para usar ou não o acento grave, que indica a crase, está mais relacionado à percepção subjetiva dos encantos desse sinal do que à própria sintaxe da língua."
+    },
+    {
+     "letra": "C",
+     "texto": "o emprego do sinal grave decorre de um aprendizado pelo avesso, ou seja, que ocorre quando se aprendem as situações em que há a presença obrigatória de artigo definido e preposição."
+    },
+    {
+     "letra": "D",
+     "texto": "o fato de muitas pessoas com bons conhecimentos da língua ficarem constrangidas em algumas situações devido ao mau emprego do sinal grave tem feito com que ele seja abolido."
+    },
+    {
+     "letra": "E",
+     "texto": "a utilização do sinal grave é marcada por determinadas construções reguladas pelos encantos do sinal, e isso comprova que, em mais da metade dos usos, esse acento é facultativo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "0bbb3bb152cc78238ad239e0bb6e0f64c3ca5f860862de7656b5cf215d1dd792",
+   "cargos": [
+    "Analista Técnico (prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 09 e 10. É muito comum o brasileiro sofrer com o acento grave, sinal que serve para indicar crase, ou seja, a fusão de “a + a”. Ele é apenas um sinalzinho com inclinação à esquerda, tem seus encantos, porém deixa muita gente boa em situação delicada. Quando alguém me pergunta como faz para aprender a “crasear”, digo para começar pelo avesso: primeiro aprenda a não colocar o acento em lugar proibido. Há certas construções em que ele não cabe, pois falta metade: um dos “a + a” não comparece. Por exemplo, o artigo definido feminino “a” não pode ser usado em determinadas situações, o que, por exclusão, nos leva ao raciocínio de que o “a” da construção é apenas a preposição “a”. (Dica do professor João Bolognesi, texto editado por Talita Abrantes. Em: https://exame.abril.com.br)",
+   "enunciado": "Considere o trecho final do texto: Por exemplo, o artigo definido feminino “a” não pode ser usado em determinadas situações, o que, por exclusão, nos leva ao raciocínio de que o “a” da construção é apenas a preposição “a”. Assinale a alternativa em que a primeira frase confirma e a segunda frase nega o contido na passagem final do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quando cheguei à repartição, percebi que ali foram feitas algumas mudanças. / A nova funcionária foi encaminhada à direção do setor."
+    },
+    {
+     "letra": "B",
+     "texto": "Durante a reunião do departamento, lemos, com atenção, a ata da anterior. / Emprestei o livro importado a quem não deveria."
+    },
+    {
+     "letra": "C",
+     "texto": "Oferecemos a todos os participantes do evento um exemplar do livro. / Na reunião, eles se referiram a essa nova lei."
+    },
+    {
+     "letra": "D",
+     "texto": "Analisando a documentação, conclui-se que está tudo em ordem. / Pedimos atenção à nova legislação do condomínio."
+    },
+    {
+     "letra": "E",
+     "texto": "Encontrei o autor a cujo livro nos referimos na última bienal. / A foto do acidente à qual tive acesso me deixou chocada."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://www.estudegratis.com.br/images/provas/prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico",
+     "certame": "prova-analista-tecnico-contabilidade-e-financas-mpe-sp-2019"
+    }
+   ]
+  }
+ ]
+}
