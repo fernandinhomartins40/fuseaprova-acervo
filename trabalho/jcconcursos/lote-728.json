@@ -1,0 +1,1965 @@
+{
+ "lote": "lote-728",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf": {
+   "cargo": "Agente Especializado Analista de Sistemas",
+   "ano": 2013,
+   "orgao": "Ministério Público",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf": {
+   "cargo": "Agente Técnico Desenvolvedor Web Designer",
+   "ano": 2013,
+   "orgao": "Ministério Público",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf": {
+   "cargo": "Agente Técnico Desenvolvedor Web Designer",
+   "ano": 2013,
+   "orgao": "Ministério Público",
+   "banca": "Vunesp"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e68a0acc888b9b3a7673d80d98c8b68d43062d0bc448b527af8873bd2ea24361",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O arquivo de Shell Script roda.sh foi criado utilizando um editor de texto no sistema operacional Linux. Para que o arquivo roda.sh possa ser visível e executado apenas pelo proprietário, as permissões do arquivo devem ser alteradas, utilizando o comando chmod, para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "006"
+    },
+    {
+     "letra": "B",
+     "texto": "007"
+    },
+    {
+     "letra": "C",
+     "texto": "400"
+    },
+    {
+     "letra": "D",
+     "texto": "600"
+    },
+    {
+     "letra": "E",
+     "texto": "700"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "dccb33c8fa021df2d6c25140695fe165cb914e09b68fede9fc96b84bb0339d88",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema operacional Linux permite a operação em diferentes runlevels que definem o modo como o sistema será executado. Normalmente o sistema operacional opera no modo multiusuário. Entretanto, quando se deseja fazer a manutenção do sistema, é adequada a operação no modo usuário único, escolhendo o runlevel de número:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0"
+    },
+    {
+     "letra": "B",
+     "texto": "1"
+    },
+    {
+     "letra": "C",
+     "texto": "2"
+    },
+    {
+     "letra": "D",
+     "texto": "4"
+    },
+    {
+     "letra": "E",
+     "texto": "6"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "75e8d5b9b1af2088d2f21b20a342669ae5321f5d701b1269b9c6aef4cae89f3c",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a execução de um aplicativo em um terminal do tipo texto do sistema operacional Linux. Para transportar a execução do aplicativo para segundo plano, pode-se utilizar o comando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bg"
+    },
+    {
+     "letra": "B",
+     "texto": "ps"
+    },
+    {
+     "letra": "C",
+     "texto": "dd"
+    },
+    {
+     "letra": "D",
+     "texto": "jobs"
+    },
+    {
+     "letra": "E",
+     "texto": "exec MPES1301/007-AgEsp-AnSistemas-Tarde"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "b1002ef74270fd4e2cd39fae62cdfa180535361a2409a03f31acdca0cce524cf",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um sistema com arquitetura de três camadas, a camada de apresentação tem a função de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementar as funcionalidades do sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "manter permanentemente os dados para os usuários."
+    },
+    {
+     "letra": "C",
+     "texto": "realizar a interação com o usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "receber as requisições da camada de negócios."
+    },
+    {
+     "letra": "E",
+     "texto": "receber as requisições da camada de dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "802177ceff838fa60592d8c490852362508f11316ba06fe794e0b27d147c319c",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Todos os serviços da internet são disponibilizados utilizando o modelo Cliente/Servidor. Por exemplo, no serviço de FTP (transferência de arquivos) implementado em um sistema operacional Unix, a função de servidor é fornecida pelo ftp",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "server."
+    },
+    {
+     "letra": "B",
+     "texto": "socket."
+    },
+    {
+     "letra": "C",
+     "texto": "service."
+    },
+    {
+     "letra": "D",
+     "texto": "daemon."
+    },
+    {
+     "letra": "E",
+     "texto": "resolver."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "f1527c9801a7c18641b96ba3d045ba912c54ea49e4bb31610b2c321cedc82380",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma classe da UML 2.0, um atributo teve sua multiplicidade declarada como [1..*]. Isso significa que esse atributo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode não ter nenhum valor."
+    },
+    {
+     "letra": "B",
+     "texto": "pode ter um ou mais valores."
+    },
+    {
+     "letra": "C",
+     "texto": "tem pelo menos um valor não definido."
+    },
+    {
+     "letra": "D",
+     "texto": "tem pelo menos dois valores."
+    },
+    {
+     "letra": "E",
+     "texto": "tem, no máximo, dois valores. 12 MPES1301/007-AgEsp-AnSistemas-Tarde"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 58,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "57ba8a24addb8425529649c7b434b20b19c2f004a7a6d841ad2da97bb92e112f",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando se diz que um domínio de um atributo de uma tabela de um banco de dados relacional é indivisível, equivale a dizer que esse domínio é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aninhado."
+    },
+    {
+     "letra": "B",
+     "texto": "atômico."
+    },
+    {
+     "letra": "C",
+     "texto": "comutativo."
+    },
+    {
+     "letra": "D",
+     "texto": "distribuído."
+    },
+    {
+     "letra": "E",
+     "texto": "transitivo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "85de1285e03309ded87750aecf37a3702a06918f8bbc19dd7b7fc3e28f6054b6",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere um conjunto de entidades S e um conjunto de relacionamentos R. Diz-se que a participação de S em R é total se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cada entidade de S participa em pelo menos 2 relacionamentos de R."
+    },
+    {
+     "letra": "B",
+     "texto": "cada entidade de S participa em um número par de relacionamentos de R."
+    },
+    {
+     "letra": "C",
+     "texto": "não forem permitidos valores nulos nos atributos de S."
+    },
+    {
+     "letra": "D",
+     "texto": "não houver atributos do tipo BLOB ou CLOB em S."
+    },
+    {
+     "letra": "E",
+     "texto": "todas as entidades de S tiverem participação, no mínimo, em um relacionamento de R."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 61,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "aa12b8159e70f066ac5b5d773890e7ef9ed980ff9db508767e350ad50f52c614",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um banco de dados distribuído em que todos os locais utilizam o mesmo sistema gerenciador de bancos de dados é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ad-hoc."
+    },
+    {
+     "letra": "B",
+     "texto": "ajustado."
+    },
+    {
+     "letra": "C",
+     "texto": "homogêneo."
+    },
+    {
+     "letra": "D",
+     "texto": "monitorado."
+    },
+    {
+     "letra": "E",
+     "texto": "transparente."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 62,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "779f533d7bfbffe87a10ee818d0ed31eba09977cb89c3e274591bb01b7e9b1f6",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comando do SQL para criar uma tabela de nome ‘Convenio’, com os atributos ‘ID’, ‘Nome’ e ‘Tipo’, sendo ’ID’ o atributo chave, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CREATE TAB Convenio (ID, Nome, Tipo : Integer PK, Char (30) Char (15));"
+    },
+    {
+     "letra": "B",
+     "texto": "CREATE TAB Convenio (ID Integer PK, Nome, Tipo Char (30,15));"
+    },
+    {
+     "letra": "C",
+     "texto": "CREATE TAB Convenio (PRIMARY KEY ID Integer, Nome Char(30) NPK, Tipo Char (15) NPK);"
+    },
+    {
+     "letra": "D",
+     "texto": "CREATE TABLE Convenio (ID Integer PRIMARY KEY, Nome Char (30), Tipo Char 15));"
+    },
+    {
+     "letra": "E",
+     "texto": "CREATE TABLE Convenio (1. ID Integer PK, 2. Nome Char (30) AND\n3. Tipo Char (15));"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7186c26a2f5e3b8685e1229207375c5f31b27d7d2e35a7b53b1cc569c80e46f7",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o controle de concorrência em bancos de dados relacionais, um bloqueio do tipo compartilhado de uma transação T sobre um item K indica que a transação T",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ler e alterar o valor de K."
+    },
+    {
+     "letra": "B",
+     "texto": "pode ler o valor de K, mas não alterar seu valor."
+    },
+    {
+     "letra": "C",
+     "texto": "pode alterar o valor de K, sem poder ler seu valor."
+    },
+    {
+     "letra": "D",
+     "texto": "não pode ler nem alterar o valor de K."
+    },
+    {
+     "letra": "E",
+     "texto": "impede outras transações de lerem o valor de K."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "3f4e859ad1697ca284aa53f00e6084ba6aa8c5366d9e7a75c314ea710380ce62",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando da realização de consultas no sistema gerenciador de bancos de dados Oracle 11g, os objetos que podem ser utilizados em uma consulta, na cláusula FROM, são",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas tabelas."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas tabelas e visões materializadas."
+    },
+    {
+     "letra": "C",
+     "texto": "clusters e chaves."
+    },
+    {
+     "letra": "D",
+     "texto": "restrições e visões."
+    },
+    {
+     "letra": "E",
+     "texto": "tabelas, visões e visões materializadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 65,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "474132339c4fcb62bcce4dd64cc75d592effebd73f0a11e39268555e0cc569da",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema gerenciador de bancos de dados Oracle 11g, uma coluna de uma tabela que não consome espaço de armazenamento em disco e tem seus valores calculados com base em expressões ou funções definidas pelo usuário, sob demanda de consultas, é chamada de coluna",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "virtual."
+    },
+    {
+     "letra": "B",
+     "texto": "parcial."
+    },
+    {
+     "letra": "C",
+     "texto": "imaginária."
+    },
+    {
+     "letra": "D",
+     "texto": "incompleta."
+    },
+    {
+     "letra": "E",
+     "texto": "transparente."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "489ce83e37f6b354c1ea15474c89fab4ba18fbb28777c09a45aebf8b1a95043e",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o modelo de desenvolvimento incremental de software, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a fase de testes de cada incremento tem duração máxima de 3 dias."
+    },
+    {
+     "letra": "B",
+     "texto": "não há necessidade de qualquer especificação de requisitos para esse tipo de modelo de desenvolvimento."
+    },
+    {
+     "letra": "C",
+     "texto": "não são aceitas revisões de requisitos para o incremento em desenvolvimento, mas apenas para incrementos posteriores."
+    },
+    {
+     "letra": "D",
+     "texto": "não se aplica para projetos com duração prevista superior a 6 meses."
+    },
+    {
+     "letra": "E",
+     "texto": "suporta, no máximo, um total de 5 incrementos para cada novo projeto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "6081e153192f1396e6644ab548efcd9c60495385f967367ee4ad6ac424328da5",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das métricas utilizadas no desenvolvimento de software é denominada fan-out, que representa o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "número de instruções de desvio incondicional do módulo sob medição."
+    },
+    {
+     "letra": "B",
+     "texto": "número de linhas de código do módulo sob medição."
+    },
+    {
+     "letra": "C",
+     "texto": "número de módulos acionados pelo módulo sob medição."
+    },
+    {
+     "letra": "D",
+     "texto": "tempo máximo de execução do módulo sob medição."
+    },
+    {
+     "letra": "E",
+     "texto": "tempo médio de execução do módulo sob medição."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 68,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "18055824361f31c293680c6184ebef3d46a72d5fbb08d63467709ae990f244cb",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Há os fatores de qualidade de McCall, que visam avaliar a qualidade do software. Um desses fatores visa medir o esforço necessário para, dentre outras atividades, aprender a operar o sistema. Esse fator é a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "correção."
+    },
+    {
+     "letra": "B",
+     "texto": "eficiência."
+    },
+    {
+     "letra": "C",
+     "texto": "portabilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "reutilização."
+    },
+    {
+     "letra": "E",
+     "texto": "usabilidade. MPES1301/007-AgEsp-AnSistemas-Tarde"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 69,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "a4b1cf0fd52ae56d274717aa6168c08b5900933f751213640a390a3908e9c4c8",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": "Leia m e n a  0 x  0 Para i de 2 até m, passo 2, faça [ x  x + i Para j de 3 até n, faça [ x  x + j a  a + 1 ] ] Imprima x",
+   "enunciado": "Suponha que, para o algoritmo apresentado, os valores lidos para m e n tenham sido, respectivamente, 8 e 5. Assinale a alternativa que apresenta o valor de x impresso ao final do programa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20"
+    },
+    {
+     "letra": "B",
+     "texto": "36"
+    },
+    {
+     "letra": "C",
+     "texto": "48"
+    },
+    {
+     "letra": "D",
+     "texto": "68"
+    },
+    {
+     "letra": "E",
+     "texto": "100 14 MPES1301/007-AgEsp-AnSistemas-Tarde"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 71,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "79221eaa5bc69514775d6d7957fddfc0254c757bac06f0a0d289f8387a86a80e",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para o mesmo algoritmo, caso os valores lidos para m e n tenham sido, respectivamente, 10 e 6, o valor de a ao término da execução do programa será:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12"
+    },
+    {
+     "letra": "B",
+     "texto": "20"
+    },
+    {
+     "letra": "C",
+     "texto": "24"
+    },
+    {
+     "letra": "D",
+     "texto": "32"
+    },
+    {
+     "letra": "E",
+     "texto": "40"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "32c7896e71d08c99b925f9b23e51d869de997813a4e359e402530705703f1d27",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando se chama uma subrotina e se utiliza a passagem de parâmetro por valor, é passado para a subrotina",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o tipo da variável."
+    },
+    {
+     "letra": "B",
+     "texto": "o tamanho da variável."
+    },
+    {
+     "letra": "C",
+     "texto": "o endereço da variável."
+    },
+    {
+     "letra": "D",
+     "texto": "uma cópia do valor da variável."
+    },
+    {
+     "letra": "E",
+     "texto": "uma cópia do endereço da variável."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 73,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "e8ceea1120c2565b6c26273e9d7f098149d3c428153e5ba2c900299aa64ef67a",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A modularização de um sistema de software permite decompor um sistema em subsistemas menores. A esse respeito, considere as possíveis vantagens dessa prática.\n1. \u0007Permite a reutilização de subsistemas em outras aplicações desenvolvidas.\n2. \u0007Possibilita o desenvolvimento dos subsistemas em paralelo.\n3. \u0007Ajuda a manter a coesão de cada subsistema.\n4. \u0007Ajuda a diminuir o acoplamento geral entre cada subsistema. De uma forma geral, no desenvolvimento de software, são de fato vantagens da modularização:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 e 2, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "3 e 4, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "1, 3 e 4, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "2, 3 e 4, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 74,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "3fd189f1a3acb7bdc3230a299b5006aa278c616810be53170aefcece8c6e05ec",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma estrutura de dados do tipo Pilha, apresentada a seguir. Stack Pointer (SP)  44 32 15 10 ... Base da pilha (BP) A partir desse estado da pilha e supondo que, inicialmente, as variáveis x, y e z contenham, respectivamente, os valores 40, 50 e 60, foram realizadas as seguintes operações sobre a pilha: PUSH z PUSH y PUSH x POP y POP z POP x Após a realização dessas operações, os valores finais de x, y e z são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "40, 50 e 60."
+    },
+    {
+     "letra": "B",
+     "texto": "40, 60 e 50."
+    },
+    {
+     "letra": "C",
+     "texto": "50, 40 e 60."
+    },
+    {
+     "letra": "D",
+     "texto": "60, 40 e 50."
+    },
+    {
+     "letra": "E",
+     "texto": "60, 50 e 40."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 75,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b51c3993a3deb5f167694183f9d7e90c700666a3f468ce371b059c6776f10bba",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a estrutura de dados do tipo Lista Encadeada, em que os elementos são alocados na memória à medida que são inseridos na lista, e removidos à medida que são dela retirados. Em um dado momento, essa lista possui 5 elementos (E1, E2, E3, E4 e E5), de forma que E1 aponta para E2, E2 aponta para E3, E3 aponta para E4 e E4 aponta para E5. Deseja-se retirar o elemento E3 dessa lista. Com base nas informações apresentadas, assinale a alternativa que apresenta as ações necessárias para realizar essa operação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "E2 passa a apontar para E3; Libera-se E2."
+    },
+    {
+     "letra": "B",
+     "texto": "E2 passa a apontar para E4; Libera-se E3."
+    },
+    {
+     "letra": "C",
+     "texto": "E3 passa a apontar para E2; Libera-se E3."
+    },
+    {
+     "letra": "D",
+     "texto": "E4 passa a apontar para E2; Libera-se E4."
+    },
+    {
+     "letra": "E",
+     "texto": "E4 passa a apontar para E3; Libera-se E4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "3c5b950a4e0ddf1dfb6ee72bde4e1156007f31bd57e3e436733d39f881000ce8",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na linguagem Java, os tipos primitivos são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "char, boolean, byte, short, int, long, float e double."
+    },
+    {
+     "letra": "B",
+     "texto": "char, bool, int, byte, short, uint, long, float e double."
+    },
+    {
+     "letra": "C",
+     "texto": "char, integer, double e float."
+    },
+    {
+     "letra": "D",
+     "texto": "char, int, longint, float e double."
+    },
+    {
+     "letra": "E",
+     "texto": "integer, char, boolean e bigdecimal."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "6d3f8a2ff8204919300b9dfd6220707be7ba872945e08f4347c6f74590e097cb",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na plataforma Java EE (J2EE), em comparação com os Servlets, a criação de Java Server Pages (JSP) facilita o desenvolvimento de páginas web, pois",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sua execução é mais rápida devido ao código não precisar ser compilado antes de ser executado."
+    },
+    {
+     "letra": "B",
+     "texto": "permite que o código Java seja depurado diretamente pelo navegador."
+    },
+    {
+     "letra": "C",
+     "texto": "permite que o conteúdo estático seja escrito sem a necessidade de utilizar código Java."
+    },
+    {
+     "letra": "D",
+     "texto": "evita que a página produza erros em tempo de execução."
+    },
+    {
+     "letra": "E",
+     "texto": "o código Java pode ser executado diretamente pelo navegador por meio do JavaScript, sem a necessidade de um servidor web."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 78,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "a13801155b78d974536bd6c304b4d1385cf7bdbd48555284e39474a0ef3adc07",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a página JSP apresentada a seguir: <html> <body> <% for (int i=1; i<10; i++) { %> <%= i++ %> <% if (i % 4 == 0){ %> pi <% } %> <% } %> </body> </html> Ao ser executada, essa página produz na tela do navegador o resultado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0 2 4 6 8"
+    },
+    {
+     "letra": "B",
+     "texto": "1 2 3 pi 5 6 7 pi 9"
+    },
+    {
+     "letra": "C",
+     "texto": "1 2 3 4 pi 5 6 7 8 pi 9"
+    },
+    {
+     "letra": "D",
+     "texto": "1 3 pi 5 7 pi 9"
+    },
+    {
+     "letra": "E",
+     "texto": "2 4 pi 6 8 pi 10"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 79,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "d20511f4934e1b4ed1d354cfef74aa9e68341b8769c4b3fb6a92f6370f4c9bdb",
+   "cargos": [
+    "Agente Especializado Analista de Sistemas (vunesp-28016)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A especificação do servidor de aplicação do Java EE (J2EE) possui diversas implementações disponíveis na internet. Dentre essas implementações, podem ser citadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IIS, Apache, TomEE e GlassFish."
+    },
+    {
+     "letra": "B",
+     "texto": "TomEE, Apache, Jetty e Tornado."
+    },
+    {
+     "letra": "C",
+     "texto": "Zeus, Tomcat, JBoss AS e Apache."
+    },
+    {
+     "letra": "D",
+     "texto": "WebSphere AS, IIS, Tomcat e JBoss AS."
+    },
+    {
+     "letra": "E",
+     "texto": "GlassFish, TomEE, WebSphere AS e JBoss AS. MPES1301/007-AgEsp-AnSistemas-Tarde"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28016.pdf",
+     "numero": 80,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Especializado Analista de Sistemas",
+     "certame": "vunesp-28016"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a1517d03428c8bcaed98fc7d42c746164b395577b1b278b168d4dca4de7e13b5",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Leia a charge. (www.chargeonline.com.br) Na charge, o efeito de humor decorre de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma relação de oposição entre os termos “médico” e “Cuba”."
+    },
+    {
+     "letra": "B",
+     "texto": "uma resposta sem sentido sobre o que foi perguntado."
+    },
+    {
+     "letra": "C",
+     "texto": "um termo empregado em sentido figurado: “Cuba”."
+    },
+    {
+     "letra": "D",
+     "texto": "um trocadilho com os termos “Cuba” e “incubadora”."
+    },
+    {
+     "letra": "E",
+     "texto": "um termo fora do contexto da conversa: “incubadora”. MPES1301/015-AgTéc-DesWebDesign-Tarde"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-vunesp-30585-agente-tecnico-desenvolvedor-web-designer-30585-pdf-q11.png"
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "0ed6e00babae9294a0f9fd8b761bd9ddbd727094465179f2a06e4da860f2ef16",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 12 a 15. Barreira da língua A barreira da língua e dos regionalismos parece um mero detalhe em meio a tantas outras questões mais sérias já levantadas, como a falta de remédios, de equipes e de infraestrutura, mas não é. Como é possível estabelecer uma relação médico-paciente, um diagnóstico correto, se o médico não compreende o paciente e vice-versa? Sim, essa dificuldade já existe no Brasil mesmo com médicos e pacientes falando português, mas ela só tende a piorar com o “portunhol” que se vislumbra pela frente. O ministro da Saúde já disse que isso não será problema, que é mais fácil treinar um médico em português do que ficar esperando sete ou oito anos até um médico brasileiro ser formado. Experiências internacionais, porém, mostram que não é tão fácil assim. Na Alemanha, mesmo com a exigência da proficiência na língua, um estudo constatou atraso de diagnósticos pelo fato de o médico estrangeiro não conseguir entender direito os sintomas de pacientes. Além disso, há queixa dos profissionais alemães, que se sentem sobrecarregados por terem de atuar como intérpretes dos colegas de fora. Nada contra a vinda dos estrangeiros, desde que estejam aptos para o trabalho. Tenho dúvidas, porém, se três semanas de treinamento, como aventou o ministro, é tempo suficiente para isso. (Cláudia Collucci, Barreira da língua. Folha de S.Paulo, 03.07.2013. Adaptado)",
+   "enunciado": "Ao citar a experiência da Alemanha, a autora pretende",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "minimizar problemáticas advindas de eventuais contratempos de comunicação dos estrangeiros."
+    },
+    {
+     "letra": "B",
+     "texto": "mostrar que a barreira linguística, problema em outros países, inexiste no Brasil."
+    },
+    {
+     "letra": "C",
+     "texto": "ironizar as considerações do ministro e enfatizar a importância dos médicos estrangeiros."
+    },
+    {
+     "letra": "D",
+     "texto": "justificar a relevância da perspectiva do ministro da Saúde sobre os direitos da população."
+    },
+    {
+     "letra": "E",
+     "texto": "relativizar o ponto de vista do ministro da Saúde sobre a questão do domínio da língua. 4 MPES1301/015-AgTéc-DesWebDesign-Tarde w"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "61db76e245e81e467cf9b5fec438a47170161e3b20d06a87ec6d2e44c1951bb4",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O diagrama a seguir apresenta três conjuntos, A, B e C, assim como suas respectivas intersecções. Todas as regiões do diagrama estão numeradas e possuem elementos. A região I possui 5 elementos, a região II possui 10 elementos, a região III possui 15 elementos, a região IV possui 20 elementos, a região V possui 25 elementos, a região VI possui 30 elementos e a região VII possui 35 elementos. O número de elementos de C, que não são elementos de A, supera o número de elementos de A, que não são elementos de B, em uma quantidade igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "25."
+    },
+    {
+     "letra": "B",
+     "texto": "20."
+    },
+    {
+     "letra": "C",
+     "texto": "15."
+    },
+    {
+     "letra": "D",
+     "texto": "10."
+    },
+    {
+     "letra": "E",
+     "texto": "5. MPES1301/015-AgTéc-DesWebDesign-Tarde w"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "56110363ca9477be4e4de2c83605abaed911234732ced25ef4572b32ea59595c",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Cada figura da sequência a seguir é formada por um pentágono e uma circunferência. Giros de 90 graus no sentido horário formam o padrão de alteração do pentágono. A circunferência sempre está localizada sobre um dos vértices do pentágono e muda de um vértice para outro, sem pular nenhum vértice, e seguindo orientação anti-horária, em relação ao pentágono. Dessa maneira, a 19.ª figura da sequência é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    },
+    {
+     "letra": "E",
+     "texto": "6 MPES1301/015-AgTéc-DesWebDesign-Tarde w"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "9101a221f1a8f246fe60ff5b6a596f1045cd20ad8e26ccedb99d2fa3c224fc8a",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": "R A S C U N H O Raciocínio Lógico",
+   "enunciado": "Assinale a alternativa correta a respeito das ações constitucionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São gratuitas as ações de habeas corpus e o mandado de segurança, e, na forma da lei, os atos necessários ao exercício da cidadania."
+    },
+    {
+     "letra": "B",
+     "texto": "No ajuizamento do habeas data, salvo comprovada má- -fé, o autor ficará isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "C",
+     "texto": "O mandado de segurança coletivo pode ser impetrado por qualquer partido político ou associação, desde que legalmente constituídos e em funcionamento há pelo menos um ano."
+    },
+    {
+     "letra": "D",
+     "texto": "É cabível o mandado de segurança para a proteção de direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "E",
+     "texto": "Qualquer pessoa, física ou jurídica, é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural. MPES1301/015-AgTéc-DesWebDesign-Tarde"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2d355da7b077537079991d458bd5770132f8afcfd68b393a82d42cca759ef213",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o disposto na Carta Magna brasileira a respeito da Ordem Social, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, segundo diretrizes deste, mediante contrato de direito privado ou convênio, tendo preferência as entidades que já recebam subsídios governamentais."
+    },
+    {
+     "letra": "B",
+     "texto": "A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, bem como a coleta, processamento e transfusão de sangue e seus derivados, devendo a comercialização ser disciplinada por lei federal, exclusivamente, para fins científicos."
+    },
+    {
+     "letra": "C",
+     "texto": "A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far- -se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais."
+    },
+    {
+     "letra": "D",
+     "texto": "É obrigatório aos Estados e ao Distrito Federal vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica."
+    },
+    {
+     "letra": "E",
+     "texto": "São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos assentamentos de colonos e aquelas tradicionalmente ocupadas pelos índios. 8 MPES1301/015-AgTéc-DesWebDesign-Tarde w"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "fcfbbc4229ac5aaec4790808fceea886e6ca6ef42037f4daf2f37b54a6cfc642",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A assunção de obrigação, sem autorização orçamentária, com fornecedores para pagamento a posteriori de bens ou serviços, de acordo com a Lei de Responsabilidade Fiscal, é vedada e equipara-se a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "refinanciamento da dívida."
+    },
+    {
+     "letra": "B",
+     "texto": "restos a pagar."
+    },
+    {
+     "letra": "C",
+     "texto": "operação de crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "dívida pública consolidada."
+    },
+    {
+     "letra": "E",
+     "texto": "dívida pública mobiliária. MPES1301/015-AgTéc-DesWebDesign-Tarde"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "5588f6cdeec7f6e9fd2dcf584a95ced19f358290a54efc006c6f0090f14747cf",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Free Software Foundation apresenta quatro tipos de liberdades para os usuários que um dado software deve atender, para que ele possa ser considerado como livre. Uma dessas liberdades é a de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "comercializar livremente o software, mesmo que essa atividade gere lucro."
+    },
+    {
+     "letra": "B",
+     "texto": "estudar o código-fonte do software para fins acadêmicos sem, contudo, efetuar qualquer modificação."
+    },
+    {
+     "letra": "C",
+     "texto": "modificar o programa e distribuir estas modificações, de modo que toda a comunidade se beneficie."
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar o software apenas em benefício próprio, sem poder redistribuí-lo a terceiros."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizar o software apenas para finalidades que não visem lucro."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "fdfd40d509e6288773ceb56518dc6822ff87f87d788a18be450d068b2b75a358",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um dos preceitos básicos da democracia que norteiam a concepção das ferramentas do governo eletrônico envolve a capacidade de um governo responder às demandas da população. Esse preceito é denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atendibilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "ouvidoria."
+    },
+    {
+     "letra": "C",
+     "texto": "prestação de contas."
+    },
+    {
+     "letra": "D",
+     "texto": "responsividade."
+    },
+    {
+     "letra": "E",
+     "texto": "transparência."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "8814d2e412934733585c5aa1f00ef14ee9371d9a8a2cff0d537d0ad02a788bbe",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma página HTML, a declaração de tipo de documento <!DOCTYPE> deve ser a primeira instrução presente na página, antes mesmo da tag <html>. A função dessa declaração é de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indicar que o documento possui código JavaScript associado a ele."
+    },
+    {
+     "letra": "B",
+     "texto": "informar ao navegador em qual versão do HTML a página foi escrita."
+    },
+    {
+     "letra": "C",
+     "texto": "permitir que as imagens sejam carregadas completamente antes de a página HTML ser exibida na tela do navegador."
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que o navegador verifique se possui os complementos necessários para carregar a página, como o Flash e o Java."
+    },
+    {
+     "letra": "E",
+     "texto": "indicar a URL alternativa caso o documento seja acessado por um dispositivo móvel, como um smartphone. 10 MPES1301/015-AgTéc-DesWebDesign-Tarde w"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "7a54ed14ee11b1a0b687caebb909a2369f54d0f7a922c92f41aad86fdeaefdc5",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o código da página HTML a seguir: <!DOCTYPE html> <html> <head> <meta charset=\"UTF-8\"> <title />Olá </head> <body> Olá mundo! </body> </html> Esse código possui um erro de sintaxe e, por essa razão, não atende aos testes de validação. O erro se encontra na",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "instrução <!DOCTYPE>, pois faltam atributos associados a este elemento."
+    },
+    {
+     "letra": "B",
+     "texto": "ordenação dos elementos dentro da tag <head>, pois o título deve ser o primeiro elemento."
+    },
+    {
+     "letra": "C",
+     "texto": "codificação selecionada para a página, pois não é adequada para o conteúdo que possui."
+    },
+    {
+     "letra": "D",
+     "texto": "tag <meta>, pois não informa um valor para o atributo “http-equiv”."
+    },
+    {
+     "letra": "E",
+     "texto": "tag <title>, pois não possui uma tag de fechamento adequada."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "d0f15a114d261eb95e4c1cf8ea183f00451fef8cc080ea227a08be337ec3c2e9",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os testes Acid são uma série de testes criados pelo Web Standards Project para analisar os navegadores web. A disponibilização desses testes teve um forte impacto no desenvolvimento dos navegadores, sendo que, atualmente, grande parte deles já obtém a pontuação máxima. O objetivo desses testes foi de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "analisar a aderência dos navegadores aos padrões web."
+    },
+    {
+     "letra": "B",
+     "texto": "produzir um ranking dos navegadores mais rápidos."
+    },
+    {
+     "letra": "C",
+     "texto": "investigar o consumo de memória dos navegadores."
+    },
+    {
+     "letra": "D",
+     "texto": "analisar o suporte e a compatibilidade dos navegadores para o Flash e o Java."
+    },
+    {
+     "letra": "E",
+     "texto": "validar o suporte aos recursos do jQuery."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "dff8112a3cbe03f23ed7443da2f0bc66cce8bb1349c93ce5638159bb10641b0e",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na marcação HTML, a tag <map> tem a função de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mapear campos com seus respectivos valores em um formulário web."
+    },
+    {
+     "letra": "B",
+     "texto": "determinar a ordem de apresentação dos elementos de uma página."
+    },
+    {
+     "letra": "C",
+     "texto": "definir áreas clicáveis em uma imagem."
+    },
+    {
+     "letra": "D",
+     "texto": "exibir um mapa com as coordenadas geográficas do usuário."
+    },
+    {
+     "letra": "E",
+     "texto": "produzir o mapa do site de acordo com os links entre as páginas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b1832875c230ce71a33bbd487ae7bc25981f754005a2ca7ea4967d7d28a1d636",
+   "cargos": [
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-28027)",
+    "Agente Técnico Desenvolvedor Web Designer (vunesp-30585)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Embora ainda exista suporte dos navegadores, diversas tags foram depreciadas no HTML5. Algumas das tags depreciadas são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<style>, <script>, <link> e <map>."
+    },
+    {
+     "letra": "B",
+     "texto": "<b>, <i>, <strong> e <small>."
+    },
+    {
+     "letra": "C",
+     "texto": "<noframes>, <frameset>, <font> e <center>."
+    },
+    {
+     "letra": "D",
+     "texto": "<sub>, <sup>, <pre> e <small>."
+    },
+    {
+     "letra": "E",
+     "texto": "<table>, <th>, <tr> e <td>."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/30585.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-30585"
+    },
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2013/28027.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Técnico Desenvolvedor Web Designer",
+     "certame": "vunesp-28027"
+    }
+   ]
+  }
+ ]
+}
