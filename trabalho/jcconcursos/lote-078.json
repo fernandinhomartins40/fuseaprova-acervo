@@ -1,0 +1,1831 @@
+{
+ "lote": "lote-078",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf": {
+   "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+   "ano": 2015,
+   "orgao": "Ministério Público",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf": {
+   "cargo": "Analista de Sistemas Desenvolvedor",
+   "ano": 2015,
+   "orgao": "Ministério Público",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a1298c2ed29e48f9f69e63b4bf0d5eb0498057db4909af74a8027f483709d5c1",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que todos os números de processo tenham 20 dígitos na tabela Envolvimento. Dos 20 dígitos, 2 caracteres do número dos processos representam o número do Tribunal. Por exemplo, no processo de número 78654310020118150675 o número do Tribunal é 15.\n\nAo ser executada uma instrução SQL, foram exibidos os seguintes dados:\n\ncpfEnvolvido Tribunal tipo_envolvimento 128.249.039-14 26 Acusador 158.245.067-12 15 Acusador\n\nA instrução digitada foi:\n\nSELECT cpfEnvolvido,  I\n\nTribunal, tipo_envolvimento FROM Envolvimento WHERE tipo_envolvimento='Acusador';\n\nA lacuna I é preenchida corretamente por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SUBSTRING(numeroProcesso, 14,2)"
+    },
+    {
+     "letra": "B",
+     "texto": "SUBSTR(numeroProcesso, 15,2, ‘LEFT’)"
+    },
+    {
+     "letra": "C",
+     "texto": "SUBSTR(numeroProcesso, 15,2)"
+    },
+    {
+     "letra": "D",
+     "texto": "SUBSTRING(numeroProcesso, 4,2, ‘RIGHT’)"
+    },
+    {
+     "letra": "E",
+     "texto": "SUBSTR(numeroProcesso, 14,2)"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "fac7dfb8acec973a9c0e572c667e583a95229b0c1b2e42bf54caca6d6eef38ec",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a instrução SQL abaixo.\n\nSELECT cpfEnvolvido, numeroProcesso FROM Envolvimento WHERE tipo_envolvimento = ( SELECT tipo_envolvimento FROM Envolvimento WHERE tipo_envolvimento ='acusador' );\n\nAo executá-la no Oracle ou MySQL,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "serão exibidos o CPF e o número do processo apenas dos registros cujo conteúdo do campo tipo_envolvimento possui o valor acusador."
+    },
+    {
+     "letra": "B",
+     "texto": "ocorrerá um erro, pois a subconsulta retornará mais de uma linha."
+    },
+    {
+     "letra": "C",
+     "texto": "para que não ocorra erro, o sinal de igual (=) deverá ser trocado pela palavra ANY."
+    },
+    {
+     "letra": "D",
+     "texto": "serão exibidos todos os dados dos registros cujo conteúdo do campo tipo_envolvimento possui o valor acusador."
+    },
+    {
+     "letra": "E",
+     "texto": "ocorrerá um erro, pois não é possível utilizar o resultado de uma instrução SELECT como parâmetro de comparação da cláusula WHERE de outra instrução SELECT."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "280b98d287c4fc7e99e18dfb1beb97c978da08c0a91c5796889ca5044155b2ff",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Banco de Dados Oracle deseja conceder ao usuário Pedro permissão de acesso à sua tabela Processo com privilégio para consultar dados e inserir linhas na tabela, além de permitir que o usuário Pedro conceda esses privilégios a outros usuários. A instrução utilizada pelo Administrador de Banco de Dados, para isso, foi",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "GRANT select, insert ON Processo TO Pedro;"
+    },
+    {
+     "letra": "B",
+     "texto": "GRANT select, insert ON Processo TO Pedro GRANT CASCADE;"
+    },
+    {
+     "letra": "C",
+     "texto": "ROLE select, insert ON Processo TO Pedro WITH GRANT CASCADE;"
+    },
+    {
+     "letra": "D",
+     "texto": "GRANT select, insert ON Processo TO Pedro WITH GRANT OPTION;"
+    },
+    {
+     "letra": "E",
+     "texto": "GRANT select, insert ON Processo TO Pedro CONSTRAINT autoriza GRANT CASCADE;"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "a7bc9c859d9ec860dbcb52aacca62544d1f4ba3b911726d8b526a66b9624d6aa",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Banco de Dados deseja obter o número de dias entre as datas '2014-11-21' e '2015-01-16' e exibir esse resultado com o rótulo de coluna dias. A instrução que deve ser utilizada no Oracle 10g e no PostgreSQL 8 são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT to_date('2015-01-16') - to_date('2014-11-21') AS dias FROM sys.dual; SELECT date('2015-01-16') - date('2014-11-21') AS dias;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT to_date('2015-01-16') - to_date('2014-11-21') AS dias FROM sys.dual; SELECT get_date('2015-01-16') - get_date('2014-11-21') AS dias;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT date('2015-01-16') - date('2014-11-21') AS dias FROM date.sys; SELECT date('2015-01-16') - date('2014-11-21') AS dias;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT to_date('2015-01-16') - to_date('2014-11-21') AS dias FROM sys.dual; SELECT subtract_date('2015-01-16' - '2014-11-21') AS dias;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT date('2015-01-16') - date('2014-11-21') AS dias FROM sys.dual; SELECT get_date('2015-01-16') – get_date('2014-11-21') AS dias;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 38,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8293afb52279759b6b441227daf03d376cff71a8b749a1cc9116851ddaa5ba87",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere os itens a seguir:\n\nI. Uma instrução DML (DELETE, INSERT ou UPDATE).\n\nII. Uma instrução DDL (CREATE, ALTER ou DROP).\n\nIII. Uma instrução DTL (COMMIT, ROLLBACK ou REVOKE).\n\nIV. Uma operação em banco de dados como SERVERERROR, LOGON, LOGOFF, STARTUP ou SHUTDOWN.\n\nNo Oracle, é possível gravar triggers que são acionados sempre que ocorre no banco de dados as operações descritas APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "9ff08eb6132aafc0d29d474e87cc2e1cbc3c51be2b256dcb6953b1e0b4c76b40",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para controlar a lógica de transações no Oracle utilizam-se as instruções COMMIT e ROLLBACK. Sobre a instrução COMMIT é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Antes de executar um COMMIT, o usuário não pode revisar o resultado das operações de manipulações de dados por meio de consultas às tabelas."
+    },
+    {
+     "letra": "B",
+     "texto": "Após executar um COMMIT, o estado anterior dos dados é perdido permanentemente e todos os usuários com permissão adequada poderão exibir os resultados das transações realizadas antes do COMMIT."
+    },
+    {
+     "letra": "C",
+     "texto": "Antes de um COMMIT ser executado, outros usuários poderão exibir os resultados das operações de manipulação de dados feitas pelo usuário atual."
+    },
+    {
+     "letra": "D",
+     "texto": "Após executar um COMMIT, as linhas afetadas são bloqueadas e não estarão disponíveis para outros usuários executarem novas alterações nos dados."
+    },
+    {
+     "letra": "E",
+     "texto": "Antes de executar um COMMIT, as linhas afetadas pelas alterações feitas nos dados pelo usuário atual estarão liberadas, de forma que outros usuários possam alterar os dados destas linhas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "50cad573547639cf10703fde432faaf70f5b2a094709d1e514b770da228f73a9",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Oracle, uma função é um bloco PL/SQL nomeado que retorna um valor. A função a seguir, calcula um imposto sobre o salário com base em uma alíquota fixa simples de 27%.\n\nCREATE OR REPLACE FUNCTION imposto(valor IN NUMBER) RETURN NUMBER IS BEGIN RETURN (valor * 0.27); END imposto; /\n\nConsidere a existência de um ambiente Oracle com SQL*Plus em condições ideais, com banco de dados, tabelas, campos e valores existentes. Considere também que, nos casos necessários, foi executado o comando SET SERVEROUTPUT ON antes das instruções abaixo.\n\nI. SELECT nome, salario, imposto(salario) FROM Funcionario WHERE idDepartamento = 5;\n\nII. EXECUTE dbms_output.put_line(imposto(10000));\n\nIII. VARIABLE salario NUMBER; EXECUTE :salario := imposto(10000);\n\nIV. DECLARE imp NUMBER; BEGIN imp = imposto(10000); DBMS_OUTPUT.PUT('O imposto é: '|| imp); END;\n\nPara chamar a função imposto, está correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II e IV."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "99f9a92640036ca82dee3e5deb9904488fa8bf4fabc72e63a820f1781ccf1570",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para realizar o trabalho de modelagem semântica de um banco de dados, um Analista pode aplicar diagramas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fluxo de Dados e a linguagem de projetos TAXIS."
+    },
+    {
+     "letra": "B",
+     "texto": "Casos de Uso da UML e Modelo Relacional Ampliado RM/T."
+    },
+    {
+     "letra": "C",
+     "texto": "Estados da UML e Diagramas Hierárquicos Estruturados."
+    },
+    {
+     "letra": "D",
+     "texto": "Tempo da UML e SDM-Software Design Method."
+    },
+    {
+     "letra": "E",
+     "texto": "Classes da UML e Diagramas de Entidade-Relacionamento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "ed952e30acee5af9c71da9bad77fdc6f19e1ad1e4bbc10e9aa102a45c53adb47",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o modelo Entidade-Relacionamento abaixo.\n\nNome CPF Passageiro (1,1) (1,1) Possui Reserva (0,n) Dependentes Data realização da reserva Nome Idade Data programada do voo Origem Destino Hora programada do voo\n\nÉ correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Relacionamento Possui entre Dependentes e Passageiro irá gerar uma tabela do banco de dados, quando da implementação física."
+    },
+    {
+     "letra": "B",
+     "texto": "a Identificação do Voo e o CPF do Passageiro irão compor a chave primária da tabela Assentos, a qual será criada quando da implementação física do modelo descrito."
+    },
+    {
+     "letra": "C",
+     "texto": "a Relação Reserva irá gerar uma tabela independente no banco de dados físico, contendo como parte dos atributos os que são chave primária nas entidades associadas."
+    },
+    {
+     "letra": "D",
+     "texto": "o registro de Dependentes poderá ser feito na tabela respectiva do banco de dados físico, mesmo se não houver qualquer registro em Passageiro."
+    },
+    {
+     "letra": "E",
+     "texto": "voo e Passageiro são Entidades Fracas que só receberão registros nas tabelas físicas do banco de dados se ocorrerem Reservas de Assentos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "d7b6ed684f1176e06a08cb8af17c5e276ebbe13d8babbefa2dd57253edd0ae71",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista precisa criar as estruturas de tabelas usando um Sistema Gerenciador de Bancos de Dados (SGBD), com base em um Diagrama Entidade-Relacionamento e um Modelo Relacional Ampliado RM/T. Durante o seu trabalho ele deverá criar uma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tabela para cada Relacionamento apontado no Diagrama Entidade-Relacionamento."
+    },
+    {
+     "letra": "B",
+     "texto": "tabela com todos os atributos representados no Diagrama Entidade-Relacionamento."
+    },
+    {
+     "letra": "C",
+     "texto": "tabela para cada tupla representada no Modelo Relacional Ampliado RM/T."
+    },
+    {
+     "letra": "D",
+     "texto": "tabela para cada Entidade do Diagrama Entidade-Relacionamento."
+    },
+    {
+     "letra": "E",
+     "texto": "chave primária de tabela para cada atributo de cada tupla representada no Modelo Relacional Ampliado RM/T."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "fb3e7e10e93d8b2fa749316e1593e41957bf8d349867b467f6eeb212f649860c",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A aplicação de ferramentas conceituais para descrição de dados, relacionamento entre os dados e semântica dos dados, sem detalhar aspectos de implementação de sistemas é conhecida como modelagem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "física, baseada em objetos e registros."
+    },
+    {
+     "letra": "B",
+     "texto": "lógica baseada em eventos e frames."
+    },
+    {
+     "letra": "C",
+     "texto": "lógica baseada em hierarquia e frames."
+    },
+    {
+     "letra": "D",
+     "texto": "física, baseada em hierarquia e frames."
+    },
+    {
+     "letra": "E",
+     "texto": "lógica baseada em objetos e registros. 14 MPPBD-Anal.Minist.-Administrador Banco Dados-C03 Telefone Identificação Quantidade (0,n) Assentos (0,n) Hora realização da reserva Possui Identificação do avião (1,1) Voo Número do voo"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1c095e10ce64d623545351434e7d4d3feed0d9ac363a4b1bf711602f751902fe",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma empresa, os dados dos seus bancos de dados de sistemas de informação são salvos em cópias de segurança, através de procedimentos formais de backup, testes e restauração, porém não existe um acordo temporal para o retorno destes dados em caso de incidente (crise ou desastre). As informações se tornam acessíveis no momento que for possível. Essa situação de proteção de dados é classificada como de nível:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Inexistente."
+    },
+    {
+     "letra": "B",
+     "texto": "Continuidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Contingência."
+    },
+    {
+     "letra": "D",
+     "texto": "Disponibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Tolerante a falhas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "bf1409d24e8318d4e9980fc559aa297631e24a2b042204fd7e9476156eed9dcc",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Banco de Dados precisa rastrear as ações de usuários que implicaram em alterações de registros nas tabelas dos bancos de um sistema, alterações essas feitas via SQL sem usarem as funcionalidades do próprio sistema. Para registrar e depois poder avaliar esses acessos, o Administrador de Banco de Dados deve",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementar log de auditoria, o qual deve ter política de limpeza ou truncamento para evitar o consumo de áreas de tabelas e espaço físico de discos de armazenamento de dados a um nível que degrade os sistemas de aplicação que acessam o banco."
+    },
+    {
+     "letra": "B",
+     "texto": "não desativar o log de auditoria, que é um mecanismo automático, ativado assim que o banco de dados é instalado e que registra as alterações em todas as tabelas do sistema sem necessidade de configuração pelo Administrador de Banco de Dados."
+    },
+    {
+     "letra": "C",
+     "texto": "ativar a replicação de tabelas que irá gerar uma cópia das alterações feitas sobre as tabelas em uma tabela auxiliar, a qual pode ser usada nas análises do Administrador de Bancos de Dados quanto a origem dos acessos."
+    },
+    {
+     "letra": "D",
+     "texto": "não desativar a replicação de tabelas que funciona automaticamente, assim que instalado o banco de dados e que irá gerar uma cópia das alterações feitas sobre as tabelas em uma tabela auxiliar, a qual pode ser usada nas análises do Administrador de Bancos de Dados quanto a origem dos acessos."
+    },
+    {
+     "letra": "E",
+     "texto": "não desativar as réplicas de tabelas e log de auditoria de tabelas que são automaticamente estabelecidas quando da instalação do banco de dados e irão permitir ao Administrador de Banco de Dados as análises quanto a origem dos acessos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "4756d3eb2c992fd2b41fa0425e25a0013ae3cd981b91ce82c1e89df31dc49feb",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista está procedendo uma atualização do Linux para a versão do Kernel 4.0. É correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ele deve reiniciar obrigatoriamente o sistema para completar qualquer instalação de atualização de versão do Linux, utilizando o comando # restart."
+    },
+    {
+     "letra": "B",
+     "texto": "ele pode reiniciar opcionalmente o sistema para completar a instalação de atualização de versão do Linux, executando # reboot."
+    },
+    {
+     "letra": "C",
+     "texto": "caso queira remover o sistema antigo antes de instalar o Kernel 4.0, o analista deve executar o comando $ sudo update-grub na linha de comando do sistema operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "para baixar a versão 4.0 do Kernel do Linux, o analista deve executar o comando # cd $HOME/atualiza_kernel."
+    },
+    {
+     "letra": "E",
+     "texto": "será necessário executar o comando $sudo apt-get remove linux-headers-4.0* linux-image-4.0* para concluir a instalação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "daabf98a67fe1d8321d0a683121f72744f61ea67a5a4e498e47de867fd44822f",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um processo de Data Mining em um banco de dados, foram considerados dois atributos de clientes de uma organização: diploma (grau de instrução) e renda. Com base nestes atributos o Administrador de BD criou as regras:\n\nPara toda pessoa P, P.diploma=doutor and P.renda > 275.000,00  P.crédito = excelente\n\nPara toda pessoa P, P.diploma=bacharel or (P.renda > 75.000,00 and P.renda <120.000,00)  P.crédito = bom\n\nConsiderando as técnicas de Data Mining, é correto afirmar que as regras acima",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são exemplos de regras de associação baseadas em confiança, em que o antecedente é verdadeiro quando o consequente é verdadeiro, visando, por exemplo, oferecer gratuitamente cartões de crédito aos elegíveis."
+    },
+    {
+     "letra": "B",
+     "texto": "são exemplos de regras de classificação obtidas do processo de primeiro encontrar conjuntos de itens com suporte suficiente chamados conjuntos de itens confiáveis, visando, por exemplo, oferecer crédito aos elegíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "buscam classificar os clientes objetivando, por exemplo, atender a uma solicitação de cartão de crédito, com base em seu nível de merecimento de crédito."
+    },
+    {
+     "letra": "D",
+     "texto": "buscam classificar os clientes com base na técnica de recall, que utiliza como medida a fração de tempo em que o classificador dá a classificação correta, visando, por exemplo, a concessão de empréstimo."
+    },
+    {
+     "letra": "E",
+     "texto": "são regras de associação que utilizam a técnica de especificidade, que contabiliza quantas vezes a previsão positiva está correta, visando, por exemplo, a concessão de empréstimo."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ef719e8f5d3a09fd4d0ce26b93609f4fa6e7a1b880f5846c35dafdac999d789e",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os dados a serem armazenados em um Data Warehouse devem ser transformados e limpos antes de serem carregados. Considere a situação em que várias listas de endereços, coletadas de várias origens, tenham endereços duplicados que precisam ser eliminados durante a unificação dessas listas. Esta operação é denominada",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "householding."
+    },
+    {
+     "letra": "B",
+     "texto": "drill-down."
+    },
+    {
+     "letra": "C",
+     "texto": "OLAP."
+    },
+    {
+     "letra": "D",
+     "texto": "limpeza orientada à coluna."
+    },
+    {
+     "letra": "E",
+     "texto": "merge-purge."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 50,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "bcde81cfcab33f20b3609915b49b84c6ee62d81036b42a3e591f15de50159813",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Banco de Dados optou pela replicação do Banco de Dados (BD) na forma mestre-escravo visando aumentar o desempenho de leitura para a camada de BD de uma aplicação web. Uma vantagem desta solução é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A aplicação que acessa o BD deve ter um mecanismo para determinar para qual nodo de Banco de Dados ele deve enviar atualizações e requisições de leitura. Isso confere agilidade ao processo de leitura."
+    },
+    {
+     "letra": "B",
+     "texto": "Como as atualizações nos escravos são sempre síncronas, então não existem chances de que os conteúdos das leituras fiquem desatualizados."
+    },
+    {
+     "letra": "C",
+     "texto": "Se um dos mestres falhar, nenhuma atualização poderá ser executada no Banco de Dados até que seu conteúdo seja corrigido. Não existe um failover embutido em caso de falha nos nodos mestres."
+    },
+    {
+     "letra": "D",
+     "texto": "Melhora o desempenho de leitura no Banco de Dados distribuindo as leituras pelos nodos escravos e pelos nodos mestres."
+    },
+    {
+     "letra": "E",
+     "texto": "Pode melhorar o desempenho de gravação utilizando o mestre exclusivamente para atualizações, pois ele não consome tempo para servir requisições de leitura, que podem ser distribuídas pelos escravos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "3653ec9624c51adae660de62add1210d33973af6d825048097a3ae0744150f32",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": "Atenção: Considere as tabelas abaixo para responder às questões de números 52 a 54.\n\nConsidere que um Banco de Dados possui as seguintes tabelas:\n\nTabela Proc_Cidades\n\nNome_Cidade Data_Proc Processos João Pessoa 05-Jan-2014 1500 Campina Grande 07-Jan-2014 250 João Pessoa 08-Jan-2014 300 Santa Rita 08-Jan-2014 700\n\nTabela Proc_Datas\n\nData_Proc Processos 07-Jan-2014 250 10-Jan-2014 535 11-Jan-2014 320 12-Jan-2014 750\n\nTabela Geografia\n\nRegiao Nome_Cidade Mata João Pessoa Agreste Campina Grande Borborema Monteiro Mata Santa Rita",
+   "enunciado": "A instrução SQL capaz de listar todas as diferentes datas em que foram registrados processos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT Data_Proc FROM Proc_Cidades UNION SELECT Data_Proc FROM Proc_Datas;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT Data_Proc FROM Proc_Cidades HAVING Data_Proc FROM Proc_Datas;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT Data_Proc FROM Proc_Cidades AND * FROM Proc_Datas;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT Data_Proc FROM Proc_Datas GROUP BY Data_Proc FROM Proc_Cidades;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT Data_Proc FROM Proc_Cidades UNION ALL SELECT Proc_Datas FROM Data_Proc;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "874fb9f2e9f81f81a3b04c91f38ec7f8b81e8ac5f4ec09b04c5d31a41c01aa4a",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A instrução SQL a seguir:\n\nSELECT SUM(Processos) FROM Proc_Cidades WHERE EXISTS (SELECT * FROM Geografia WHERE Regiao = 'Mata');\n\nresulta em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1800."
+    },
+    {
+     "letra": "B",
+     "texto": "2050."
+    },
+    {
+     "letra": "C",
+     "texto": "Não retorna nada."
+    },
+    {
+     "letra": "D",
+     "texto": "2750."
+    },
+    {
+     "letra": "E",
+     "texto": "2500."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "6f386f38244c0d99ce4fc90d3ee934fe068e64b040644555c397c9fe40374ea7",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a instrução SQL abaixo.\n\nSELECT A1.Regiao REGIÃO_PB, SUM(A2.Processos) PROCESSOS_PB FROM Geografia A1, Proc_Cidades A2 WHERE A1.Nome_Cidade = A2.Nome_Cidade GROUP BY A1.Regiao;\n\nÉ correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sem ALIAS a primeira linha seria: SELECT Geografia.Regiao REGIÃO_PB, SUM(Proc_Cidades.Nome_Cidade) PROCESSOS_PB que é muito mais adequada, pois os ALIAS de tabelas tornam toda a instrução SQL muito mais complicada de se compreender."
+    },
+    {
+     "letra": "B",
+     "texto": "Para obter as informações da quantidade de processos por região, foi necessário combinar as informações das duas tabelas, que estão ligadas pelo campo comum Nome_Cidade, através de um JOIN."
+    },
+    {
+     "letra": "C",
+     "texto": "Na linha com a instrução WHERE é que a condição de união é especificada. Neste caso, deseja-se garantir que o conteúdo de Regiao na tabela Geografia corresponda ao da tabela Proc_Cidades e a maneira de o fazer é defini-las de forma igual."
+    },
+    {
+     "letra": "D",
+     "texto": "A instrução WHERE é essencial para garantir a obtenção da União Cartesiana, que produz um resultado com todas as 15 combinações possíveis das duas tabelas."
+    },
+    {
+     "letra": "E",
+     "texto": "Para obter as informações sobre as cidades e os seus processos separadas por região, foi necessário combinar as informações das duas tabelas, que estão ligadas através do campo Nome_Cidade, usando um OUTER JOIN."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "50a2d6f2371bd5a3ce607a485409fffe632a121cce4dc394ba6c376e03b5dbb5",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando dos estudos de um processo de negócio, não se pode negligenciar que na avaliação dos recursos humanos aplicados ao processo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma tarefa de um processo de negócio independe dos recursos compartilhados com outros processos para ser realizada."
+    },
+    {
+     "letra": "B",
+     "texto": "um recurso não pode realizar mais de um tipo de tarefa, devido aos princípios de especialização e dedicação de recursos para atividades."
+    },
+    {
+     "letra": "C",
+     "texto": "múltiplas instâncias de um mesmo processo de negócio podem estar ativas simultaneamente e, por essa razão, podem disputar o acesso aos recursos."
+    },
+    {
+     "letra": "D",
+     "texto": "os recursos disputam entre si para realizar concorrentemente uma tarefa, seguido o princípio de não ruptura de processo."
+    },
+    {
+     "letra": "E",
+     "texto": "recursos exclusivos são aplicados em diversos processos e tipos de tarefas, seguindo o princípio de otimização de processo de trabalho."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "e9d799cd8e333d7faf5855ef59967fd4b4f76d7eec7a7f8e423573122127f4d7",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Gerente de Projetos que segue o PMBoK 5a edição finalizou o processo de planejamento do escopo do projeto. Um dos produtos desse processo é a linha base do escopo que inclui:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Termo de Abertura do Projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "Estrutura Analítica do Projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Matriz de Responsabilidades dos Recursos Humanos."
+    },
+    {
+     "letra": "D",
+     "texto": "Matriz de Risco."
+    },
+    {
+     "letra": "E",
+     "texto": "Matriz de Comunicações."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "7d5601c6766a37a8f1680a4093dc9e116fffbbc33f16ea104abe44c94111bdc2",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o desenho de processo abaixo, o qual deveria seguir a notação BPMN.\n\nda companhia aérea Cliente Solicitar reserva de passagem aérea da companhia aérea Atendente Recepcionar ao solicitante Reservar assento pedido\n\nEste diagrama representa",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dois ou mais processos abstratos se comunicando uns com os outros, representados corretamente no diagrama como raias."
+    },
+    {
+     "letra": "B",
+     "texto": "um único processo onde as setas pontilhadas representam o encaminhamento de material físico entre os colaboradores e está corretamente desenhado."
+    },
+    {
+     "letra": "C",
+     "texto": "dois processos de trabalho fisicamente distintos que acontecem em paralelo e de forma independente, e está corretamente desenhado."
+    },
+    {
+     "letra": "D",
+     "texto": "dois processos de trabalho fisicamente distintos que acontecem em paralelo e de forma independente e a comunicação entre raias do processo está desenhada de forma errada."
+    },
+    {
+     "letra": "E",
+     "texto": "um processo realizado com a colaboração de participantes que atuam em processos abstratos representados incorretamente no diagrama como raias."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "a85ac2500ab940f31630d08384b9c02dcf24d34c5dab7e7992b54c192d835f5a",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o fluxo de processos do PMBoK 5a edição é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Desenvolver o Termo de Abertura do Projeto ocorre em paralelo com Planejar o Gerenciamento do Projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "Orientar a Execução do Trabalho ocorre em paralelo com Realizar o Controle Integrado de Mudanças."
+    },
+    {
+     "letra": "C",
+     "texto": "Encerrar o Projeto ou Fase é um processo executado apenas uma vez durante a realização de qualquer projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Monitorar e Controlar o Trabalho do projeto ocorre em paralelo com Realizar o Controle Integrado de Mudanças."
+    },
+    {
+     "letra": "E",
+     "texto": "Estimar Custos ocorre após Definir Orçamento para o projeto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "742d6b59fb48083302bfe1a4e4e14f5ed73abb9a2604bc0d2a28b2391b0f0103",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Banco de Dados está auxiliando o Gerente de TI a planejar as demandas por serviços de suporte a bancos de dados e avaliar financeiramente esses serviços quanto aos seus custos operacionais. Essas atividades, segundo a ITIL v3 atualizada em 2011, estão contempladas no estágio do Ciclo de Vida de Serviços:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transição de Serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "Desenho de Serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Estratégia de Serviços."
+    },
+    {
+     "letra": "D",
+     "texto": "Operação de Serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "Melhoria de Serviços."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "3f517bdaca7790dc0c4725dab8519a91ef19a1c43bb16edf3bd4eb7d9267c50e",
+   "cargos": [
+    "Analista de Sistemas Administrador de Banco de Dados (fundacao-carlos-chagas-47551)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma equipe de TI está trabalhando na mudança de serviços implantados, seguindo a proposta do estágio de Transição de Serviços da ITIL v3 atualizada em 2011. Nesse processo de preparação, o banco de dados que deverá ser atualizado é o de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Itens de configuração."
+    },
+    {
+     "letra": "B",
+     "texto": "Problemas."
+    },
+    {
+     "letra": "C",
+     "texto": "Indicadores de desempenho da infraestrutura."
+    },
+    {
+     "letra": "D",
+     "texto": "Metas estratégicas de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "Incidentes. 18 MPPBD-Anal.Minist.-Administrador Banco Dados-C03 Guardar dados da confirmação Confirmar reserva em voo"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47551.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47551"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "4529e01df5b66ffa57d5cb664943f56b141e8bef33a551db32bc9edbe07ebfee",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Apresenta um conceito correto associado à Análise e Projeto Orientado a Objetos (OO):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atributos, também chamados de métodos ou serviços, fornecem uma representação de um dos comportamentos da classe."
+    },
+    {
+     "letra": "B",
+     "texto": "Subclasse é uma especialização da superclasse. Uma subclasse pode herdar tanto atributos quanto operações de uma superclasse."
+    },
+    {
+     "letra": "C",
+     "texto": "Classe abstrata, também chamada de classe bean, é uma generalização de um conjunto de classes a ela relacionada."
+    },
+    {
+     "letra": "D",
+     "texto": "Métodos são instâncias de uma classe específica que herdam os atributos e operações da classe."
+    },
+    {
+     "letra": "E",
+     "texto": "Objeto é uma descrição generalizada que descreve uma coleção de métodos semelhantes e encapsula dados e abstrações procedurais necessárias para descrever alguma classe do mundo real."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "77473901b557685acdaade39082c9df27aa715a851869902deeb6d7f31e89048",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que um Analista de Sistemas e sua equipe trabalham utilizando o ciclo de vida clássico de software. Na etapa atual eles estão descrevendo as tarefas técnicas a serem conduzidas no desenvolvimento, levantando os riscos prováveis, os recursos que serão necessários, os produtos de trabalho a serem produzidos, bem como definindo um cronograma de trabalho. A equipe está na fase de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelagem."
+    },
+    {
+     "letra": "B",
+     "texto": "Construção."
+    },
+    {
+     "letra": "C",
+     "texto": "Implantação."
+    },
+    {
+     "letra": "D",
+     "texto": "Planejamento."
+    },
+    {
+     "letra": "E",
+     "texto": "Levantamento de Requisitos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "fec19573e0537203ce454410e6ab9aad33d05eb659e4c96722e9b6257aa45435",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista de Sistemas e sua equipe realizaram o levantamento de requisitos de um sistema e listaram os seguintes requisitos:\n\nI. O sistema deve permitir a inclusão, alteração e remoção de funcionários com os atributos da ficha de cadastro, como nome, endereço, CPF, RG, etc. Cada processo tem um único número identificador.\n\nII. O sistema não deve revelar aos usuários nenhuma informação pessoal sobre os réus dos processos.\n\nIII. O usuário deve ser capaz de buscar todas as informações sobre um processo armazenado no BD ou selecionar um subconjunto de informações dele.\n\nIV. O tempo de resposta a um pedido ou consulta de um usuário externo não pode ultrapassar 10 segundos.\n\nV. O sistema deve implementar o sistema CAPTCHA que requer que o usuário identifique as letras ou dígitos de uma imagem distorcida.\n\nSão requisitos não funcionais o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "II, IV e V."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "III, IV e V."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "7f3686352f2a6043a237a59a614892631540297104a288be7542492f749a62c7",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": "Atenção: Considere o texto abaixo para responder às questões de números 24 e 25.\n\nConsidere a seguinte situação: Uma grande empresa possui uma rede de representação de seus produtos constituída por escritórios de venda em diversas cidades. Cada escritório possui um conjunto de vendedores que vão até os varejistas oferecer os produtos. Varejistas podem estar em áreas populosas, como supermercados, ou em áreas remotas, como comércios de bairros rurais. Ao chegar no varejista, o vendedor utiliza um sistema fornecido pela empresa para registrar os pedidos de produtos. Na situação descrita, o objetivo é registrar os pedidos na base de dados da central de distribuição da empresa. Porém, por problemas de comunicação com a central, o computador portátil do varejista pode não conseguir conectar com a base central para registrar os pedidos. Se isso ocorrer, o sistema deve tentar salvá-los na base de dados do escritório. Quando a base do escritório também não estiver acessível, os pedidos deverão ser salvos na base de dados local, no próprio computador portátil do vendedor.",
+   "enunciado": "Um Analista de Sistemas modelou uma solução para o problema da empresa através do seguinte diagrama UML 2.0:\n\nTrata-se de um diagrama de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Objetos."
+    },
+    {
+     "letra": "B",
+     "texto": "Componentes."
+    },
+    {
+     "letra": "C",
+     "texto": "Estrutura Composta."
+    },
+    {
+     "letra": "D",
+     "texto": "Pacotes."
+    },
+    {
+     "letra": "E",
+     "texto": "Classes."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47554-prova-gabarito-ministerio-publico-fundacao-carlos-q24.png"
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "a27cf19d932620e918827f376512651085430c0fa9bfc3218f0c3ac9e09871f1",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para estruturar a solução para o problema da empresa, o Analista de Sistemas utilizou um padrão de projeto que tem a intenção de evitar o acoplamento do remetente de uma solicitação ao seu receptor, ao dar a mais de um objeto a oportunidade de tratar a solicitação e encadear os objetos receptores, passando a solicitação ao longo da cadeia até que um objeto a trate. O padrão de projeto utilizado é um dos padrões comportamentais da GoF (Gang of Four), denominado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Adapter."
+    },
+    {
+     "letra": "B",
+     "texto": "Composite Method."
+    },
+    {
+     "letra": "C",
+     "texto": "Chain of Responsibility."
+    },
+    {
+     "letra": "D",
+     "texto": "Factor Method."
+    },
+    {
+     "letra": "E",
+     "texto": "Prototype."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "844516c55ab8baef8f3d4c2c2fb42666490cc0230958ff4dc164870367c3ad98",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Processo Unificado (PU), os requisitos do sistema são especificados através da identificação das necessidades de usuários e clientes e são normalmente expressos em casos de uso representados na notação UML. Estes requisitos são, geralmente, assim distribuídos pelas fases do PU:\n\nI. Nesta fase os requisitos são analisados, permitindo aos desenvolvedores identificar o real tamanho do sistema. Ao final desta fase 80% dos requisitos do sistema já devem ter sido descritos, porém apenas 5% ou 10% destes requisitos terão sido implementados.\n\nII. Nesta fase praticamente não há requisitos a serem identificados, a menos que ocorram mudanças nos mesmos.\n\nIII. Os requisitos remanescentes serão identificados e implementados durante esta fase.\n\nIV. Durante esta fase os requisitos mais importantes são identificados, delimitando o domínio do sistema.\n\nAs fases de I a IV são, correta e respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Elaboração − Transição − Construção − Concepção."
+    },
+    {
+     "letra": "B",
+     "texto": "Concepção − Elaboração − Transição − Construção."
+    },
+    {
+     "letra": "C",
+     "texto": "Construção − Concepção − Elaboração − Transição."
+    },
+    {
+     "letra": "D",
+     "texto": "Transição − Construção − Concepção − Elaboração."
+    },
+    {
+     "letra": "E",
+     "texto": "Construção − Transição − Elaboração − Concepção."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b0f87c8f89332a2b10bc28c780bc9187750255f65f922a2e933b74dfe9e3f34c",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os processos iterativos e incrementais podem apresentar como desvantagem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mitigação precoce de altos riscos e progresso visível desde o início do desenvolvimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Realimentação, envolvimento do usuário e adaptação imediatos, levando a um sistema refinado que pode melhor atender às reais necessidades dos interessados."
+    },
+    {
+     "letra": "C",
+     "texto": "Administração da complexidade ao longo do desenvolvimento e a equipe não fica sobrecarregada por eventuais paralisias da análise ou por passos muito longos e complexos."
+    },
+    {
+     "letra": "D",
+     "texto": "Geração de grandes mudanças em partes já desenvolvidas para realizar algum novo requisito incremental e aumento de gastos devido à implantação de uma versão a cada incremento."
+    },
+    {
+     "letra": "E",
+     "texto": "Atraso no processo de desenvolvimento, em função do número sempre crescente de iterações a cada incremento."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7a4f24f669e28d76adffc7665452c44783e4b33e4433153272454e3a5d4abe9c",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que o Time Scrum que atua no Ministério Público do Estado da Paraíba se reuniu por 8 horas, ao final de uma Sprint de 1 mês de duração (4 semanas). A reunião foi dividida em duas partes, cada uma com 4 horas, de forma que em cada parte o foco estava na resposta às seguintes questões:\n\n− Parte 1: O que será entregue como resultado do incremento da próxima Sprint? − Parte 2: Como o trabalho necessário para entregar o incremento será realizado?\n\nEles realizaram a reunião",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Daily Scrum."
+    },
+    {
+     "letra": "B",
+     "texto": "Sprint Review."
+    },
+    {
+     "letra": "C",
+     "texto": "Sprint Retrospective."
+    },
+    {
+     "letra": "D",
+     "texto": "Sprint Planning."
+    },
+    {
+     "letra": "E",
+     "texto": "Sprint Grooming."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "8d6ae9f94138545465a170de84dcbc6be10de2f0c74345944aa0dfeeb225147e",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte instrução CSS3, presente em um bloco incorporado em uma página HTML5:\n\ndiv[id$=\"inferior\"]{background:#0000FF}\n\nÉ correto afirmar que a cor de fundo azul será aplicada no elemento div cujo valor do atributo id",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inicie com a palavra inferior."
+    },
+    {
+     "letra": "B",
+     "texto": "termine com a palavra inferior."
+    },
+    {
+     "letra": "C",
+     "texto": "seja igual à palavra inferior."
+    },
+    {
+     "letra": "D",
+     "texto": "contenha, em qualquer parte, a palavra inferior."
+    },
+    {
+     "letra": "E",
+     "texto": "não contenha a palavra inferior."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "32c32f81374cbe64705d5d1fbf3141111ae84d8a8898fc0a69846ffa846e867e",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A linguagem JavaScript pode ser usada para tratar eventos referentes à entrada de dados em formulários, a ações do usuário e a ações do navegador. Os atributos de evento usados em tags HTML permitem executar comandos ou chamar funções em trechos de código JavaScript internos ou externos à página. Para criar um campo do tipo texto em um formulário HTML de forma que quando o usuário soltar uma tecla que foi pressionada nesse campo seja chamada uma função JavaScript denominada verificar utiliza-se a instrução",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<input type=\"text\" onkeyup=\"verificar()\">"
+    },
+    {
+     "letra": "B",
+     "texto": "<input type=\"text\" onkeydown=\"verificar()\">"
+    },
+    {
+     "letra": "C",
+     "texto": "<input type=\"text\" onkeypress=\"verificar()\">"
+    },
+    {
+     "letra": "D",
+     "texto": "<input type=\"text\" onkeydrop=\"verificar()\">"
+    },
+    {
+     "letra": "E",
+     "texto": "<input type=\"text\" onkeyrelease=\"verificar()\">"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "ce12e4c3f4dd04a566c1d8183eade090a0e11c3e8d5980766c312c7a4c0c22df",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "XML é uma linguagem recomendada pela W3C, que possui um conjunto de regras de sintaxe bem rigorosas. Considerando estas regras, consiste em uma instrução XML correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<b><i>Processo</b></i>"
+    },
+    {
+     "letra": "B",
+     "texto": "<Mensagem> O processo foi arquivado </mensagem>"
+    },
+    {
+     "letra": "C",
+     "texto": "<nota data=21/10/2015><para>Paulo</para></nota>"
+    },
+    {
+     "letra": "D",
+     "texto": "<programa>if salary < 2500 then</programa>"
+    },
+    {
+     "letra": "E",
+     "texto": "<_documento>Report.frm</_documento>"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "97874bc05348132ee4857d8d1f4491fa54793e04331f79a9062839fc091161ad",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que o método a seguir faz parte de uma classe Java de uma aplicação web.\n\npublic int conectar() throws ClassNotFoundException, SQLException{ Class.forName(\"com.mysql.jdbc.Driver\"); Connection conn = DriverManager.getConnection (\"jdbc:mysql://localhost:3306/banco\", \"usuario\", \"senha\"); return 1; }\n\nA cláusula throws",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indica que o tratamento da exceção deverá ser feita no corpo deste método."
+    },
+    {
+     "letra": "B",
+     "texto": "pode ser substituída pela cláusula catch, sem alteração no resultado da execução."
+    },
+    {
+     "letra": "C",
+     "texto": "verifica se a classe Driver e o banco de dados chamado banco, existem."
+    },
+    {
+     "letra": "D",
+     "texto": "passa a responsabilidade de tratar a exceção para quem chamar o método."
+    },
+    {
+     "letra": "E",
+     "texto": "impede que as exceções ClassNotFoundException e SQLException ocorram."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "c35d163cea7fc518986abd057641025214c10e844a97157e4ea5e0fdf46be6a7",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": "Atenção: Considere o texto abaixo para responder às questões de números 24 e 25.\n\nConsidere a seguinte situação: Uma grande empresa possui uma rede de representação de seus produtos constituída por escritórios de venda em diversas cidades. Cada escritório possui um conjunto de vendedores que vão até os varejistas oferecer os produtos. Varejistas podem estar em áreas populosas, como supermercados, ou em áreas remotas, como comércios de bairros rurais. Ao chegar no varejista, o vendedor utiliza um sistema fornecido pela empresa para registrar os pedidos de produtos. Na situação descrita, o objetivo é registrar os pedidos na base de dados da central de distribuição da empresa. Porém, por problemas de comunicação com a central, o computador portátil do varejista pode não conseguir conectar com a base central para registrar os pedidos. Se isso ocorrer, o sistema deve tentar salvá-los na base de dados do escritório. Quando a base do escritório também não estiver acessível, os pedidos deverão ser salvos na base de dados local, no próprio computador portátil do vendedor.",
+   "enunciado": "Em uma aplicação web há um arquivo chamado dados.txt com o conteúdo:\n\n<h2>Título</h2> <p id=\"paragrafo1\">Texto extra - parágrafo 1.</p> <p id=\"paragrafo2\">Texto extra - parágrafo 2.</p>\n\nHá também uma página HTML chamada index.html com o código fonte:\n\n<!DOCTYPE html> <html> <head> <title>Home</title> <script src=\"http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js\"> </script> <script>\n\n I\n\n</script> </head> <body> <div id=\"texto\"><h2>Este conteúdo irá mudar</h2></div> <button>Carregar</button> </body> </html>\n\nQuando a página index.html for renderizada no navegador, para que ao se clicar no botão Carregar o arquivo dados.txt seja carregado e tenha seu conteúdo exibido no interior da tag div com o atributo id=\"texto\", deve ser escrito na lacuna I o bloco de código:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "$(document).load(function(){ $(\"button\").click(function(){ $(\"#texto\").load(\"dados.txt\"); }); });"
+    },
+    {
+     "letra": "B",
+     "texto": "$(document).ready(function(){ $(\"button\").click(function(){ $(\"div.texto\").include(\"dados.txt\"); }); });"
+    },
+    {
+     "letra": "C",
+     "texto": "$(document).ready(function(){ $(\"button\").click(function(){ $(\"#texto\").load(\"dados.txt\"); }); });"
+    },
+    {
+     "letra": "D",
+     "texto": "$(document).load(function(){ $(\"button\").click(function(){ $(\"#texto\").download(\"dados.txt\"); }); });"
+    },
+    {
+     "letra": "E",
+     "texto": "$(document).ready(function(){ $(\"button\").click(function(){ $(\"texto\").load(\"dados.txt\"); }); });"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "4e3f398ca8258d87e90bb52a7151c83e9552354af31fd95531a7a806bd91ad58",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Como o algoritmo de pool de conexões do próprio Hibernate é um tanto rudimentar, o desenvolvedor pode desativá-lo e utilizar um connection pool JDBC de código aberto mais robusto, como o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "jPool que pode ser configurado no arquivo hibernate.xml."
+    },
+    {
+     "letra": "B",
+     "texto": "JNDI que se encontra no diretório lib e poderá ser referenciado no arquivo persistence.xml."
+    },
+    {
+     "letra": "C",
+     "texto": "PoolManager, desenvolvido por terceiros e disponível no diretório lib."
+    },
+    {
+     "letra": "D",
+     "texto": "C3P0, cujas configurações podem ser inseridas no arquivo hibernate.cfg.xml."
+    },
+    {
+     "letra": "E",
+     "texto": "JTA que pode ser configurado no arquivo hibernate.properties."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  }
+ ]
+}

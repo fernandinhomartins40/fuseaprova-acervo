@@ -1,0 +1,1833 @@
+{
+ "lote": "lote-079",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf": {
+   "cargo": "Analista de Sistemas Desenvolvedor",
+   "ano": 2015,
+   "orgao": "Ministério Público",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf": {
+   "cargo": "Analista de Sistemas",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "cea233ef65e1c78a3e6cfce0d0cf553b9f470e68ae0bc609338ab2e2a50e4529",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No JSF 2 não é mais necessário registrar um bean no arquivo de configuração faces-config.xml, pois isso pode ser feito utilizando-se anotações na própria classe bean. Nesse contexto, considere que o código a seguir foi extraído de uma aplicação que utiliza JSF 2.\n\npackage br.com.dados;\n\nimport java.io.Serializable; import java.util.ArrayList; import java.util.List; import javax.faces.bean.ManagedBean; import javax.faces.bean.SessionScoped;\n\npublic class ClienteBean implements Serializable { private List<Cliente> listaCli; private Cliente cliente; private boolean novoRegistro; ... }\n\nPara a classe ClienteBean ser registrada como um bean gerenciável de nome clienteBean e com escopo de sessão, devese utilizar, imediatamente antes da declaração da classe, as anotações",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "@Managed e @Scoped."
+    },
+    {
+     "letra": "B",
+     "texto": "@ManagedBean e @SessionScoped."
+    },
+    {
+     "letra": "C",
+     "texto": "@BeanManaged e @ScopedSession."
+    },
+    {
+     "letra": "D",
+     "texto": "@Managed e @SessionScope."
+    },
+    {
+     "letra": "E",
+     "texto": "@FacesManaged e @SessionScoped."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "83f81960bf46ed5f0cf30d1953ee8630939f10688cdf63173ce70ac5959292c7",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As tags standard actions simplificam a execução de algumas tarefas em páginas JSP. Para instanciar um bean em uma página JSP com cliente sendo a identificação deste bean no escopo de sessão especificado e model.Cliente sendo a classe do bean, utiliza-se a tag standard action",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<jsp:newBean id=\"cliente\" scope=\"session\" class=\"model.Cliente\">"
+    },
+    {
+     "letra": "B",
+     "texto": "<bean:useBean name=\"cliente\" scope=\"session\" class=\"model.Cliente\">"
+    },
+    {
+     "letra": "C",
+     "texto": "<bean:newBean name=\"cliente\" scope=\"session\" class=\"model.Cliente\">"
+    },
+    {
+     "letra": "D",
+     "texto": "<jsp:useBean id= \"cliente\" scope= \"session\" class= \"model.Cliente\">"
+    },
+    {
+     "letra": "E",
+     "texto": "<jsp:getBean name=\"cliente\" scope=\"session\" class=\"model.Cliente\">"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "2ad28dbfd4cbd7f36a97f10c99ad2ec9a9054ec51b034595e6aba33e956939a4",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O teste é uma atividade dinâmica, então é possível testar um software quando um protótipo ou uma versão executável está disponível. Em relação às atividades de Verificação e Validação (V&V), é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O processo de V&V acontece somente no final da implementação, quando uma versão operacional estiver aprovada pelo cliente e objetiva estabelecer a confiança de que o sistema é adequado ao seu propósito."
+    },
+    {
+     "letra": "B",
+     "texto": "A Verificação responde a “estamos construindo o produto corretamente?” e a Validação responde a “estamos construindo o produto certo?”."
+    },
+    {
+     "letra": "C",
+     "texto": "V&V são processos separados e independentes e englobam todas as atividades que são abrangidas pela GQA − Global Quality Assurance."
+    },
+    {
+     "letra": "D",
+     "texto": "A Validação é uma atividade que envolve a análise de um sistema para certificar se este atende aos requisitos não funcionais, buscando garantir que as funções estão sendo implementadas corretamente."
+    },
+    {
+     "letra": "E",
+     "texto": "A Verificação é a certificação de que o sistema atende as necessidades e expectativas do cliente, buscando garantir que o produto construído corresponda aos requisitos do cliente. Exemplo: testes Alfa e Beta."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "b3dab8b0b45b8a804c45dc6b328d245968870e983a55e35ec3cfd16601e9fc0a",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": "Atenção: Considere as informações abaixo para responder às questões de números 38 e 39.\n\nPara realizar testes com o JUnit considere o caso apresentado em seguida: o problema FizzBuzz.\n\nFizzBuzz consiste em exibir uma lista de 1 a 30, um em cada linha, e filtrar todos os números respeitando as regras:\n\n− números divisíveis por 3 devem retornar \"Fizz\" − números divisíveis por 5 devem retornar \"Buzz\" − números divisíveis por 3 e 5 devem retornar \"FizzBuzz\"\n\nAntes de começar a escrever os testes, é preciso definir o que precisa ser testado, para isso foi criada a lista abaixo com todos os testes que serão necessários:\n\n[1] Retornar 1 ao passar 1; [2] Retornar 2 ao passar 2; [3] Retornar Fizz ao passar 3; [4] Retornar 4 ao passar 4; [5] Retornar Buzz ao passar 5; [6] Retornar Fizz ao passar 6; [7] Retornar 7 ao passar 7; [8] Retornar 8 ao passar 8; [9] Retornar Fizz ao passar 9; [10] Retornar Buzz ao passar 10; [11] Retornar FizzBuzz ao passar 15; [12] Retornar FizzBuzz ao passar 30.",
+   "enunciado": "Considere a classe Fizzbuzz e o método verificaFizzbuzz()em Java:\n\npublic class Fizzbuzz {\n\npublic String verificaFizzbuzz(Integer numero) { if (numero % 3 == 0) { return \"Fizz\"; } else if (numero % 5 == 0) { return \"Buzz\"; } else { return numero.toString(); } } }\n\nO teste 11 deve retornar \"FizzBuzz\" quando for passado 15 como parâmetro e seu código é:\n\n@Test public void retornaFizzBuzzParaQuinze() { Fizzbuzz fizzbuzz = new Fizzbuzz(); assertEquals(\"FizzBuzz\", fizzbuzz.verificaFizzbuzz(15)); }\n\nEm condições ideais, ao executar os testes de 1 a 11 no JUnit, todos com códigos corretos e semelhantes ao código do teste 11 acima, resulta em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todos os 11 testes passaram."
+    },
+    {
+     "letra": "B",
+     "texto": "10 testes passaram, 1 teste falhou. retornaBuzzParaCinco Falhou: expected: <[Buzz]> but was <[5]>"
+    },
+    {
+     "letra": "C",
+     "texto": "9 testes passaram, 2 testes falharam. retornaFizzParaNove Falhou: expected: <[Fizz]> but was <[9]> retornaBuzzParaDez Falhou: expected: <[Buzz]> but was <[10]>"
+    },
+    {
+     "letra": "D",
+     "texto": "10 testes passaram, 1 teste falhou. retornaFizzParaSeis Falhou: expected: <[Fizz]> but was <[6]>"
+    },
+    {
+     "letra": "E",
+     "texto": "10 testes passaram, 1 teste falhou. retornaFizzBuzzParaQuinze Falhou: expected: <Fizz[Buzz]> but was: <Fizz[]>"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "5bd381a6c299014f6650970e9ad9dcb93285f06617febdb7d0c980d3f2be9fce",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para se conseguir o resultado após executar adequadamente os 12 testes no JUnit: “Todos os 12 testes passaram.” é necessário que o método verificaFizzbuzz() tenha o seguinte código Java:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "public String verificaFizzbuzz (Integer numero) { if (numero % 15 == 0) { return \"FizzBuzz\"; } else if (numero % 3 == 0) { return \"Fizz\"; } else if (numero % 5 == 0) { return \"Buzz\"; } else { return numero.toString(); } }"
+    },
+    {
+     "letra": "B",
+     "texto": "public class Fizzbuzz { public String verificaFizzbuzz(Integer numero) { if (numero % 3 == 0) { return \"Fizz\"; } else if (numero % 5 == 0) { return \"Buzz\"; } else { return numero.toString(); } } }"
+    },
+    {
+     "letra": "C",
+     "texto": "public String verificaFizzbuzz(Integer numero) { if (numero == 15) { return \"FizzBuzz\"; } else if (numero % 3 == 0) { return \"Fizz\"; } else if (numero % 5 == 0) { return \"Buzz\"; } else { return numero.toString(); } }"
+    },
+    {
+     "letra": "D",
+     "texto": "public String verificaFizzbuzz(Integer numero) { if (numero / 15 != 0) { return \"FizzBuzz\"; } else if (numero / 3 != 0) { return \"Fizz\"; } else if (numero / 5 != 0) { return \"Buzz\"; } else { return numero; } }"
+    },
+    {
+     "letra": "E",
+     "texto": "public String verificaFizzbuzz(Integer numero) { if (numero == 15 && numero == 30) { return \"FizzBuzz\"; } else if (numero/3) { return \"Fizz\"; } else if (numero/5) { return \"Buzz\"; } else { return numero.toString(); } }"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "47682ca51bb59f80257f202798971bae292d787acb5adb25a72c43f99328bff3",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao Selenium IDE 2.5.0 é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Selenium IDE é um plugin, desta forma pode ser instalado em qualquer navegador, exceto no Firefox."
+    },
+    {
+     "letra": "B",
+     "texto": "Como resposta à execução de um script, o Selenium IDE envia suas telas de resultado para até 3 navegadores ao mesmo tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "Para executar um script no Selenium IDE basta clicar no botão Execute Script e todas as ações serão executadas no navegador da preferência do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "É uma IDE da Microsoft para desenvolvimento de aplicações web utilizando ASP.NET."
+    },
+    {
+     "letra": "E",
+     "texto": "Ao final da execução, o Selenium IDE identifica o script com sucesso ou falha. Um script com erro apresenta o indicativo de qual problema ocorreu na aba de Mensagens."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a0483278bcf9d582f5fc88a83663175b66f9254948d9cb52a6f88e8bd4d2725d",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o código utilizando o Selenium WebDriver para manipulação do browser e execução de um teste funcional em Java:\n\npublic class BuscaNoGoogleTest {\n\nprivate WebDriver driver;\n\n@Before public void inicializa() { driver = new FirefoxDriver(); }\n\n@Test public void testBusca() { driver.get(\"www.google.com.br\");\n\ndriver.findElement(By.name(\"btnG\")).click();\n\n}\n\n@After public void finaliza() { driver.quit(); } }\n\nO código faz uma pesquisa por um elemento cujo atributo name é q. Em condições ideais de execução, para que o código do teste possa acessar a página do Google e pesquisar por “Ministério Público da Paraíba” é necessário incluir na caixa dentro do código o comando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "driver.sendkey(\"Ministério Público da Paraíba\");"
+    },
+    {
+     "letra": "B",
+     "texto": "assertTrue(driver.getPageSource().contains(getText()));"
+    },
+    {
+     "letra": "C",
+     "texto": "driver.findElement(By.name(\"q\")).sendKeys(\"Ministério Público da Paraíba\");"
+    },
+    {
+     "letra": "D",
+     "texto": "driver.searchElement(By.name(\"q\")).contains(\"Ministério Público da Paraíba\");"
+    },
+    {
+     "letra": "E",
+     "texto": "inputTextFirefox.sendKey(\"Ministério Público da Paraíba\");"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d2cd0742692ac5c2a19440070996374dc2f6a7c6660590d637f28df3e02bb6a0",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "São padrões de desenvolvimento aplicados a SOA:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "WSDL, UDDI, SOAP."
+    },
+    {
+     "letra": "B",
+     "texto": "HTML 2, UDDI, SOAP."
+    },
+    {
+     "letra": "C",
+     "texto": "ADSL, XQUERY, WSDL."
+    },
+    {
+     "letra": "D",
+     "texto": "XML, UDDI, FCAL."
+    },
+    {
+     "letra": "E",
+     "texto": "FCAL, UDP, FDDI."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "059ef6c1303ae2a66bdf4277a2e9a2e50364160ad1b3dc8736180590554a95f9",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": "Atenção: Considere as informações abaixo para responder às questões de números 38 e 39.\n\nPara realizar testes com o JUnit considere o caso apresentado em seguida: o problema FizzBuzz.\n\nFizzBuzz consiste em exibir uma lista de 1 a 30, um em cada linha, e filtrar todos os números respeitando as regras:\n\n− números divisíveis por 3 devem retornar \"Fizz\" − números divisíveis por 5 devem retornar \"Buzz\" − números divisíveis por 3 e 5 devem retornar \"FizzBuzz\"\n\nAntes de começar a escrever os testes, é preciso definir o que precisa ser testado, para isso foi criada a lista abaixo com todos os testes que serão necessários:\n\n[1] Retornar 1 ao passar 1; [2] Retornar 2 ao passar 2; [3] Retornar Fizz ao passar 3; [4] Retornar 4 ao passar 4; [5] Retornar Buzz ao passar 5; [6] Retornar Fizz ao passar 6; [7] Retornar 7 ao passar 7; [8] Retornar 8 ao passar 8; [9] Retornar Fizz ao passar 9; [10] Retornar Buzz ao passar 10; [11] Retornar FizzBuzz ao passar 15; [12] Retornar FizzBuzz ao passar 30.",
+   "enunciado": "Considere o trecho de código fonte a seguir:\n\n<sequence name=\"main\"> <invoque name=\"Step1\" partnerLink=\"Invoice\" portType=\"inv:InvoiceInterface\" operation=\"GetTotals\" inputVariable=\"RequestMsg\" outputVariable=\"ResponseMsg\"/> <switch name=\"TotalCheck\"> <case condition=\"getVariableData ('ResponseMsg', 'ResponseParameter', '/inv2:InvoiceResponseType/Total') &gt; getVariableData ('input', 'payload', '/po:POType/TotalBilled')\"> <throw xmlns=\"http://schemas.xmlss.com/...\"/> </case> </switch> … </sequence>\n\nConsiderando que está sendo empregada SOA, é possível afirmar que o fragmento apresentado se refere a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "implementação da camada de apresentação para a aplicação."
+    },
+    {
+     "letra": "B",
+     "texto": "implementação da camada de gerenciamento de acesso a dados."
+    },
+    {
+     "letra": "C",
+     "texto": "implementação de segurança e controle de acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "uma orquestração e controle de fluxo de serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "um teste de aplicação com simulação controlada e pré-definida de parâmetros."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "2cf6827ee2e572c72c51f39d3093add9cfe1ccea8f8569c4e9a0e81560995c76",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista utiliza o Subversion (SVN) para controle de versões e irá proceder alteração do código fonte de uma aplicação catalogada no software de controle. Sobre o SVN é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode avisar pessoas que venham a buscar o código fonte que foram feitas modificações no arquivo. Além disso, ele publica a alteração assim que o arquivo for editado, sem necessidade de forçar a submissão de publicação."
+    },
+    {
+     "letra": "B",
+     "texto": "pode avisar pessoas que venham a buscar o código fonte que o arquivo foi retirado para modificações. Contudo, Subversion não publica nenhuma alteração até que se comande a submissão do arquivo editado."
+    },
+    {
+     "letra": "C",
+     "texto": "não pode avisar pessoas que venham a buscar o código fonte sobre o fato de que se está modificando o arquivo. Qualquer informação sobre atividades de manutenção do código fonte, as quais estejam em curso, somente são visualizadas se as mudanças forem compartilhadas."
+    },
+    {
+     "letra": "D",
+     "texto": "permite que outros desenvolvedores editem o mesmo arquivo que está sendo editado pelo Analista, simultaneamente, realizando uma composição com a contribuição de todos. Para publicar as contribuições, cada desenvolvedor precisa comandar o compartilhamento assim que terminar os seus trabalhos."
+    },
+    {
+     "letra": "E",
+     "texto": "permite que outros desenvolvedores editem o mesmo arquivo que está sendo editado pelo Analista, simultaneamente, realizando uma composição com a contribuição de todos. O Subversion publica as alterações assim que cada desenvolvedor editar o arquivo, sem necessidade de ação dos desenvolvedores."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "4976597d9f387710bf1068790b878ce1e4dea626ad84181833e0668e6197bb74",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O GIT possibilita controlar versões de componentes de software com as facilidades de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "armazenar alterações de fontes de programas como uma lista de mudanças por arquivo, registrando portanto um conjunto de arquivos e as mudanças feitas a cada arquivo ao longo do tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "armazenar alterações de fontes de programas em um único arquivo de registro de alterações subsequentes que funciona como um LOG de modificações de fontes que pode ser aplicado para desfazê-las a qualquer tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "replicar cópias de cada componente quando da sua modificação, atualizando repositórios de arquivos locais nas estações de trabalho de cada desenvolvedor catalogado como membro do projeto de software em questão."
+    },
+    {
+     "letra": "D",
+     "texto": "navegar no histórico das modificações, consultando diretamente as cópias dos arquivos físicos de cada versão, a partir de um repositório localizado no servidor de programas fonte."
+    },
+    {
+     "letra": "E",
+     "texto": "navegar no histórico das versões, consultando snapshots referentes aos arquivos físicos do servidor de fontes que são guardados em um banco de dados local da máquina do desenvolvedor."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "29995bbb2859956bdc389ea0cb8d1edcdf1cda9b11de97c063427d01425c3261",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A técnica de modelagem conceitual de banco de dados relacionais mais difundida é a abordagem Entidade-Relacionamento (ER). Nesta abordagem, o modelo lógico é desenhado por meio de um diagrama ER. Neste diagrama, em um relacionamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1:n, uma ocorrência da entidade A pode se relacionar com várias ocorrências da entidade B ou vice-versa."
+    },
+    {
+     "letra": "B",
+     "texto": "unário (de grau 1), uma entidade se relaciona com apenas uma outra entidade externa."
+    },
+    {
+     "letra": "C",
+     "texto": "ternário (ou de grau 3), uma entidade está relacionada com outras três entidades em três relacionamentos diferentes."
+    },
+    {
+     "letra": "D",
+     "texto": "binário, um atributo de chave primária é diferenciado dos demais atributos colocando-se um # (cerquilha) antes do nome do atributo ou colocando seu nome em itálico."
+    },
+    {
+     "letra": "E",
+     "texto": "n:m há, na prática, uma divisão em duas relações 1:n e uma nova entidade é criada para representar o relacionamento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "cabe60d6deb3c0a34344a56f5245c6dc2073ab16709068cc7a9673b7ca2d5109",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": "Atenção: Considere as informações abaixo para responder às questões de números 47 a 50.\n\nCREATE TABLE Loja ( idLoja INTEGER NOT NULL, nomeLoja VARCHAR(45), PRIMARY KEY(idLoja) ); CREATE TABLE Filial ( idFilial INTEGER NOT NULL, idLoja INTEGER NOT NULL, cidadeFilial VARCHAR(45), vendasFilial DOUBLE, PRIMARY KEY(idFilial, idLoja), FOREIGN KEY(idLoja) REFERENCES Loja(idLoja) );\n\nConsidere que na tabela Loja foram cadastrados os seguintes registros:\n\nidLoja nomeLoja 1 A 2 B 3 C\n\nNa tabela Filial, foram cadastrados os seguintes registros:\n\nidFilial idLoja cidadeFilial vendasFilial 1 1 Campinas 120000 1 2 Campinas 35000 1 3 São Paulo 120000 2 1 Salvador 240000 2 2 Salvador 20000 3 1 Rio de Janeiro 60000 4 1 Curitiba 40000",
+   "enunciado": "Para que, ao remover um registro da tabela Loja, todos os registros da tabela Filial relacionados a esta loja também sejam excluídos automaticamente, deve-se incluir, no comando CREATE TABLE da tabela",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Loja, imediatamente após a instrução PRIMARY KEY(idLoja), a instrução ON DELETE CASCADE."
+    },
+    {
+     "letra": "B",
+     "texto": "Filial, após a instrução PRIMARY KEY(idFilial, idLoja), a instrução ON DELETE."
+    },
+    {
+     "letra": "C",
+     "texto": "Filial, imediatamente após a instrução REFERENCES Loja(idLoja), a instrução ON DELETE CASCADE."
+    },
+    {
+     "letra": "D",
+     "texto": "Loja, após a instrução PRIMARY KEY(idLoja), a instrução DELETE CASCADE."
+    },
+    {
+     "letra": "E",
+     "texto": "Filial, imediatamente após a instrução FOREIGN KEY(idLoja), a instrução ON DELETE CASCADE."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "607a1617ec1565d0e1a4d1a42f193d760ac0b8e08a6f143e6d516e386fd14750",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao tentar executar a instrução INSERT INTO filial (idFilial, idLoja, cidadeFilial, vendasFilial) VALUES (2, 1, 'São Paulo', 340000); será informado pelo SGBD que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "há um erro no nome da cidade, pois deveria estar entre aspas duplas."
+    },
+    {
+     "letra": "B",
+     "texto": "não foi possível adicionar o registro porque o id da loja não está cadastrado."
+    },
+    {
+     "letra": "C",
+     "texto": "há um erro na sintaxe da instrução SQL."
+    },
+    {
+     "letra": "D",
+     "texto": "o script SQL foi aplicado com sucesso no banco de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "houve uma tentativa de entrada duplicada '2-1' para a chave primária."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "99fe617cc5f5e9719c5ad444794a54b46ab987db75d7372ca393e9baea37dc34",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Foi criada uma view, que quando exibida por meio da instrução SELECT * FROM RelVendas; mostrou o seguinte resultado:\n\nCidade Vendas Campinas 155000 Curitiba 40000 Rio de Janeiro 60000 Salvador 260000 São Paulo 120000\n\nPode-se concluir corretamente que a view foi criada por meio da instrução",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "CREATE VIEW RelVendas AS SELECT f.cidadeFilial Cidades, SUM(f.vendasFilial) TotalVendas FROM filial f, loja l WHERE l.idLoja = f.idLoja GROUP BY f.cidadeFilial;"
+    },
+    {
+     "letra": "B",
+     "texto": "CREATE VIEW RelVendas AS SELECT f.cidadeFilial Cidade, SUM(f.vendasFilial) Vendas FROM filial f, loja l WHERE f.idLoja = l.idLoja GROUP BY f.cidadeFilial;"
+    },
+    {
+     "letra": "C",
+     "texto": "CREATE VIEW RelVendas ( SELECT f.cidadeFilial Cidade, SUM(f.vendasFilial) Vendas FROM filial f, loja l WHERE f.idLoja = l.idLoja GROUP BY f.cidadeFilial );"
+    },
+    {
+     "letra": "D",
+     "texto": "CREATE VIEW RelVendas AS SELECT f.cidadeFilial Cidade, SUM(f.vendasFilial) Vendas FROM filial f, loja l WHERE f.idLoja = l.idLoja GROUP BY f.idFilial;"
+    },
+    {
+     "letra": "E",
+     "texto": "CREATE VIEW RelVendas AS SELECT f.cidadeFilial Cidade, SUM(f.vendasFilial) Vendas FROM filial f, loja l WHERE f.idLoja = l.idLoja;"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "42c9fdb584388dcc27b1b9a186e9fa4a0346ae79fe071679a343a761b839dd36",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao executar uma instrução SQL foram exibidos os seguintes dados:\n\nidFilial idLoja cidadeFilial vendasFilial 1 1 Campinas 120000 1 3 São Paulo 120000\n\nA instrução executada foi",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT * FROM filial WHERE vendasFilial>100000 AND idFilial=1;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT idFilial, idLoja, cidadeFilial, vendasFilial FROM filial WHERE vendasFilial<100000 AND idFilial=1;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT idFilial, idLoja, cidadeFilial, vendasFilial FROM filial WHERE (vendasFilial>100000 OR idFilial=1);"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT *.* FROM filial WHERE vendasFilial<100000 && idFilial=1;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT FROM filial WHERE vendasFilial>100000 AND idFilial=1;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "3bea9d848f34397607e2f60769e6a3fc225d542b45a69a82280b64abd86ffbb0",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No PostgreSQL 9.0, o comando para remover uma view chamada vendas de forma a recusar a remoção da mesma se existirem objetos que dependem dela é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DROP VIEW vendas CONSTRAINT NO-REMOVE;"
+    },
+    {
+     "letra": "B",
+     "texto": "DROP VIEW vendas RESTRICT;"
+    },
+    {
+     "letra": "C",
+     "texto": "TRUNCATE VIEW vendas CONSTRAINT NO ACTION;"
+    },
+    {
+     "letra": "D",
+     "texto": "DELETE VIEW vendas CONSTRAINT NO REMOVE;"
+    },
+    {
+     "letra": "E",
+     "texto": "DROP VIEW vendas CASCADE;"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "0c54c36623e7c7281144c67fae4883bbdb4b3a95b967d96ffd7962b00136085a",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma equipe de Analistas de Sistemas está simulando a execução de uma rotina de trabalho de usuário, utilizando um software de workflow para avaliar como se comportariam as tarefas do processo em termos de consumo de recursos como tempo e custo. O objetivo é identificar padrões de comportamento e prever possíveis pontos de ruptura futuros ou gargalos no processo. Esse tipo de análise é conhecido como análise",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "preditiva, baseada em modelos sintéticos com simulação."
+    },
+    {
+     "letra": "B",
+     "texto": "preditiva, baseada em modelos analíticos com simulação."
+    },
+    {
+     "letra": "C",
+     "texto": "reativa, baseada em modelos sintéticos com simulação."
+    },
+    {
+     "letra": "D",
+     "texto": "reativa, baseada em modelos analíticos com simulação."
+    },
+    {
+     "letra": "E",
+     "texto": "corretiva, baseada em modelos analíticos com simulação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "82a4f9eda79c7390563164dd3675871e3bd544310a859b844d0ea8efc9f4b580",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o diagrama abaixo.\n\nModelagem de processo com BPMN Consultar dados de Notas Fiscais + Emitir cobrança Checar status das faturas Selecionar operação no faturamento * Solicitar faturamento +\n\nSobre este diagrama é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dentre as operações no faturamento, é possível escolher entre Consultar dados de Notas Fiscais, Checar status das Faturas e Solicitar faturamento, sendo que Consultar dados de Notas Fiscais e Solicitar faturamento são subprocessos contraídos."
+    },
+    {
+     "letra": "B",
+     "texto": "Suspender cobrança e Cancelar contrato são atividades do processo exclusivamente alternativas, ou seja, é possível escolher entre um ou outro caminho no fluxo de processo apresentado a partir da condição Pedido de cancelamento aceito."
+    },
+    {
+     "letra": "C",
+     "texto": "Suspender cobrança e Cancelar contrato são subprocessos contraídos, sendo que ambos são executados se a condição Pedido de cancelamento aceito for satisfeita."
+    },
+    {
+     "letra": "D",
+     "texto": "Atraso de pagamento é um gateway que controla a execução da atividade de Emitir cobrança, disparando a atividade num horário pré-determinado, todos os dias da semana."
+    },
+    {
+     "letra": "E",
+     "texto": "A Solicitação de cancelamento de contrato pelo cliente deve ser feita por correspondência escrita e em papel, enviada por serviço postal pelo cliente para a empresa responsável pelo contrato e pelas cobranças sobre o mesmo. 16 MPPBD-Anal.Minist.-Desenvolvedor-A01 Atraso de pagamento Suspender cobrança Cancelar contrato + Pedido de cancelamento aceito Solicitação de cancelamento de contrato pelo cliente"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "41d9e653489d24841c77d81d41feca09429a5208c95f45b3774990ee1671eed6",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Numa etapa prévia ao início das atividades de desenvolvimento dos entregáveis de um projeto, um Gerente está planejando as interações e comunicações que acontecerão com um dos interessados para quebrar resistências e garantir o seu engajamento. Considerando que ele segue o PMBoK 5a edição, essa atividade é integrante do Processo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Controlar o engajamento das partes interessadas também conhecida como Controlar stakeholders, do Grupo de Processos Gerenciamento da comunicação do projeto, também conhecido como Gerenciamento das comunicações."
+    },
+    {
+     "letra": "B",
+     "texto": "Controlar o engajamento das partes interessadas também conhecida como Controlar stakeholders, da área de conhecimento de Gerenciamento das partes interessadas, também conhecido como Gerenciamento dos stakeholders do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Planejar o gerenciamento das partes interessadas também conhecida como Planejar o gerenciamento dos stakeholders, da área de conhecimento de Gerenciamento das partes interessadas, também conhecido como Gerenciamento dos stakeholders do projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Planejar o escopo do projeto também conhecida como Planejar o gerenciamento do escopo, da área de conhecimento de Gerenciamento do escopo do projeto, também conhecido como Gerenciamento das atividades do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciamento das partes interessadas também conhecido como Gerenciamento dos stakeholders do projeto, do Grupo de Processos Planejar o gerenciamento das partes interessadas, também conhecida como Planejar o gerenciamento dos stakeholders."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "f747a2d50a252e355eb8aa80b3ff0f85ddcde58ac4b743dd09faef781120c5e0",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o diagrama abaixo. Projeto Cobrança Automática Gerenciamento Desenhar a solução sistêmica Construir o sistema do projeto Planejar projeto Acompanhar execução Reportar resultados Corrigir desvios\n\nDe acordo com as práticas de gerenciamento de projetos do PMBoK 5a edição, este diagrama se refere a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma WBS-Work Breakdown Structure, conhecida também como EAP-Estrutura Analítica de Projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "uma RACI, conhecida também como Matriz de Responsabilidades das partes atuantes e interessadas no projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "uma rede PERT-CPM, utilizada para avaliar as atividades do projeto que são parte integrante do caminho crítico para a sua realização."
+    },
+    {
+     "letra": "D",
+     "texto": "um grafo de GANTT, utilizado para avaliar as atividades do projeto que são parte integrante do caminho crítico para a sua realização."
+    },
+    {
+     "letra": "E",
+     "texto": "uma Matriz de eventos comunicáveis, utilizada para apoiar o reporte do projeto, indicando os itens de comunicação de interesse geral. MPPBD-Anal.Minist.-Desenvolvedor-A01 17 Analisar sistemas Criar estruturas atuais de dados Desenhar nova Codificar programas de arquitetura de solução aplicação Prototipar interfaces do novo sistema Testar aplicação"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "58c934f7345f22eadffa582eb85dd25ec12279ffe8879539e0abc67091716e0e",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Gerente de Projetos avalia periodicamente o desempenho geral do projeto. Com essa atividade proativa, ele busca assegurar a satisfação dos padrões relevantes de qualidade. Considerando o PMBoK 5a edição, essa atividade diz respeito",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao planejamento do gerenciamento da qualidade do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "ao controle da qualidade do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "à garantia da qualidade do projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "à validação do escopo do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "ao planejamento de recursos do projeto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "7c840785d8f95c1c9b598af8629eed2fe17ece1733c6d5c4c3038e21f6d225a0",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista de Sistemas está definindo a arquitetura de um software, de forma a suportar a demanda de mais de 560 usuários simultâneos previstos para garantir tempos de resposta de transações on-line em no máximo 3 segundos. Segundo a ITIL v3, essa atividade é de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dimensionamento de aplicação, o qual está relacionado à avaliação dos requisitos de capacidade das aplicações durante seu planejamento e desenvolvimento e que tem influência sobre o gerenciamento da capacidade dos serviços futuros relacionados ao software."
+    },
+    {
+     "letra": "B",
+     "texto": "Reporte de capacidade, que tem como propósito principal dar clareza sobre o desempenho do software em situações extremas de uso."
+    },
+    {
+     "letra": "C",
+     "texto": "Gerenciamento de demanda, o qual trabalha no sentido de aprimorar a infraestrutura para adequar ao uso dos sistemas de aplicação, de forma a garantir um desempenho que corresponda às expectativas do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "Gerenciamento de problemas, focada a eliminar proativamente os pontos de riscos que possam comprometer o desempenho das aplicações de software para os usuários, garantindo assim o cumprimento dos acordos de nível de serviço."
+    },
+    {
+     "letra": "E",
+     "texto": "Gerenciamento de mudanças, focada a resolver incidentes que possam comprometer o desempenho das aplicações de software para os usuários, garantindo assim o cumprimento dos acordos de nível de serviço."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e2e05b869f502e68af303fcc5cd34e77e48012fc9ab7127cf11e18667df24efe",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Gerente de TI está estudando os serviços que sua área opera atualmente na empresa onde trabalha. Segundo a ITIL v3, essa atividade trabalha sobre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os Itens de configuração de serviços que são parte integrante do Funil de Serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "o Portfólio de Serviços, que é parte do Catálogo de Serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "o Catálogo de Serviços, que é conhecido também pelo nome de Portfólio de Serviços."
+    },
+    {
+     "letra": "D",
+     "texto": "o Catálogo de Serviços, que é parte do Portfólio de Serviços de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "o Funil de Serviços, que é parte integrante do Catálogo de Serviços."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "7f4e7843e1d761cbac633d72d26de25f3bab82191ea3a5637bf30a06bc202052",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O gerenciamento de produtos e dos resultados de processos de TI, através de comprovação por evidências é, segundo o COBIT 5, percebido a partir do Nível de Maturidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 − Processo executado."
+    },
+    {
+     "letra": "B",
+     "texto": "2 − Processo gerenciado."
+    },
+    {
+     "letra": "C",
+     "texto": "3 − Processo estabelecido."
+    },
+    {
+     "letra": "D",
+     "texto": "4 − Processo previsível."
+    },
+    {
+     "letra": "E",
+     "texto": "5 − Processo otimizado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a29201595e89f2c7cfe75d595ea26d477b20c8319acadee6667ed349d0fa7fd3",
+   "cargos": [
+    "Analista de Sistemas Desenvolvedor (fundacao-carlos-chagas-47554)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o COBIT 5, a demonstração do retorno sobre investimentos para as partes interessadas e patrocinadoras das atividades de TI está relacionada ao objetivo da governança de TI:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Compatibilizar as propostas de TI com regulamentações externas."
+    },
+    {
+     "letra": "B",
+     "texto": "Gerenciar os riscos de TI para os negócios."
+    },
+    {
+     "letra": "C",
+     "texto": "Garantir o compromisso da gerência executiva para a tomada de decisões relacionadas a TI."
+    },
+    {
+     "letra": "D",
+     "texto": "Compatibilizar as propostas de TI com regulamentações internas."
+    },
+    {
+     "letra": "E",
+     "texto": "Garantir a segurança e continuidade operacional dos negócios através de TI."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47554.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Desenvolvedor",
+     "certame": "fundacao-carlos-chagas-47554"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "eca94acc07d813dee2035bf64cbb19586bf73c20ab83255c55555b63971570e2",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando-se o contexto, o segmento cujo sentido está adequadamente expresso em outras palavras é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entre exclamações, citou = Em meio aos brados, parodiou"
+    },
+    {
+     "letra": "B",
+     "texto": "Ofícios fúnebres = Comunicações danosas"
+    },
+    {
+     "letra": "C",
+     "texto": "o seu necrológio no jornal = a sua matéria fúnebre impressa"
+    },
+    {
+     "letra": "D",
+     "texto": "obrigado à caceteação = compelido ao aborrecimento"
+    },
+    {
+     "letra": "E",
+     "texto": "aliviar o luto fechado = compensar a grande tristeza DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 3,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "77674b5ddaea816a86c8ffc8c855a6660f29a2c6c4f6dfd1eb8fa8932be4ca92",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": "Língua Portuguesa\n\nAtenção: Para responder às questões de números 1 a 8, considere o texto abaixo. A morte e a morte do poeta\n\nAo ler o seu necrológio no jornal outro dia, o pianista Marcos Resende primeiro tratou de verificar que estava vivo, bem vivo. Em seguida gravou uma mensagem na sua secretária eletrônica: “Hoje é 27 e eu não morri. Não posso atender porque estou na outra linha dando a mesma explicação”. Quando li esta nota, me lembrei de como tudo neste mundo caminha cada vez mais depressa. Em 1862, chegou aqui a notícia da morte de Gonçalves Dias. O poeta estava a bordo do Grand Condé havia cinquenta e cinco dias. O brigue chegou a Marselha com um morto a bordo. À falta de lazareto, o navio estava obrigado à caceteação da quarentena. Gonçalves Dias tinha ido se tratar na Europa e logo se concluiu que era ele o morto. A notícia chegou ao Instituto Histórico durante uma sessão presidida por d. Pedro II. Suspensa a sessão, começaram as homenagens ao que era tido e havido como o maior poeta do Brasil. Suspeitar que podia ser mentira? Impossível. O imperador, em pleno Instituto Histórico, só podia ser verdade. Ofícios fúnebres solenes foram celebrados na Corte e na província. Vinte e cinco nênias saíram publicadas de estalo. Joaquim Serra, Juvenal Galeno e Bernardo Guimarães debulharam lágrimas de esguicho, quentes e sinceras. O grande poeta! O grande amigo! Que trágica perda! As comunicações se arrastavam a passo de cágado. Mal se começava a aliviar o luto fechado, dois meses depois chegou o desmentido: morreu, uma vírgula! Vivinho da silva. A carta vinha escrita pela mão do próprio poeta: “É mentira! Não morri, nem morro, nem hei de morrer nunca mais!” Entre exclamações, citou Horácio: “Não morrerei de todo.” Todavia, morreu, claro. E morreu num naufrágio, vejam a coincidência. Em 1864, trancado na sua cabine do Ville de Boulogne, à vista da costa do Maranhão. Seu corpo não foi encontrado. Terá sido devorado pelos tubarões. Mas o poeta, este de fato não morreu. [...] (Adaptado de: RESENDE, Otto Lara. Bom dia para nascer. São Paulo: Cia das Letras, 2011, p.107-8)",
+   "enunciado": "A frase cuja REDAÇÃO está inteiramente clara e correta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para quem acredita em destino e que o dia da morte está marcado, nada nem ninguém pode alterá-la ou prolongá-la, e nenhum remédio poderia ser proscrito para salvar aquele que já está condenado."
+    },
+    {
+     "letra": "B",
+     "texto": "Não foi absolutamente efêmera há glória de Gonçalves Dias, mas ao contrário duradoura e imperecível, já que ainda hoje o autor da “Canção do exílio” é considerado um dos maiores poetas brasileiros de que conhecemos."
+    },
+    {
+     "letra": "C",
+     "texto": "Outra extraordinária coincidência na biografia de Gonçalves Dias é a composição de um poema chamado “O mar”, em cujos versos aquele que viria a morrer num naufrágio alude ao “oceano terrível” e à própria morte."
+    },
+    {
+     "letra": "D",
+     "texto": "Senão tivesse morrido no naufrágio do Ville de Boulogne, é possível que Gonçalves Dias não sobreviveria muitos dias à seu desembarque, pois seu estado de saúde era de fato muito grave."
+    },
+    {
+     "letra": "E",
+     "texto": "Ser dado por morto e estar bem vivo, numa experiência das mais inquietantes que o ser humano pode vir a conhecer, cuja é talvez ainda mais terrificante quando se depara de repente com a notícia da própria morte. DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 8,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "f44c074109b12a508cfe1028c513f303f65d04b8051fa1f4d32c3ffee7555ffe",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Pensando bem, ele talvez derive do fato...\n\nO verbo empregado nos mesmos tempo e modo que o verbo grifado acima está em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "... um chapéu-de-chuva que não fosse vagabundo demais..."
+    },
+    {
+     "letra": "B",
+     "texto": "... nenhum objeto de minha infância existe mais em sua forma primitiva."
+    },
+    {
+     "letra": "C",
+     "texto": "Já na minha infância era um objeto de ares antiquados..."
+    },
+    {
+     "letra": "D",
+     "texto": "... faça chuva ou sol, apesar dos motejos alheios..."
+    },
+    {
+     "letra": "E",
+     "texto": "O freguês vulgar e ocasional, este o irrita... DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "3295d9b06b7a11a0c17a9ee81806916e437bf99732a9e1b6a35947bac1bfb973",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analisando a carteira de vacinação de 112 crianças, um posto de saúde verificou que 74 receberam a vacina A, 48 receberam a vacina B, e 25 não foram vacinadas. Do total das 112 crianças, receberam as duas vacinas (A e B) apenas",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "32,75%."
+    },
+    {
+     "letra": "B",
+     "texto": "28,75%."
+    },
+    {
+     "letra": "C",
+     "texto": "31,25%."
+    },
+    {
+     "letra": "D",
+     "texto": "34,25%."
+    },
+    {
+     "letra": "E",
+     "texto": "29,75%. DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 17,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "b8028b70e49f95603d7e4912d2be542cb22c0ebd12e2cd20f587fc824d5ca2cf",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": "2 do dinheiro total das duas juntas e Thaís gastou 9 5 do que sobrou.",
+   "enunciado": "Alzira e Thaís têm, juntas, R$ 1.230,00. Alzira gastou 5 Comparando o dinheiro que sobrou ao final dos gastos com o dinheiro que elas tinham juntas antes dos gastos, houve uma\n\nredução de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "R$ 902,00."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 492,00."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 410,00."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 328,00."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 738,00."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 20,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "883946c8ed3f67c624709f285687258ab01f203f8eba9dde3a27fc5baa860b95",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "XX e X são, respectivamente, números naturais de dois (iguais a X) e um algarismo (igual a X). Multiplicando-se X por XX obtemos como resultado um número com algarismo da unidade igual a 4. Apenas com as informações dadas, é correto concluir que a diferença entre o maior e o menor número possível que pode ter sido obtido como resultado na conta de multiplicação é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "700."
+    },
+    {
+     "letra": "B",
+     "texto": "350."
+    },
+    {
+     "letra": "C",
+     "texto": "640."
+    },
+    {
+     "letra": "D",
+     "texto": "660."
+    },
+    {
+     "letra": "E",
+     "texto": "480."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a63d91b86053f9623652b1e7c8d9b7cae9adffa54ee8669bd7a3b8b8ec232f46",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": "DPERR-Conhecimentos Básicos2",
+   "enunciado": "Cinco cartões possuem um número natural de um lado, e uma letra, do outro. Não há números nem letras repetidas no conjunto dos cinco cartões. Veja os cartões em uma determinada posição:\n\nCom relação aos cinco cartões, sabe-se que:\n\nI. cartões que possuem vogal de um lado, possuem número par do outro lado;\n\nII. cartões que possuem número ímpar de um lado, possuem consoante do outro lado;\n\nIII. a soma dos números dos cinco cartões é um número ímpar;\n\nIV. um dos cartões tem a letra L de um dos lados.\n\nÉ correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o cartão que tem a letra B de um lado necessariamente possui número ímpar do outro."
+    },
+    {
+     "letra": "B",
+     "texto": "o cartão que tem o número 8 de um lado necessariamente possui uma vogal do outro."
+    },
+    {
+     "letra": "C",
+     "texto": "a soma dos números atrás das letras A, B e U é necessariamente um número par."
+    },
+    {
+     "letra": "D",
+     "texto": "o cartão com a letra L de um lado tem necessariamente o número 5 do outro."
+    },
+    {
+     "letra": "E",
+     "texto": "o produto dos números dos cinco cartões pode ser um número ímpar."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "8db609e281bf302bf3b34574a538393d457152d7bead322126ff67b5c67e4af1",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A torneira X tem vazão de 1,2 litros por segundo, e a torneira Y de 2,4 litros por segundo. Se a torneira X, sozinha, enche um tanque vazio em 5 minutos e 45 segundos, as duas torneiras, juntas, encheriam esse mesmo tanque vazio em um tempo mínimo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 minuto e 45 segundos."
+    },
+    {
+     "letra": "B",
+     "texto": "2 minutos e 35 segundos."
+    },
+    {
+     "letra": "C",
+     "texto": "2 minutos e 15 segundos."
+    },
+    {
+     "letra": "D",
+     "texto": "1 minuto e 55 segundos."
+    },
+    {
+     "letra": "E",
+     "texto": "2 minutos e 05 segundos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "a2125394f9765430c0ea9a55b898de5b6df26cfe88a6ae248f24dbdfc4f338fb",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O banco de dados de um computador possui apenas 12 mil arquivos, sendo que cada um possui tamanho que varia de 1 kilobyte até 480 kilobytes. Com relação a esse banco de dados, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nele necessariamente existem arquivos com o mesmo tamanho, em kilobytes."
+    },
+    {
+     "letra": "B",
+     "texto": "é provável, mas não é necessariamente certo, que nele existam arquivos com o mesmo tamanho, em kilobytes."
+    },
+    {
+     "letra": "C",
+     "texto": "é provável, mas não é necessariamente certo, que nele não existam arquivos com o mesmo tamanho, em kilobytes."
+    },
+    {
+     "letra": "D",
+     "texto": "cada um dos seus arquivos possui, em média, o tamanho de 25 kilobytes."
+    },
+    {
+     "letra": "E",
+     "texto": "seus arquivos possuem, juntos, tamanho de 12 mil a 5 milhões de kilobytes."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "bf345e2dd54b12093cf9298859ffb24b9a6b606ee95f6a22f46380bb36a10c20",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sala de aula com 25 alunos e 20 alunas, 60% desse total está com gripe. Se x% das meninas dessa sala estão com gripe, o menor valor possível para x é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "8."
+    },
+    {
+     "letra": "B",
+     "texto": "15."
+    },
+    {
+     "letra": "C",
+     "texto": "10."
+    },
+    {
+     "letra": "D",
+     "texto": "6."
+    },
+    {
+     "letra": "E",
+     "texto": "12."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "10c3e7b3f7d16f7f10ce16ccbee42a290e730e287992333a91896b31346a52bc",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": "Conhecimentos Jurídicos e Institucionais",
+   "enunciado": "Considere:\n\nI. Receber intimação pessoal em qualquer processo e grau de jurisdição, contando-se-lhe em dobro os prazos.\n\nII. Não ser preso, salvo em flagrante, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral.\n\nIII. Examinar, em qualquer repartição, autos de flagrante, inquérito e processos.\n\nIV. Ser ouvido como testemunha, em qualquer processo ou procedimento, em dia, hora e local previamente ajustados com a autoridade competente.\n\nNos termos da Lei Complementar no 84/94, é prerrogativa dos membros da Defensoria Pública do Estado o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I, III e IV. DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "63489a2ddbce8b0ea9177c9ebbc033c4e5a3b8957746c78baac7c5d9866dde96",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As competências na Administração pública podem ser atribuídas para órgãos públicos e para entidades administrativas, por meio do que doutrinariamente se denomina, respectivamente, desconcentração e descentralização. Considerando a natureza jurídica dos órgãos e entidades,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as autarquias, as empresas públicas e as sociedades de economia mista são espécies de órgãos públicos, excluindo-se dessa categorização os consórcios públicos, em razão do princípio da especialidade."
+    },
+    {
+     "letra": "B",
+     "texto": "os órgãos são partes integrantes da estrutura da Administração pública direta e da Administração pública indireta, possuindo personalidade jurídica própria e capacidade processual, ao contrário das entidades, que possuem personalidade jurídica própria, mas não possuem capacidade processual."
+    },
+    {
+     "letra": "C",
+     "texto": "os órgãos são partes integrantes da estrutura da Administração pública direta e da Administração pública indireta, não possuindo personalidade jurídica própria, ao contrário das entidades, que possuem personalidade jurídica própria, distinta das pessoas que lhes deram vida."
+    },
+    {
+     "letra": "D",
+     "texto": "por serem os órgãos despersonalizados, ao contrário das entidades, não mantém relações institucionais entre si, tampouco com terceiros, em razão do princípio da capacidade específica."
+    },
+    {
+     "letra": "E",
+     "texto": "as autarquias, as empresas públicas e as sociedades de economia mista são espécies de entidades, excluindo-se dessa categorização as fundações públicas, que são espécies de órgãos, com capacidade de autoadministração exercida com independência em relação ao poder central. DPERR-Conhecimentos Básicos2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "13cba90b3824a3fdf291e28dc31cdc4b6400df965b2b07c1e3ee8593a3f198d3",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando um computador é multiprogramado, muitas vezes há dois ou mais processos no estado de pronto que competem pela CPU ao mesmo tempo. Nesse contexto,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a unidade de controle de interrupções, parte do sistema operacional, escolhe qual processo entrará em execução."
+    },
+    {
+     "letra": "B",
+     "texto": "o sistema utiliza o algoritmo de fila duplamente encadeada para escalonar os processos."
+    },
+    {
+     "letra": "C",
+     "texto": "quando se usa um algoritmo de escalonamento não preemptivo, o processo executa até o fim, sem ser interrompido."
+    },
+    {
+     "letra": "D",
+     "texto": "em sistemas em lote, há terminais com usuários esperando por uma resposta rápida, o que requer a utilização de algoritmos com curto intervalo de tempo para cada processo."
+    },
+    {
+     "letra": "E",
+     "texto": "quando se usa um algoritmo de escalonamento preemptivo, o processo executa em fatias de tempo chamadas quantum, determinadas pelo usuário."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "7b82e89993445d0065fef1c6178deff7f2f15b7c6004146887953780dec0d432",
+   "cargos": [
+    "Analista de Sistemas (fundacao-carlos-chagas-47558)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos processadores quad-core baseados na microarquitetura Nehalem, como os da geração Core i7, cada núcleo possui um cache de memória L2 padrão de 256 KB, havendo um cache de memória L3",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não compartilhado de 2 MB, para cada núcleo."
+    },
+    {
+     "letra": "B",
+     "texto": "compartilhado entre todos os núcleos."
+    },
+    {
+     "letra": "C",
+     "texto": "de 1024 KB para cada núcleo."
+    },
+    {
+     "letra": "D",
+     "texto": "de 512 KB para cada núcleo."
+    },
+    {
+     "letra": "E",
+     "texto": "diferente para cada par de núcleos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47558.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47558"
+    }
+   ]
+  }
+ ]
+}

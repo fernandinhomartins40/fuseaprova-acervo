@@ -1,0 +1,1854 @@
+{
+ "lote": "lote-073",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf": {
+   "cargo": "Agente de Defensoria Publica Programador",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf": {
+   "cargo": "Analista Apoio Juridico Direito",
+   "ano": 2015,
+   "orgao": "CNMP",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "772543f0dfbb6f4512c89bd70f3d7b9c66c787bfcc1dc81c3ed42bdf404ab199",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em Java podem ser utilizados diversos tipos de classes, como classes concretas, classes abstratas, classes estáticas e interfaces. As interfaces podem",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser implementadas somente por uma classe concreta."
+    },
+    {
+     "letra": "B",
+     "texto": "conter um ou mais construtores, desde que recebam parâmetros diferentes."
+    },
+    {
+     "letra": "C",
+     "texto": "conter métodos com corpo implementado."
+    },
+    {
+     "letra": "D",
+     "texto": "ser instanciadas diretamente."
+    },
+    {
+     "letra": "E",
+     "texto": "possuir assinatura de métodos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 62,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "6a19a4fceb94238a354c34b29b6ebe8a8ae2530c4fe52b822294f8adae5f02d3",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Programador está desenvolvendo uma aplicação em que os objetos mudam de estado com muita frequência. Em tempo de execução, a mudança no estado lógico destes objetos implica também na alteração em seu comportamento. Nessa aplicação é ideal que o Programador utilize um design pattern comportamental cuja classe Context é a interface principal para as requisições dos clientes. O Programador deve utilizar o design pattern",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prototype"
+    },
+    {
+     "letra": "B",
+     "texto": "State."
+    },
+    {
+     "letra": "C",
+     "texto": "Adapter."
+    },
+    {
+     "letra": "D",
+     "texto": "Singleton."
+    },
+    {
+     "letra": "E",
+     "texto": "Façade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "89aee4a42e36141a637e0632ec38cb607335d585177fd1af7b78a9245ec0d4bb",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação orientada a objetos construída com Java há uma classe bean completa para manipular dados de clientes, que possui os atributos id, nome e telefone. Para incluir valores nos atributos por meio de um objeto dessa classe utilizam-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "referências diretas."
+    },
+    {
+     "letra": "B",
+     "texto": "anotações."
+    },
+    {
+     "letra": "C",
+     "texto": "métodos setter."
+    },
+    {
+     "letra": "D",
+     "texto": "heranças simples."
+    },
+    {
+     "letra": "E",
+     "texto": "métodos getter."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "8e522f7fb143dadf81b2d14bf8b064b324e87aea850f6efea29a8b3b99e7cfe6",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na programação orientada a objetos com Java, os modificadores de acesso são padrões de visibilidade de acesso às classes, atributos e métodos. Um método com o modificador",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "default pode ser acessado de dentro da própria classe, de qualquer classe do pacote e de subclasses que herdam da classe que contém o método."
+    },
+    {
+     "letra": "B",
+     "texto": "public pode ser acessado somente a partir de classes que estão no mesmo pacote."
+    },
+    {
+     "letra": "C",
+     "texto": "protected pode ser acessado somente de dentro da própria classe ou de classes que estão no mesmo pacote."
+    },
+    {
+     "letra": "D",
+     "texto": "private pode ser acessado somente de dentro da própria classe."
+    },
+    {
+     "letra": "E",
+     "texto": "static pode ser acessado a partir de qualquer classe da aplicação. DPSPD-ADP-Programador"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "e96f616e40a8c693f8ac308fd318700bc42ba56663783b8bba6be03e394475e8",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": "DPSPD-ADP-Programador",
+   "enunciado": "Considere o código de uma página HTML:\n\n<!DOCTYPE html> <html> <body> <p>DEFENSORIA PÚBLICA</p> <p>ESTADO DE SÃO PAULO</p> <p>Programador de computadores</p> <p id=\"exibe\"></p> <script> var x = document.getElementsByTagName(\"p\");\n\n I </script> </body> </html>\n\nPara exibir o conteúdo do parágrafo que contém o texto ESTADO DE SÃO PAULO, no parágrafo em que id=\"exibe\" a lacuna I deve ser preenchida por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "document.getElementById(\"exibe\").innerHTML = x[1].innerHTML;"
+    },
+    {
+     "letra": "B",
+     "texto": "document.p.getElementById(\"exibe\").append = p.get[2];"
+    },
+    {
+     "letra": "C",
+     "texto": "document.p.getElementById(\"exibe\").println = x[1].get;"
+    },
+    {
+     "letra": "D",
+     "texto": "document.out.getElementById(\"exibe\").innerHTML = p.get[1];"
+    },
+    {
+     "letra": "E",
+     "texto": "document.getElementById(\"exibe\").innerHTML = x[2].innerHTML;"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "106d4f6b6e5b9fa4fd973ca8a32bc9ed095074d6b7dc9c36325888c26c98ddcd",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Programador deseja inserir no corpo de uma página HTML uma animação .swf construída com Flash, um arquivo .html e uma imagem .jpeg. Para isso deverá utilizar os elementos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "<plugin> ou <object>"
+    },
+    {
+     "letra": "B",
+     "texto": "<embed> ou <object>"
+    },
+    {
+     "letra": "C",
+     "texto": "<object> ou <canvas>"
+    },
+    {
+     "letra": "D",
+     "texto": "<media> ou <embedded>"
+    },
+    {
+     "letra": "E",
+     "texto": "<img> ou <embed>"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 67,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "485d9d301d71372a885573d246bbe28f3c39227644331bfe6157dcd81d374ab2",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Utilizando auto-implemented properties no C#, para declarar em uma classe uma propriedade Saldo com um get e um set públicos para lerem e escreverem no atributo, respectivamente, utiliza-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "public double Saldo { get; set; }"
+    },
+    {
+     "letra": "B",
+     "texto": "public double getSaldo( ) { return this.saldo; } public double setSaldo(saldo) { this.saldo=saldo; }"
+    },
+    {
+     "letra": "C",
+     "texto": "public double Saldo{get{return this.Saldo} set { this.Saldo= value}}"
+    },
+    {
+     "letra": "D",
+     "texto": "public double get(saldo) { return saldo; } public double get( ) { saldo=saldo; }"
+    },
+    {
+     "letra": "E",
+     "texto": "public double Saldo { private get return this.Saldo; private set this.Saldo= value; }"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "4d3ce66011d567fbc952bd0325bee7de23fbe8e0bfc890e96428952b359c519f",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as linhas a seguir, em uma aplicação Java que utiliza JDBC:\n\nClass.forName(driver); Connection conn = DriverManager.getConnection(url, user, password);\n\nOs parâmetros recebidos pelos métodos nestas linhas podem fazer lançar, respectivamente, as exceções",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FileNotFoundException e SQLException."
+    },
+    {
+     "letra": "B",
+     "texto": "NullPointerException e JDBCException."
+    },
+    {
+     "letra": "C",
+     "texto": "ArrayIndexOutOfBoundsException e JDBBException."
+    },
+    {
+     "letra": "D",
+     "texto": "RuntimeException e IOException."
+    },
+    {
+     "letra": "E",
+     "texto": "ClassNotFoundException e SQLException."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 69,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "db44450f90113935b7aef137c029e57df04c911a95ac11b5265de17d31fc41fe",
+   "cargos": [
+    "Agente de Defensoria Publica Programador (fundacao-carlos-chagas-47313)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Servlet Container que suporta as tecnologias servlet, JSP, JSTL e JSF, mas não suporta EJB é o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "JBoss."
+    },
+    {
+     "letra": "B",
+     "texto": "WebSphere."
+    },
+    {
+     "letra": "C",
+     "texto": "GlassFish."
+    },
+    {
+     "letra": "D",
+     "texto": "Jetty."
+    },
+    {
+     "letra": "E",
+     "texto": "Weblogic. DPSPD-ADP-Programador"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47313.pdf",
+     "numero": 70,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Programador",
+     "certame": "fundacao-carlos-chagas-47313"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47313-prova-gabarito-defensoria-publica-fundacao-carlos-q70.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47313-prova-gabarito-defensoria-publica-fundacao-carlos-q70-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47313-prova-gabarito-defensoria-publica-fundacao-carlos-q70-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47313-prova-gabarito-defensoria-publica-fundacao-carlos-q70-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47313-prova-gabarito-defensoria-publica-fundacao-carlos-q70-5.png"
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "e21da14769666f9ecdc38443cefa9aaf30a0ecd339087c64cb19291426aeb501",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Língua Portuguesa\n\nAtenção: Para responder às questões de números 1 a 5, considere o início do prefácio à obra Primórdios da Justiça no Brasil, escrito pelo ministro Marco Aurélio de Mello, do Supremo Tribunal Federal.\n\n1 Para a compreensão do fenômeno jurídico como ciência e prática, a História do Direito e das instituições jurídicas se mostra relevante. Na verdade, indispensável. Deve-se pensar o Direito hoje a partir do que nos ensinam os fatos e acontecimentos registrados desde a Antiguidade; a Justiça brasileira, a partir do surgimento de nossa organização judiciária. Nesse quadro, cumprindo tal tarefa de forma primorosa, vem à balha a obra do historiador e etnolinguista Amílcar D´Ávila de 5 Mello. \"Primórdios da Justiça no Brasil\" representará ferramenta imprescindível para todo aquele que busca não só conhecer o Direito brasileiro, mas pensá-lo criticamente. O propósito do livro é claro: instigar os leitores a revisitar o conhecimento dominante acerca da história jurídica do Brasil. Amílcar D´Ávila, examinando documentos datados de 1526 a 1541, afirma não terem sido as primeiras manifestações do direito romano-germânico justiniano originadas dos escrivães portugueses, mas de \"operadores da justiça a serviço da Coroa de Castela\". Adverte o autor, inclusive, que esses documentos, embora \"tenham quase meio milênio de existência, 10 contêm muitos institutos e prescrições que estão presentes em nossa Carta Magna de 1988, e nas de outros países, bem como em seus respectivos Códigos Civis e Penais\". Trata-se de argumento desafiador. O autor busca promover uma reviravolta da óptica comum sobre o tema. Este é o papel de historiadores com vocação revolucionária - não apenas descrever por descrever, mas preencher possíveis lacunas 15 ou equívocos do conhecimento, apontar fatos que possam recontar a sequência histórica do acontecido e, assim, modificar premissas e conclusões até então tidas por inquestionáveis. Como compreender os institutos próprios do Direito sem refletir acerca do momento no qual foram forjados, os motivos que levaram a instituí-los, os pensamentos hegemônicos que nortearam a consolidação das ideias respectivas? As respostas a essas indagações deixam transparecer, de modo inequívoco, mostrar-se impossível dissociar o estudo do Direito dos relatos históricos que nos permitem entender a evolução 20 do pensamento jurídico e participar desse processo. Os historiadores nos revelam esse instrumental. Obs. balha = baila. (MELLO, Marco Aurélio de. Prefácio. In: Primórdios da Justiça no Brasil: coletânea de documentos castelhanos do século XVI, de Amílcar D´Ávila de Mello, Ilha de Santa Catarina: Tekoá et Orbis, 2014, p.7-8)",
+   "enunciado": "No prefácio, o Ministro",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "defende que o conhecimento jurídico advém de sólida formação científica e prática daquele que o busca, ambas oferecidas por específicos ramos da História, concepção coincidente com a do autor da obra prefaciada."
+    },
+    {
+     "letra": "B",
+     "texto": "recomenda a leitura da obra prefaciada não somente por reconhecer-lhe valor superior às demais do gênero a que pertence, mas também pelo tratamento primoroso do tema, edificado pela perspectiva etnolinguística do seu autor."
+    },
+    {
+     "letra": "C",
+     "texto": "adverte sobre o equívoco de certos juristas contemporâneos brasileiros quando não consideram a relevância das normas do Direito legitimadas pela tradição nacional, fato que atribui ao desconhecimento da organização judiciária do país."
+    },
+    {
+     "letra": "D",
+     "texto": "corrobora a opinião do autor da obra prefaciada sobre a urgência de os conhecimentos jurídicos brasileiros, levando em conta as particularidades nacionais, ratificarem o ponto de vista perpetuado pelo saber da Antiguidade."
+    },
+    {
+     "letra": "E",
+     "texto": "pretende que o olhar do historiador subsidia a percepção da realidade jurídica, pois, ao permitir divisar o contexto dos fatos ocorridos e das decisões tomadas no passado, propicia a crítica e o aperfeiçoamento dos institutos do Direito."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "313c28ad1812c08ddbc9a7b5815e4dfbf9a5fc7a8e3b18396b030f28c84c35c7",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Língua Portuguesa\n\nAtenção: Para responder às questões de números 1 a 5, considere o início do prefácio à obra Primórdios da Justiça no Brasil, escrito pelo ministro Marco Aurélio de Mello, do Supremo Tribunal Federal.\n\n1 Para a compreensão do fenômeno jurídico como ciência e prática, a História do Direito e das instituições jurídicas se mostra relevante. Na verdade, indispensável. Deve-se pensar o Direito hoje a partir do que nos ensinam os fatos e acontecimentos registrados desde a Antiguidade; a Justiça brasileira, a partir do surgimento de nossa organização judiciária. Nesse quadro, cumprindo tal tarefa de forma primorosa, vem à balha a obra do historiador e etnolinguista Amílcar D´Ávila de 5 Mello. \"Primórdios da Justiça no Brasil\" representará ferramenta imprescindível para todo aquele que busca não só conhecer o Direito brasileiro, mas pensá-lo criticamente. O propósito do livro é claro: instigar os leitores a revisitar o conhecimento dominante acerca da história jurídica do Brasil. Amílcar D´Ávila, examinando documentos datados de 1526 a 1541, afirma não terem sido as primeiras manifestações do direito romano-germânico justiniano originadas dos escrivães portugueses, mas de \"operadores da justiça a serviço da Coroa de Castela\". Adverte o autor, inclusive, que esses documentos, embora \"tenham quase meio milênio de existência, 10 contêm muitos institutos e prescrições que estão presentes em nossa Carta Magna de 1988, e nas de outros países, bem como em seus respectivos Códigos Civis e Penais\". Trata-se de argumento desafiador. O autor busca promover uma reviravolta da óptica comum sobre o tema. Este é o papel de historiadores com vocação revolucionária - não apenas descrever por descrever, mas preencher possíveis lacunas 15 ou equívocos do conhecimento, apontar fatos que possam recontar a sequência histórica do acontecido e, assim, modificar premissas e conclusões até então tidas por inquestionáveis. Como compreender os institutos próprios do Direito sem refletir acerca do momento no qual foram forjados, os motivos que levaram a instituí-los, os pensamentos hegemônicos que nortearam a consolidação das ideias respectivas? As respostas a essas indagações deixam transparecer, de modo inequívoco, mostrar-se impossível dissociar o estudo do Direito dos relatos históricos que nos permitem entender a evolução 20 do pensamento jurídico e participar desse processo. Os historiadores nos revelam esse instrumental. Obs. balha = baila. (MELLO, Marco Aurélio de. Prefácio. In: Primórdios da Justiça no Brasil: coletânea de documentos castelhanos do século XVI, de Amílcar D´Ávila de Mello, Ilha de Santa Catarina: Tekoá et Orbis, 2014, p.7-8)",
+   "enunciado": "O trecho do prefácio legitima a seguinte assertiva:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A originalidade da afirmação de Amílcar D´Ávila, oriunda do exame dos documentos datados de 1526 a 1541, circunscreve-se ao achado de que as primeiras manifestações do direito romano-germânico justiniano advieram não de escrivães, mas de operadores da justiça."
+    },
+    {
+     "letra": "B",
+     "texto": "No contexto, a advertência do autor da obra, mencionada na linha 10, deve ser entendida como comprobação de que tanto nossa Carta Magna de 1988, quanto os Códigos Civis e Penais de muitos outros países devem ser revisados."
+    },
+    {
+     "letra": "C",
+     "texto": "Ao caracterizar o argumento de Amílcar D´Ávila como desafiador e valer-se de um verbo auxiliar para modular a ação de promover, o autor do prefácio, embora reconhecendo possibilidades positivas da obra, exime-se de afiançar que ela atinja seu escopo revolucionário."
+    },
+    {
+     "letra": "D",
+     "texto": "A reflexão acerca de certos aspectos associados a institutos próprios do Direito − por exemplo, acerca do momento no qual foram forjados ou dos motivos que levaram a instituí-los − é a verdadeira caução de que eles serão adequadamente compreendidos e devidamente acatados."
+    },
+    {
+     "letra": "E",
+     "texto": "As indagações, no parágrafo 3, são de natureza retórica, argumentos utilizados pelo autor da apresentação para consolidar a ideia de que a obra prefaciada cumpre, de forma precisa, a tarefa de preencher as reconhecidas lacunas e os inevitáveis equívocos do conhecimento jurídico. CNMPD-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 2,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "5e71cb89ef818d2bf9baba3be9f7786175a35102e60cb5cc72732ece7a456b12",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "É correta a seguinte afirmação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(linha 3) Em a Justiça brasileira, a partir do surgimento de nossa organização judiciária, justifica-se o emprego da vírgula pelo mesmo motivo que a justifica no segmento (linhas 11 e 12) e nas de outros países, bem como em seus respectivos Códigos Civis e Penais."
+    },
+    {
+     "letra": "B",
+     "texto": "(linha 13) A frase Trata-se de argumento desafiador está articulada em consonância com as normas da gramática normativa, assim como o está a frase \"Tratam-se de expedientes jurídicos corriqueiros\"."
+    },
+    {
+     "letra": "C",
+     "texto": "(linha 4) Em cumprindo tal tarefa de forma primorosa, tem-se exemplo de coesão por antecipação, mediante o emprego do pronome."
+    },
+    {
+     "letra": "D",
+     "texto": "(linhas 9 e 10) Em \"operadores da justiça a serviço da Coroa de Castela\", o que se destaca constitui caracterização, de natureza restritiva, do segmento anterior, considerado em sua totalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "(linha 2) Em Na verdade, indispensável, o segmento destacado, semanticamente equivalente a \"aliás\", é exemplo de conector que indica uma generalização do que foi dito anteriormente, como se tem em \"Ela o interrompeu no momento da conclusão de seu pensamento. Aliás, como sempre\"."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 3,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "77d972efe7c986781261155185f854709f4fd94293d2fc3de90bbbe909430e2d",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere:\n\nI. o emprego da palavra como em Para a compreensão do fenômeno jurídico como ciência e prática, a História do Direito e das instituições jurídicas se mostra relevante;\n\nII. estas acepções da palavra como, selecionadas do Dicionário eletrônico Houaiss da língua portuguesa: advérbio\n\n1 ocorre com valor circunstancial 1.1 em frase interrogativa (direta ou indireta) Exs.: c. conseguiram voltar tão cedo?\n\nainda não se sabe c. conseguiram voltar\n\n3 especializando os sentidos:\n\n3.1 modo: 3.1.1 da maneira que Ex.: fantasiou-se c. quis e saiu\n\nconjunção\n\n4 confere à oração subordinada os valores circunstanciais de: 4.2 conformidade: de acordo com, conforme, consoante Ex.: c. dissemos, somos contra o acordo\n\n5 integra e acrescenta valor circunstancial à oração substantiva\n\nEx.: acabaram confessando-lhe c. haviam conseguido entrar\n\n6 liga orações do mesmo nível sintático, relacionando-as por:\n\n6.2 adição Ex.: na riqueza c. na pobreza\n\nAfirma-se com correção sobre o emprego de como em I:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é ocorrência do que se vê indicado no segundo exemplo de 1.1."
+    },
+    {
+     "letra": "B",
+     "texto": "é ocorrência idêntica à descrita em 3.1.1."
+    },
+    {
+     "letra": "C",
+     "texto": "tem o mesmo valor semântico indicado em 4.2."
+    },
+    {
+     "letra": "D",
+     "texto": "tem o mesmo valor semântico indicado em 5."
+    },
+    {
+     "letra": "E",
+     "texto": "é outro exemplo do que se detalha em 6.2. CNMPD-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 4,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "ab6968b44f3e3b82deb5137c681161c2eae9defc92fb9c475523b8b2b9bb69a6",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Língua Portuguesa\n\nAtenção: Para responder às questões de números 1 a 5, considere o início do prefácio à obra Primórdios da Justiça no Brasil, escrito pelo ministro Marco Aurélio de Mello, do Supremo Tribunal Federal.\n\n1 Para a compreensão do fenômeno jurídico como ciência e prática, a História do Direito e das instituições jurídicas se mostra relevante. Na verdade, indispensável. Deve-se pensar o Direito hoje a partir do que nos ensinam os fatos e acontecimentos registrados desde a Antiguidade; a Justiça brasileira, a partir do surgimento de nossa organização judiciária. Nesse quadro, cumprindo tal tarefa de forma primorosa, vem à balha a obra do historiador e etnolinguista Amílcar D´Ávila de 5 Mello. \"Primórdios da Justiça no Brasil\" representará ferramenta imprescindível para todo aquele que busca não só conhecer o Direito brasileiro, mas pensá-lo criticamente. O propósito do livro é claro: instigar os leitores a revisitar o conhecimento dominante acerca da história jurídica do Brasil. Amílcar D´Ávila, examinando documentos datados de 1526 a 1541, afirma não terem sido as primeiras manifestações do direito romano-germânico justiniano originadas dos escrivães portugueses, mas de \"operadores da justiça a serviço da Coroa de Castela\". Adverte o autor, inclusive, que esses documentos, embora \"tenham quase meio milênio de existência, 10 contêm muitos institutos e prescrições que estão presentes em nossa Carta Magna de 1988, e nas de outros países, bem como em seus respectivos Códigos Civis e Penais\". Trata-se de argumento desafiador. O autor busca promover uma reviravolta da óptica comum sobre o tema. Este é o papel de historiadores com vocação revolucionária - não apenas descrever por descrever, mas preencher possíveis lacunas 15 ou equívocos do conhecimento, apontar fatos que possam recontar a sequência histórica do acontecido e, assim, modificar premissas e conclusões até então tidas por inquestionáveis. Como compreender os institutos próprios do Direito sem refletir acerca do momento no qual foram forjados, os motivos que levaram a instituí-los, os pensamentos hegemônicos que nortearam a consolidação das ideias respectivas? As respostas a essas indagações deixam transparecer, de modo inequívoco, mostrar-se impossível dissociar o estudo do Direito dos relatos históricos que nos permitem entender a evolução 20 do pensamento jurídico e participar desse processo. Os historiadores nos revelam esse instrumental. Obs. balha = baila. (MELLO, Marco Aurélio de. Prefácio. In: Primórdios da Justiça no Brasil: coletânea de documentos castelhanos do século XVI, de Amílcar D´Ávila de Mello, Ilha de Santa Catarina: Tekoá et Orbis, 2014, p.7-8)",
+   "enunciado": "Considere as orientações da gramática para a composição de um texto, em consonância com a norma-padrão escrita, e as assertivas abaixo.\n\nI. Levando em conta a condição mencionada em “...costuma ocorrer também a forma flexionada, quando entre o auxiliar e o infinitivo se insere o sujeito deste, expresso por substantivo ou equivalente” [Nova gramática do português contemporâneo, de Celso Cunha e Luís F. Lindley Cintra], a presença da forma \"revisitarem\", na frase O propósito do livro é claro: instigar os leitores a revisitar o conhecimento dominante acerca da história jurídica do Brasil, não poderia ser considerada correta.\n\nII. Se, em vez de Trata-se de argumento desafiador, o autor tivesse escolhido a formulação \"Me parece que trata-se de argumento desafiador\", haveria incompatibilidade entre os registros linguísticos (formal/informal) adotados no prefácio e na hipotética construção, incompatibilidade no nível das estruturas sintáticas (Me parece e que trata-se), mas não no nível do léxico (o emprego de “parece” não compromete a formalidade).\n\nIII. A substituição da forma simples do gerúndio, em Nesse quadro, cumprindo tal tarefa de forma primorosa, vem à balha a obra do historiador e etnolinguista Amílcar D´Ávila de Mello, pela forma composta “havendo cumprido” não afeta qualquer traço semântico do original: mantém-se a ideia de ação em curso, ação contemporânea à expressa pelo verbo da oração principal.\n\nÉ correto o que consta APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I."
+    },
+    {
+     "letra": "B",
+     "texto": "II."
+    },
+    {
+     "letra": "C",
+     "texto": "III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "31cc4ba7aa778f17972c8992be5c25c0e0fa0be1f2622ca7bfa6bf203d1885a9",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 6 e 7, considere o trecho de Machado de Assis, constante da série \"A Semana\", crônica publicada no dia 23 de outubro de 1892, na Gazeta de Notícias, jornal que circulou na segunda metade do século XIX, no Rio de Janeiro.\n\nTodas as cousas têm sua filosofia. Se os dous anciãos que o bond elétrico atirou para a eternidade esta semana, houvessem já feito por si mesmos o que lhes fez o bond, não teriam entestado com o progresso que os eliminou. É duro dizer; duro e ingênuo, um pouco à La Palisse; mas é verdade. Quando um grande poeta deste século perdeu a filha, confessou, em versos doloridos, que a criação era uma roda que não podia andar sem esmagar alguém. Por que negaremos a mesma fatalidade aos nossos pobres veículos? Há terras onde as companhias indenizam as vítimas dos desastres (ferimentos ou mortes) com avultadas quantias, tudo ordenado por lei. É justo; mas essas terras não têm, e deveriam ter, outra lei que obrigasse os feridos e as famílias dos mortos a indenizarem as companhias pela perturbação que os desastres trazem ao horário do serviço. Seria um equilíbrio de direitos e responsabilidades. Felizmente, como não temos a primeira lei, não precisamos da segunda, e vamos morrendo com a única despesa do enterro e o único lucro das orações.\n\nObs.: Jacques de la Palice (ou de la Palisse): nobre e militar francês (1470-1525); à La Palisse: à moda de truísmo.\n\n(COUTINHO, Afrânio. Obra completa. org. v. III. Rio de Janeiro: Nova Aguilar S.A, 1997, p. 553)",
+   "enunciado": "É legítimo o seguinte comentário sobre o trecho transcrito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A palavra filosofia deve ser entendida, no contexto, como um atributo que conduz a um tipo de sabedoria, a que, desvinculada da realidade empírica, ultrapassa o senso comum, sempre preso à existência concreta."
+    },
+    {
+     "letra": "B",
+     "texto": "A crônica de Machado de Assis subliminarmente legitima o princípio expresso na máxima \"olho por olho, dente por dente\", entendida como aplicação de castigo ao criminoso na mesma proporção da ofensa recebida, pena aplicada pelas mãos da própria vítima."
+    },
+    {
+     "letra": "C",
+     "texto": "No excerto, Machado de Assis trata um fato cotidiano como motivo de experiência e reflexão, de que, por meio de um dizer irônico e aparentemente descomprometido, resultam ponderações que propiciam ao leitor o exercício de ver o mundo sob óptica inovadora."
+    },
+    {
+     "letra": "D",
+     "texto": "Aquilo que o cronista relata sobre um grande poeta do século XIX permite a correta dedução de que a filha que inspirou versos doloridos foi vítima de um acidente idêntico ao que vitimou os anciãos."
+    },
+    {
+     "letra": "E",
+     "texto": "A referência à La Palisse denota que o cronista considera duro mencionar os perigos da roda quando se versa sobre episódios que envolvem desfechos fatais para as pessoas; duro, mas necessário."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "5bb4accf3f2c45424b11d966f8aa97c84c154dee872c50c1eb11754b7aa50e1b",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 6 e 7, considere o trecho de Machado de Assis, constante da série \"A Semana\", crônica publicada no dia 23 de outubro de 1892, na Gazeta de Notícias, jornal que circulou na segunda metade do século XIX, no Rio de Janeiro.\n\nTodas as cousas têm sua filosofia. Se os dous anciãos que o bond elétrico atirou para a eternidade esta semana, houvessem já feito por si mesmos o que lhes fez o bond, não teriam entestado com o progresso que os eliminou. É duro dizer; duro e ingênuo, um pouco à La Palisse; mas é verdade. Quando um grande poeta deste século perdeu a filha, confessou, em versos doloridos, que a criação era uma roda que não podia andar sem esmagar alguém. Por que negaremos a mesma fatalidade aos nossos pobres veículos? Há terras onde as companhias indenizam as vítimas dos desastres (ferimentos ou mortes) com avultadas quantias, tudo ordenado por lei. É justo; mas essas terras não têm, e deveriam ter, outra lei que obrigasse os feridos e as famílias dos mortos a indenizarem as companhias pela perturbação que os desastres trazem ao horário do serviço. Seria um equilíbrio de direitos e responsabilidades. Felizmente, como não temos a primeira lei, não precisamos da segunda, e vamos morrendo com a única despesa do enterro e o único lucro das orações.\n\nObs.: Jacques de la Palice (ou de la Palisse): nobre e militar francês (1470-1525); à La Palisse: à moda de truísmo.\n\n(COUTINHO, Afrânio. Obra completa. org. v. III. Rio de Janeiro: Nova Aguilar S.A, 1997, p. 553)",
+   "enunciado": "Afirma-se com correção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transpondo o discurso direto presente no texto para o indireto, e observando-se o contexto, uma formulação apropriada e condizente com a norma-padrão seria \"O cronista indaga porque negaremos a mesma fatalidade aos nossos pobres veículos\"."
+    },
+    {
+     "letra": "B",
+     "texto": "Na frase Se os dous anciãos que o bond elétrico atirou para a eternidade esta semana, houvessem já feito por si mesmos o que lhes fez o bond, não teriam entestado com o progresso que os eliminou, a vírgula após a palavra semana quebra a unidade sintático-semântica do segmento."
+    },
+    {
+     "letra": "C",
+     "texto": "Em Se os dous anciãos [...] houvessem já feito por si mesmos o que lhes fez o bond, o emprego do pronome destacado é motivado pelo mesmo fator que se nota em \"Acato-lhes as críticas com humildade\"."
+    },
+    {
+     "letra": "D",
+     "texto": "Em Se os dous anciãos [...] houvessem já feito por si mesmos o que lhes fez o bond, o pretérito mais-que-perfeito do subjuntivo indica que a ação, em sua eventualidade, seria simultânea à indicada pela forma verbal no modo indicativo."
+    },
+    {
+     "letra": "E",
+     "texto": "Em Se os dous anciãos [...] houvessem já feito por si mesmos o que lhes fez o bond, o verbo \"haver\" está corretamente flexionado, o mesmo ocorrendo com o verbo auxiliar presente em \"Devem fazer uns dez dias que ele esteve aqui\". CNMPD-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 7,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "ac3eb75fa771f756168d4b5e9d4deee5b3e808b2e0d868acb33d88d853b89e42",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 6 e 7, considere o trecho de Machado de Assis, constante da série \"A Semana\", crônica publicada no dia 23 de outubro de 1892, na Gazeta de Notícias, jornal que circulou na segunda metade do século XIX, no Rio de Janeiro.\n\nTodas as cousas têm sua filosofia. Se os dous anciãos que o bond elétrico atirou para a eternidade esta semana, houvessem já feito por si mesmos o que lhes fez o bond, não teriam entestado com o progresso que os eliminou. É duro dizer; duro e ingênuo, um pouco à La Palisse; mas é verdade. Quando um grande poeta deste século perdeu a filha, confessou, em versos doloridos, que a criação era uma roda que não podia andar sem esmagar alguém. Por que negaremos a mesma fatalidade aos nossos pobres veículos? Há terras onde as companhias indenizam as vítimas dos desastres (ferimentos ou mortes) com avultadas quantias, tudo ordenado por lei. É justo; mas essas terras não têm, e deveriam ter, outra lei que obrigasse os feridos e as famílias dos mortos a indenizarem as companhias pela perturbação que os desastres trazem ao horário do serviço. Seria um equilíbrio de direitos e responsabilidades. Felizmente, como não temos a primeira lei, não precisamos da segunda, e vamos morrendo com a única despesa do enterro e o único lucro das orações.\n\nObs.: Jacques de la Palice (ou de la Palisse): nobre e militar francês (1470-1525); à La Palisse: à moda de truísmo.\n\n(COUTINHO, Afrânio. Obra completa. org. v. III. Rio de Janeiro: Nova Aguilar S.A, 1997, p. 553)",
+   "enunciado": "Considere o trecho abaixo, parte de ofício dirigido a um deputado.\n\nEm atendimento a recentes solicitações, informo Vossa Excelência que as medidas mencionadas em sua carta de número (1) (2)\n\n3357, de fevereiro de 2015, dirigida ao Senhor Vice-presidente da República, não encontram amparo no procedimento adminis-\n\ntrativo de regulação de segurança nas fronteiras instituído pelo Decreto no 12, de 11 de novembro de 2013 (cópia anexa).\n\nEm tratativas anteriores entre o Senhor Vice-presidente da República e Vossa Excelência, seus argumentos delinearam com (3)\n\ntransparência os desafios a serem enfrentados pelos órgãos públicos que estariam envolvidos nos trabalhos de defesa das fron- (3)\n\nteiras. (3)\n\nEstudos técnicos para enfrentamento desses desafios estão sendo realizados pelos órgãos competentes e os resultados de-\n\nverão ser encaminhados para a apreciação do Senhor Vice-presidente da República e para a do digníssimo deputado, na segun-\n\n(4) (5)\n\nda quinzena do mês de maio de 2015.\n\nLevando em conta as orientações do Manual de Redação da Presidência da República, no trecho do ofício há inadequações quanto a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(2), regência; (3), clareza; (5), tratamento."
+    },
+    {
+     "letra": "B",
+     "texto": "(1), sinal indicativo de crase; (5), tratamento."
+    },
+    {
+     "letra": "C",
+     "texto": "(2), regência; (4), preposição."
+    },
+    {
+     "letra": "D",
+     "texto": "(1), sinal indicativo de crase; (2), regência; (3), clareza; (5), tratamento."
+    },
+    {
+     "letra": "E",
+     "texto": "(3), pontuação; (4), elipse."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 8,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "b3a0766c40a1c86be883861a530f98b5b6b5ea2b074071d019d60c97e80a6605",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A alternativa que apresenta frase clara e correta, segundo a norma-padrão escrita, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Considerados quaisquer que seja os parâmetros, com certeza será ele o pesquisador escolhido para representar os projetos do setor, sem exceção alguma."
+    },
+    {
+     "letra": "B",
+     "texto": "Passou por tantos reveses durante a infância e juventude, que se precaveu, na maturidade, para a velhice; foi o que lhe garantiu vivê-la às próprias expensas, e não às dos familiares."
+    },
+    {
+     "letra": "C",
+     "texto": "O temporal estava eminente, não demoraria mais que meia hora para pôr em perigo as áreas mais suscetíveis a enchentes, por isso o aviso de alerta foi rápido e sucinto."
+    },
+    {
+     "letra": "D",
+     "texto": "Não exitaram em considerar a protagonista símbolo da mesquinhez humana, por isso lhe previram um final trágico; outro desfecho para a personagem lhes pareceu aleatório."
+    },
+    {
+     "letra": "E",
+     "texto": "Imiscuia-se tanto na vida alheia, que se disseminou no grupo um certo desconforto quando de sua presença; o mal-estar provocou que, mesmo a revelia de alguns, não mais lhe convidassem."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "acda4314147b373014f607acafa53885faaf06f8dae50aad45e0a0af24cc9be9",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerada a norma-padrão escrita, é clara, concisa e correta a seguinte frase:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tributos em homenagem a esportistas são cada vez mais frequentes, e mais comum também está ficando o hábito de o anfitrião tomar emprestado a eles as frases mais representativas de seu estilo."
+    },
+    {
+     "letra": "B",
+     "texto": "Ele que não receie, pois grandes distâncias podem ser enfrentadas sem medo, em vias desconhecidas, se houverem pontos de referência bem determinados que orientem o motorista."
+    },
+    {
+     "letra": "C",
+     "texto": "Na mão inversa da maioria dos representantes sindicais, é ele, o líder veterano, que se atêm a detalhes insignificantes para o desejado pacto, de cuja realização tantos dependem."
+    },
+    {
+     "letra": "D",
+     "texto": "Considerou inócua qualquer tentativa de mediarmos os conflitos que crescem em progressão geométrica e justificou sua opinião pela forma que ambos se tratam, excessivamente agressiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Acordos tácitos podem ser imunes a críticas de quem observa, de fora, os que celebram a convenção, mas nunca prescindem da constante validação daqueles que estabelecem os pactos mudos. CNMPD-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "609ef812292a25b1cbff03d5d39bfe281899a804f9a45bd583e3acef772881f1",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Legislação de Interesse Institucional",
+   "enunciado": "Considere as seguintes atribuições:\n\nI. Autorizar o pagamento de diárias, passagens, ajuda de custo, transporte e/ou indenização de despesa, em conformidade com as tabelas aprovadas pelo Conselho e a legislação aplicável à espécie.\n\nII. Autorizar, homologar, anular e revogar os procedimentos licitatórios, mediante decisão fundamentada.\n\nIII. Deliberar sobre o encaminhamento de notas técnicas quando caracterizado o interesse institucional do Ministério Público.\n\nIV. Aprovar a proposta orçamentária do Conselho.\n\nDe acordo com o Regimento Interno do Conselho Nacional do Ministério Público − CNMP, compete ao Presidente do Conselho as funções indicadas APENAS em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e IV."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "5eccfd73eba20764628b83d82d47e54cacf82f24407810a8d6a8100e3d527c23",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nas sessões plenárias, o Presidente do Conselho Nacional do Ministério Público − CNMP, segundo o respectivo Regimento Interno, sentar-se-á ao centro da mesa; à sua direita, sucessivamente, o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Corregedor Nacional e o Secretário-Geral; à sua esquerda, o Presidente do Conselho Federal da Ordem dos Advogados do Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "Corregedor Nacional e o Presidente do Conselho Federal da Ordem dos Advogados do Brasil; à sua esquerda, o Secretário-Geral."
+    },
+    {
+     "letra": "C",
+     "texto": "Secretário-Geral e o Corregedor Nacional; à sua esquerda, o Presidente do Conselho Federal da Ordem dos Advogados do Brasil."
+    },
+    {
+     "letra": "D",
+     "texto": "Secretário-Geral e o Presidente do Conselho Federal da Ordem dos Advogados do Brasil; à sua esquerda, o Corregedor Nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Presidente do Conselho Federal da Ordem dos Advogados do Brasil e o Corregedor Nacional; à sua esquerda, o Secretário-Geral."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 12,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "ccf9322055dc2070ef70d48145b68f70a3ac21a29cab9b1de2661698fbfd653e",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Corregedor Nacional será eleito entre os membros do Ministério Público que integram o Conselho Nacional do Ministério Público − CNMP, para um mandato de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "três anos, sendo vedada a recondução. Não exercerá suas funções em regime de dedicação exclusiva, permanecendo nas suas funções no órgão do Ministério Público a que pertence."
+    },
+    {
+     "letra": "B",
+     "texto": "dois anos, sendo permitida uma única recondução. Exercerá suas funções em regime de dedicação exclusiva, ficando afastado do órgão do Ministério Público a que pertence."
+    },
+    {
+     "letra": "C",
+     "texto": "dois anos, sendo vedada a recondução. Exercerá suas funções em regime de dedicação exclusiva, ficando afastado do órgão do Ministério Público a que pertence."
+    },
+    {
+     "letra": "D",
+     "texto": "um ano, sendo permitida uma única recondução. Não exercerá suas funções em regime de dedicação exclusiva, permanecendo nas suas funções no órgão do Ministério Público a que pertence."
+    },
+    {
+     "letra": "E",
+     "texto": "um ano, sendo vedada a recondução. Não exercerá suas funções em regime de dedicação exclusiva, permanecendo nas suas funções no órgão do Ministério Público a que pertence."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 13,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "b6ae32db174769369d4a38fa2551a00983ad38ab27686179d18a2693282610f0",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Luciomar, servidor público federal, após regular processo administrativo disciplinar, foi exonerado. Considerando que ele possuía débito com o erário, de acordo com a Lei no 8.112/90, Luciomar",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "será notificado para pagamento ou parcelamento do débito dentro do prazo de quinze dias da efetivação de sua exoneração, sob pena de inscrição na dívida ativa após noventa dias."
+    },
+    {
+     "letra": "B",
+     "texto": "terá o prazo de noventa dias para quitar o débito, sendo que a não quitação do débito dentro desse prazo implicará sua inscrição em dívida ativa."
+    },
+    {
+     "letra": "C",
+     "texto": "terá seu débito inscrito imediatamente na dívida ativa por expressa previsão legal, em razão da extinção de seu vínculo com Administração pública."
+    },
+    {
+     "letra": "D",
+     "texto": "terá o prazo de sessenta dias para quitar o débito, sendo que a não quitação do débito dentro desse prazo implicará sua inscrição em dívida ativa."
+    },
+    {
+     "letra": "E",
+     "texto": "será notificado para pagamento ou parcelamento do débito dentro do prazo de trinta dias da efetivação de sua exoneração, sob pena de inscrição na dívida ativa após cento e vinte dias."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 14,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2ecabc33df8671ed63a7236076ceb8f723f1c9c0a7746785d9ca1bb88e7313ee",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as seguintes situações:\n\nI. Rovanilda, servidora pública federal, mantinha sob sua chefia imediata, em função de confiança, seu irmão, Rivaildo.\n\nII. Renata, servidora pública federal, aceitou comissão de estado estrangeiro.\n\nNeste casos, de acordo com a Lei no 8.112/90, considerando as condutas praticadas, bem como que ambas são servidoras primárias, sem processo administrativo disciplinar anterior, Rovanilda e Renata estão sujeitas às penas de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "suspensão de até sessenta dias."
+    },
+    {
+     "letra": "B",
+     "texto": "advertência e suspensão, respectivamente."
+    },
+    {
+     "letra": "C",
+     "texto": "suspensão de até trinta dias."
+    },
+    {
+     "letra": "D",
+     "texto": "advertência e demissão, respectivamente."
+    },
+    {
+     "letra": "E",
+     "texto": "demissão."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 15,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "1bf958565d3ef9ac8731ac93185c309ce05ff34108756f5ee3ee4cf727ddc17f",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "CNMPD-Conhecimentos Básicos1\n\nRaciocínio Lógico-Matemático",
+   "enunciado": "Luiz Silva, Ana Kan e uma terceira pessoa investiram, juntos, 180 mil reais em uma sociedade. Coincidentemente, a quantia investida por cada um, nessa sociedade, foi diretamente proporcional ao número de letras do seu nome e sobrenome, contando também as letras repetidas. Se a terceira pessoa investiu 72 mil reais na sociedade, e se seu nome e sobrenome estão assinalados em apenas uma das alternativas abaixo, então, a terceira pessoa é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ida Lopes."
+    },
+    {
+     "letra": "B",
+     "texto": "Davi Santos."
+    },
+    {
+     "letra": "C",
+     "texto": "Caio Teixeira."
+    },
+    {
+     "letra": "D",
+     "texto": "Beatriz Borges."
+    },
+    {
+     "letra": "E",
+     "texto": "Cristiana Dutra."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a01058889b2277a4f6f88dd7c76f0a3df964696840834979c5a9d56651aa8022",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um casal e seus dois filhos pesaram-se em uma balança de diversas formas diferentes. Primeiro, o casal subiu na balança e ela indicou 126 kg. Depois, o pai subiu na balança com o filho maior, e ela indicou 106 kg. Por fim, a mãe subiu na balança com o filho menor, e ela indicou 83 kg. Sabendo-se que o filho maior pesa 9 kg a mais do que o menor, o peso do filho maior, em quilogramas, é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "36."
+    },
+    {
+     "letra": "B",
+     "texto": "27."
+    },
+    {
+     "letra": "C",
+     "texto": "45."
+    },
+    {
+     "letra": "D",
+     "texto": "56."
+    },
+    {
+     "letra": "E",
+     "texto": "47."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 17,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "6f8a0270e3d6df0ee49b96d24d06b1b9e7d6887cd6ba3393822f2c5f135cb06a",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O mês de fevereiro tem 28 dias em anos regulares e 29 dias em anos bissextos. Em qualquer ano (regular ou bissexto), os meses de abril, junho, setembro e novembro têm 30 dias, e os demais meses têm 31 dias. Sabe-se, ainda, que nunca temos dois anos consecutivos que sejam bissextos.\n\nSe 1o de janeiro de um ano bissexto caiu em uma sexta-feira, o dia 1o de março do ano seguinte cairá em uma",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "quarta-feira."
+    },
+    {
+     "letra": "B",
+     "texto": "segunda-feira."
+    },
+    {
+     "letra": "C",
+     "texto": "sexta-feira."
+    },
+    {
+     "letra": "D",
+     "texto": "terça-feira."
+    },
+    {
+     "letra": "E",
+     "texto": "quinta-feira."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "4431977f02440e13f75675a67156882dba7892ea71c535bd491d5e9aa5898d6d",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As cidades A e B, distantes 100 km uma da outra em linha reta, estão representadas em um mapa na tela plana de um aparelho de telefone celular de tamanho usual. O mapa está visível, o que significa dizer que é possível identificar visualmente na tela do aparelho o segmento de reta ligando as duas cidades. Utilizando a mesma unidade de medida, uma escala de proporcionalidade possível para esse mapa é de um para",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mil."
+    },
+    {
+     "letra": "B",
+     "texto": "cem."
+    },
+    {
+     "letra": "C",
+     "texto": "dez mil."
+    },
+    {
+     "letra": "D",
+     "texto": "cem milhões."
+    },
+    {
+     "letra": "E",
+     "texto": "dez milhões."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 19,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "3d2a6cc5037737d38c0934cbb8e9c179a560245f3caa3b619fc7b3ce5b4e1547",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Paulo, Ricardo e Sérgio fizeram as seguintes afirmações:\n\nPaulo: eu sou advogado. Ricardo: Paulo não é advogado. Sérgio: A afirmação de Ricardo é falsa.\n\nA respeito das afirmações ditas por eles, certamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as três são verdadeiras."
+    },
+    {
+     "letra": "B",
+     "texto": "duas são verdadeiras."
+    },
+    {
+     "letra": "C",
+     "texto": "duas são falsas."
+    },
+    {
+     "letra": "D",
+     "texto": "menos do que três são falsas."
+    },
+    {
+     "letra": "E",
+     "texto": "menos do que duas são verdadeiras. CNMPD-Conhecimentos Básicos1"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "58f29a2e37d675688a079f024173b014a2a7b4a580c6397c664ef1e7676022b4",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Direito Constitucional",
+   "enunciado": "De acordo com a Constituição Federal, o Distrito Federal",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é atualmente a capital do Brasil, sendo vedada a transferência da sede do governo federal."
+    },
+    {
+     "letra": "B",
+     "texto": "não tem competência para organizar e manter o Poder Judiciário, o Ministério Público, a Defensoria Pública, o corpo de bombeiros e as polícias civil e militar."
+    },
+    {
+     "letra": "C",
+     "texto": "elege quatro Deputados Distritais para representar o povo, mas não elege Senadores, representantes dos Estados."
+    },
+    {
+     "letra": "D",
+     "texto": "rege-se por lei orgânica, votada em dois turnos com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Legislativa."
+    },
+    {
+     "letra": "E",
+     "texto": "não pode ter seu território dividido em Municípios, não lhe sendo atribuídas competências legislativas a estes reservadas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2b41d069ca0b7fff51b2cc8e01ca945c845288c7af5433fc29f7ac0488c24550",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A atual Constituição Federal prevê diversos direitos aos portadores de necessidades especiais, EXCETO:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adaptação dos logradouros, edifícios de uso público e veículos de transporte coletivo atualmente existentes a fim de garantir acesso adequado às pessoas portadoras de deficiência."
+    },
+    {
+     "letra": "B",
+     "texto": "atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede especial de ensino."
+    },
+    {
+     "letra": "C",
+     "texto": "necessidade da lei reservar percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência."
+    },
+    {
+     "letra": "D",
+     "texto": "proibição de qualquer discriminação no tocante a salário e critérios de admissão do trabalhador portador de deficiência."
+    },
+    {
+     "letra": "E",
+     "texto": "garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência que comprove não possuir meios de prover à própria manutenção ou de tê-la provida por sua família. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 22,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "3d1dbfcb1e791cc78f6e78569af2e22f4e0466157cff5ad01e3923d55f25c445",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A inelegibilidade em razão do parentesco, nos termos da Constituição Federal e em conformidade com o entendimento do Supremo Tribunal Federal sobre a matéria,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é afastada pela dissolução da sociedade ou do vínculo conjugal, no curso do mandato."
+    },
+    {
+     "letra": "B",
+     "texto": "impede, em qualquer hipótese, que o cônjuge do Presidente da República seja candidato a cargos eletivos no território de jurisdição do titular."
+    },
+    {
+     "letra": "C",
+     "texto": "alcança, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos, até o segundo grau ou por adoção, excetuados os afins, do Presidente da República."
+    },
+    {
+     "letra": "D",
+     "texto": "é absoluta, somente podendo ser fixada taxativamente pela Constituição Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "alcança, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins, até o terceiro grau ou por adoção, do Presidente da República. 8 CNMPD-Analista-Direito-A01"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "d40537155797591295b7ac8f91ab2f9eb8a0da91cf8cf5d590d65d969c61975d",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o que dispõe a Constituição Federal sobre distribuição de competências legislativas, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No âmbito da legislação comum, a superveniência de lei federal sobre normas gerais revoga lei estadual, no que lhe for contrária."
+    },
+    {
+     "letra": "B",
+     "texto": "Legislar sobre proteção ao patrimônio histórico, cultural, artístico, turístico e paisagístico é competência comum da União, dos Estados, do Distrito Federal e dos Municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "É competência exclusiva da União legislar sobre águas, energia, informática, telecomunicação e radiodifusão."
+    },
+    {
+     "letra": "D",
+     "texto": "Legislar sobre organização judiciária do Ministério Público do Distrito Federal e dos Territórios e da Defensoria Pública dos Territórios é competência privativa da União."
+    },
+    {
+     "letra": "E",
+     "texto": "Legislar sobre sistema de consórcio e sorteios é competência legislativa concorrente da União, dos Estados e do Distrito Federal. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7166d11f904f9c8a5a4d7abe25d73f5f13bd66b5b4b65ecf55fc81a565cc63aa",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação à eficácia e aplicabilidade das normas constitucionais, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As normas constitucionais de aplicabilidade direta, imediata e integral, que admitem norma infraconstitucional posterior restringindo seu âmbito de atuação, são de eficácia plena."
+    },
+    {
+     "letra": "B",
+     "texto": "As normas constitucionais de aplicabilidade diferida e mediata, que não são dotadas de eficácia jurídica e não vinculam o legislador infraconstitucional aos seus vetores, são de eficácia contida."
+    },
+    {
+     "letra": "C",
+     "texto": "As normas constitucionais de aplicabilidade direta, imediata e integral, por não admitirem que norma infraconstitucional posterior restrinja seu âmbito de atuação, são de eficácia contida."
+    },
+    {
+     "letra": "D",
+     "texto": "As normas constitucionais que traçam esquemas gerais de estruturação de órgãos, entidades ou institutos, são de eficácia plena."
+    },
+    {
+     "letra": "E",
+     "texto": "As normas constitucionais declaratórias de princípios programáticos, que veiculam programas a serem implementados pelo Poder Público para concretização dos fins sociais, são de eficácia limitada. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "7e15d2397cdfac75aa8c730229d1c780cc49fe6e508d23849eb22d7887c5988f",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em conformidade com a disciplina constitucional dos direitos e deveres individuais e coletivos,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o direito de acesso à informação é assegurado a todos, sendo vedado o anonimato da fonte."
+    },
+    {
+     "letra": "B",
+     "texto": "a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante prévia indenização, em títulos da dívida pública, ressalvados os casos previstos na Constituição Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "a livre expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença, não dispensa posterior responsabilização em caso de exercício abusivo."
+    },
+    {
+     "letra": "D",
+     "texto": "ninguém será levado à prisão ou nela mantido quando a lei admitir a liberdade provisória, desde que mediante pagamento de fiança."
+    },
+    {
+     "letra": "E",
+     "texto": "todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização e de prévio aviso, desde que não frustrem outra reunião anteriormente convocada para o mesmo local."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "37c740cd47bafc848365c33d790557fe766fd62254101fc71f140f3595100644",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o Conselho Nacional do Ministério Público − CNMP, a Constituição Federal estabelece que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sua função precípua é o controle da atuação administrativa e financeira da instituição e do cumprimento dos deveres funcionais de seus membros, cabendo-lhe, inclusive, exercer o controle externo da atividade policial."
+    },
+    {
+     "letra": "B",
+     "texto": "sua composição é heterogênea, com quatorze membros, entre representantes do Ministério Público, juízes, advogados e cidadãos, com mandato de dois anos, admitida uma recondução e tendo como Presidente o Procurador Geral de Justiça."
+    },
+    {
+     "letra": "C",
+     "texto": "seus membros, com exceção do Presidente do Conselho, serão nomeados pelo Presidente da República, depois de aprovada a sua escolha pela maioria absoluta do Senado Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "para garantia da imparcialidade, o CNMP escolherá, em votação secreta, dentre um dos membros do Poder Judiciário, o Corregedor nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "é de competência do Supremo Tribunal Federal processar e julgar, originariamente, as ações contra o CNMP. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "8456fd40de52c70f2ef468614eeebc0acb3ede627f8600f1547bfd69362fe4c9",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": "Direito Administrativo",
+   "enunciado": "Concluídos os estudos prévios de modelagem econômicofinanceira de um projeto de expansão da rede metroferroviária de determinado Município, restou evidenciado que os investimentos a serem suportados pelo contratado para a consecução do objeto pretendido pela Administração não seriam cobertos pela receita auferida mediante cobrança de tarifa junto aos usuários da rede, na hipótese de exploração dos serviços correspondentes. Diante dessa realidade, a expansão e operação da rede metro-ferroviária pode ser contratada na modalidade",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concessão de serviços públicos, ficando a Administração incumbida da cobrança de tarifa do usuário e auferindo a receita correspondente, remunerando-se o concessionário mediante a contraprestação pecuniária a cargo da Administração em montante suficiente para assegurar o equilíbrio econômico-financeiro do contrato."
+    },
+    {
+     "letra": "B",
+     "texto": "parceria público-privada, tendo por objeto exclusivamente a execução das obras necessárias, com pagamento pela Administração de aporte de recursos de forma compatível com os investimentos realizados em bens reversíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "concessão administrativa, que admite aporte de recursos da Administração para complementar a receita auferida pelo concessionário mediante a cobrança de tarifa do usuário, aportes estes que devem guardar compatibilidade com a parcela fruível do serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "obra pública, seguida de concessão administrativa para a exploração dos serviços proporcionados pela expansão mediante cobrança de tarifa dos usuários, condicionada ao pagamento de outorga à Administração, correspondente ao valor econômico dos investimentos realizados."
+    },
+    {
+     "letra": "E",
+     "texto": "concessão patrocinada, ficando o concessionário incumbido de realizar os investimentos e operar os serviços de transportes de passageiros, remunerando-se mediante a tarifa cobrada dos usuários e contraprestação pecuniária paga pela Administração, admitindo-se, também, o aporte de recursos pela Administração destinado aos investimentos em obras e bens reversíveis. CNMPD-Analista-Direito-A01 9"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "92751e036e02a1728b528c2e7d9e64f3d1319a5480663fc8fad665968d633d84",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em função do agravamento da crise hídrica, determinado Estado necessita construir obras de transposição de águas de bacia hidrográfica localizada na divisa de seu território para reservatório na área metropolitana. Objetivando concluir o procedimento licitatório e as obras propriamente ditas no menor prazo possível, cogita adotar o Regime Diferenciado de Contratações Públicas – RDC, disciplinado pela Lei federal no 12.462/2011 e alterações posteriores. Referida alternativa afigura-se juridicamente",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inviável, eis que o RDC é aplicável exclusivamente às licitações e contratos necessários aos Jogos Olímpicos e Paraolímpicos de 2016 e Copa do Mundo Fifa 2014, definidos pelas respectivas autoridades."
+    },
+    {
+     "letra": "B",
+     "texto": "inviável, eis que o RDC é aplicável somente a licitações para contratos a serem celebrados pela União e entidades da Administração Pública federal."
+    },
+    {
+     "letra": "C",
+     "texto": "viável, desde que a licitação e a contratação em questão correspondam a ações inseridas no Programa de Aceleração do Crescimento – PAC."
+    },
+    {
+     "letra": "D",
+     "texto": "viável, desde que comprovado o relevante interesse público ou imperativo de segurança nacional, com a necessária aprovação pela União do objeto licitado."
+    },
+    {
+     "letra": "E",
+     "texto": "viável, desde que comprovado o caráter emergencial da contratação, mediante a prévia declaração de situação de calamidade pública, na forma da lei. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "4048bb8e5ef40634c43926163870ec13efe2366b3087e59bdc9976ae0d2a067c",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em determinado Município, consórcio de empresas privadas permissionário de serviços públicos de transporte de passageiros passou a prestar os serviços de forma deficiente, desrespeitando as condições determinadas pelo Poder Concedente em relação à frota disponível, regularidade de viagens e índices de conforto. O consórcio alegou que a tarifa cobrada dos usuários, fixada pelo Poder Concedente, estaria defasada, sendo esta a razão da deterioração da qualidade do serviço. De acordo com as disposições legais aplicáveis, o Poder Concedente possui a prerrogativa de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "revogar a permissão, que possui caráter precário, e delegar a prestação dos serviços a outro consórcio, mediante concessão ou permissão, sempre com prévia licitação."
+    },
+    {
+     "letra": "B",
+     "texto": "decretar a encampação, em face do reiterado descumprimento das condições do contrato, retomando a prestação direta dos serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "decretar a caducidade do contrato, assumindo os serviços para reestabelecer as condições de regularidade e qualidade necessárias, mediante prévia indenização ao consórcio."
+    },
+    {
+     "letra": "D",
+     "texto": "decretar a intervenção na permissão, com vistas a apurar a efetiva necessidade de reequilíbrio econômico-financeiro do contrato."
+    },
+    {
+     "letra": "E",
+     "texto": "rescindir a permissão, mediante prévia indenização pelos investimentos não amortizados, descontadas as multas eventualmente aplicadas ao consórcio."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "7e6022a7371299453f77b253c558d8b446fc50b8c6e8e5cdf31179ca53eee800",
+   "cargos": [
+    "Analista Apoio Juridico Direito (fundacao-carlos-chagas-47357)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O proprietário de um imóvel vizinho a edifício tombado em razão de seu valor histórico pretende construir mais um pavimento, o que, contudo, impedirá a visibilidade do bem tombado. De acordo com a legislação federal que rege a matéria, esse proprietário",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá realizar a obra, sem prévia autorização do Serviço do Patrimônio Artístico e Histórico Nacional, sob pena de ser mandada remover a obra, sem prejuízo de eventual imposição de multa."
+    },
+    {
+     "letra": "B",
+     "texto": "não possui qualquer impedimento para edificar, salvo se instituída servidão administrativa sobre seu imóvel."
+    },
+    {
+     "letra": "C",
+     "texto": "somente estará impedido de realizar a obra na hipótese de seu imóvel também ser tombado."
+    },
+    {
+     "letra": "D",
+     "texto": "terá direito a indenização por desapropriação indireta, na hipótese de ser impedido de realizar a obra pretendida."
+    },
+    {
+     "letra": "E",
+     "texto": "somente estará impedido de realizar a obra se o seu imóvel for declarado acessório no processo de tombamento do imóvel vizinho, de acordo com os limites de tal declaração. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47357.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Apoio Juridico Direito",
+     "certame": "fundacao-carlos-chagas-47357"
+    }
+   ]
+  }
+ ]
+}

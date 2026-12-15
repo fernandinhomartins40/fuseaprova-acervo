@@ -1,0 +1,1671 @@
+{
+ "lote": "lote-110",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf": {
+   "cargo": "Analista Judiciario Analise de Sistemas",
+   "ano": 2015,
+   "orgao": "TRE DF",
+   "banca": "IESES"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "995fb34a76cad7145238526d079fc18c5d0d1e1ef99e883f2c16243ae33d459c",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Maria e João são irmãos gêmeos que moram em cidades diferentes e costumam se comunicar por correio eletrônico através da Internet. A figura abaixo esquematiza o envio de uma mensagem de correio eletrônico da Maria para o João.\n\nNeste esquema, os possíveis protocolos de correio eletrônico da internet usados nos caminhos destacados na figura como 1, 2 e 3 são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SMTP, SMTP e IMAP."
+    },
+    {
+     "letra": "B",
+     "texto": "HTTP, SMTP e SMTP."
+    },
+    {
+     "letra": "C",
+     "texto": "IMAP, SMTP e SMTP."
+    },
+    {
+     "letra": "D",
+     "texto": "POP3, SMTP e SMTP."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-ieses-47677-prova-gabarito-tre-ieses-2015-47677-pdf-q29.png",
+    "figuras/jcconcursos/jcconcursos-ieses-47677-prova-gabarito-tre-ieses-2015-47677-pdf-q29-2.png"
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "692d5ca1a1c2dc07a88158fa96f065f606b33baef1528912c81cdeeb5ff4435f",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as afirmativas abaixo:\nI. Em um sistema multiprocessado do tipo SMP, a coerência de cache pode ser garantida pelas políticas de escrita write-back e write-through.\nII. Uma forma para garantir a consistência da cache de dados em um SMP é a utilização do protocolo MESI.\nIII. No protocolo MESI, cada linha da cache de dados pode estar em um de quatro estados possíveis. Assinale a alternativa correta com relação as afirmativas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente uma está correta."
+    },
+    {
+     "letra": "B",
+     "texto": "Todas estão incorretas."
+    },
+    {
+     "letra": "C",
+     "texto": "Somente duas estão corretas."
+    },
+    {
+     "letra": "D",
+     "texto": "Todas estão corretas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "0def9eb37a2031eff4f1cf852a6a8ac53079e2b5d7ca51e0ddc676d5c07c7284",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando o POSTGRESQL executa uma consulta (query), faz-se necessária a escolha de uma estratégia para sua execução. Qual é o software do banco de dados encarregado de estabelecer a melhor estratégia para executar a consulta de forma eficiente?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "executer"
+    },
+    {
+     "letra": "B",
+     "texto": "coacher"
+    },
+    {
+     "letra": "C",
+     "texto": "dispatcher"
+    },
+    {
+     "letra": "D",
+     "texto": "planner"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "ad7a41af9e32d37a51c915906c87685213817de76aeb58be46b3ae991b93f299",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No POSTGRESQL, o índice do tipo B-tree é eficientemente usado quando uma consulta (query) utiliza operadores do tipo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "= , < , <=, >, >=, BETWEEB, e IN"
+    },
+    {
+     "letra": "B",
+     "texto": "#$"
+    },
+    {
+     "letra": "C",
+     "texto": "* /"
+    },
+    {
+     "letra": "D",
+     "texto": "^^"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "0c57ac41b283aab11778b2e4c2a53b30b09236a4127dab2d00f35eef429883b8",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O POSTGRESQL possui uma relação de funções que apoiam seus serviços. Dentre elas, a função cume_dist() do POSTGRESQL é usada em consultas (query) para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conta a distancia entre duas linhas."
+    },
+    {
+     "letra": "B",
+     "texto": "Calcular o ranking relativo de cada linha. O resultado considera a quantidade de linhas anteriores ao da linha corrente dividida pelo número total de linhas no resultado."
+    },
+    {
+     "letra": "C",
+     "texto": "Distancia o conjunto de linhas selecionadas da linha corrente."
+    },
+    {
+     "letra": "D",
+     "texto": "Acumular linhas distantes da linha corrente. A função é calcula fazendo uma contagem de linhas e antes de gerar o resultado. Planejamento e Execução IESES Página 6 de 11 1033 – TIPO 1"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "b850300f455a98ad80ec055251b4d4b6e239f30901e3f18612d69d175ae551bd",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os índices são elementos fundamentais em um projeto de Data Warehouse. Os tipos de índices usados em sistemas de Data Warehouse são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Índice invertido."
+    },
+    {
+     "letra": "B",
+     "texto": "Índice bitmap e índices join."
+    },
+    {
+     "letra": "C",
+     "texto": "Round índice."
+    },
+    {
+     "letra": "D",
+     "texto": "Índices analíticos semânticos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "23d5898dcbef169b4b59b68c61acc8e748a25db8d498eed00c1d6b4df78eb0aa",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O particionamento em Data Warehouse apoia o gerenciamento de data sets. Onde o particionamento pode ser aplicado e quais são os tipos de particionamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pode ser aplicado em tabelas e índices. Os tipos de particionamento são: vertical e horizontal."
+    },
+    {
+     "letra": "B",
+     "texto": "Pode ser aplicado em chaves. Os tipos de particionamento são: direto e indireto."
+    },
+    {
+     "letra": "C",
+     "texto": "Pode ser aplicado em função. Os tipos de particionamento são: invertido e parcial."
+    },
+    {
+     "letra": "D",
+     "texto": "Pode ser aplicado em procedures. Os tipos de particionamento são: pleno e parcial."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "94c1814124bb70cb5857a4ad40fd00899fbd79ab86f47245af83fbc2b90b626f",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A função no POSTGRESQL abaixo serve para: CREATE OR REPLACE FUNCTION addition (integer, integer) RETURNS integer AS $$ DECLARE retval integer; BEGIN SELECT $1 + $2 INTO retval; RETURN retval; END; $$ LANGUAGE plpgsql;",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somar dois valores inteiros e retornar um valor inteiro."
+    },
+    {
+     "letra": "B",
+     "texto": "Encontrar as duas constantes $1 e $2 em uma das tabelas do banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Selecionar duas tabelas e retornar uma coluna inteira de uma das duas tabelas."
+    },
+    {
+     "letra": "D",
+     "texto": "Definir qual dos dois número é um número primo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "be3e3328c14c070959de624bd7eb581b9d6f31b2a64bce1ea2f7fdde741beee7",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma função PIPELENED, que é uma função de tabela em PL/SQL ORACLE produz como resultado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um result set como uma coleção e o faz de forma assíncrona."
+    },
+    {
+     "letra": "B",
+     "texto": "Um novo charset para a respectiva tabela."
+    },
+    {
+     "letra": "C",
+     "texto": "Um túnel invertido de dados para o banco."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma conexão mais segura e estável."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "839ab56ebd66b2d0c22f73520fe2eed537bba8d2ef187b12971181fe6787e3de",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das razões para um analista realizar a desnormalização de um projeto de banco de dados é quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É necessário construir consultas DDL."
+    },
+    {
+     "letra": "B",
+     "texto": "Para agilizar a evolução do projeto de banco de dados e compatibilidade de charset."
+    },
+    {
+     "letra": "C",
+     "texto": "Não existe escolha, pois a desnormalização é obrigatória para qualquer tipo de projeto de banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "Ele encontra a necessidade de reduzir a quantidade de associações (JOIN) em consultas e, consequentemente reduzindo o uso de recursos do SGBD."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "96996e7c9db05678aed650e000b5126c93eee5de39ebe86408512b9998ce34c0",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NO PL/SQL do ORACLE, o pacote DBMS_CRYPTO permite a escolha de uma constante que determina o algoritmo de criptografia e o tamanho da chave usada. A constante ENCRYPT_3DES_2KEY tem um tamanho de chave de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "112"
+    },
+    {
+     "letra": "B",
+     "texto": "192"
+    },
+    {
+     "letra": "C",
+     "texto": "56"
+    },
+    {
+     "letra": "D",
+     "texto": "256"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "a3e91ccdfa3a3bef12a6f1884910e26ddea53030d786fc1ea23e2db61e2a3105",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No procedimento em PL/SQL ORACLE abaixo, o parâmetro IN serve para: PROCEDURE define_atividade (ultima_data_in IN DATE, tarefa_desc IN OUT VARCHAR2, prox_data_out OUT DATE)",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aplicar um desconto e retroagir a prox_data_out."
+    },
+    {
+     "letra": "B",
+     "texto": "Passar valores dentro do procedimento define_atividade."
+    },
+    {
+     "letra": "C",
+     "texto": "Não faz nenhuma diferença e não implica em nada ao parâmetro."
+    },
+    {
+     "letra": "D",
+     "texto": "Incluir um novo registro na tabela DATE."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d45d21ac0a5900c926fd04660d32a9115915e860a82bdea2a72e7901d6ff1f0d",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": "angolano Pepetela e do moçambicano Mia Couto mostra, como no caso de inglês, que há diferenças de pronúncia e de sintaxe. Constam, nos romances dos dois autores africanos, glossários que refletem o crescimento vocabular do português na vertente africana. Do ponto de vista geopolítico, a língua portuguesa é fortalecida com a presença atuante da Comunidade de Países de Língua Portuguesa (CPLP) que promove o idioma, respeitando as diferenças de ordem lexical, fonética entre as diferentes variedades. É importante estudar, pesquisar e divulgar o idioma e a respectiva produção literária em Cabo Verde. Guiné-Bissau, São Tomé e Príncipe e Timor-Leste.\n\nA \"mundialização\" do português e também dos outros idiomas mais falados no mundo (chinês, russo, árabe, hindi, alemão, espanhol, francês, japonês, italiano e inglês) mostra que todos eles não podem ser isolados numa redoma, pois funcionam como \"esponjas\", destinados entre si a efetuar intercâmbios culturais e trocas linguísticas.\n\nA existência das variedades do português e do inglês não implica a sua separação em dialetos ininteligíveis como foi o caso do latim que se transformou nas línguas diferentes românicas, pois o mundo atual é outro com a presença da mídia: a imprensa, a televisão e a internet e as grandes editoras particulares e universitárias que funcionam como força centrípeta que mantém uma unidade dentro da diversidade.\n\nJohn Robert Schmitz possui graduação em Letras - Brooklyn College Of The City University Of New York (1957), mestrado em Letras e Linguística - Columbia University (1961) e doutorado em Letras e Linguística pela Pontifícia Universidade Católica de São Paulo (1975). Atualmente é professor titular da Universidade Estadual de Campinas. Tem experiência na área de Linguística, com ênfase em Teoria e Análise Linguística, atuando principalmente nos seguintes temas: estrangeirismos, lexicografia, língua portuguesa, voz passiva e lexicologia.",
+   "enunciado": "A linguagem OCL é usada em conjunto com a linguagem de modelagem unificada - UML. No trecho abaixo em linguagem OCL: Context Livro::lucro derive: self.preco-self.custo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Existe uma proteção de toda a classe Livro e seus atributos derivados."
+    },
+    {
+     "letra": "B",
+     "texto": "Prover uma derivação da classe Livro criando uma subclasse dessa superclasse."
+    },
+    {
+     "letra": "C",
+     "texto": "O self garante que só haverá uma única instância da classe Livro."
+    },
+    {
+     "letra": "D",
+     "texto": "A expressão self.custo denota o valor do atributo custo de uma instância da classe Livro."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 41,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "ebe3d8524b5f03c3e046228c441d42558267468e315b3eeeebaa54e5aed39e44",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na programação orientada a objetos, o relacionamento do tipo herança entre classes traz alguns benefícios dos quais se destacam:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A superclasse melhora seu desempenho na execução de operações."
+    },
+    {
+     "letra": "B",
+     "texto": "Reuso de programa ou partes do modelo, definição consistente de definição de interfaces e traz suporte ao desenvolvimento incremental."
+    },
+    {
+     "letra": "C",
+     "texto": "A subclasse recebe todos os objetos da classe pai."
+    },
+    {
+     "letra": "D",
+     "texto": "A superclasse recebe da subclasse um conjunto de operações já implementadas. Planejamento e Execução IESES Página 7 de 11 1033 – TIPO 1"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4795fcb1e6c5ae445b05a7c5c734e7bde15222aa70ae4ea8ecb3c06297d8f1b3",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No metamodelo da UML existe referência para um conjunto de diagramas, dentre eles estão:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Diagrama de linhas paralelas, diagrama de estrutura inversa, diagrama de topo e diagrama de grupos."
+    },
+    {
+     "letra": "B",
+     "texto": "Diagrama de entidade e relacionamento, diagrama de pastas e o diagrama de conteúdo."
+    },
+    {
+     "letra": "C",
+     "texto": "Diagrama de componente, diagrama de pacotes, diagrama de sequencia e o diagrama de atividade."
+    },
+    {
+     "letra": "D",
+     "texto": "Diagrama de alias, diagrama de entidade e relacionamento, diagrama de topo e diagrama de estrutura plena."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "1f6728e26378449a0b4fb74a1a0c201ef6be4479d24868727308fdb93f7acb2e",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No metamodelo da UML existe referência para os elementos do diagrama de caso de uso. Esse diagrama serve para apontar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Serve para detalhar o algoritmo e outros detalhes de implementação que a funcionalidade deve executar."
+    },
+    {
+     "letra": "B",
+     "texto": "Define o tempo e a sequencia das mensagens de cada objeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Serve para organizar a classe e seus atributos em pacotes da aplicação."
+    },
+    {
+     "letra": "D",
+     "texto": "Que atores irão interagir com o sistema, o que cada ator pode fazer e os respectivos relacionamentos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "e0990a722a972fae2eeaa021f5678be692332687c64ee0fcaad44eb34d3f90ef",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma classe associativa é usada em um diagrama de classe em UML quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Se deseja vincular atributos ou operações para um relacionamento entre uma ou mais classes ao invés de incorporá-los em uma das classes participantes do relacionamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Se deseja implementar um relacionamento do tipo composição abstrata."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando for uma situação particular de herança múltipla inversa."
+    },
+    {
+     "letra": "D",
+     "texto": "Como forma alternativa para resolver o polimorfismo restritivo na subclasse."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "ad739eb35cf78f742a23cf5cbc61989ef8766bc64e6d888a3ddb66a8c5495922",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na UML, o relacionamento do tipo agregação compartilhada usado no diagrama de classes serve na situação de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Necessidade de modificar a operação construtora nas duas classes sendo relacionadas."
+    },
+    {
+     "letra": "B",
+     "texto": "Encontrar objetos das classes e seus atributos usando o método."
+    },
+    {
+     "letra": "C",
+     "texto": "Definir em OCL uma restrição entre essas classes."
+    },
+    {
+     "letra": "D",
+     "texto": "Necessidade de expressar um relacionamento fraco do tipo todo-parte, pois referem-se a parte poder existe sem o todo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "4ee42fbbe0bb873eeb5dfe01bccdfc903391b3546f6c612d5dc449b6498216dc",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O que são shutdown hooks?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São ganchos entre um código de método e outro em outra classe."
+    },
+    {
+     "letra": "B",
+     "texto": "Antes de um servidor ser desligado, o código verificar a existência de objetos em memória e executa seus métodos."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando uma máquina virtual Java (JVM) se aproxima do término de execução, é possível executar um código antes de sua finalização. Essa ação se assemelha ao método finalize que é executado antes do coletor de lixo (garbage collector)."
+    },
+    {
+     "letra": "D",
+     "texto": "São ligações entre superclasses no Java, que em conjunto executam código antes do objeto ser liberado da memória."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "0a8e6d64bac73659bbaaee254e4ec47dedef46af2d44666e2f372214be6b523b",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem de processo usando BPMN existem diferentes tipos de notações. Como demonstrado na figura, um gateway exclusivo baseado em evento serve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para facilitar a execução de uma tarefa com tempo previamente determinado por uma regra de negócio."
+    },
+    {
+     "letra": "B",
+     "texto": "Para variar o fluxo de processo dependendo da ocorrência do evento. Esse gateway é conectado em diferentes eventos, sendo que o fluxo executado será aquele onde o evento ocorrer primeiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Primeiramente para mandar um e-mail e depois executar um tempo de espera de 3 horas para executar o próximo fluxo de atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "Somente o código na aplicação que interpreta o BPMN poderá executar o envio de e-mail e depois um timer para execução de outro processo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-ieses-47677-prova-gabarito-tre-ieses-2015-47677-pdf-q48.png"
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "cf63bec3467637858c7468a9f84b0c527069dad04a3d1bf799bfd11889a64ba3",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na figura abaixo usando a notação BPMN apresenta-se um gateway exclusivo. Esse tipo de notação serve para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O primeiro fluxo alternativo nunca será executado."
+    },
+    {
+     "letra": "B",
+     "texto": "Serve para demonstrar que ocorreram três fluxos em paralelo ao fluxo principal."
+    },
+    {
+     "letra": "C",
+     "texto": "Indicar que o fluxo de processo seguirá somente um dos caminhos alternativos. Cada caminho tem que ter uma condição e isso determina que os fluxos sejam mutuamente excludentes."
+    },
+    {
+     "letra": "D",
+     "texto": "Se a condição for atendida durante o fluxo, o X indica que nenhum fluxo alternativo será executado. Planejamento e Execução IESES Página 8 de 11 1033 – TIPO 1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-ieses-47677-prova-gabarito-tre-ieses-2015-47677-pdf-q49.png"
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b10a2d499c0282af1cdf5dead94b73f1c635f121dc5d9f3f57210a277d562e1a",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na linguagem Java, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Por ser uma linguagem tipificada, não existe possibilidade de código gerar vazamento de memória."
+    },
+    {
+     "letra": "B",
+     "texto": "A linguagem Java é multiplataforma e por isso não possível provocar um problema de vazamento de memória."
+    },
+    {
+     "letra": "C",
+     "texto": "Apesar de ter um coletor de lixo (garbage collector) existem situações de vazamento de memória."
+    },
+    {
+     "letra": "D",
+     "texto": "Não é possível explicitamente solicitar que a máquina virtual Java (JVM) execute o coletor de lixo (garbage collector)."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "2d4183634307b2fce094000d51751b1504b97f616037921076ffe7c09a51d681",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre os diversos componentes que formam o firewall de uma corporação, o filtro de pacotes é certamente o elemento primordial. Ele permite ou nega a passagem de tráfego de rede conforme diversos critérios: endereço IP de origem, endereço IP de destino, porta de transporte de destino, além de muitos outros. Uma abordagem para acelerar essa filtragem, particularmente do tráfego TCP (Transmission Control Protocol – Protocolo de Transmissão Controlada), é analisar as conexões que estão se iniciando, deixar passar aquelas que são permitidas, bloquear as que não são permitidas e, por fim, deixar passar todas aquelas conexões que já foram previamente autorizadas. Tecnicamente falando, a afirmação sublinhada significa que as conexões TCP marcadas com os bits de flag:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "URG e FIN podem passar."
+    },
+    {
+     "letra": "B",
+     "texto": "SYN e ACK podem passar."
+    },
+    {
+     "letra": "C",
+     "texto": "SYN e FIN podem passar."
+    },
+    {
+     "letra": "D",
+     "texto": "RST e PSH podem passar."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "6187e2d199f674fd748ef26eb36dcc12f06aecb4e6bf3fee5f499025763fae1d",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema de detecção de intrusões é um elemento importante na defesa de uma rede de computadores porque permite detectar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mídia defeituosa na interligação LAN/WAN das redes."
+    },
+    {
+     "letra": "B",
+     "texto": "Quadros Ethernet 802.3 com carga (payload) fragmentada."
+    },
+    {
+     "letra": "C",
+     "texto": "Varreduras de portas na camada de transporte."
+    },
+    {
+     "letra": "D",
+     "texto": "Conteúdo de conexões criptografadas por Secure Sockets Layer."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "9eba5838d6904380f3f42369b8b1879d4961ea1f49d23345f6252385ef5926a9",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Heartbleed (CVE-2014-016) foi o nome dado a uma recente falha na biblioteca OpenSSL, empregada para fornecimento de criptografia em inúmeros serviços de rede, como servidores web e de bancos de dados. Essa falha, que ficou famosa e foi bastante difundida no meio jornalístico, consiste em o atacante conseguir obter uma mensagem:\nI. Menor do que o esperado para a funcão heartbeat da biblioteca OpenSSL.\nII. Maior do que o esperado para a funcão heartbeat da biblioteca OpenSSL. E, consequentemente, conseguir ler informações sensitivas como logins e senhas:\nIII. Cifradas na área de memória do servidor vulnerável.\nIV. Decifradas na área de memória do servidor vulnerável. São corretas as afirmações:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e IV."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "e4f4dd7123f704bde76d7878c673328911de95f54bd9edf834974c957dba12c5",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se uma cifragem baseia-se no uso de uma chave simétrica de 10 bits, além de podermos considerar a sua segurança como sendo “muito fraca”, qual é a chance de um atacante quebrá-la na primeira tentativa de adivinhação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1/10 Uma chance em dez."
+    },
+    {
+     "letra": "B",
+     "texto": "1/1048576 Uma chance em (1024*1024)."
+    },
+    {
+     "letra": "C",
+     "texto": "1/1024 Uma chance em 1024."
+    },
+    {
+     "letra": "D",
+     "texto": "1/100 Uma chance em cem."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "b9a8a9405076ac2100823c196b4c95f86b4b3cc729f3e0d88f3926ff4cd41d99",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O arranjo de redundância RAID 1 estabelece o uso de duas unidades de armazenamento espelhadas, para que, se uma delas falhar, a outra permaneça em operação sem que o usuário final perceba o problema. RAID 1 é, portanto, uma técnica de redundância de dados que:\nI. Suplementa a técnica de backup em fitas magnéticas.\nII. Substitui a técnica de backup em fitas magnéticas. Justamente porque:\nIII. Provê recuperabilidade mediante apagamento acidental de arquivos de um usuário.\nIV. Não provê recuperabilidade mediante apagamento acidental de arquivos de um usuário. São corretas as afirmações:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 55,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "3e36c3c93d237f3e4cac8863345b8e9d6c7a9ce265479dcde939c351729c43fc",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os ataques do tipo DoS (Denial of Service – Recusa de serviço) são peculiares porque:\nI. Esgotam recursos da aplicação servidora.\nII. Alteram o conteúdo dos pacotes IP em trânsito. Violam, portanto, o princípio de:\nIII. Disponibilidade.\nIV. Integridade. São corretas as afirmações:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e IV."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "4cf37fef2d524fd9c61ddaeb1fcc285314cb86ebd5938ed135aa5f0080010996",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um atacante mal-intencionado obteve uma única vez acesso físico ao computador de sua vítima. Ele aproveitou a oportunidade para instalar um programa capaz de gravar todas as teclas que o usuário pressiona em seu teclado e outro programa para conseguir uma cópia dessa gravação remotamente, através da internet. A classificação específica dos dois programas instalados pelo atacante são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Botnet e rootkit."
+    },
+    {
+     "letra": "B",
+     "texto": "Keylogger e backdoor."
+    },
+    {
+     "letra": "C",
+     "texto": "Malware e spyware."
+    },
+    {
+     "letra": "D",
+     "texto": "Worm e cavalo de troia."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "d57d6c2d43c0569bd51aa07d074af8ff641213198c2afc7ba099e71fe5f6f2cd",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Além da função de identificar digitalmente seu portador, uma assinatura digital é útil para garantir o não-repúdio. Em uma mensagem, isso significa que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O receptor não pode negar sua disponibilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "O receptor não pode negar sua integridade."
+    },
+    {
+     "letra": "C",
+     "texto": "O emissor não pode negar sua autenticidade."
+    },
+    {
+     "letra": "D",
+     "texto": "O emissor não pode negar sua integridade. Planejamento e Execução IESES Página 9 de 11 1033 – TIPO 1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 58,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "fa70fa3cd290b6e0b408a2d38c3f89e933d018e028eb62aba1923ee24869d5b5",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As técnicas empregadas em diversos sistemas de armazenamento e rede para prover recuperabilidade de informações baseiam-se, fundamentalmente, nas comparações XOR, que significa “ou exclusivo”. Se duas séries de dados binários _10101=1 e _01101=0 perderam o bit mais à esquerda, simbolizado pelo espaçador “_”, então a recuperação delas, segundo a comparação XOR, resulta respectivamente em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0 e 0."
+    },
+    {
+     "letra": "B",
+     "texto": "1 e 1."
+    },
+    {
+     "letra": "C",
+     "texto": "1 e 0."
+    },
+    {
+     "letra": "D",
+     "texto": "0 e 1."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "8a5131fe22b6844df805f3517276793c7493578e961e0d306efa8215320299fd",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O funcionário de uma empresa realizou uma formatação rápida em uma unidade de disco rígido e, antes de reinstalar o sistema operacional do servidor, lembrou-se que havia documentos naquele disco para os quais deveria ter realizado cópia de segurança. O que é certo de se dizer sobre a situação das informações contidas na unidade neste momento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A tabela de partições anterior está intacta, mas os arquivos estão corrompidos."
+    },
+    {
+     "letra": "B",
+     "texto": "A tabela de partições anterior foi perdida, mas os arquivos antigos estão na unidade."
+    },
+    {
+     "letra": "C",
+     "texto": "A tabela de partições anterior foi perdida e os arquivos antigos estão corrompidos."
+    },
+    {
+     "letra": "D",
+     "texto": "A tabela de partições anterior está intacta e os arquivos estão na unidade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b9e4c1df66f0320767338febbd0817c48ce7fe1d4ef323653019fd17d36d6553",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ITIL, quais são as diferenças entre o catálogo de serviços de negócio e o catálogo técnico de serviços?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não existe diferença entre os catálogos, pois todos fazem parte do rol de atividades da equipe de TI na empresa."
+    },
+    {
+     "letra": "B",
+     "texto": "O catálogo de serviços de negócio são definidos e descritos de uma forma orientada ao cliente. Todos os serviços de TI (Tecnologia da Informação) prestados aos clientes estão inclusos nesse catálogo, bem como as ligações e relações entre os serviços e os processos de negócio da empresa. Já o catálogo técnico de serviço serviços é definido e descrito de uma maneira técnica, com um lingaugar usado por profissionais de TI."
+    },
+    {
+     "letra": "C",
+     "texto": "No suporte em diferentes níveis não se faz distinção entre atendimento ao cliente ou profissional de TI."
+    },
+    {
+     "letra": "D",
+     "texto": "Não existem catálogos de serviços no ITIL."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 61,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "cdecd458c8da2321c6f9881680839ff0197b11239d25e000fda45e9c928951c1",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ITIL o que é o gerenciamento de nível de serviço (Service Level Managaement)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O gerenciamento de nível de serviço é responsável por garantir que todos os processos, acordos de nível operacional e contratos de apoio são adequados para as metas acordadas de nível de serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "O gerenciamento de nível de serviço é uma unidade de trabalho dentro da organização que deseja implementar o ITIL."
+    },
+    {
+     "letra": "C",
+     "texto": "Não livros do ITIL não existem referência ao gerenciamento de nível de serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "O gerenciamento de nível de serviço determina quais os serviços existem no portfólio de TI e que níveis da organização eles atendem."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 62,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "c3e3139103f905fe57bc9f3b48efb70ce3a1c5f54a188dedc7f29bbcd2786a11",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No domínio do COBIT 5 EDM, o modelo de governança fornece orientações sobre como gerir negócios dependentes da TI (Tecnologia da Informação). No domínio do COBIT 5 EDM, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nesse domínio existem orientações necessárias para comprar e para a implementação de soluções de TI."
+    },
+    {
+     "letra": "B",
+     "texto": "O processo APO05 – gerenciar portfólio trata do monitoramento dos investimentos e seus resultados."
+    },
+    {
+     "letra": "C",
+     "texto": "Nesse domínio não existem processos, somente uma rotina para aplicação durante a avaliação do COBIT 5 EDM."
+    },
+    {
+     "letra": "D",
+     "texto": "Nesse domínio existem orientações para o planejamento de aquisições, incluindo planejamento de risco e planejamento da qualidade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9039a4ff71d68842d215ff8e91880059571423ae3aa69e1ec4eba30f77937938",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No COBIT 5 existem níveis de capacidade para cada processo adotado na organização. Nesse sentido é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processo encadeado, processo aberto, processo alinhado e processo aberto."
+    },
+    {
+     "letra": "B",
+     "texto": "No COBIT não existem níveis de capacidade para os processos."
+    },
+    {
+     "letra": "C",
+     "texto": "Os níveis são: processo incompleto, processo realizado, processo gerenciado, processo estabelecido, processo previsível e processo otimizado."
+    },
+    {
+     "letra": "D",
+     "texto": "Os níveis são: subprocesso, superprocesso, processo em execução, processo novo, processos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 64,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "93969d7eb980d2a487f0d0b3d7eb0cbc086eb3cfa91fc48f02e3485c4bfc957e",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No COBIT 5, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Orienta o desenvolvedor no processo de entrevista para um trabalho na área de TI."
+    },
+    {
+     "letra": "B",
+     "texto": "Orienta quanto aos riscos da atividade na área de TI."
+    },
+    {
+     "letra": "C",
+     "texto": "É o único guia na família de produtos do COBIT 5."
+    },
+    {
+     "letra": "D",
+     "texto": "O guia profissional trata do guia de implantação do COBIT 5, guia COBIT 5 para segurança da informação, COBIT 5 para garantia, COBIT 5 para riscos e outros guias profissionais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 65,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "1da27dbddc80b8837558165ad3f72ec0eab1432a109a7bf1ed7ac12926a08386",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nas categorias de atividades do controle de auditoria, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os controles de auditoria não são adotados em um procedimento de auditoria e por isso são descartados."
+    },
+    {
+     "letra": "B",
+     "texto": "Não existem atividades de controle de auditoria e, portanto não existem categorias."
+    },
+    {
+     "letra": "C",
+     "texto": "Os tipos de categorias de auditoria são a de Tecnologia da Informação (TI) e atividades de controle físico. Nas atividades de controle de TI são controles gerais e controles de aplicação. Nas atividades de controle físico são: autorização de transação, supervisão, registros de contabilidade e controle de acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "O controle de auditoria pode ser do tipo aberto ou fechado. No aberto são executadas todas as rotinas previstas no plano geral. No fechado depende da escolha das rotinas por cada auditor. Planejamento e Execução IESES Página 10 de 11 1033 – TIPO 1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 66,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "1ca4d49c30b2ef1c359aa76d80d519fed4d268a6dcbd7e58f56b649d38c83f0d",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na auditoria em sistemas operacionais, o papel do auditor quanto ao controle de privilégios de acesso é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Verificar somente com a equipe de recursos humanos o nome e função do funcionário no momento da entrevista."
+    },
+    {
+     "letra": "B",
+     "texto": "O papel do auditor de sistemas operacionais não faz controle de privilégios de acesso."
+    },
+    {
+     "letra": "C",
+     "texto": "De revisão do registro de pessoal para determinar se os funcionários que possuem privilégios passaram por uma análise adequada em conformidade com a política de segurança da empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "A atividade do auditor de sistemas operacionais é restrita ao mecanismo de autenticação com o cadastro de recursos humanos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "1bcfcbe88250fa81fcfe8265799c61ccd88a8f58d15818afd1e3b4c1036bffb5",
+   "cargos": [
+    "Analista Judiciario Analise de Sistemas (ieses-47677)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Algumas práticas comuns na auditoria de TI incluem o uso de evidências. É correto afirmar que são exemplos de evidências:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Somente são utilizados documentos com análise de riscos gerada pelo próprio auditor."
+    },
+    {
+     "letra": "B",
+     "texto": "Inventário com descarte de avaliações de riscos e relatórios da folha pontos dos funcionários da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "Não são utilizadas evidências durante uma auditoria de TI."
+    },
+    {
+     "letra": "D",
+     "texto": "Inventário de ativos, documentos sobre a metodologia de avaliação de riscos e relatórios de avaliação de riscos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47677.pdf",
+     "numero": 68,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Judiciario Analise de Sistemas",
+     "certame": "ieses-47677"
+    }
+   ]
+  }
+ ]
+}

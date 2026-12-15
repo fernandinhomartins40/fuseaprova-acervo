@@ -1,0 +1,1847 @@
+{
+ "lote": "lote-082",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf": {
+   "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf": {
+   "cargo": "Agente de Defensoria Publica Administrador",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf": {
+   "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "4110f073f9adc077595b9e0e2f680253795f3692d8dc4b1a3fe13167d695e7d4",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um DBA executa regularmente a monitoração de desempenho da base de dados sob sua responsabilidade. Uma conclusão que pode advir desse monitoramento, tendo como objetivo a melhoria de desempenho da base de dados é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "duplicar todas as tabelas da base de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "eliminar todos os índices da base de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "substituir todos valores nulos da base de dados pelo valor zero."
+    },
+    {
+     "letra": "D",
+     "texto": "aumentar o tamanho das senhas utilizadas para acesso à base de dados."
+    },
+    {
+     "letra": "E",
+     "texto": "criar visões materializadas. DPSPD-ADP-Admin.Banco Dados"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 64,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "abfafa1aabab6fae531cf3f23b30d4473e52e9846438dede9060ef55e7acba89",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um DBA, ao planejar a capacidade de um banco de dados, deve considerar a necessidade de espaço para armazenamento permanente dos dados de suas tabelas. Tal consideração tem impacto direto na determinação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da capacidade dos discos rígidos."
+    },
+    {
+     "letra": "B",
+     "texto": "da frequência do clock da CPU."
+    },
+    {
+     "letra": "C",
+     "texto": "na velocidade do barramento de endereços."
+    },
+    {
+     "letra": "D",
+     "texto": "da memória cache do computador."
+    },
+    {
+     "letra": "E",
+     "texto": "do número de registradores da CPU."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "c616055d271f7921e8b9867a839032ebf2ea2d05d01f606029376b067fdba158",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os diversos tipos de backup existentes para um sistema, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no backup do tipo on-line, os usuários têm seu acesso bloqueado ao sistema."
+    },
+    {
+     "letra": "B",
+     "texto": "o backup do tipo off-line é feito quando o sistema não estiver disponível a seus usuários."
+    },
+    {
+     "letra": "C",
+     "texto": "no backup do tipo completo (full) são atualizados apenas os arquivos que sofreram alteração desde o último backup."
+    },
+    {
+     "letra": "D",
+     "texto": "quando o backup for do tipo off-line não comporta o backup do tipo completo."
+    },
+    {
+     "letra": "E",
+     "texto": "no backup do tipo incremental são desprezadas alterações mais recentes dos arquivos do sistema."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "bfafd4b971e5990b3e5017c6613601d3f8876209a85cb2683541332f8988f74b",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um plano de contingência incluído em um plano de continuidade de negócios deve passar por um processo de testes. Sobre as atividades contidas nesse processo é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Walkthrough é considerado um teste de complexidade grande."
+    },
+    {
+     "letra": "B",
+     "texto": "a frequência recomendada para a Simulação é de uma vez a cada dois anos."
+    },
+    {
+     "letra": "C",
+     "texto": "a Simulação é considerada um teste de complexidade média."
+    },
+    {
+     "letra": "D",
+     "texto": "a frequência recomendada para o teste de todo o plano de continuidade de negócios é semestral."
+    },
+    {
+     "letra": "E",
+     "texto": "o Teste de Mesa é considerado um teste de complexidade média."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "6e77f3eea7671f6acad298015d34e902f78f4b93623c50fa46956c0f8455d7e3",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Há alguns tipos de estratégia que podem ser utilizadas em um plano de contingência, no que se refere à forma de armazenamento do backup. No tipo denominado hot-site",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os arquivos de backup devem ser carregados a partir de mídias externas ao equipamento de backup."
+    },
+    {
+     "letra": "B",
+     "texto": "o equipamento de backup está desligado e necessita ser inicializado antes de entrar em operação."
+    },
+    {
+     "letra": "C",
+     "texto": "a sala em que se encontra o servidor principal teve problema de sobreaquecimento."
+    },
+    {
+     "letra": "D",
+     "texto": "o prazo mínimo para o restabelecimento do sistema é de duas a três horas."
+    },
+    {
+     "letra": "E",
+     "texto": "o equipamento de backup encontra-se apto a entrar em operação, imediatamente após um problema ter ocorrido no sistema principal."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 68,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "042436d52fdd58521203dfd9023db2ba45958da2902fb34552c06f361963bf85",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na recuperação de bancos de dados é comum utilizar-se o arquivo de log (histórico) que, pode conter marcações que denotam que até o momento dessa marcação as transações já confirmadas não precisam ser recuperadas, em caso de falha no banco de dados. A essas marcações atribui-se a denominação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "triggers."
+    },
+    {
+     "letra": "B",
+     "texto": "rollbacks."
+    },
+    {
+     "letra": "C",
+     "texto": "checkpoints."
+    },
+    {
+     "letra": "D",
+     "texto": "test cases."
+    },
+    {
+     "letra": "E",
+     "texto": "interfaces."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 69,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "f35185ccd950bdbaf44601ce34c2197543489a0550664a9a70a47e6d0c5ca501",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador de Banco de Dados (fundacao-carlos-chagas-47294)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere aos procedimentos de segurança de acesso a dados, destaca-se o gerenciamento de senhas de acesso. Nesse caso, recomenda-se que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O usuário deve escolher uma senha de difícil memorização."
+    },
+    {
+     "letra": "B",
+     "texto": "O sistema deve atribuir uma única senha temporária a todos usuários."
+    },
+    {
+     "letra": "C",
+     "texto": "O usuário, ao modificar suas senhas dever dar preferência a senhas previamente utilizadas."
+    },
+    {
+     "letra": "D",
+     "texto": "Após certo tempo de acesso, usuários mais frequentes devem receber uma senha única de acesso, comum a todos eles."
+    },
+    {
+     "letra": "E",
+     "texto": "O usuário deve alterar sua senha de acesso sempre que houver indícios de seu vazamento. DPSPD-ADP-Admin.Banco Dados"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47294.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador de Banco de Dados",
+     "certame": "fundacao-carlos-chagas-47294"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47294-prova-gabarito-defensoria-publica-fundacao-carlos-q70.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47294-prova-gabarito-defensoria-publica-fundacao-carlos-q70-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47294-prova-gabarito-defensoria-publica-fundacao-carlos-q70-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47294-prova-gabarito-defensoria-publica-fundacao-carlos-q70-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47294-prova-gabarito-defensoria-publica-fundacao-carlos-q70-5.png"
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "8ae7e36096cd67d125f9315c640be940e4ed48cbc357a94ef052e52df7369892",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "São características do modelo burocrático de administração:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "hierarquia, impessoalidade, legalidade e participação social."
+    },
+    {
+     "letra": "B",
+     "texto": "hierarquia, legalidade, especialização e meritocracia."
+    },
+    {
+     "letra": "C",
+     "texto": "universalidade de procedimentos, meritocracia, orientação por resultados e hierarquia."
+    },
+    {
+     "letra": "D",
+     "texto": "universalidade de procedimentos, legalidade, especialização e participação social."
+    },
+    {
+     "letra": "E",
+     "texto": "hierarquia, orientação por resultados, meritocracia e universalidade de procedimentos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "2618f47fb149ad3235ae300c531014dab26b1005eba8c374491867ff92855ab4",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os seguintes modelos gerenciais têm como principais características:\n\nModelo Gerencial Características",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gerencialismo Puro Efetividade e qualidade dos serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "Consumerism Economia e eficiência."
+    },
+    {
+     "letra": "C",
+     "texto": "Consumerism Accountability e equidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Public Service Orientation Efetividade e qualidade dos serviços públicos."
+    },
+    {
+     "letra": "E",
+     "texto": "Public Service Orientation Accountability e equidade. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "76d0584795f100a00195e378dfef4fe2af045491b3bec2e2e9e30510cc497e4b",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os três modelos teóricos de Administração pública, patrimonialista, burocrático e gerencial, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O gerencialismo inclui a interpermeabilidade entre os patrimônios públicos e privados."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma das disfunções da burocracia refere-se à busca excessiva por resultados."
+    },
+    {
+     "letra": "C",
+     "texto": "Em relação à utilização de normas escritas e não escritas, não há uma diferença clara entre os três modelos."
+    },
+    {
+     "letra": "D",
+     "texto": "O patrimonialismo pode ser exercido por meio do nepotismo e da corrupção."
+    },
+    {
+     "letra": "E",
+     "texto": "A divisão do trabalho, na burocracia, é feita por meio de cargos e de pessoas. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "13d5dcc0875e50074908ac9bf600abaf9650481335078c944885e91008681287",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na elaboração de seu planejamento estratégico, uma organização pública analisou as seguintes perspectivas:\n\n1. Financeira; 2. Clientes; 3. Processos internos; 4. Aprendizado e crescimento.\n\nEssas perspectivas fazem parte do tipo de planejamento denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Análise SWOT."
+    },
+    {
+     "letra": "B",
+     "texto": "Ciclo PDCA."
+    },
+    {
+     "letra": "C",
+     "texto": "Balanced Scorecard."
+    },
+    {
+     "letra": "D",
+     "texto": "Administração por objetivos."
+    },
+    {
+     "letra": "E",
+     "texto": "Planejamento tático. 12 DPSPD-ADP-Administrador"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "bec11f1bb255f939470da2bbd0e2e0fbb47b8a4c577527e3549d0a8413c85df9",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O planejamento dos programas e projetos visando a alcançar as estratégias de uma determinada organização é chamado de Planejamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Operacional."
+    },
+    {
+     "letra": "B",
+     "texto": "Regional."
+    },
+    {
+     "letra": "C",
+     "texto": "Estratégico."
+    },
+    {
+     "letra": "D",
+     "texto": "Global."
+    },
+    {
+     "letra": "E",
+     "texto": "Tático. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "4ec6b24394e07c255d1b5d53ad52cd2ff328fbbc87768d9d10f918f8922a656b",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os contratos de gestão, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A elaboração do contrato de gestão deve observar os princípios constitucionais da legalidade, impessoalidade, moralidade, publicidade e economicidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Os contratos de gestão foram criados para o controle entre órgãos da Administração direta."
+    },
+    {
+     "letra": "C",
+     "texto": "As Organizações Sociais, quando estabelecem contratos de gestão, não são controladas pelas Controladorias Gerais e pelos Tribunais de Contas."
+    },
+    {
+     "letra": "D",
+     "texto": "As Organizações Sociais não necessitam realizar licitações públicas, ainda que recebam repasses governamentais."
+    },
+    {
+     "letra": "E",
+     "texto": "Os contratos de gestão incluem as metas a serem alcançadas, mas não o cronograma para a sua execução, que será definido por uma comissão após o momento da contratualização. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2451323a310bcdf3bbb6889221dd5d0eee58cde92a1037da16680693ff1c1305",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No processo de avaliação, diversos indicadores são utilizados. São exemplos de indicadores simples e compostos, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "número de leitos hospitalares e relação entre o número de matrículas no 9o ano do Ensino Fundamental e no 1o ano do Ensino Médio."
+    },
+    {
+     "letra": "B",
+     "texto": "número de leitos hospitalares e Índice de Desenvolvimento Humano."
+    },
+    {
+     "letra": "C",
+     "texto": "Índice de Qualidade de Vida do Município e número de domicílios com coleta de lixo."
+    },
+    {
+     "letra": "D",
+     "texto": "Índice de Qualidade de Vida do Município e Índice de Desenvolvimento Humano."
+    },
+    {
+     "letra": "E",
+     "texto": "relação entre o número de matrículas no 9o ano do Ensino Fundamental e no 1o ano do Ensino Médio e número de domicílios com coleta de lixo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "ac808be6885e5af48a7660641540a8c6dd32f5830c8055e86e43d80059d83d23",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinada Secretaria de Estado transfere um conjunto de competências administrativas específicas para outra pessoa jurídica, sem o estabelecimento de contrato ou ato administrativo. Esse é caso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "descentralização por delegação."
+    },
+    {
+     "letra": "B",
+     "texto": "descentralização territorial."
+    },
+    {
+     "letra": "C",
+     "texto": "descentralização funcional."
+    },
+    {
+     "letra": "D",
+     "texto": "desconcentração funcional."
+    },
+    {
+     "letra": "E",
+     "texto": "desconcentração territorial. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "4c9e6053b877012bcdd0091ffdc246a6a96576fb19e265786e1331f1cdb6a488",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na administração de processos, há dois tipos de fluxograma: vertical e horizontal. Eles são indicados para representação, respectivamente, do fluxo de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rotinas e procedimentos."
+    },
+    {
+     "letra": "B",
+     "texto": "procedimentos e pessoas."
+    },
+    {
+     "letra": "C",
+     "texto": "pessoas e procedimentos."
+    },
+    {
+     "letra": "D",
+     "texto": "procedimentos e rotinas."
+    },
+    {
+     "letra": "E",
+     "texto": "pessoas e rotinas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "83ee7055f74d7cca7b1ab3a1b8efff0045428c60f7b1a7424ada8456bda36200",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para melhorar o desempenho de um processo, é INCORRETO",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eliminar burocracia."
+    },
+    {
+     "letra": "B",
+     "texto": "assegurar agregação de valor."
+    },
+    {
+     "letra": "C",
+     "texto": "reduzir o ciclo de tempo."
+    },
+    {
+     "letra": "D",
+     "texto": "tornar os fornecedores parceiros."
+    },
+    {
+     "letra": "E",
+     "texto": "aumentar a complexidade de um processo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 50,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "d172dc97ee8dd2d5f6deac7f22c39231cf0d6356022722e291d18cb56bcda0b8",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização pública decide mudar o seu método de estocagem a fim de aumentar a rapidez na entrega. O método adequado é a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "centralização em um único local."
+    },
+    {
+     "letra": "B",
+     "texto": "separação dos tipos de materiais por agrupamento."
+    },
+    {
+     "letra": "C",
+     "texto": "separação dos tipos de materiais por tamanho."
+    },
+    {
+     "letra": "D",
+     "texto": "descentralização em locais distintos."
+    },
+    {
+     "letra": "E",
+     "texto": "separação dos tipos de materiais por tipo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "163e35362e29a20fb31b54898fd57a7d70dd91b81705754d98638f494c596709",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os seguintes órgãos subordinam-se à Lei de Acesso à Informação (Lei no 12.527 de 18 de novembro de 2011), EXCETO",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "empresas privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "Ministério Público."
+    },
+    {
+     "letra": "C",
+     "texto": "entidades privadas sem fins lucrativos."
+    },
+    {
+     "letra": "D",
+     "texto": "Câmara Municipal."
+    },
+    {
+     "letra": "E",
+     "texto": "Ministério do Planejamento, Orçamento e Gestão. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "fd1b0f27a0a7c9ff95efba32e219ddad92b87026308dca65c63c3e5094468827",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao fortalecimento do governo eletrônico e à adoção das Tecnologias de Informação e Comunicação − TICs na Administração pública brasileira, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na década de 1990, iniciou-se um processo de melhoria da gestão interna e aumento da eficiência dos processos administrativos e financeiros por meio das TICs."
+    },
+    {
+     "letra": "B",
+     "texto": "Nos anos 2000, iniciou-se um processo de uso das TICs para o apoio na prestação de serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Na década de 1980, a entrega de alguns serviços passou a ser via internet."
+    },
+    {
+     "letra": "D",
+     "texto": "Até a década de 1990, as TICs ainda não tinham sido adotadas."
+    },
+    {
+     "letra": "E",
+     "texto": "No final da década de 1990, a entrega de serviços via internet passou a ser disponibilizada. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "0e391af6f3239b584c175213c70c9db43b7eb6864dc3b2726a764e105f3f267b",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "NÃO exercem a accountability horizontal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Organizações Sociais."
+    },
+    {
+     "letra": "B",
+     "texto": "Câmaras Municipais."
+    },
+    {
+     "letra": "C",
+     "texto": "Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "Controladoria Geral do Município."
+    },
+    {
+     "letra": "E",
+     "texto": "Tribunais de Contas Estaduais. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "fbdd738c1de2f866cc5f2185602e2ff465e67bfe6f201890b7e8b38466504c63",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "É correto afirmar que a accountability",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vertical compreende o controle exercido pelo Legislativo sobre o Executivo."
+    },
+    {
+     "letra": "B",
+     "texto": "vertical compreende o controle exercido pela administração direta sobre a indireta."
+    },
+    {
+     "letra": "C",
+     "texto": "horizontal compreende o controle exercido pelo Judiciário sobre o Executivo."
+    },
+    {
+     "letra": "D",
+     "texto": "horizontal compreende o controle exercido por meio de plebiscito e referendos."
+    },
+    {
+     "letra": "E",
+     "texto": "horizontal compreende o controle exercido pelos cidadãos por meio do voto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 55,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "19af45699af21e6defd5a25be81090dbe3be4db327070053fb567657d23534aa",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte situação hipotética.\n\nEm uma manifestação popular pacífica, centenas de policiais militares dispararam bombas de gás e balas de borracha por horas ininterruptas contra os manifestantes que reivindicavam direitos trabalhistas ao governo. Por considerar exagerada a reação dos policiais, que deixou centenas de feridos, o Ministério Público sustenta que os agentes públicos responsáveis pela operação violaram princípios da Administração pública, em especial o princípio da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "especialidade, uma vez que o excesso de violência dos policiais anula os objetivos de sua função, de garantir a ordem."
+    },
+    {
+     "letra": "B",
+     "texto": "segurança jurídica, porque a ação dos policiais colocou em risco a vida dos manifestantes, afetando a ordem social."
+    },
+    {
+     "letra": "C",
+     "texto": "proporcionabilidade, pois os policiais utilizaram medidas de intensidade superior à estritamente necessária à situação."
+    },
+    {
+     "letra": "D",
+     "texto": "impessoalidade, já que os policiais promoveram tratamento diferenciado, atingindo somente parte dos manifestantes."
+    },
+    {
+     "letra": "E",
+     "texto": "eficiência, em razão dos resultados da repressão policial acarretarem ônus financeiros para a Administração pública. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ac56f4ed6f694487ced61344f90913bdd01afb5de327281f99da1b32cf8e0d39",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para oferecer um melhor atendimento às demandas dos cidadãos, as organizações públicas têm, dentre outros desafios, o de mapear e desenvolver conhecimentos, habilidades e atitudes dos servidores, alinhando-os às estratégias organizacionais. Esse processo é conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gestão da Mudança."
+    },
+    {
+     "letra": "B",
+     "texto": "Administração por Objetivos."
+    },
+    {
+     "letra": "C",
+     "texto": "Gestão de Resultados."
+    },
+    {
+     "letra": "D",
+     "texto": "Gestão por Competências."
+    },
+    {
+     "letra": "E",
+     "texto": "Empowerment. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "176824dad9bf8be7f639c68e696d8d614651f0358fa43c92452b8ce6e80f20c0",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Johw Howkins, autor do livro “Economia Criativa: como ganhar dinheiro com ideias criativas”, afirma que “para ser competitivo e crescer de forma sustentável, é preciso usar a criatividade das pessoas de todas as maneiras possíveis, em todos os segmentos da economia privada e do setor público”. Fundamental para viabilizar atitude inovadora nos funcionários, a cultura organizacional NÃO diz respeito",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à percepção de como os empregados avaliam o ambiente organizacional, diante da postura e das práticas de gestão da organização."
+    },
+    {
+     "letra": "B",
+     "texto": "ao entendimento partilhado pelas equipes de trabalho sobre as formas de lidar com determinadas situações-problema."
+    },
+    {
+     "letra": "C",
+     "texto": "à experiência que as equipes de trabalho adquirem à medida que resolvem seus problemas, e que funciona suficientemente bem para ser considerada válida."
+    },
+    {
+     "letra": "D",
+     "texto": "ao conjunto de normas de comportamento e sistemas de valores que determinam o funcionamento de uma organização."
+    },
+    {
+     "letra": "E",
+     "texto": "à maneira como as situações são tratadas e os problemas são enfrentados na organização, considerando as justificativas aceitas pela maiorias dos membros."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "844cfc0f753a6dcf8fdae7b90ba60aeae2bf7b0a50349328586d73a01d328c73",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": "DPSPD-ADP-Administrador",
+   "enunciado": "Mudanças no aparelho do Estado, desejadas especialmente em tempos de crise, demandam um corpo de funcionários públicos preparados. O trabalho em equipe tende a facilitar a consolidação de um quadro de pessoal identificado com a organização. Sobre os diferentes tipos de equipe, é correto afirmar que equipes",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permanentes têm término definido, a exemplo de uma equipe de projetos."
+    },
+    {
+     "letra": "B",
+     "texto": "informais surgem espontaneamente, com objetivos explícitos, para atender as metas da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "globais envolvem funcionários com múltiplas qualificações e diferentes áreas da empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "de afinidade reúnem-se voluntariamente e trabalham mediante consenso, sem hierarquia."
+    },
+    {
+     "letra": "E",
+     "texto": "autodirigidas são as que reúnem-se espontaneamente através da tecnologia da informação. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 59,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "3c06341fd2b004be05caca9e9d811d2fc51bd0e25db0721d8ba80c74d059832b",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em períodos de crise fiscal, torna-se fundamental assegurar a implementação do planejamento e o alcance dos objetivos estabelecidos pela organização, ganhando destaque a função do controle. Sobre os mecanismos de controle administrativo, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Balanços contábeis são instrumentos de controle tático, que permitem monitorar e controlar as despesas programadas e efetuadas em cada exercício contábil, apontando desvios e a necessidade de medidas corretivas."
+    },
+    {
+     "letra": "B",
+     "texto": "O ciclo PDCA, conhecido como ciclo da melhoria contínua, é um instrumento de planejamento estratégico da organização, que tem como objetivo principal maximizar a eficiência dos resultados, em busca da excelência do negócio."
+    },
+    {
+     "letra": "C",
+     "texto": "O controle de qualidade, buscando assegurar que materiais, produtos e serviços alcancem padrões elevados, melhora a produtividade da empresa, sendo considerado, portanto, um tipo de controle operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "A contabilidade de custos é um tipo de controle operacional, que envolve informações sobre a distribuição e análise de curto prazo dos custos de uma unidade organizacional."
+    },
+    {
+     "letra": "E",
+     "texto": "A programação just-in-time (JIT) é uma ferramenta tática da organização, possibilitando reduzir custos e melhorar o fluxo de trabalho por meio do controle de estoque. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "368c2e922707812397fbbeef15353e52677296e37b7001381436fc4320202d53",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No projeto da Lei Orçamentária Anual, para o exercício de 2015, de determinada entidade do setor público, o art. 8o autoriza o Poder Executivo, quando houver excesso de arrecadação, a concessão de reajustes aos servidores, para vigorar em abril de 2016. A autorização contida nesse artigo NÃO atende ao princípio orçamentário da",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anualidade ou periodicidade."
+    },
+    {
+     "letra": "B",
+     "texto": "universalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "não vinculação de receita."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusividade."
+    },
+    {
+     "letra": "E",
+     "texto": "moralidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 61,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "952b90b40173298cb987ebc41de1cb4928c1cc5fe7e1cec5d3155654b0a3f3ed",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na elaboração da proposta orçamentária deve-se observar as regras norteadoras básicas, estabelecidas nos princípios orçamentários. São princípios orçamentários, EXCETO, o seguinte princípio:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orçamento bruto."
+    },
+    {
+     "letra": "B",
+     "texto": "continuidade."
+    },
+    {
+     "letra": "C",
+     "texto": "unidade ou totalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "anualidade ou periodicidade."
+    },
+    {
+     "letra": "E",
+     "texto": "universalidade. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "24cf6b488e270602dbe181ec8334f097d42fe3e301b934b96a26dc1b7cf96961",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei Orçamentária Anual prevê receitas e fixa despesas para execução em determinado período de tempo. Segundo a Constituição Federal, o relatório resumido da execução orçamentária será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "publicado pelo Poder Executivo, até trinta dias após o encerramento de cada quadrimestre e abrangerá todos os Poderes e o Ministério Público."
+    },
+    {
+     "letra": "B",
+     "texto": "publicado pelas entidades da Administração direta e indireta, até trinta dias após o encerramento do exercício financeiro."
+    },
+    {
+     "letra": "C",
+     "texto": "encaminhado ao Poder Legislativo, até trinta dias após o encerramento do exercício financeiro, para efeito da prestação de contas."
+    },
+    {
+     "letra": "D",
+     "texto": "encaminhado ao Tribunal de Contas, até trinta dias após o encerramento de cada bimestre para avaliação do cumprimento das metas previstas."
+    },
+    {
+     "letra": "E",
+     "texto": "publicado pelo Poder Executivo, até trinta dias após o encerramento de cada bimestre e abrangerá todos os Poderes e o Ministério Público. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 63,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "0740f4640ab07ebf4084e27d12f2ce2229600417b864099d092e45792785b2c3",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos orçamentos públicos, nos termos da Constituição Federal, o orçamento fiscal, de investimentos das empresas estatais e o da seguridade social constarão da lei",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "orçamentária de iniciativa do Poder Executivo, na qual não será permitida a concessão ou utilização de créditos ilimitados."
+    },
+    {
+     "letra": "B",
+     "texto": "do Plano Plurianual, elaborada no primeiro ano do governo, a qual estabelecerá as diretrizes, objetivos e metas da Administração pública."
+    },
+    {
+     "letra": "C",
+     "texto": "orçamentária, de iniciativa do Poder Legislativo, com vigência de doze meses, ou seja, de 1o de janeiro a 31 de dezembro."
+    },
+    {
+     "letra": "D",
+     "texto": "do Plano Plurianual, contemplando as ações governamentais, desdobradas em programas e metas, com vigência de quatro anos."
+    },
+    {
+     "letra": "E",
+     "texto": "de Diretrizes Orçamentárias, elaborada pelo Poder Executivo, definindo as metas e prioridades em termos de programas a executar pelo Governo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 64,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "5170558a8fcc423926235368427e671c814e4a27362a4a8260eaa7b55aa55414",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os instrumentos de planejamento público estão previstos na Constituição Federal, entre eles, a Lei de Diretrizes Orçamentárias. As emendas ao projeto de lei de diretrizes orçamentárias, segundo a Constituição Federal, não poderão ser aprovadas quando incompatíveis com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Lei Orçamentária Anual."
+    },
+    {
+     "letra": "B",
+     "texto": "o Plano Plurianual."
+    },
+    {
+     "letra": "C",
+     "texto": "a Lei de Responsabilidade Fiscal."
+    },
+    {
+     "letra": "D",
+     "texto": "o anexo de metas fiscais."
+    },
+    {
+     "letra": "E",
+     "texto": "a política de equilíbrio das contas públicas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 65,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "bb44a1e7b2c58a2bd4e85e9760664829645035e714079eac96a3e1fa4234aacd",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": "DPSPD-ADP-Administrador\n\n69. Acerca da modalidade pregão, a Lei no 10.520/2002 dispõe que",
+   "enunciado": "A Defensoria Pública realizou licitação para compra de peças necessárias à manutenção de um veículo de sua frota. Todavia, no curso da licitação, sobreveio acidente que ocasionou a perda total do veículo, não havendo outros veículos similares na frota do referido órgão público. Nesse caso, proceder-se-á",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à anulação do procedimento licitatório, pelo pregoeiro ou presidente da comissão de licitação, sendo que não haverá direito de indenização em favor dos licitantes."
+    },
+    {
+     "letra": "B",
+     "texto": "à revogação do procedimento licitatório, pela autoridade que determinou a abertura do certame, mediante ato por escrito e devidamente fundamentado."
+    },
+    {
+     "letra": "C",
+     "texto": "ao aproveitamento do procedimento licitatório, com a readequação do objeto da licitação, abrindo-se prazo para os licitantes apresentarem novas propostas."
+    },
+    {
+     "letra": "D",
+     "texto": "à cassação do procedimento licitatório, por ato privativo do Defensor Público Geral, com a abertura de processo administrativo disciplinar em face do responsável pelo acidente que levou à perda total do veículo."
+    },
+    {
+     "letra": "E",
+     "texto": "ao cancelamento do procedimento licitatório, por meio de notificação a ser enviada aos licitantes, abrindo-se prazo recursal para que possam questionar o ato da Administração pública. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 66,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "0f10131189235eb720d747e98be2c7443b8506719eaf1f7e977a7b783d696557",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador (fundacao-carlos-chagas-47296)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca dos atos administrativos, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Todos os atos válidos são necessariamente eficazes."
+    },
+    {
+     "letra": "B",
+     "texto": "Os atos produzidos com vícios no elemento formal devem ser, necessariamente, anulados."
+    },
+    {
+     "letra": "C",
+     "texto": "Um ato pode ser perfeito e ao mesmo tempo inválido."
+    },
+    {
+     "letra": "D",
+     "texto": "A autoexecutoriedade é atributo presente em todos os atos administrativos."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente gozam de presunção de legitimidade os atos acusatórios da Administração pública. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47296.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador",
+     "certame": "fundacao-carlos-chagas-47296"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47296-prova-gabarito-defensoria-publica-fundacao-carlos-q67.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47296-prova-gabarito-defensoria-publica-fundacao-carlos-q67-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47296-prova-gabarito-defensoria-publica-fundacao-carlos-q67-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47296-prova-gabarito-defensoria-publica-fundacao-carlos-q67-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47296-prova-gabarito-defensoria-publica-fundacao-carlos-q67-5.png"
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "4468e2cac9ff35f04c8c9f749ce0571a9d1308b8b6e776e23d06e4a4a4da1c09",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processador é um circuito integrado encarregado do processamento de dados do computador. Os computadores da linha PC podem usar processadores da linha IA32 (Intel Architecture, 32 bits) também chamada popularmente de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "x64."
+    },
+    {
+     "letra": "B",
+     "texto": "x32."
+    },
+    {
+     "letra": "C",
+     "texto": "x80."
+    },
+    {
+     "letra": "D",
+     "texto": "x84."
+    },
+    {
+     "letra": "E",
+     "texto": "x86."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 41,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "b30658c0a09b2a11affbe28f0c2f6f3520b29ea527b97567e030fc1d4a79dafe",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o arquivo XML a seguir:\n\n<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?>\n\n<!DOCTYPE empresa[\n\n<!ELEMENT empresa (entrega+,produto+)>\n\n<!ELEMENT entrega (tempo?)>\n\n<!ATTLIST entrega meioEntrega ID #REQUIRED>\n\n<!ELEMENT produto (#PCDATA)>\n\n<!ATTLIST produto formaEntrega IDREF #IMPLIED>\n\n<!ELEMENT tempo (#PCDATA)>\n\n]>\n\n<empresa>\n\n<entrega meioEntrega=\"Motoboy\">\n\n<tempo> 3 dias </tempo>\n\n</entrega>\n\n<entrega meioEntrega=\"Correios\">\n\n<tempo> 1 dia – São Paulo </tempo>\n\n<tempo> 5 dias - outros estados </tempo>\n\n</entrega>\n\n<produto formaEntrega=\"Correios\">Playstation</produto>\n\n<produto>Geladeira</produto>\n\n<produto formaEntrega=\"Correios\">Tablet</produto>\n\n</empresa>\n\nO arquivo não é válido, de acordo com a Document Type Definition − DTD, porque",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "todo elemento produto precisa ter, obrigatoriamente, um atributo formaEntrega, mas um deles não tem."
+    },
+    {
+     "letra": "B",
+     "texto": "deve haver pelo menos um produto cujo atributo formaEntrega possua o valor \"Motoboy\", o que não ocorre."
+    },
+    {
+     "letra": "C",
+     "texto": "o elemento entrega pode conter nenhuma ou uma ocorrência do elemento tempo, porém, há duas ocorrências em um dos elementos entrega."
+    },
+    {
+     "letra": "D",
+     "texto": "o elemento tempo não pode conter números, devido à definição de tipo de dado PCDATA, porém, contém o número de dias para entrega dos produtos."
+    },
+    {
+     "letra": "E",
+     "texto": "o elemento empresa só pode ter uma ocorrência do elemento entrega, porém, há duas ocorrências."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "88fdc0c7c67271aa12ec763bfc4ede47a1b863b8aadf7b79bca6c4f28629c139",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um formulário de uma página HTML5 há o seguinte campo:\n\nCPF: <input type=\"text\" name=\"cpf\" required>\n\nNo Google Chrome, para que o formulário seja submetido somente se o CPF for digitado no formato XXXXXXXXX-XX, onde X representa qualquer número decimal de 0 a 9, é necessário colocar nesse campo o atributo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "placeholder=\"XXXXXXXXX-XX\""
+    },
+    {
+     "letra": "B",
+     "texto": "pattern=\"^\\d{9}\\-\\d{2}$\""
+    },
+    {
+     "letra": "C",
+     "texto": "pattern=\"[0-9]{11,3}\""
+    },
+    {
+     "letra": "D",
+     "texto": "placeholder=\"^[0-9]\\-\\d{2}$\""
+    },
+    {
+     "letra": "E",
+     "texto": "format=\"^[0-9]\\-\\d{2}$\""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "bcd0f959fa2f3ef4429d2dfb2bba13c0607fbbbab3f9da359689183100bfae92",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação Java EE, um Analista se deparou com as seguintes anotações @Entity, @ManagedBean, @GeneratedValue, @SessionScoped, @Stateful e @Stateless. Concluiu corretamente que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "@Entity e @GeneratedValue fazem parte de EJB."
+    },
+    {
+     "letra": "B",
+     "texto": "@Entity e @Stateful fazem parte do Hibernate."
+    },
+    {
+     "letra": "C",
+     "texto": "@ManagedBean e @SessionScoped fazem parte de JSF."
+    },
+    {
+     "letra": "D",
+     "texto": "@SessionScoped e @GeneratedValue fazem parte da JSTL."
+    },
+    {
+     "letra": "E",
+     "texto": "@Stateless e @Stateful fazem parte de JSP. DPSPD-ADP-Anal.Sistemas"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "cb098964d7c7a369ff778336a4320fbf307099b67ec8fcfd204db230282ab5dd",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na plataforma .Net, como a máquina virtual deve trabalhar com diversas linguagens de programação diferentes, a Common Language Runtime − CLR não pode executar diretamente o código do C#, sendo assim, ela precisa executar uma linguagem comum a todas as linguagens de programação da plataforma, chamada Common",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Infrastructure − CLI."
+    },
+    {
+     "letra": "B",
+     "texto": "Level Language − CLL."
+    },
+    {
+     "letra": "C",
+     "texto": "Bytecode Language − CBL."
+    },
+    {
+     "letra": "D",
+     "texto": "Intermediate Language − CIL."
+    },
+    {
+     "letra": "E",
+     "texto": "Interpreted Language − CIL."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "5393a1af925f464c4331274015abbd0417464cbfdfb3ec4cc84cbda03605eb27",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista deseja utilizar um sistema de controle de versão centralizado (Centralized Version Control System − CVCS) que possui um único servidor central contendo todos os arquivos versionados e vários clientes que podem resgatar os arquivos desse servidor. Ele deve utilizar, nesse caso, o",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Subversion."
+    },
+    {
+     "letra": "B",
+     "texto": "Darcs."
+    },
+    {
+     "letra": "C",
+     "texto": "Bazaar."
+    },
+    {
+     "letra": "D",
+     "texto": "Mercurial."
+    },
+    {
+     "letra": "E",
+     "texto": "Git."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  }
+ ]
+}

@@ -83,3 +83,9 @@ No caderno https://concursos.cesgranrio.org.br/media/gpoweb-prd-hibrido3/eventos
 
 ## 2026-12-15 — selecon:selecon-mt-89:processo-seletivo-01-2026-prefeitura-municipal-de-conquista-d-oeste-mt:577cf9da-4017-4507-8563-384925ee9b9b-pdf: definitivo contradiz o preliminar
 No caderno https://anexos-r2.selecao.net.br/uploads/779/concursos/89/anexos/577cf9da-4017-4507-8563-384925ee9b9b.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 24, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — copeve-ufal:copeve-528:engenheiro-eletricista:ova-07-engenheiro-eletricista-tipo-1-pdf: definitivo contradiz o preliminar
+No caderno https://copeve.ufal.br/sistema/anexos/Tecnico-Administrativo UFAL Efetivo - Edital n.021-2023 - Medio e Superior/PROVA - 07. ENGENHEIRO ELETRICISTA - TIPO 1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 50, 58, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — copeve-ufal:copeve-528:medico-clinica-medica:rova-10-medico-clinica-medica-tipo-1-pdf: definitivo contradiz o preliminar
+No caderno https://copeve.ufal.br/sistema/anexos/Tecnico-Administrativo UFAL Efetivo - Edital n.021-2023 - Medio e Superior/PROVA - 10. MEDICO CLINICA MEDICA - TIPO 1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 36, sem marcar alteração e sem retificação publicada. O item ficou em revisao.

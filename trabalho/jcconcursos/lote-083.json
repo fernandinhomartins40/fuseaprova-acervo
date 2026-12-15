@@ -1,0 +1,1841 @@
+{
+ "lote": "lote-083",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf": {
+   "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf": {
+   "cargo": "Agente de Defensoria Publica Arquivista",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "c405c2b53825230db3f28338939f09e2a0dc9e55567dcd0ef8ca07de851459c7",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das recomendações do e-MAG diz que devem ser fornecidas âncoras, disponíveis na barra de acessibilidade, que apontem para links relevantes presentes na mesma página. Nesse contexto, considere o fragmento de código a seguir:\n\n<div>\n\n<a href=\"#\" id=\"irconteudo\" class=\"oculto\">Início do conteúdo</a>\n\n<!-- Conteúdo -->\n\n</div>\n\nPara que um link do menu da barra de acessibilidade da página possa definir uma âncora para o link do fragmento de código acima, é necessário que este link tenha o atributo",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "anchor=\"#irconteudo\""
+    },
+    {
+     "letra": "B",
+     "texto": "href=\"oculto\""
+    },
+    {
+     "letra": "C",
+     "texto": "for=\"irconteudo\""
+    },
+    {
+     "letra": "D",
+     "texto": "href=\"#irconteudo\""
+    },
+    {
+     "letra": "E",
+     "texto": "anchor=\"oculto\""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "729c84b0187ced4b7d7c39d3e4c23307484709345a1a076b6ee0ac03a8e505c7",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As aplicações para web que utilizam Java EE normalmente utilizam o padrão de arquitetura MVC. Neste padrão",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "componentes JSP e JSTL são representados no grupo Controller, já que além de elementos HTML, possuem também código Java."
+    },
+    {
+     "letra": "B",
+     "texto": "regras de negócio como validação de entrada em formulários são implementadas nos componentes do grupo View."
+    },
+    {
+     "letra": "C",
+     "texto": "as servlets são representadas no grupo Controller, já que podem receber dados de componentes do grupo View e direcionar adequadamente para componentes do grupo Model e vice-versa."
+    },
+    {
+     "letra": "D",
+     "texto": "os componentes que fazem conexão com o banco de dados e executam instruções SQL são representados no grupo connection."
+    },
+    {
+     "letra": "E",
+     "texto": "as classes que representam o modelo das tabelas do banco de dados para as quais os dados da aplicação serão enviados são representadas no grupo Controller."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "7a4913374a12eb870fdfa3765a672656a24a9c37ca17d085cab3306fe6447776",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para suportar a especificação Java EE, incluindo as tecnologias servlet, JSP e EJB, a Apache Software Foundation, criou um servidor de aplicação chamado",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "TomEE."
+    },
+    {
+     "letra": "B",
+     "texto": "Jetty."
+    },
+    {
+     "letra": "C",
+     "texto": "Tomcat."
+    },
+    {
+     "letra": "D",
+     "texto": "JBoss AS."
+    },
+    {
+     "letra": "E",
+     "texto": "Websphere."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "9fb6556aeb25eeaa53434cc5cba45480c802aedf2ea54bff6cbe38c4f98475ea",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": "DPSPD-ADP-Anal.Sistemas",
+   "enunciado": "A empresa em que um Analista trabalha se comprometeu com um cliente em satisfazer todos os requisitos para uma determinada aplicação de software no prazo previsto, porém, de fato, não vai conseguir cumprir o prometido, mesmo assim, vem apresentando funções não implementadas como se já tivessem sido construídas. Percebe-se, nesse caso, o antipattern de gerenciamento de projetos conhecido como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chain of Responsibility."
+    },
+    {
+     "letra": "B",
+     "texto": "Fire Drill."
+    },
+    {
+     "letra": "C",
+     "texto": "Abstract Factory."
+    },
+    {
+     "letra": "D",
+     "texto": "Smoke and Mirrors."
+    },
+    {
+     "letra": "E",
+     "texto": "Analysis Paralysis."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "3a0ab7bb57b87bc65fa9cc055d70ca8bd5456275d238dcbd24ed666fba2d32e6",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma aplicação Java orientada a objetos um Analista precisa criar um tipo de classe que não pode ser instanciada diretamente e que deve possuir um conjunto de atributos privados, um construtor, métodos getter e setter, métodos implementados que deseja que várias subclasses compartilhem, e assinatura de métodos que deseja obrigar as subclasses a implementar de maneiras diferentes. O tipo de classe que o Analista deverá criar é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "interface."
+    },
+    {
+     "letra": "B",
+     "texto": "classe abstrata."
+    },
+    {
+     "letra": "C",
+     "texto": "classe estática."
+    },
+    {
+     "letra": "D",
+     "texto": "classe concreta."
+    },
+    {
+     "letra": "E",
+     "texto": "bean gerenciado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "adcb0c3dae1a18010d046a70dc95c0dbc2fe4a47abc82cf1c0d3a218f50be4d7",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista está desenhando o diagrama de Casos de Uso de um processo de login no sistema, descrito da seguinte forma:\n\nEm um formulário de login, o cliente deverá informar seu nome de usuário e senha para poder se autenticar no sistema. No fluxo ideal desse processo, o cliente informará o nome do usuário e senha válidos e isso lhe permitirá o acesso aos recursos do software. Contudo, pode acontecer do cliente estar acessando o formulário pela primeira vez e não possuir cadastro no sistema. Prevendo essa possibilidade, o formulário permite que o cliente se registre, apresentando-lhe a opção de pressionar o botão “Registrar-se” para se cadastrar no sistema.\n\nNo Diagrama de Casos de Uso da situação descrita, entre os casos de uso “Realizar Login” e “Registrar-se” percebe-se uma associação de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inclusão."
+    },
+    {
+     "letra": "B",
+     "texto": "agregação."
+    },
+    {
+     "letra": "C",
+     "texto": "composição."
+    },
+    {
+     "letra": "D",
+     "texto": "especialização."
+    },
+    {
+     "letra": "E",
+     "texto": "extensão."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "ba14abd996181781b406ad6424be66d071bcc00f09a537f253d87aae6a9a9147",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista deseja utilizar o Diagrama de Objetos da UML para mostrar exemplos de objetos interligados em um determinado ponto do tempo. Nesse tipo de diagrama:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O vínculo entre os objetos é representado por uma linha pontilhada."
+    },
+    {
+     "letra": "B",
+     "texto": "O nome do objeto deve ser antecedido pelo caracter #."
+    },
+    {
+     "letra": "C",
+     "texto": "Cada objeto é representado por um retângulo dividido em quatro partes."
+    },
+    {
+     "letra": "D",
+     "texto": "Não são mostrados os métodos associados aos atributos."
+    },
+    {
+     "letra": "E",
+     "texto": "Não é possível representar os objetos instanciados a partir de classes."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "c3440e41810e2f6ae53485ba156c2d651ed9e519de5990f98f742ada5b834b43",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na área de conhecimento em gerenciamento do escopo do projeto do PMBOK 4a edição, no grupo de processos de planejamento, além de definir o escopo do projeto existem ainda os processos de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "coletar requisitos e criar a EAP."
+    },
+    {
+     "letra": "B",
+     "texto": "verificar o escopo e controlar o escopo do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "orientar e gerenciar a execução do projeto e controlar os custos."
+    },
+    {
+     "letra": "D",
+     "texto": "identificar as partes interessadas e sequenciar as atividades."
+    },
+    {
+     "letra": "E",
+     "texto": "desenvolver o termo de abertura do projeto e controlar o cronograma."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "1f545b793e4110c46095aa385efd6c464480279749a0f983c469d500ff96b70f",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ultimo mês a intranet de um Tribunal vem apresentando lentidão frequente e quedas esporádicas não planejadas, sem causa conhecida. O processo da ITIL v3 responsável por eliminar estes incidentes recorrentes, encontrando a causa raiz e aplicando uma solução definitiva é o processo de Gerenciamento de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incidente."
+    },
+    {
+     "letra": "B",
+     "texto": "Evento."
+    },
+    {
+     "letra": "C",
+     "texto": "Acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "Problema."
+    },
+    {
+     "letra": "E",
+     "texto": "Disponibilidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "2f436254355b604ac173b32445be09195bd67ace1faf2821f305f44727ff360a",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": "DPSPD-ADP-Anal.Sistemas",
+   "enunciado": "Em uma semana, um backup completo é executado na noite de segunda-feira e um backup incremental é executado todas as noites seguintes, até quinta-feira. Na terça-feira, um novo arquivo é acrescentado, e não há alterações nos arquivos anteriores. Na quarta-feira, nenhum arquivo é acrescentado, mas um arquivo acrescentado na segunda-feira é modificado. Na quinta-feira, um novo arquivo é acrescentado, e não há alterações nos arquivos anteriores. Na manhã de sexta-feira, há corrupção de dados, o que exige a restauração de todos os dados a partir dos backups realizados na semana. A solução correta, neste caso, é restaurar o backup",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizado na quinta-feira."
+    },
+    {
+     "letra": "B",
+     "texto": "completo e aplicar os backups incrementais realizados na terça-feira, quarta-feira e quinta-feira."
+    },
+    {
+     "letra": "C",
+     "texto": "completo e o backup realizado na quinta-feira."
+    },
+    {
+     "letra": "D",
+     "texto": "completo realizado na segunda-feira."
+    },
+    {
+     "letra": "E",
+     "texto": "realizado na terça-feira, na quarta-feira e na quinta-feira, depois, o backup completo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 56,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "1c020e71695adf47c743212007391b2b21c30361215939be90d6a21609a7857e",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Cada Sistema Operacional suporta um conjunto de sistemas de arquivos para controlar como os dados são armazenados e recuperados. A sigla que NÃO representa um sistema de arquivo é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "NTFS."
+    },
+    {
+     "letra": "B",
+     "texto": "ReFS."
+    },
+    {
+     "letra": "C",
+     "texto": "ReiserFS."
+    },
+    {
+     "letra": "D",
+     "texto": "HFS."
+    },
+    {
+     "letra": "E",
+     "texto": "MBR."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 57,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "432008040a83731c5d6e96a0aec34da9185394d918d16395a8a9a760a11d8c7f",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos Sistemas Operacionais, considere:\n\nI. Utilização de CPU − mantém a CPU ocupada pelo máximo de tempo possível.\n\nII. Vazão − número de processos que são completados por unidade de tempo.\n\nIII. Threadout − o tempo necessário para executar um determinado processo.\n\nIV. Througthput − tempo que um processo gasta esperando na fila de prontos.\n\nFazem parte dos critérios de escalonamento de processos descritos corretamente, APENAS os itens",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "III e IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I e II."
+    },
+    {
+     "letra": "E",
+     "texto": "II e IV."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "25f8cfe258ff8e45d0a111e326656de4f317b96170e110d421a88559d7fe1268",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando dois ou mais processos têm condições de “rodar”, é o escalonador que decide, baseado em um algoritmo de escalonamento, qual será o próximo a receber tempo de CPU. Nesse contexto, quando há uma interrupção e suspensão temporária da execução de processos não bloqueados após um tempo máximo fixado tem-se o que categorizamos de escalonamento",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Preemptivo."
+    },
+    {
+     "letra": "B",
+     "texto": "First-Come, First Served."
+    },
+    {
+     "letra": "C",
+     "texto": "Hood-Robin."
+    },
+    {
+     "letra": "D",
+     "texto": "Quantum."
+    },
+    {
+     "letra": "E",
+     "texto": "Não-preemptivo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "6b5155c34c324aa66f47db1d5d5a7f660eca3fc5dfa88b390401fd554480c672",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Política de Segurança da Informação − PSI é um mecanismo de segurança que busca reduzir as chances de fraudes ou perda de informações. A PSI",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não pode ser uma parte de um documento da política geral, pois trata de aspectos específicos da organização."
+    },
+    {
+     "letra": "B",
+     "texto": "é de interesse e responsabilidade apenas da área de Tecnologia da Informação, responsável pela sua implantação."
+    },
+    {
+     "letra": "C",
+     "texto": "deve conter uma declaração do comprometimento da direção, apoiando as metas e princípios da segurança da informação."
+    },
+    {
+     "letra": "D",
+     "texto": "deve conter uma estrutura de análise/avaliação de riscos, sem se preocupar com informações sobre o gerenciamento destes riscos."
+    },
+    {
+     "letra": "E",
+     "texto": "não deve incluir uma explanação sobre as consequências das violações na política de segurança da informação, pois o foco da política é gerencial, não operacional."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 60,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "201a879575aac664d6a13d3fdc5c5108e363d811be675e95a73288ef2afb3873",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": "DPSPD-ADP-Anal.Sistemas",
+   "enunciado": "A elicitação de requisitos deve ser realizada em etapas. Dentre as diversas formas de estabelecimento dessas etapas, há uma que considera 4 etapas, cuja ordem sequencial correta de realização é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Especificação dos Requisitos, Priorização e Negociação dos Requisitos, Descoberta dos Requisitos, Classificação e Organização dos Requisitos."
+    },
+    {
+     "letra": "B",
+     "texto": "Classificação e Organização dos Requisitos, Descoberta dos Requisitos, Especificação dos Requisitos, Priorização e Negociação dos Requisitos."
+    },
+    {
+     "letra": "C",
+     "texto": "Descoberta dos Requisitos, Classificação e Organização dos Requisitos, Priorização e Negociação dos Requisitos, Especificação dos Requisitos."
+    },
+    {
+     "letra": "D",
+     "texto": "Priorização e Negociação dos Requisitos, Especificação dos Requisitos, Classificação e Organização dos Requisitos, Descoberta dos Requisitos."
+    },
+    {
+     "letra": "E",
+     "texto": "Especificação dos Requisitos, Priorização e Negociação dos Requisitos, Classificação e Organização dos Requisitos, Descoberta dos Requisitos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 61,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "5a4690c472f2fb76fab46dec26310e126eb2f15604ecff9279fb6b83a53a58ac",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista está considerando os ciclos de vida de desenvolvimento de software para desenvolvimento de seu sistema. Dentre tais ciclos há os modelos de desenvolvimento incrementais, nos quais",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não se enquadra o desenvolvimento de software de pequeno porte."
+    },
+    {
+     "letra": "B",
+     "texto": "são desenvolvidas várias versões do software até que seja obtida uma versão adequada para entrar em operação."
+    },
+    {
+     "letra": "C",
+     "texto": "não é necessário que se produzam documentos em nenhuma de suas versões."
+    },
+    {
+     "letra": "D",
+     "texto": "os testes de funcionamento não envolvem a participação de seus analistas e programadores."
+    },
+    {
+     "letra": "E",
+     "texto": "desenvolvem-se apenas duas versões, uma chamada inicial e a segunda denominada final, que é a que vai entrar em operação."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "8972301c2d654428d4f7fd61626dda590977bc9841428429a8e8c393e4fdeff8",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista deseja efetuar medidas no software que ele produziu. Uma das métricas utilizadas para se obter valores sobre características de um software é a medida do fan-in e fan-out. Considerando uma função X presente no software, é correto afirmar que o número de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "funções que chamam X é o fan-out."
+    },
+    {
+     "letra": "B",
+     "texto": "vezes que a função X foi compilada é o fan-in."
+    },
+    {
+     "letra": "C",
+     "texto": "instruções de desvio condicional é o fan-in."
+    },
+    {
+     "letra": "D",
+     "texto": "instruções de acesso à memória é o fan-out."
+    },
+    {
+     "letra": "E",
+     "texto": "funções que chamam X é o fan-in."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 63,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "8613c5cd576ea9fe4c6cb5b6c645a4b7a7d8b7a5c09411118f1949ebcae2bd6a",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o CMMI DEV v. 1.3, em sua representação por estágios, a combinação correta de Área de Processo, Categoria e Nível de Maturidade é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Área Treinamento Organizacional (Organizational Training − OT) − Categoria Suporte − Nível 5."
+    },
+    {
+     "letra": "B",
+     "texto": "Área Medição e Análise (Measurement and Analysis − MA) − Categoria Suporte − Nível 2."
+    },
+    {
+     "letra": "C",
+     "texto": "Área Planejamento de Projeto (Project Planning − PP) − Categoria Engenharia − Nível 2."
+    },
+    {
+     "letra": "D",
+     "texto": "Área Desenvolvimento de Requisitos (Requirements Development − RD) − Categoria Gerência de Projetos − Nível 4."
+    },
+    {
+     "letra": "E",
+     "texto": "Área Validação (Validation − VAL) − Categoria Suporte − Nível 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "34a81382fa3c759047c0cdac5905778c66565dd34c28b03ab108e3012ec60d4d",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Analista fez um diagrama usando a notação BPMN. Nesse diagrama ele utilizou, dentre outros, os elementos gráficos círculo, retângulo de cantos arredondados e losango, que representam, repectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mensagem, gateway e associação."
+    },
+    {
+     "letra": "B",
+     "texto": "pool, lane e atividade."
+    },
+    {
+     "letra": "C",
+     "texto": "anotação de texto, evento e mensagem."
+    },
+    {
+     "letra": "D",
+     "texto": "atividade, associação e pool."
+    },
+    {
+     "letra": "E",
+     "texto": "evento, atividade e gateway."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 65,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "84ca9192569a936b542965956b6b461940c0d9d5e4fb636275f9a4e6e1efaa89",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": "DPSPD-ADP-Anal.Sistemas",
+   "enunciado": "Sobre o RUP − Rational Unified Process, é correto afirmar que a disciplina de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Implementação é executada principalmente nas fases de Elaboração e Construção."
+    },
+    {
+     "letra": "B",
+     "texto": "Teste é executada principalmente nas fases de Início e Elaboração."
+    },
+    {
+     "letra": "C",
+     "texto": "Requisitos é executada principalmente na fase de Transição."
+    },
+    {
+     "letra": "D",
+     "texto": "Implantação (Deployment) é executada principalmente na fase de Elaboração."
+    },
+    {
+     "letra": "E",
+     "texto": "Modelagem de Negócios é executada principalmente nas fases de Construção e Transição."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8205a5f6fab297ea263d97cf68c9ff350f99f73936711135cc2fd94d3d555a46",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a auditoria de sistemas, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O cliente da auditoria é constituído pelos profissionais da equipe de auditoria."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma auditoria não pode se estender por mais de 4 semanas."
+    },
+    {
+     "letra": "C",
+     "texto": "As constatações da auditoria constituem-se nos resultados da comparação entre critérios e evidências."
+    },
+    {
+     "letra": "D",
+     "texto": "As evidências da auditoria são compostas pelos currículos dos auditores."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma equipe de auditoria deve ter um mínimo de 5 especialistas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 67,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "ac60f152f1a4d90846ec2f182517925f8e702296ae8b7a1ac0ce8e5a258138dd",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ordem correta para a execução das atividades de um Programa de Auditoria é respectivamente",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Monitorar o Programa, Analisar e Melhorar o Programa, Implementar o Programa, Definir seus Objetivos, Detalhar o Programa."
+    },
+    {
+     "letra": "B",
+     "texto": "Definir seus Objetivos, Detalhar o Programa, Implementar o Programa, Monitorar o Programa, Analisar e Melhorar o Programa."
+    },
+    {
+     "letra": "C",
+     "texto": "Implementar o Programa, Monitorar o Programa, Definir seus Objetivos, Analisar e Melhorar o Programa, Detalhar o Programa."
+    },
+    {
+     "letra": "D",
+     "texto": "Analisar e Melhorar o Programa, Definir seus Objetivos, Monitorar o Programa, Detalhar o Programa, Implementar o Programa."
+    },
+    {
+     "letra": "E",
+     "texto": "Detalhar o Programa, Implementar o Programa, Analisar e Melhorar o Programa, Definir seus Objetivos, Monitorar o Programa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "75833afe819cb7e1cf3021a9d1c9db3b64b57776b082a79366f1549980c9f80a",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as duas tabelas de um banco de dados relacional:\n\nCliente (CPF, Nome, Endereço, Fone) e Compras (ID, Produto, Tipo, CPF)\n\nSendo CPF chave estrangeira em Compras, com origem em Cliente.\n\nA consulta, em SQL padrão, para obter o nome dos clientes e o tipo de produtos adquiridos é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT Nome, Tipo FROM Cliente, Compras WHERE Cliente.CPF = Compras.CPF"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT Nome, Tipo FROM Cliente, Compras WHERE CPF IN (Cliente, Compras)"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT Nome, Tipo FROM Cliente, Compras WHERE CPF.Cliente LIKE CPF.Compras"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT Nome, Tipo FROM Cliente, Compras WHERE Cliente.CPF AS IS Compras.CPF"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT Nome, Tipo"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "f0b61ac6f6aa1f0ea481e680d210c98b0607fcc3ec5b9861495c60c1801b7d59",
+   "cargos": [
+    "Agente de Defensoria Publica Administrador Analista de Sistemas (fundacao-carlos-chagas-47297)"
+   ],
+   "textoApoio": "FROM Cliente, Compras",
+   "enunciado": "Um Analista de Sistemas, ao fazer a modelagem de um banco de dados, constatou a necessidade de representar um relacionamento com origem e destino em um mesmo conjunto de entidades. Esse tipo de relacionamento denomina-se",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "indireto."
+    },
+    {
+     "letra": "B",
+     "texto": "semi-relacionamento."
+    },
+    {
+     "letra": "C",
+     "texto": "interno."
+    },
+    {
+     "letra": "D",
+     "texto": "adaptativo."
+    },
+    {
+     "letra": "E",
+     "texto": "recursivo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47297.pdf",
+     "numero": 70,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Administrador Analista de Sistemas",
+     "certame": "fundacao-carlos-chagas-47297"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47297-prova-gabarito-defensoria-publica-fundacao-carlos-q70.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47297-prova-gabarito-defensoria-publica-fundacao-carlos-q70-2.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47297-prova-gabarito-defensoria-publica-fundacao-carlos-q70-3.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47297-prova-gabarito-defensoria-publica-fundacao-carlos-q70-4.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47297-prova-gabarito-defensoria-publica-fundacao-carlos-q70-5.png"
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "6d700d856f2485921be822c253cb67bae5ab53ec6d7bbc63ef62b0224e5e08d0",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 41 e 42, considere o texto abaixo.\n\nNada é neutro. Nada é imparcial. Nada é objetivo. Tudo é moldado, apresentado, representado, reapresentado, simbolizado, significado, assinado, construído pelo orador, fotógrafo, escritor, com um propósito definido. Nenhum texto é um mero e inocente subproduto da ação, como Jenkinson afirmava; ao contrário, trata-se de um produto conscientemente construído, embora essa consciência possa estar tão transformada em padrões semiconscientes ou até inconscientes de comportamento social, processo de organização e apresentação de informação, que a conexão com a realidade externa e as relações de poder ficam muito escondidas. (Terry Cook)",
+   "enunciado": "O renomado arquivista canadense Terry Cook defende, nesse texto, ideias que ficaram conhecidas como",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pré-custodiais."
+    },
+    {
+     "letra": "B",
+     "texto": "cientificistas."
+    },
+    {
+     "letra": "C",
+     "texto": "iluministas."
+    },
+    {
+     "letra": "D",
+     "texto": "pós-modernas."
+    },
+    {
+     "letra": "E",
+     "texto": "neopositivistas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 41,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "b3328db624b8afc22ebe19a7da11584c484eb8a49ec84d81c4727fa3aeedcbb2",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os argumentos utilizados pelo autor contrariam um dos postulados clássicos da área, qual seja, o de que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as relações administrativas orgânicas se refletem nos conjuntos documentais."
+    },
+    {
+     "letra": "B",
+     "texto": "os documentos de arquivo são naturalmente produzidos ao longo das atividades de instituições e pessoas."
+    },
+    {
+     "letra": "C",
+     "texto": "os documentos de arquivo conservam seu caráter único, em função do contexto em que foram produzidos."
+    },
+    {
+     "letra": "D",
+     "texto": "os fundos devem ser preservados sem dispersão, mutilação, alienação, destruição não autorizada ou adição imprópria."
+    },
+    {
+     "letra": "E",
+     "texto": "os arquivos constituem formações progressivas e sedimentares."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "1c31d1a5f4cec50c76df51678789ad07434fd55625f15b3736b52e0a92a8ae33",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Certidão de nascimento, minuta, ata e códice constituem exemplos de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "formulário, tipo, suporte e sinal de validação."
+    },
+    {
+     "letra": "B",
+     "texto": "técnica de registro, suporte, tipo e invólucro."
+    },
+    {
+     "letra": "C",
+     "texto": "tipo, forma, espécie e formato."
+    },
+    {
+     "letra": "D",
+     "texto": "formato, espécie, tipo e suporte."
+    },
+    {
+     "letra": "E",
+     "texto": "forma, técnica de registro, formato e gênero."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "5e9a64b6f964bc8ab3ebc597892eeecdd16c5cfc100617963bffec017a680fa2",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Preconizada pelos canadenses Couture, Ducharme e Rousseau, a chamada arquivística integrada tem por objeto a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "informação como coisa."
+    },
+    {
+     "letra": "B",
+     "texto": "ciência da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "informação como processo."
+    },
+    {
+     "letra": "D",
+     "texto": "informação como conhecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "informação orgânica."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "3ed9d25f45d77f4bbd410ef8965b7d671c598d4f4c80541b5d8fc714506631e7",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": "Atenção: Para responder às questões de números 45 a 48, considere o documento transcrito abaixo.\n\n1 2 Dispõe sobre a análise do papel reciclado fabricado no Brasil para produção de documentos arquivísticos 3 O PRESIDENTE DO CONSELHO NACIONAL DE ARQUIVOS − CONARQ, no uso de suas atribuições, previstas no item IX do art. 23 de seu Regimento Interno, aprovado pela Portaria no 2.588, do Ministério da Justiça, de 24 de novembro de 2011, em conformidade com a deliberação do Plenário em sua 79a Reunião Plenária, realizada no dia 26 de novembro de 2014, e Considerando que o CONARQ tem por finalidade definir a política nacional de arquivos públicos e privados, conforme a Lei no 8.159, de 8 de janeiro de 1991, e exercer orientação normativa visando à gestão documental e à proteção especial aos documentos de arquivo, independente da forma ou do suporte em que a informação está registrada; Considerando a importância da preservação dos documentos arquivísticos produzidos pela administração pública como instrumento de prova e informação; 4 5 RESOLVE: Art. 1o Não recomendar a utilização de papéis reciclados fabricados apenas com fibras curtas, secundárias não selecionadas, que contenham corantes e lignina para a produção de documentos arquivísticos, conforme as amostras analisadas no documento anexo a esta resolução, por terem sido reprovados em testes realizados para verificar suas qualidades físicoquímicas e por não estarem em conformidade com as normas ISO 9706 (1994) e ISO 11108 (1996). 6 7 Art. 2o Esta Resolução entra em vigor na data de sua publicação. 8",
+   "enunciado": "Do ponto de vista das regras que presidem à elaboração de espécies documentais de caráter normativo, os segmentos de números 1, 2 e 5 correspondem, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao título, ao subtítulo e à decisão."
+    },
+    {
+     "letra": "B",
+     "texto": "à epígrafe, à ementa e à ordem de execução."
+    },
+    {
+     "letra": "C",
+     "texto": "à titulação, à direção e ao comando."
+    },
+    {
+     "letra": "D",
+     "texto": "à série, à subsérie e ao verbo."
+    },
+    {
+     "letra": "E",
+     "texto": "ao dispositivo legal, ao assunto e à determinação. DPSPD-ADP-Arquivista"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "009c73b3bd159de3c8a53d56cfe68c6b6f6b39551f78060b2be9e4f8789c3880",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quanto à partição diplomática, os segmentos de números 3, 4 e 6 correspondem, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao protocolo inicial, ao preâmbulo e ao dispositivo."
+    },
+    {
+     "letra": "B",
+     "texto": "ao preâmbulo, ao protocolo inicial e à sanção."
+    },
+    {
+     "letra": "C",
+     "texto": "à subscrição, à sanção e à titulação."
+    },
+    {
+     "letra": "D",
+     "texto": "ao prefácio, à justificativa e à determinação."
+    },
+    {
+     "letra": "E",
+     "texto": "à titulação, à consideração e aos artigos. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "942ff42ee66a8df8d5e3aeaf55156e35ca7c071144e0b0ca410f8b10815db0e3",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A cláusula de vigência, no segmento de número 7, equivale ao que se convencionou chamar, no âmbito da Diplomática, de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "corroboração."
+    },
+    {
+     "letra": "B",
+     "texto": "precação."
+    },
+    {
+     "letra": "C",
+     "texto": "protocolo final."
+    },
+    {
+     "letra": "D",
+     "texto": "fecho."
+    },
+    {
+     "letra": "E",
+     "texto": "derrogação. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "8c82e2f3acf99e9df13f4d4237ed99445d88e51ca6f3ba01df03289f5755186e",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As normas ISO mencionadas no segmento 6 estabelecem que o papel utilizado como suporte dos documentos deve ter índice de pH entre",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6,0 e 18,0."
+    },
+    {
+     "letra": "B",
+     "texto": "5,0 e 8,0."
+    },
+    {
+     "letra": "C",
+     "texto": "4,5 e 15,0."
+    },
+    {
+     "letra": "D",
+     "texto": "7,5 e 10,0."
+    },
+    {
+     "letra": "E",
+     "texto": "10,0 e 15,0. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f0ca8f0032ddf1c5689ae0cad1e6fc7444656cd9eea79beff840e3d43cbb3a2e",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O órgão central do sistema de arquivos da Defensoria Pública do Estado de São Paulo é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Coordenadoria de Tecnologia da Informação."
+    },
+    {
+     "letra": "B",
+     "texto": "a Comissão Central de Gestão de Documentos."
+    },
+    {
+     "letra": "C",
+     "texto": "a Coordenadoria Geral de Administração."
+    },
+    {
+     "letra": "D",
+     "texto": "o Serviço de Informações ao Cidadão."
+    },
+    {
+     "letra": "E",
+     "texto": "a Divisão de Gestão Documental. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "af35e4aac39f7ff409f53724120a06ffbc7a019c856f78b7c8664d38227780de",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os arquivos da Defensoria Pública do Estado de São Paulo, tendo em vista seu perfil institucional, estão sob a esfera de jurisdição",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do Tribunal de Justiça do Estado de São Paulo."
+    },
+    {
+     "letra": "B",
+     "texto": "da Defensoria Pública da União."
+    },
+    {
+     "letra": "C",
+     "texto": "do Conselho Nacional de Justiça."
+    },
+    {
+     "letra": "D",
+     "texto": "do Programa Nacional de Gestão Documental e Memória do Poder Judiciário."
+    },
+    {
+     "letra": "E",
+     "texto": "do Sistema de Arquivos do Estado de São Paulo. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 50,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "bda6bd643cfa84f454a10c544fd18a0a6894378194dba3950e0448e7da4663e4",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A constituição dos acervos das bibliotecas e dos museus envolve, quase sempre, mecanismos de compra, doação ou permuta. No caso dos arquivos institucionais, em que os documentos são acumulados em razão das atividades da entidade produtora, os mecanismos de constituição dos acervos consistem, basicamente, em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ingresso e incorporação."
+    },
+    {
+     "letra": "B",
+     "texto": "avaliação e seleção."
+    },
+    {
+     "letra": "C",
+     "texto": "transferência e recolhimento."
+    },
+    {
+     "letra": "D",
+     "texto": "aquisição e remessa."
+    },
+    {
+     "letra": "E",
+     "texto": "recolhimento e depósito legal. Atenção: Para responder às questões de números 52 a 54, considere o Decreto estadual no 58.052, de 16 de maio de 2012, que regulamenta a Lei federal no 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), e o Decreto estadual no 61.175, de 18 de março de 2015, que lhe dá nova redação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 51,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "25805c843cab24a8293122b046ac5bb66f54f6cc212a850adb9436fe426347a8",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O instrumento pelo qual um agente público pode ter acesso a documentos, dados e informações sigilosas, quando no efetivo exercício de cargo, função, emprego ou atividade pública, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a credencial de segurança."
+    },
+    {
+     "letra": "B",
+     "texto": "o salvo-conduto funcional."
+    },
+    {
+     "letra": "C",
+     "texto": "a permissão de livre trânsito."
+    },
+    {
+     "letra": "D",
+     "texto": "a carta de fidelidade."
+    },
+    {
+     "letra": "E",
+     "texto": "o atestado de capacitação técnica. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 52,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "273f0f0db3bc2162df21de6ec546f7fa10362c21a25529f4384f05fa9dddf11a",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos casos em que o acesso a documentos, informações e dados for negado pelos órgãos ou entidades da administração pública estadual, cabe recurso",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "à Corregedoria Geral da Administração."
+    },
+    {
+     "letra": "B",
+     "texto": "à Ouvidoria Geral do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "à Defensoria Pública do Estado de São Paulo."
+    },
+    {
+     "letra": "D",
+     "texto": "ao Tribunal de Justiça do Estado de São Paulo."
+    },
+    {
+     "letra": "E",
+     "texto": "à Defensoria Pública da União. _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 53,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a8d21bf50793844e665c1ff4ef7a155dc0e5852d5a0adff547e858437c384012",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os prazos máximos de restrição de acesso a documentos, informações e dados obedecem ao seguinte escalonamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sigiloso (até 20 anos), secreto (até 10 anos) e confidencial (até 5 anos)."
+    },
+    {
+     "letra": "B",
+     "texto": "ultrassecreto (até 25 anos), secreto (até 15 anos) e reservado (até 5 anos)."
+    },
+    {
+     "letra": "C",
+     "texto": "secreto (até 25 anos), confidencial (até 10 anos) e reservado (até 5 anos)."
+    },
+    {
+     "letra": "D",
+     "texto": "ultrassecreto (até 20 anos), confidencial (até 15 anos) e restrito (até 5 anos)."
+    },
+    {
+     "letra": "E",
+     "texto": "ultrassigiloso (até 30 anos), sigiloso (até 20 anos), secreto (até 15 anos) e reservado (até 5 anos). _________________________________________________________"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "31e9a3314e218469f1352d661635bfec71e77270861d08cc8fa3b186ec567aa8",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as disposições estabelecidas na Resolução no 37 do Conselho Nacional de Arquivos, que aprovou, em 19 de dezembro de 2012, as Diretrizes para a presunção de autenticidade de documentos arquivísticos digitais:\n\nI. O sistema informatizado tem que ser confiável, incluindo trilhas de auditoria, controle de acesso de usuários, métodos robustos para garantir a integridade dos documentos, meios de armazenamento estáveis e medidas de segurança para controlar o acesso indevido à infraestrutura tecnológica.\n\nII. A entidade produtora e/ou custodiadora dos documentos arquivísticos digitais tem de possuir reputação idônea, demonstrar capacidade e conhecimento específico para gerenciar os documentos e, consequentemente, inspirar a confiança dos usuários.\n\nIII. Em razão da necessidade de conversões, a assinatura digital não garante a autenticidade do documento, no longo prazo, tornando-se necessários outros procedimentos de gestão e de preservação, como a inserção de metadados.\n\nEstá correto o que se afirma em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II, apenas. DPSPD-ADP-Arquivista"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "7eabf3822440ba673f31498ca0b5d86d754c9b8aa0a3cab8d070bddabbb46f41",
+   "cargos": [
+    "Agente de Defensoria Publica Arquivista (fundacao-carlos-chagas-47300)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A retirada de partes de um processo, para devolução ao interessado ou para instrução de novo expediente, configura o ato de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desapensamento."
+    },
+    {
+     "letra": "B",
+     "texto": "extração."
+    },
+    {
+     "letra": "C",
+     "texto": "desentranhamento."
+    },
+    {
+     "letra": "D",
+     "texto": "desagregação."
+    },
+    {
+     "letra": "E",
+     "texto": "desvinculação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47300.pdf",
+     "numero": 56,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquivista",
+     "certame": "fundacao-carlos-chagas-47300"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1838 @@
+{
+ "lote": "lote-069",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf": {
+   "cargo": "Agente de Defensoria Publica Arquiteto",
+   "ano": 2015,
+   "orgao": "Defensoria Pública",
+   "banca": "FCC"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf": {
+   "cargo": "Analista de Sistemas Administrador de Redes",
+   "ano": 2015,
+   "orgao": "Ministério Público",
+   "banca": "FCC"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "9fe805746b81a28168727a990651fe1807d32412a85668b05c105a00a62acd00",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A maioria dos sistemas operacionais oferece um modo do Administrador de Redes configurar manualmente a informação de IP que o host necessita, porém, isso é muito trabalhoso, principalmente em redes grandes. Nesse contexto, avalie as seguintes asserções e a relação proposta entre elas.\n\nO DHCP evita que os Administradores de Redes tenham que caminhar até cada host da empresa com uma lista de endereços e o mapa da rede para configurar cada host manualmente.\n\nPORQUE\n\nA informação de configuração para cada host pode ser armazenada no servidor DHCP e recuperada automaticamente por cada host quando ele é inicializado ou conectado à rede. Para entrar em contato com um servidor DHCP, um host recém-inicializado ou conectado envia uma mensagem DHCPSEARCH a um endereço IP especial, que é o endereço da rede.\n\nA respeito dessas asserções, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as duas são proposições verdadeiras e a segunda é uma justificativa correta da primeira."
+    },
+    {
+     "letra": "B",
+     "texto": "as duas são proposições verdadeiras, mas a segunda não é uma justificativa correta da primeira."
+    },
+    {
+     "letra": "C",
+     "texto": "a primeira é uma proposição verdadeira e a segunda é falsa."
+    },
+    {
+     "letra": "D",
+     "texto": "a primeira é uma proposição falsa e a segunda é verdadeira."
+    },
+    {
+     "letra": "E",
+     "texto": "as duas são proposições falsas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "67fe77de953ecdd4c45687148648f76f792fedfd1264f081daab05a7379f4128",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Redes criou uma pequena rede sem fio e, por descuido, cometeu um erro de segurança. O Administrador de Redes, erroneamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alterou as senhas originais, tanto de administração do AP (Access Point) como de autenticação de usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "alterou o SSID (Server Set IDentifier) que, originalmente, traz o nome do fabricante."
+    },
+    {
+     "letra": "C",
+     "texto": "desabilitou o WPA e ativou o WEP, pois o WPA apresenta vulnerabilidades que, quando exploradas, permitem que o mecanismo de segurança seja facilmente quebrado."
+    },
+    {
+     "letra": "D",
+     "texto": "desabilitou a difusão (broadcast) do SSID, para que o nome da rede não seja anunciado para outros dispositivos."
+    },
+    {
+     "letra": "E",
+     "texto": "desabilitou o gerenciamento do AP via rede sem fio, de tal forma que, para acessar funções de administração, seja necessário conectar-se diretamente a ele usando uma rede cabeada."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "7c8f683610c45842b6e120aed503d61d3c5fad6d9168963c6b8eacb229590b50",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após a ocorrência de um grave incidente de segurança, um Administrador de Redes, depois de conter a ameaça, seguindo as boas práticas para o tratamento de incidentes, procedeu à notificação dos responsáveis pela rede que originou a atividade maliciosa. Para encontrar os responsáveis pela rede, cujo IP estava alocado no Brasil, o Administrador de Redes",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "solicitou a identificação dos responsáveis ao CERT.br (Centro de Estudos, Resposta e Tratamento de Incidentes de Segurança no Brasil) através do e-mail mail-abuse@cert.br, que responde em até 24 horas."
+    },
+    {
+     "letra": "B",
+     "texto": "entrou no site do Centro de Estudos em Tecnologias de Redes e Operações, http://www.ceptro.br/, e utilizou o seu serviço exclusivo de identificação de responsáveis pelos números IP existentes no Brasil."
+    },
+    {
+     "letra": "C",
+     "texto": "consultou um servidor de WHOIS, em http://registro.br/cgi-bin/whois/, no qual são mantidas as bases de dados sobre os responsáveis por cada bloco de números IP existentes no Brasil."
+    },
+    {
+     "letra": "D",
+     "texto": "entrou no site do Núcleo de Informação e Coordenação do Ponto BR, http://www.cetic.br/, e utilizou o seu serviço exclusivo de identificação de responsáveis pelos números IP existentes no Brasil."
+    },
+    {
+     "letra": "E",
+     "texto": "consultou um servidor de WHOIS, em http://www.geektools.com.br/whois.php, no qual são mantidas as bases de dados sobre os responsáveis por cada bloco de números IP existentes no Brasil."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "cf7262d6ddefeba7b7628fda096784794d3d43410c5e86b0f254881bed704968",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tratamento de incidentes possui componentes relativos aos serviços reativos que um CSIRT (Computer Security Incident Response Team) pode prestar, quais sejam:\n\nI. Estudar a fundo um incidente informado ou uma atividade observada para determinar o escopo, prioridade e ameaça representada pelo incidente, bem como pesquisar acerca de possíveis estratégias de ações e erradicação.\n\nII. Pesquisar e elaborar recomendações e aplicar as ações adequadas para a recuperação, contenção e prevenção de incidentes.\n\nIII. Servir como um ponto central de contato para receber informes de incidentes locais. Isto permite que todas as atividades e os incidentes reportados sejam coletados em um único local.\n\nOs componentes do tratamento de incidentes descritos em I, II e III correspondem, correta e respectivamente, a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "análise do incidente, resposta ao incidente e notificação do incidente."
+    },
+    {
+     "letra": "B",
+     "texto": "recepção do incidente, recomendações para o incidente e resposta ao incidente."
+    },
+    {
+     "letra": "C",
+     "texto": "notificação do incidente, análise do incidente e resposta ao incidente."
+    },
+    {
+     "letra": "D",
+     "texto": "verificação do incidente, mitigação do incidente e análise do incidente."
+    },
+    {
+     "letra": "E",
+     "texto": "resposta ao incidente, notificação do incidente e análise do incidente."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "53a1c7efaa6292b4c906adf6fd8a702acbc3df3d700e183570b90d90c92c2688",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na configuração da figura abaixo, o servidor VPN é posicionado atrás do firewall. Servidor VPN ................. ................ .............. ................. ................ .............. ................. ................ .............. Servidor Web Firewall Rede de perímetro\n\nEm relação a esta configuração é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A VPN é um segmento de rede IP na qual estão contidos os recursos disponíveis para os usuários da intranet, como servidores Web e servidores VPN. O servidor VPN faz interface com a intranet e com a própria VPN."
+    },
+    {
+     "letra": "B",
+     "texto": "A conexão VPN deve ser configurada com filtros de entrada e saída para permitir a transmissão de tráfego de manutenção encapsulado e de dados encapsulados ao firewall."
+    },
+    {
+     "letra": "C",
+     "texto": "Filtros adicionais são essenciais para permitir a transmissão do tráfego para o servidor VPN. Como camada de segurança adicional, o firewall também deve ser configurado com filtros de pacote SMTP ou NAT na interface de cliente VPN."
+    },
+    {
+     "letra": "D",
+     "texto": "Como o firewall tem as chaves de criptografia para cada conexão VPN, ele filtra os cabeçalhos de texto com formatação dos dados encapsulados. Isso é um recurso a mais de segurança, pois impede o acesso não autorizado além do servidor Web."
+    },
+    {
+     "letra": "E",
+     "texto": "Com o servidor VPN posicionado atrás do firewall, deverão ser configurados filtros de pacote para ambas as interfaces, da Internet e da Rede de perímetro. Neste caso, o firewall é conectado à Internet, e o servidor VPN funciona como um recurso de intranet conectado à rede de perímetro."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "badf1e09e371e24dca4a456612942e978727038ddc4b8cc7abbbc4ebff364d9b",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo apresenta uma solução de segurança em que o dispositivo da Caixa I atua como intermediário entre um computador ou uma rede interna e outra rede externa, que normalmente é a internet. É geralmente instalado em servidores potentes, pois precisa lidar com um grande número de solicitações. Não permite a comunicação direta entre origem e destino.\n\nTodo o fluxo de dados necessita passar pela Caixa I. Desta forma, é possível, por exemplo, estabelecer regras que impeçam o acesso de determinados endereços externos ou que proíbam a comunicação entre computadores internos e determinados serviços remotos. Este controle amplo também possibilita o seu uso para tarefas complementares: o equipamento pode registrar o tráfego de dados em um arquivo de log, dentre outras possibilidades. Trata-se de um",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "firewall do tipo IPS."
+    },
+    {
+     "letra": "B",
+     "texto": "proxy."
+    },
+    {
+     "letra": "C",
+     "texto": "servidor VPN."
+    },
+    {
+     "letra": "D",
+     "texto": "firewall stateful inspection."
+    },
+    {
+     "letra": "E",
+     "texto": "servidor NAT. MPPBD-Anal.Minist.-Administrador Redes-B02 11 Conexão VPN Encapsulamento Internet ................. ................ .............. Cliente VPN"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47552-prova-gabarito-ministerio-publico-fundacao-carlos-q45.png"
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "82dcd57b7f2a7092927748cb6017f84f4a22f8b75c519b443d149dcc00a90d6c",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ataques costumam ocorrer na internet com diversos objetivos, visando diferentes alvos e usando variadas técnicas. Sobre ataques é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ataques do tipo spoofing são muito usados para envio de spam e em golpes de phishing. Atacantes utilizam-se de endereços de e-mail coletados de computadores infectados para enviar mensagens e tentar fazer com que os seus destinatários acreditem que elas partiram de pessoas conhecidas."
+    },
+    {
+     "letra": "B",
+     "texto": "A técnica de phishing é possível devido a características do protocolo SNTP que permite que campos do cabeçalho, como \"From\", \"Reply-To\" e \"Return-Path\" sejam falsificados."
+    },
+    {
+     "letra": "C",
+     "texto": "DoS é uma técnica que consiste em alterar campos do cabeçalho de um e-mail, de forma a aparentar que ele foi enviado de uma determinada origem quando, na verdade, foi enviado de outra."
+    },
+    {
+     "letra": "D",
+     "texto": "DDoS é uma técnica pela qual um atacante utiliza um único computador para tirar de operação um serviço ou um outro computador conectado à internet."
+    },
+    {
+     "letra": "E",
+     "texto": "O objetivo dos ataques do tipo DoS é invadir e coletar informações sigilosas. Para isso usam os botnets como um exército para exaurir recursos e causar indisponibilidades ao alvo. Quando isto ocorre, todas as pessoas em rede são prejudicadas, pois seus dados podem ser roubados pelos atacantes."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "848626e37023f46043434c0a3bd214d5b93f53b044ceb86aa984fb5a7be038c6",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Redes Linux ativou o uso de SYN Cookies, um recurso oferecido diretamente pelo Kernel, que foi incluído no script de firewall através do seguinte comando no servidor dedicado:\n\n# echo 1 > /proc/sys/net/ipv4/tcp_syncookies\n\nCom isso o Administrador de Redes pode conseguir o seguinte objetivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bloquear ataques do tipo DoS spoofing, que consiste em enviar um grande volume de pacotes SYN até o alvo, sem nunca efetivamente abrir a conexão."
+    },
+    {
+     "letra": "B",
+     "texto": "Impedir a troca de pacotes entre o emissor e o destinatário, através do ataque DoS two-way handshake. O emissor envia um pacote SYN e o destinatário responde com um pacote SYN/ACK. A conexão TCP fica então aberta indeterminadamente."
+    },
+    {
+     "letra": "C",
+     "texto": "Como existe um limite de conexões TCP que o servidor pode manter ativas simultaneamente, um grande volume de pacotes SYN pode estourar o limite de conexões, travando o servidor. Este comando verifica se está ocorrendo um ataque do tipo DoS syncookies e avisa o Administrador."
+    },
+    {
+     "letra": "D",
+     "texto": "Ao ativar o recurso, o sistema passa a responder ao pacote SYN inicial com um cookie, que identifica o cliente. Com isso, o sistema aloca espaço para a conexão apenas após receber o pacote ACK de resposta, tornando o ataque DoS SYN flood inefetivo, reduzindo seu efeito sobre o servidor."
+    },
+    {
+     "letra": "E",
+     "texto": "Desativar ações de um atacante que tenta invadir o sistema usando o ataque DoS syncookies. Este ataque pode consumir um pouco de banda, mas obriga o servidor a enviar um grande volume de SYN Cookies de resposta, provocando o seu travamento."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "f21c91326e7e66f9f2030ccdc00a16743c508db7e06572faf8096c768c45cc80",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que um Administrador de Redes está elaborando uma lista com motivos para justificar o upgrade do VMware vSphere para a versão 6.0. Dentre estes motivos encontra-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dimensionamento: com o aumento dos valores máximos de configuração, as VMs (máquinas virtuais) são compatíveis com até 128 CPUs virtuais (vCPUs) e com 4TB de RAM virtual (vRAM). Os hosts são compatíveis com até 480 CPUs e 12TB de RAM, 2.048 máquinas virtuais por host e 64 nós por cluster."
+    },
+    {
+     "letra": "B",
+     "texto": "Tolerância a falhas de multiprocessador: o suporte foi ampliado para tolerância a falhas baseada em software para cargas de trabalho com até 2.048 CPUs virtuais (vCPUs)."
+    },
+    {
+     "letra": "C",
+     "texto": "vMonitoring de longa distância: com o aumento de 2 vezes no RRT oferecido no vMonitoring de longa distância é possível que data centers localizados fisicamente em João Pessoa e em São Paulo migrem cargas de trabalho em horas ao invés de dias."
+    },
+    {
+     "letra": "D",
+     "texto": "Armazenamento para máquinas virtuais: o vSphere Virtual Storage permite que os arrays de armazenamento interno reconheçam o host para serem instanciados de forma mais eficiente por uma VM (máquina virtual)."
+    },
+    {
+     "letra": "E",
+     "texto": "Suporte para novas arquiteturas: o suporte foi ampliado para funcionar com dois sistemas operacionais diferentes, deixando de ser monosistêmico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "63516afc3b5d20cb62f30214f9182d16177ae9cfb3dbf4b23cd3b5f9e19518dd",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobrre o VMware vSphere versão 6.0 é INCORRETO afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma VM é uma construção de software controlada pelo VMware vSphere Hypervisor (ou VMkernel). Todas as informações de configuração, de estado e os dados das VMs são encapsulados em um conjunto de arquivos distintos armazenados em um datastore, o que as tornam portáteis e facilita seu backup."
+    },
+    {
+     "letra": "B",
+     "texto": "Quando uma vCPU (CPU virtual) precisa ser executada, o VMkernel a mapeia para um SEC (contexto de execução de software) disponível. Um SEC é o recurso de software para agendar um segmento de execução que corresponde a um processamento em paralelo."
+    },
+    {
+     "letra": "C",
+     "texto": "Cada VM tem um hardware virtual que é tratado como hardware físico pelo SO guest instalado e por seus aplicativos. Cada VM também tem o VMware Tools, que aumenta o desempenho do seu SO guest e melhora o seu gerenciamento, permitindo maior controle sobre a interface."
+    },
+    {
+     "letra": "D",
+     "texto": "O vSphere usa vários recursos para oferecer suporte a uma utilização eficiente da RAM e maiores taxas de consolidação, incluindo transparent page sharing, recuperação de memória do SO guest e compactação de memória."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando várias VMs funcionam juntas em um único host ou em um cluster, o vSphere usa compartilhamentos e limites para certificar que cada VM tenha recursos suficientes, incluindo CPU, memória, rede e armazenamento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "27872a9f7ed64c556da4b35b6e5b1ff52af7323a748b2a3384e1f60f3df3c350",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um protocolo criptográfico, como o TLS (Transport Layer Security), realiza uma função de segurança e aplica métodos de criptografia. O protocolo TLS",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao estabelecer uma conexão TLS, utiliza o SSL para criptografar os dados usando um sistema de criptografia de chave privada. O SSL envia para cada computador uma chave privada, para que possam usá-la para codificar os dados."
+    },
+    {
+     "letra": "B",
+     "texto": "é composto por duas camadas: o protocolo de Aplicação (TLS Application Protocol) e os protocolos de Transporte (TLS Transport Protocols)."
+    },
+    {
+     "letra": "C",
+     "texto": "trabalha em cima do protocolo de transporte TCP (Transmission Control Protocol) e o UDP (User Datagram Protocol). Para que a transmissão seja confiável, deve ser utilizado o protocolo UDP, uma vez que este não está sujeito a perdas de informação."
+    },
+    {
+     "letra": "D",
+     "texto": "ao estabelecer uma conexão TLS, cliente e servidor negociam um conjunto de códigos (CipherSuite) por meio das primeiras mensagens da comunicação. Dessa forma, ambos os lados sabem que algoritmos criptográficos deverão utilizar para encriptar ou decriptar as mensagens."
+    },
+    {
+     "letra": "E",
+     "texto": "é sempre bilateral, situação típica da navegação web, em que os dois lados, servidor e cliente, têm que ser autenticados. O cliente, portanto, tem que possuir também um certificado de autenticidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "d777241d7a5be01853a77ee885fce55ece4b426a6e5c765a1a86cbadb23c28cb",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A AC-JUS foi criada com intuito de definir regras específicas tanto para emissão como para o layout interno dos certificados digitais. Em relação à assinatura e certificação digital é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O certificado digital é uma tecnologia que permite dar garantia de integridade e autenticidade a arquivos eletrônicos. É um conjunto de operações criptográficas aplicadas a um determinado arquivo, tendo como resultado o que se convencionou chamar de certificação digital."
+    },
+    {
+     "letra": "B",
+     "texto": "A certificação digital permite comprovar: que a mensagem ou arquivo não foi alterada e que foi certificado pela entidade ou pessoa que possui a chave criptográfica (chave pública) utilizada na assinatura."
+    },
+    {
+     "letra": "C",
+     "texto": "A assinatura digital é um documento digital que comprova que uma chave privada pertence a determinada pessoa. Em um certificado digital utilizam-se a assinatura digital e a chave pública correspondente."
+    },
+    {
+     "letra": "D",
+     "texto": "A assinatura digital é um documento eletrônico certificado digitalmente, contendo a identificação de uma pessoa, sua chave privada (utilizada na verificação da validade da certificação) e certificado digitalmente por uma Autoridade Certificadora."
+    },
+    {
+     "letra": "E",
+     "texto": "Os certificados emitidos na cadeia de certificação da AC-JUS recebem a marca Cert-JUS. Os certificados digitais Cert-JUS são de uso exclusivo de servidores públicos. O Cert-JUS Institucional é de uso exclusivo de servidores do poder judiciário."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 51,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d087246fa240b623d4fa3cc5d297400a089e5e7c8c7d3524138b209fd7791044",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Redes está trabalhando em uma duplicação de um anel ótico de uma empresa que tem prazo para ser finalizada em 30 dias. Essa atividade é típica de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "uma rotina de suporte."
+    },
+    {
+     "letra": "B",
+     "texto": "uma rotina operacional de TI."
+    },
+    {
+     "letra": "C",
+     "texto": "uma rotina de manutenção."
+    },
+    {
+     "letra": "D",
+     "texto": "um projeto de manutenção."
+    },
+    {
+     "letra": "E",
+     "texto": "um projeto de inovação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 52,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a946825594fa5702939f74e9d66406df823ca7941cc3e217846cd156e72a0cfd",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um projeto de redes de alta complexidade está sendo conduzido, envolvendo integrações de redes heterogêneas locais, metropolitanas e de longa distância. São habilidades esperadas para o Gerente deste projeto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conhecimento técnico profundo que o capacite assumir a função técnica de qualquer um dos integrantes da equipe, se necessário."
+    },
+    {
+     "letra": "B",
+     "texto": "Capacidade de deliberar sozinho sobre investimentos para o projeto e eventuais redistribuições de verbas ou cortes de gastos."
+    },
+    {
+     "letra": "C",
+     "texto": "Capacidade de dirimir conflitos entre membros da equipe, resolvendo situações que possam levar à parada ou redução de ritmo em relação ao previsto nas atividades de projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Conhecimentos sobre planejamento estratégico e estratégia competitiva aplicada aos negócios, que possibilite a tomada de decisão autônoma sobre mudanças no escopo e compromissos do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "Articulação política com as partes interessadas de forma a constituir os instrumentos de pressão necessários sobre a equipe do projeto, gerando motivação pelo conflito."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "4faede2388d8e4fe6d72b336d8574bd13d8a4a912ff35bcc3211c6e782ae7504",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem de processos, são consideradas regras de negócio a serem estudadas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atividades e tarefas dos processos de rotina."
+    },
+    {
+     "letra": "B",
+     "texto": "Políticas, diretrizes e normas da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "Dados armazenados sobre as operações de negócio como totais de vendas, custos e lucros."
+    },
+    {
+     "letra": "D",
+     "texto": "Medidas de desempenho sobre as atividades operacionais da empresa."
+    },
+    {
+     "letra": "E",
+     "texto": "Tecnologia e recursos humanos empregados nas atividades da empresa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ab47ccef1a0ad4f374de82be87737ae627ec3d1f9b382f6f3b90a062b4d6a481",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na modelagem do processo a seguir usando BPMN 2.0, o responsável pelo desenho tinha por objetivo demonstrar que as atividades A e B acontecem dentro de um subprocesso e apontar que D e E são ambos executados se a condição que os antecede for verdadeira.\n\nA B + D E + C\n\nPelo propósito descrito, é correto afirmar que o diagrama está",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "correto na forma de representar o subprocesso que inclui A e B e incorreto na representação do encaminhamento para D e E."
+    },
+    {
+     "letra": "B",
+     "texto": "correto na forma de representar o subprocesso que inclui A e B e correto na representação do encaminhamento para D e E."
+    },
+    {
+     "letra": "C",
+     "texto": "incorreto na forma de representar o subprocesso que inclui A e B e incorreto na representação do encaminhamento para D e E."
+    },
+    {
+     "letra": "D",
+     "texto": "incorreto na forma de representar o subprocesso que inclui A e B e correto na representação do encaminhamento para D e E."
+    },
+    {
+     "letra": "E",
+     "texto": "correto na forma de representar o subprocesso que inclui A e B e incorreto na representação de C antes do encaminhamento para D e E."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "d092ffe847cb7e2b62d64316b7c53620a4a05288757b9ee42d423aa995bc0e11",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O grupo de processos de Planejamento do PMBoK 5a edição contempla o processo de Estimar Custos, portanto é correto afirmar que os gastos previstos e restrições orçamentárias são mencionados pela primeira vez em um projeto no",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Grupo de Processos de Iniciação."
+    },
+    {
+     "letra": "B",
+     "texto": "Grupo de Processos de Planejamento."
+    },
+    {
+     "letra": "C",
+     "texto": "Grupo de Processos de Gerenciamento de Custos."
+    },
+    {
+     "letra": "D",
+     "texto": "Processo de Gerenciar as Partes Interessadas."
+    },
+    {
+     "letra": "E",
+     "texto": "Processo de Controlar Custos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "6d1fd1efaedbd5ef4c4af2d43a4b62ef6a9606014e350a1c9eff31c8f820de19",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Gerente de Projetos que está utilizando como referência para seus trabalhos o PMBoK 5a Edição está realizando uma reunião com os patrocinadores do projeto para cobrá-los de auxiliarem no engajamento de profissionais alocados para o projeto, os quais estão em suas linhas de subordinação e não estão colaborando por não serem conscientizados de seus papéis e responsabilidades por suas lideranças. Essa atividade é contemplada no Processo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Planejar o Gerenciamento das Partes Interessadas da Área de Conhecimento de Gerenciamento das Partes Interessadas do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "Planejar o Gerenciamento das Partes Interessadas da Área de Conhecimento de Gerenciamento das Comunicações do projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Gerenciar a Equipe do Projeto da Área de Conhecimento de Gerenciamento dos Recursos Humanos do projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "Controlar as Comunicações da Área de Conhecimento de Gerenciamento das Comunicações do projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "Controlar o envolvimento das partes interessadas da Área de Conhecimento de Gerenciamento das Partes Interessadas do projeto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "eb87234faae230575920b4bc73b0c52e3f87ac15676f80b2ce3bda7794584439",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Administrador de Redes de computadores recebeu uma demanda da área de suporte aos usuários de TI em função do suporte não ter conseguido identificar a causa de uma ocorrência técnica que indisponibilizou um sistema de aplicação. Segundo a ITIL v3, o Administrador de Redes irá proceder com o Gerenciamento de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incidentes."
+    },
+    {
+     "letra": "B",
+     "texto": "Requisições."
+    },
+    {
+     "letra": "C",
+     "texto": "Mudanças."
+    },
+    {
+     "letra": "D",
+     "texto": "Acessos."
+    },
+    {
+     "letra": "E",
+     "texto": "Problemas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "6a76171bcb2b269479f6de7839e34a18a38e6731791eaefda11e4838d2219bf1",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma equipe de Administradores de Redes está reunida com a sua gerência para estudarem as estatísticas de atendimento de ocorrências técnicas em termos do número médio de ocorrências por mês e o tempo médio das ocorrências, classificadas pela causa das demandas. O objetivo da reunião é concluir sobre ações que possam ser executadas com o intuito de elevar os níveis de serviços para os usuários de TI. Essa reunião é uma prática esperada no Estágio do Ciclo de Vida de Serviços da ITIL v3 chamado de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estratégia de Serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "Desenho de Serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Melhoria Contínua de Serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "Operação de Serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "Transição de Serviços."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "702ce2c12422529d4b62238add1548ab1438e5f3f086ea56a884f61dbdcff20c",
+   "cargos": [
+    "Analista de Sistemas Administrador de Redes (fundacao-carlos-chagas-47552)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O domínio do modelo de governança COBIT 5, intitulado Entregar e Suportar, tem relação com:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelagem de processos."
+    },
+    {
+     "letra": "B",
+     "texto": "Planejamento estratégico de TI."
+    },
+    {
+     "letra": "C",
+     "texto": "Melhoria contínua."
+    },
+    {
+     "letra": "D",
+     "texto": "Operações de TI."
+    },
+    {
+     "letra": "E",
+     "texto": "Implantação de inovações."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47552.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas Administrador de Redes",
+     "certame": "fundacao-carlos-chagas-47552"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "8dfa385dd68adf526ee8f9a077d248b56eba76a4643afcfddfcb1b7b87b8a031",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O arquiteto, professor e teórico argentino Ramón Gutierrez, ao criticar a produção arquitetônica nos países latino-americanos que busca, através de representações “historicistas”, identidade com o passado, com um momento histórico ou com uma expressão formal, prescindindo do lugar e do contexto onde se deu originalmente, refere-se ao estilo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "moderno."
+    },
+    {
+     "letra": "B",
+     "texto": "pós-moderno."
+    },
+    {
+     "letra": "C",
+     "texto": "deconstrutivista."
+    },
+    {
+     "letra": "D",
+     "texto": "high-tech."
+    },
+    {
+     "letra": "E",
+     "texto": "barroco."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "e133a9d0786e385321fc4f5010c32c0e20d9a9d58a1730f9fb9cbce65ebf7163",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo representa o sistema de esgoto, em corte, de uma pia de cozinha.\n\n1 2\n\nOs números 1 e 2 correspondem, correta e respectivamente, a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "válvula para pia americana e curva curta 90° 40 mm."
+    },
+    {
+     "letra": "B",
+     "texto": "tubo de descarga e joelho 90° 40 mm."
+    },
+    {
+     "letra": "C",
+     "texto": "luva de correr 40 mm e engate flexível e niploe 1/2”."
+    },
+    {
+     "letra": "D",
+     "texto": "bolsa de ligação e tê 90° 25 mm."
+    },
+    {
+     "letra": "E",
+     "texto": "ralo sifonado e joelho 90° 40 mm."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "3cc6a4536cc5d1eb282d41d4a3039c8a3bebf47e19a5305c73b0b47ba52e152c",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo representa o corte de um poste de entrada de energia e telefone.\n\n1 2 3 4\n\nOs materiais apontados em sequência numérica de 1 a 4 são, correta e respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "concreto, vidro, aço e madeira."
+    },
+    {
+     "letra": "B",
+     "texto": "aço, madeira, vidro e concreto."
+    },
+    {
+     "letra": "C",
+     "texto": "ferro, concreto, madeira e aço."
+    },
+    {
+     "letra": "D",
+     "texto": "madeira, ferro, pedra e vidro."
+    },
+    {
+     "letra": "E",
+     "texto": "pedra, aço, vidro e ferro. DPSPD-ADP-Arquiteto"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "27bb945861cfb3f7c957145add3bc741ae5bc9e74859852457842b25637979cb",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito do conforto ambiental em locais de trabalho, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o uso de cores e materiais reflexivos em máquinas, aparelhos, tampos de mesas e outras superfícies melhora o conforto do espaço."
+    },
+    {
+     "letra": "B",
+     "texto": "a melhor qualidade de iluminação, em um ambiente de trabalho de escritório, provém apenas do tipo natural."
+    },
+    {
+     "letra": "C",
+     "texto": "um método bastante eficiente de conforto no ambiente de trabalho é o uso de venezianas ajustáveis."
+    },
+    {
+     "letra": "D",
+     "texto": "o excesso de luz incidente nas janelas colabora para a boa visibilidade no ambiente."
+    },
+    {
+     "letra": "E",
+     "texto": "luminárias dispostas à frente ou ao lado do trabalhador têm o mesmo efeito sob o ponto de vista do conforto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "63f3654968c6712bd4633acf05d8e86a5f7d56ef3e1c6b0b74fc554ce77367e2",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a coordenação modular na construção civil no Brasil, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "as medidas nominais múltiplas de 10 centímetros indicam componentes modulares."
+    },
+    {
+     "letra": "B",
+     "texto": "a menor unidade de medida linear na coordenação modular é estipulada em 15 centímetros."
+    },
+    {
+     "letra": "C",
+     "texto": "as subdivisões internas do componente modular interferem diretamente na coordenação modular."
+    },
+    {
+     "letra": "D",
+     "texto": "as medidas nominais são sempre iguais as medidas modulares ou multimódulos."
+    },
+    {
+     "letra": "E",
+     "texto": "o ajuste de coordenação corresponde à diferença entre a medida modular e a medida nominal do componente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 45,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "91d86f04c0b97396689ebe4dc600bbae6d0e019dc85d47e0d48f295e478a3324",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre os sistemas inovadores aplicados à construção civil em nosso país, destaca-se atualmente o concreto PVC, que corresponde à uma tecnologia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "integrada totalmente ao sistema de componentes modulares."
+    },
+    {
+     "letra": "B",
+     "texto": "composta por placas pré-fabricadas revestidas em PVC."
+    },
+    {
+     "letra": "C",
+     "texto": "aplicada apenas a edificações térreas ou assobradadas."
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolvida inicialmente na China nos anos 1970."
+    },
+    {
+     "letra": "E",
+     "texto": "utilizada em programas habitacionais públicos de interesse social."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "8f3fa0a2fa3dd1e24ee601afafdb496b12eab0361eb99e78723ec117790f2490",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Conjunto Residencial Cecap, projeto dos arquitetos Vilanova Artigas, Fábio Penteado e Paulo Mendes da Rocha, destaca-se como um dos ícones da arquitetura habitacional de interesse social no Brasil.\n\nConsiderando a figura acima, é correto afirmar que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao menos um dos cinco pontos da Nova Arquitetura apontados pelo arquiteto Le Corbusier é visivelmente apresentado."
+    },
+    {
+     "letra": "B",
+     "texto": "todas as portas do apartamento podem ser reposicionadas, o que permite a adaptação a eventuais reformas."
+    },
+    {
+     "letra": "C",
+     "texto": "a localização da escada à volta do elevador otimiza o plano de circulação nas áreas comuns."
+    },
+    {
+     "letra": "D",
+     "texto": "destaca-se na racionalidade estrutural da obra a ausência de balanços."
+    },
+    {
+     "letra": "E",
+     "texto": "apesar da utilização da alvenaria estrutural, a obra permite flexibilidade nos espaços internos. DPSPD-ADP-Arquiteto"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47299-prova-gabarito-defensoria-publica-fundacao-carlos-q47.png",
+    "figuras/jcconcursos/jcconcursos-fundacao-carlos-chagas-47299-prova-gabarito-defensoria-publica-fundacao-carlos-q47-2.png"
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "15655c6f1f9da1afcaac663eeb7541743e09214c3c0d853dac72862c50ea7574",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo Leonardo Benévolo, destaca-se como fundamento da cidade moderna:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O privilégio das funções produtivas, sobretudo terciárias, sobre as demais funções."
+    },
+    {
+     "letra": "B",
+     "texto": "A reconquista do controle público sobre todo o espaço da cidade."
+    },
+    {
+     "letra": "C",
+     "texto": "A definição de zonas verdes em áreas bem definidas do tecido urbano."
+    },
+    {
+     "letra": "D",
+     "texto": "O entendimento da circulação viária como unidade principal de formação do bairro."
+    },
+    {
+     "letra": "E",
+     "texto": "A existência de um centro formado por importantes edifícios multifuncionais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "3fa9fdbe276a47e7b002148a4550ca1f807642e673d67571a9495bea2e0e943a",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre os arquitetos cujo método de projeto alia preceitos universais da arquitetura moderna e valores da tradição local, o que os insere no contexto definido por Kenneth Frampton como Regionalismo Crítico, encontram-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Zaha Hadid e Kengo Kuma."
+    },
+    {
+     "letra": "B",
+     "texto": "Peter Eisenmann e Oscar Niemeyer."
+    },
+    {
+     "letra": "C",
+     "texto": "Steven Holl e Rem Koolhaas."
+    },
+    {
+     "letra": "D",
+     "texto": "Tadao Ando e Álvaro Siza."
+    },
+    {
+     "letra": "E",
+     "texto": "Alvar Aalto e Aldo Rossi."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "78c9f79c8aa104ff65ae08d8569bc28b62831076995f75cb02c1edf380c2bc1e",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à coordenação de projetos, são considerados como serviços essenciais − ou seja, deve estar presente no projeto de todo e qualquer empreendimento − na fase de Detalhamento de Projetos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Análise de proposições de métodos construtivos."
+    },
+    {
+     "letra": "B",
+     "texto": "Análise de orçamentos de serviços de execução de obras."
+    },
+    {
+     "letra": "C",
+     "texto": "Liberação de parcelas de pagamento de projetistas vinculadas a etapas de serviço."
+    },
+    {
+     "letra": "D",
+     "texto": "Coordenação do fluxo de informações entre os agentes envolvidos."
+    },
+    {
+     "letra": "E",
+     "texto": "Verificação de todos os documentos gerados pelos projetistas e especialistas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "672d3fd0fb0c3ece604b78c96db7ab1d2faf8ed20df46e26c8bbee70c75d1124",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o dry wall é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para áreas úmidas como banheiros e cozinhas devem ser empregados painéis com tratamento especial."
+    },
+    {
+     "letra": "B",
+     "texto": "Os perfis que formam a estrutura da divisória servem para fixação dos painéis de gesso através de rebites."
+    },
+    {
+     "letra": "C",
+     "texto": "É composto por painéis de poliuretano acartonado."
+    },
+    {
+     "letra": "D",
+     "texto": "É composto por painéis de madeira acartonada."
+    },
+    {
+     "letra": "E",
+     "texto": "A estrutura da divisória é composta por perfis de alumínio anodizado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "affde506fd3da6849e4cfd711202049575cf261d0f8ac5f9e561ba8641d85a4b",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme a NBR 5410, a instalação elétrica deve ser dividida em circuitos de modo a atender, entre outras, às exigências",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "formais − por exemplo, impedindo a criação de ambientes diversificados, como os necessários em auditórios, salas de reuniões, espaços de demonstração, recintos de lazer etc."
+    },
+    {
+     "letra": "B",
+     "texto": "de alto consumo − por exemplo, possibilitando que cargas de iluminação e/ou de climatização possam ser acionadas acima das necessidades."
+    },
+    {
+     "letra": "C",
+     "texto": "de segurança − por exemplo, evitando que a falha em um circuito prive de alimentação toda uma área."
+    },
+    {
+     "letra": "D",
+     "texto": "de paralização − por exemplo, minimizando as ocorrências de queda de energia."
+    },
+    {
+     "letra": "E",
+     "texto": "de manutenção − por exemplo, reduzindo ações de inspeção e de reparo específico e que afetem falhas de circuitos de supervisão predial."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "4a2d5ff5ecedf74fc07328216adcdb8a5146c296611fa9e6a6278f2e50247708",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Empreitada por preço global é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a modalidade de contrato no qual a empresa se compromete a executar a obra pelo valor total da mão de obra."
+    },
+    {
+     "letra": "B",
+     "texto": "o regime de execução indireta onde se contrata um empreendimento em sua integralidade, compreendendo todas as etapas das obras, serviços e instalações necessárias."
+    },
+    {
+     "letra": "C",
+     "texto": "o regime de execução indireta onde a execução da obra ou serviço é contratada por preço certo de unidades determinadas, sendo a forma mais aconselhável no caso de empreendimentos especiais."
+    },
+    {
+     "letra": "D",
+     "texto": "a modalidade de contrato onde a empresa garante executar os serviços constantes da planilha de custos, pelos preços unitários propostos."
+    },
+    {
+     "letra": "E",
+     "texto": "o regime de execução indireta onde se contrata a execução da obra ou do serviço por preço certo e total. DPSPD-ADP-Arquiteto"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "04d7e3632c4f4eb384e04a2e1c10f7688bef32557511b34df9064c7a5ceda5c8",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Compete à Fiscalização de Obras Públicas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apoiar e acatar as mudanças da Contratante quanto ao cronograma de execução dos serviços."
+    },
+    {
+     "letra": "B",
+     "texto": "Elaborar o Plano de Execução dos Serviços a ser apresentado para a Contratada no início dos trabalhos."
+    },
+    {
+     "letra": "C",
+     "texto": "Apresentar um fluxograma de desenvolvimento e cronograma de execução dos trabalhos para a Contratada."
+    },
+    {
+     "letra": "D",
+     "texto": "Elaborar alterações de Projeto sempre que a Contratada requisitar ajustes."
+    },
+    {
+     "letra": "E",
+     "texto": "Analisar e aprovar o Plano de Execução dos Serviços a ser apresentado pela Contratada no início dos trabalhos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 54,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "10d42ef91c83b9405383b81af47be5263598fedaada028af2eadf0eeb5da3064",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A alienação de bens móveis da Administração pública subordinada à existência de interesse público devidamente justificado, será precedida de avaliação, dependerá de avaliação prévia e de licitação, dispensada esta em caso de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "permuta, permitida exclusivamente entre organizações privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "venda de ações, que poderão ser negociadas em bolsa, observada a legislação específica."
+    },
+    {
+     "letra": "C",
+     "texto": "venda de ações, comercializadas por órgãos ou entidade da Administração pública."
+    },
+    {
+     "letra": "D",
+     "texto": "venda de bens, que poderão ser negociados em bolsa, observada a legislação específica."
+    },
+    {
+     "letra": "E",
+     "texto": "permuta de bens, permitida entre empresas públicas e privadas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "f41c63ee962c57a74fe04210a04d1dbb90ebbff33d5fa93accb22d00468711b7",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao layout de escritórios, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escritórios com plantas livres são cada vez mais raros dificultando a distribuição das estações de trabalho múltiplas."
+    },
+    {
+     "letra": "B",
+     "texto": "Atualmente, exige-se que os ambientes de trabalho sejam fechados, separados em cubículos em função de problemas de acústica apresentados pelas estações de trabalho múltiplas."
+    },
+    {
+     "letra": "C",
+     "texto": "À medida que os equipamentos se tornam mais leves e têm menos fios, as paredes se tornam muito mais necessárias."
+    },
+    {
+     "letra": "D",
+     "texto": "Escritórios com plantas livres utilizam superfícies de trabalho moduladas e unidades de armazenagem para integrar estações de trabalho múltiplas e melhorar a comunicação e a produtividade."
+    },
+    {
+     "letra": "E",
+     "texto": "A área de trabalho individual, dentro das empresas e que inclui uma mesa, uma cadeira, um computador e equipamentos relacionados, bem como os armários anexos, é denominada home office."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "c0bff4784f01f3d988c4ae58fa0121f8c03bf056b329182ff361107331e546e7",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Devem elaborar Planos de Mobilidade Urbana, descritos pelo § 1o do art. 24 da Lei no 12.587/2012 e pelo art. 41 do Estatuto das Cidades (Lei no 10.257/2001) os Municípios",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "integrantes de áreas de especial interesse industrial."
+    },
+    {
+     "letra": "B",
+     "texto": "com mais de 10.000 (dez mil) habitantes."
+    },
+    {
+     "letra": "C",
+     "texto": "com mais de 5.000 (cinco mil) automóveis."
+    },
+    {
+     "letra": "D",
+     "texto": "com mais de 20.000 (vinte mil) habitantes."
+    },
+    {
+     "letra": "E",
+     "texto": "integrantes de áreas de especial interesse econômico."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "5ae49c221741760ce0c79dfc2acd7eb8e95b1a8e976fbf892246dac68001d84f",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a NBR 9050 de 11/09/2015, os semáforos para pedestres instalados em vias públicas devem ter equipamento que emitam sinais visuais e sonoros ou visuais e vibratórios característicos, de localização, advertência e instrução, que favoreça a autonomia de pessoas com deficiência visual, com",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10 dBA, acima do ruído momentâneo mensurado no local."
+    },
+    {
+     "letra": "B",
+     "texto": "20 dBA, acima do ruído momentâneo mensurado no local."
+    },
+    {
+     "letra": "C",
+     "texto": "30 dBA, acima do ruído momentâneo mensurado no local."
+    },
+    {
+     "letra": "D",
+     "texto": "20 dBA abaixo do ruído momentâneo mensurado no local."
+    },
+    {
+     "letra": "E",
+     "texto": "30 dBA abaixo do ruído momentâneo mensurado no local."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 58,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "70babbc9778f8a85e47acc1d7fec9c02449a799023751412abbd069a0ec8b0a3",
+   "cargos": [
+    "Agente de Defensoria Publica Arquiteto (fundacao-carlos-chagas-47299)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a legislação do exercício profissional do arquiteto e urbanista, consistem em atividades e atribuições desta categoria:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desenvolvimento, análise, experimentação para a recuperação em processos erosivos, fiscalização e controle de qualidade."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolvimento, análise, experimentação, ensaio, padronização, mensuração e controle de qualidade."
+    },
+    {
+     "letra": "C",
+     "texto": "desenvolvimento, análise e controle da qualidade de obras hidráulicas fluviais, instalação e serviço técnico."
+    },
+    {
+     "letra": "D",
+     "texto": "desenvolvimento, análise, experimentação de sistemas, métodos e processos da geotecnia, condução de obra, instalação e serviço técnico."
+    },
+    {
+     "letra": "E",
+     "texto": "desenvolvimento, análise, experimentação, ensaio e controle de sistemas, métodos e processos da mecânica dos solos, instalação e serviço técnico."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47299.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente de Defensoria Publica Arquiteto",
+     "certame": "fundacao-carlos-chagas-47299"
+    }
+   ]
+  }
+ ]
+}
