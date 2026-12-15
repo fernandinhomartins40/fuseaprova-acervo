@@ -1,0 +1,1846 @@
+{
+ "lote": "lote-360",
+ "provas": {
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf": {
+   "cargo": "Agente da Fiscalizacao Financeira Informatica",
+   "ano": 2015,
+   "orgao": "TCE",
+   "banca": "Vunesp"
+  },
+  "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf": {
+   "cargo": "Agente Administrativo",
+   "ano": 2015,
+   "orgao": "Câmara Municipal",
+   "banca": "Vunesp"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "191a286743de9845d9a585bba1b1ff9cd97bb023e066e8047b3771105a524c9f",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As formas normais estabelecem algumas restrições aos valores das tabelas de um banco de dados relacional. Segundo a definição da primeira forma normal,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "em uma mesma tabela não pode haver atributos com domínios distintos entre si."
+    },
+    {
+     "letra": "B",
+     "texto": "não pode haver mais do que 10 atributos na composição de cada tabela."
+    },
+    {
+     "letra": "C",
+     "texto": "o número de registros com valores nulos em uma tabela deve ser, no máximo, a metade do número de registros dessa tabela."
+    },
+    {
+     "letra": "D",
+     "texto": "o número máximo de caracteres de cada atributo tem um valor limite."
+    },
+    {
+     "letra": "E",
+     "texto": "o valor de um atributo qualquer de um registro de uma tabela deve ser constituído por um único valor do domínio desse atributo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 53,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "7a3a6781ad9f8d92f0b84ffc72cab83b13a20e944f73cebb0d1d395e5909e1a4",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados relacional, a característica que distingue um atributo A como chave estrangeira de uma tabela R é a seguinte:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a tabela R possui apenas esse atributo A."
+    },
+    {
+     "letra": "B",
+     "texto": "esse atributo A é codificado para maior segurança no acesso à tabela R."
+    },
+    {
+     "letra": "C",
+     "texto": "esse atributo A é a chave primária de outra tabela T."
+    },
+    {
+     "letra": "D",
+     "texto": "esse atributo A sempre possui atributo do tipo numérico."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os demais atributos de R têm o mesmo domínio que o atributo A."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "1ea8dba077324955ee95e247ad83ca01fe65d0a4853ce450e3520f44e66611c9",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte tabela de um banco de dados relacional: Cliente (CPF, Nome, Cidade, Estado) Um trecho de um comando SQL para obter o nome dos clientes que comece com o string ‘Ro’, além de suas cidades, ordenados pelo nome das cidades é o seguinte: SELECT Nome, Cidade FROM Cliente WHERE Nome Like X Y Cidade Os valores de X e Y para atender à consulta especificada são, respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "‘Ro?’ e ALL˅"
+    },
+    {
+     "letra": "B",
+     "texto": "‘Ro#’ e WITH"
+    },
+    {
+     "letra": "C",
+     "texto": "‘Ro@’ e GROUP BY"
+    },
+    {
+     "letra": "D",
+     "texto": "‘Ro%’ e ORDER BY"
+    },
+    {
+     "letra": "E",
+     "texto": "‘Ro...%’ e HAVING"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 55,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "eea737f8ffdcee6649783bacf74ace0cfc76d35752951bd1e8dbd375cb24694f",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": "Leia (Q); Se (Q ≤ 0) Então Imprima (\"Valor de Q Inválido\"); Senão [ T ← 0; i ← 1; Enquanto (i ≤ Q) faça [ Leia (V); T ← T + V; i ← i + 1; ] M ← T/Q; Imprima (M); ] Fim.",
+   "enunciado": "De acordo com o algoritmo, assinale a alternativa que apresenta, de forma completa, o conjunto de entradas inválidas para a variável Q, caso sejam fornecidas como entrada para o programa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Números negativos, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "Números negativos e zero."
+    },
+    {
+     "letra": "C",
+     "texto": "Zero, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "Números positivos e zero."
+    },
+    {
+     "letra": "E",
+     "texto": "Números positivos, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 57,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "b8d78d0d18733609e9a85604b10eb248a0ab82fe7db6d836929d8cfc7e6a0cd3",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha que os dez primeiros valores a serem fornecidos para a leitura de V, quando solicitados, sejam na seguinte ordem: 42, 44, 50, 44, 40, 40, 50, 50, 52, 52. Caso o valor lido para variável Q tenha sido 5, o resultado impresso ao final da execução do algoritmo será",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "36,0"
+    },
+    {
+     "letra": "B",
+     "texto": "43,0"
+    },
+    {
+     "letra": "C",
+     "texto": "44,0"
+    },
+    {
+     "letra": "D",
+     "texto": "52,0"
+    },
+    {
+     "letra": "E",
+     "texto": "Valor de Q Inválido"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 58,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "ae30cfe36fc6f7e0aa76e4e78f3f1afcc916e177e4c41ac3d6c086876c78d6f4",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": "O seguinte algoritmo foi concebido na forma de uma pseudolinguagem (Português Estruturado). Utilize-o para responder às questões de números 59 e 60. Início Tipo M=matriz[1..2,1..3,1..4] de inteiros; M: Est; Inteiro: i, j, k; Para i de 1 até 2 faça [ Para j de 1 até 3 faça [ Para k de 1 até 4 faça [ Est[i,j,k] ← 3*i + 2*j + k; ] ] ] Imprima ( Est[2,2,2] - Est[1,2,3] ); Fim.",
+   "enunciado": "No algoritmo apresentado, o número de posições atualizadas da matriz Est é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4"
+    },
+    {
+     "letra": "B",
+     "texto": "9"
+    },
+    {
+     "letra": "C",
+     "texto": "24"
+    },
+    {
+     "letra": "D",
+     "texto": "27"
+    },
+    {
+     "letra": "E",
+     "texto": "64"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "985154ac845a1854b9b510f48e383960328035450c0f962f2f877abc229f336e",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O valor impresso ao final do algoritmo é igual a",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "-2"
+    },
+    {
+     "letra": "B",
+     "texto": "-1"
+    },
+    {
+     "letra": "C",
+     "texto": "0"
+    },
+    {
+     "letra": "D",
+     "texto": "1"
+    },
+    {
+     "letra": "E",
+     "texto": "2"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 60,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "e437d493f7cf3bf7280901631f3624d5a664a53b684306a61660a70df307102f",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma estrutura de dados na forma de uma lista linear em que as operações referentes à inserção e remoção de elementos são realizadas na mesma extremidade dessa lista. O tipo específico dessa estrutura de dados e o nome usual da extremidade citada são, correta e respectivamente,",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pilha e topo."
+    },
+    {
+     "letra": "B",
+     "texto": "pilha e base."
+    },
+    {
+     "letra": "C",
+     "texto": "árvore e folha."
+    },
+    {
+     "letra": "D",
+     "texto": "grafo e folha."
+    },
+    {
+     "letra": "E",
+     "texto": "grafo e base."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "09b3fb86140923219511834bb295e1301672dbebcd2a585313f6883d15458f5c",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um usuário implementou uma rotina de um programa, denominada Fatorial, e passou para essa rotina um parâmetro com o valor 6, mas deseja receber, após a execução da rotina, nesse mesmo parâmetro, o valor 6! (seis fatorial). Para isso, a passagem de parâmetro deverá ser por",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "escopo."
+    },
+    {
+     "letra": "B",
+     "texto": "hashing."
+    },
+    {
+     "letra": "C",
+     "texto": "módulo."
+    },
+    {
+     "letra": "D",
+     "texto": "referência."
+    },
+    {
+     "letra": "E",
+     "texto": "valor."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 62,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "86c90864fe30bb3818f5417d92c96585fbc13d47e4162d7caebec49524cf3e77",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na orientação a objetos, o conceito de encapsulamento corresponde à propriedade de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receber, por uma classe, uma mensagem sem parâmetros."
+    },
+    {
+     "letra": "B",
+     "texto": "utilizar estruturas de matrizes quadradas nos programas desenvolvidos."
+    },
+    {
+     "letra": "C",
+     "texto": "usar variáveis e constantes do tipo inteiro nos métodos das classes implementadas."
+    },
+    {
+     "letra": "D",
+     "texto": "esconder ou ocultar detalhes da implementação de uma dada classe de outras classes."
+    },
+    {
+     "letra": "E",
+     "texto": "ter um conjunto de objetos com a mesma classe."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 63,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7c21ad884a2c42028b763cff909546117c30f68d84012e376c94fcf6b4294eb9",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na linguagem de programação Java, os tipos primitivos de dados são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bit, byte, bool, short, int, float, double e char."
+    },
+    {
+     "letra": "B",
+     "texto": "byte, short, int, long, float, double, boolean e char."
+    },
+    {
+     "letra": "C",
+     "texto": "int, double, void, bool e char."
+    },
+    {
+     "letra": "D",
+     "texto": "int, float, char, boolean e string."
+    },
+    {
+     "letra": "E",
+     "texto": "int, longint, double, bool, enum e char."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1c4338d0e946038d6eb69a49fe4a36adf46a4af6058ae8a8f6afb11da7d9e433",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe a declaração de um vetor em C#: int[] vetor = new int[3] { 1, 2, 3 }; Sem alterar o resultado, essa mesma declaração poderia ser escrita como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "int[] vetor = { 1, 2, 3 };"
+    },
+    {
+     "letra": "B",
+     "texto": "int[] vetor = int { 1, 2, 3 };"
+    },
+    {
+     "letra": "C",
+     "texto": "int[] vetor = new { 1, 2, 3 };"
+    },
+    {
+     "letra": "D",
+     "texto": "int[] vetor = new int[];"
+    },
+    {
+     "letra": "E",
+     "texto": "int[] vetor = new int[] = { 1, 2, 3 };"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "57a9bc49afbf0729142a38c20a2ac4dd74d6c2fbe16ff72bb43dac79a7db7660",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando a propriedade AutoEventWireup do ASP.NET está ativa, os eventos da página passam a ser, automaticamente, associados aos métodos que",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tenham sido declarados na classe associada à página."
+    },
+    {
+     "letra": "B",
+     "texto": "foram herdados da classe System.EventHandler."
+    },
+    {
+     "letra": "C",
+     "texto": "recebam parâmetros do tipo System.EventArgs."
+    },
+    {
+     "letra": "D",
+     "texto": "retornam um dado do tipo System.Event."
+    },
+    {
+     "letra": "E",
+     "texto": "respeitam um padrão de nomenclatura predefinido."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 66,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "890269264bdc41cb7991d1872b0da5791bd00660a5b3317a18cb4151514665d2",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um programador PHP deseja armazenar um dado booleano que indica se o usuário que está acessando o site está autenticado ou não. Para que esse valor se mantenha durante o acesso das várias páginas do site, é necessário que ele seja armazenado em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um campo de um objeto."
+    },
+    {
+     "letra": "B",
+     "texto": "uma classe abstrata."
+    },
+    {
+     "letra": "C",
+     "texto": "uma interface."
+    },
+    {
+     "letra": "D",
+     "texto": "uma variável de sessão."
+    },
+    {
+     "letra": "E",
+     "texto": "uma variável estática."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 67,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "106123b935602c8b794b6974bf939529e289d99cd1fb64e4da3ddb4080143e49",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As ferramentas de análise estática de código, como o PMD e o FindBugs, encontram erros nos programas ao",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "analisar o código produzido sem executá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "filtrar os erros encontrados nos arquivos de log."
+    },
+    {
+     "letra": "C",
+     "texto": "executar os casos de teste previamente definidos."
+    },
+    {
+     "letra": "D",
+     "texto": "monitorar o estado da memória durante a execução do programa."
+    },
+    {
+     "letra": "E",
+     "texto": "verificar a saída do programa sempre que ele é executado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 68,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "254fae2149824a4b96ef35358edff0473d717b9f3c96a81ef827c9f463a4bc19",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Desenvolvimento Orientado a Testes (TDD), os casos de teste que definem o recurso a ser implementado devem ser elaborados",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assim que o código do teste estiver pronto."
+    },
+    {
+     "letra": "B",
+     "texto": "antes de o código do recurso ser desenvolvido."
+    },
+    {
+     "letra": "C",
+     "texto": "após o código do recurso ter sido completamente documentado."
+    },
+    {
+     "letra": "D",
+     "texto": "simultaneamente com o desenvolvimento do código do recurso."
+    },
+    {
+     "letra": "E",
+     "texto": "somente se o código do recurso apresentar erros. 14 TCSP1401/003-AgFiscFinanc-Inform-Sist-GestãoProjGov-TI"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 69,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "7137a9f4054cdec0a2f266fd3545ad6bc69570f8e032b996031e29122823ef4e",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As etapas principais de um Plano Diretor de Informática (PDI) são as seguintes, não necessariamente na ordem que estão relacionadas.\nI. Acompanhamento de Resultados.\nII. Análise de Custo-Benefício das Soluções.\nIII. Levantamento das Necessidades.\nIV. Priorização de Projetos. Considerando essa informação, assinale a alternativa que apresenta a sequência correta de execução dessas atividades.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, III, II e IV."
+    },
+    {
+     "letra": "B",
+     "texto": "I, IV, III e II."
+    },
+    {
+     "letra": "C",
+     "texto": "II, I, IV e III."
+    },
+    {
+     "letra": "D",
+     "texto": "III, II, IV e I."
+    },
+    {
+     "letra": "E",
+     "texto": "IV, II, I e III."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 70,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "9b58f466b7b4e4f06c07e50a075fa67b9e1ab799df3048e09f8b76432d62daf7",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as definições apresentadas na literatura a respeito da governança de TI, é correto afirmar que o seu objetivo, ou foco central, consiste em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "extinguir o departamento de TI da empresa, terceirizando todos os serviços relacionados."
+    },
+    {
+     "letra": "B",
+     "texto": "garantir que a condução da TI da empresa apoie seus objetivos de atuação."
+    },
+    {
+     "letra": "C",
+     "texto": "incentivar a contratação apenas de profissionais recém-formados."
+    },
+    {
+     "letra": "D",
+     "texto": "proibir o uso de computadores pessoais e obrigar o uso exclusivo de tablets."
+    },
+    {
+     "letra": "E",
+     "texto": "proibir o uso de software de baixo custo e de difícil manutenção."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 71,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "5235eef31bf3d6e41152999e3d625b4032131782972a0d6377594bd7361e0e9a",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O COBIT 5, em seu modelo de referência, estabelece uma divisão entre os processos de governança e gestão de TI. Os processos de governança estão agrupados no domínio",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Avaliar, Dirigir e Monitorar."
+    },
+    {
+     "letra": "B",
+     "texto": "Alinhar, Planejar e Organizar."
+    },
+    {
+     "letra": "C",
+     "texto": "Construir, Adquirir e Implementar."
+    },
+    {
+     "letra": "D",
+     "texto": "Entregar, Prestar Serviços e Suporte."
+    },
+    {
+     "letra": "E",
+     "texto": "Monitorar, Avaliar e Analisar."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "a8961d528e69ab708252e2c27335d23156d3ff81cb73557fa74a7154c8767b13",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O ITIL v3 estabelece, na publicação Desenho de Serviços, o processo Gerenciamento de Capacidade. Esse processo estabelece 3 elementos de gerenciamento de capacidade, a saber:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Comercial, de Configuração e de Serviço."
+    },
+    {
+     "letra": "B",
+     "texto": "de Atividades Críticas, de Segurança e de Negócio."
+    },
+    {
+     "letra": "C",
+     "texto": "de Configuração, de Disponibilidade e de Segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "de Continuidade, de Disponibilidade e de Componente."
+    },
+    {
+     "letra": "E",
+     "texto": "de Negócio, de Serviço e de Componente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 73,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "aca21f1af603d3c88fdfd61e9d3db686d38a84c10255fcd294409e6bb0fe289d",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as definições apresentadas na literatura a respeito da auditoria de sistemas, é correto afirmar que a auditoria de sistemas de informação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser feita por profissionais internos à empresa proprietária dos sistemas."
+    },
+    {
+     "letra": "B",
+     "texto": "não abrange os sistemas de bancos de dados da empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "não pode ser feita por profissinais externos à empresa proprietária dos sistemas."
+    },
+    {
+     "letra": "D",
+     "texto": "não se importa com o tipo de controles existentes nos sistemas de informação."
+    },
+    {
+     "letra": "E",
+     "texto": "somente deve ser feita uma vez a cada dois anos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 74,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "dcbb0a9ffe538e485b89be6ea60bbf97f05bb630da6aff6266bdffd8d8e15270",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a literatura, a função básica e o foco de trabalho de um preposto de uma empresa contratada para executar um contrato de TI é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cobrir as férias dos profissionais envolvidos na execução do projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "conferir a correção dos códigos fonte gerados pela equipe de desenvolvimento."
+    },
+    {
+     "letra": "C",
+     "texto": "estar atualizado com as últimas novidades tecnológicas do mercado."
+    },
+    {
+     "letra": "D",
+     "texto": "fazer a tradução dos documentos gerados para a língua inglesa."
+    },
+    {
+     "letra": "E",
+     "texto": "fiscalizar e orientar os profissionais da empresa para um correto e pontual cumprimento do contrato."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 75,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "07d0982ceda1bc40a90ecc49c9f11a341f64eb18b84c064f9d9fcac1a11e562d",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No PMBOK 5a edição, há um grupo de processos composto por processos que visam definir um novo projeto ou uma nova fase de um projeto, tendo ainda como função obter autorização para esse projeto ou fase. Tal grupo de processos é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o encerramento."
+    },
+    {
+     "letra": "B",
+     "texto": "a execução."
+    },
+    {
+     "letra": "C",
+     "texto": "a iniciação."
+    },
+    {
+     "letra": "D",
+     "texto": "o monitoramento/controle."
+    },
+    {
+     "letra": "E",
+     "texto": "o planejamento."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 76,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "9c2d59a73e1fdbecee5546ec2822ecb1f5be28419790c99989b461dfa790bc6d",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A área de conhecimento do PMBOK 5a edição, Gerenciamento dos Recursos Humanos do Projeto, tem seus processos inseridos nos grupos de processos",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "planejamento e execução."
+    },
+    {
+     "letra": "B",
+     "texto": "planejamento e encerramento."
+    },
+    {
+     "letra": "C",
+     "texto": "execução e monitoramento/controle."
+    },
+    {
+     "letra": "D",
+     "texto": "iniciação e execução."
+    },
+    {
+     "letra": "E",
+     "texto": "iniciação e planejamento."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 77,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "9986fa013ec98493a1f66371397113864e7861d69b2f8e29e75a2b8747e8537a",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O BABOK v2 define, em sua área de conhecimento Análise de Requisitos, a tarefa Organizar Requisitos. Nessa tarefa, uma das técnicas de análise recomendada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "análise de riscos."
+    },
+    {
+     "letra": "B",
+     "texto": "benchmarking."
+    },
+    {
+     "letra": "C",
+     "texto": "brainstorming."
+    },
+    {
+     "letra": "D",
+     "texto": "cenário e casos de uso."
+    },
+    {
+     "letra": "E",
+     "texto": "dicionário de dados."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 78,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "59caa17a6a82e56db1f4d51407abf20a1853ca8921f99ecf85f1841b20de9974",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre as formas de notação utilizadas para modelar o BPM (Business Process Management ou Gerenciamento de Processos de Negócio) estão as opções",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ACID e USB."
+    },
+    {
+     "letra": "B",
+     "texto": "CRUD e PDF."
+    },
+    {
+     "letra": "C",
+     "texto": "ROI e URL."
+    },
+    {
+     "letra": "D",
+     "texto": "SOAP e SMTP."
+    },
+    {
+     "letra": "E",
+     "texto": "XPDL e BPMN."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 79,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "7f91215cd1d7e122a41ae15af33a70a519755abaacf8ef49c107624b9532611d",
+   "cargos": [
+    "Agente da Fiscalizacao Financeira Informatica (vunesp-47289)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a notação BPMN, há os gateways (ou pontos de decisão). Considere as seguintes figuras representando 2 gateways: (I) (II) Esses gateways representam os tipos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(I) integral e (II) preditivo."
+    },
+    {
+     "letra": "B",
+     "texto": "(I) parcial e (II) completo."
+    },
+    {
+     "letra": "C",
+     "texto": "(I) provisório e (II) permanente."
+    },
+    {
+     "letra": "D",
+     "texto": "(I) adaptativo e (II) convencional."
+    },
+    {
+     "letra": "E",
+     "texto": "(I) exclusivo e (II) paralelo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47289.pdf",
+     "numero": 80,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente da Fiscalizacao Financeira Informatica",
+     "certame": "vunesp-47289"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "d2fca12f8826ed253765b7cea2449906f8bcc82d7500cd5659cc21ddc7205cf5",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Concurso Público 007. Prova Objetiva Agente de Administração  Você recebeu sua folha de respostas e este caderno contendo 60 questões objetivas.  Confira seus dados impressos na capa deste caderno e na folha de respostas.  Quando for permitido abrir o caderno, verifique se está completo ou se apresenta imperfeições. Caso haja algum problema, informe ao fiscal da sala.  Leia cuidadosamente todas as questões e escolha a resposta que você considera correta.  Marque, na folha de respostas, com caneta de tinta azul ou preta, a letra correspondente à alternativa que você escolheu.  A duração da prova é de 3 horas e 30 minutos, já incluído o tempo para o preenchimento da folha de respostas.  Só será permitida a saída definitiva da sala e do prédio após transcorridos 75% do tempo de duração da prova.  Ao sair, você entregará ao fiscal a folha de respostas e este caderno, podendo levar apenas o rascunho de gabarito, localizado em sua carteira, para futura conferência.  Até que você saia do prédio, todas as proibições e orientações continuam válidas. Aguarde a ordem do fiscal para abrir este caderno de questões. Nome do candidato Prédio Sala Carteira Inscrição 09.08.2015\n\nconhecimentos gerais Língua Portuguesa",
+   "enunciado": "Considere a charge. (Pancho. www.gazetadopovo.com.br, 09.05.2015) A forma verbal cria é empregada, na charge, de maneira ambígua, com os sentidos de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "instituir e açular."
+    },
+    {
+     "letra": "B",
+     "texto": "inventar e conciliar."
+    },
+    {
+     "letra": "C",
+     "texto": "acometer e anuir."
+    },
+    {
+     "letra": "D",
+     "texto": "suscitar e arrefecer."
+    },
+    {
+     "letra": "E",
+     "texto": "adquirir e sustentar."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-vunesp-47290-prova-gabarito-camara-municipal-vunesp-2015-47290-pdf-q01.png"
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "e1d71e0c75f722a0ba708a57098fce49ee2bfaa6a15884e9471680890cd5befb",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 02 a 06. Revolução tecnológica pode ter sido tremendamente superestimada Você se lembra de O Guia do Mochileiro das Galáxias, romance de Douglas Adams lançado em 1979? A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. Mas estamos falando do passado, dos primeiros estágios da revolução da tecnologia da informação. De lá para cá, avançamos para coisas muito mais significativas, a tal ponto que a grande ideia tecnológica de 2015 é, até o momento, um relógio digital. Mas este instrui o portador a se levantar se ele passar tempo demais sentado. Está bem, também estou sendo chato. Mas existe uma questão verdadeira nisso. Todo mundo sabe que vivemos em uma era de mudança tecnológica incrivelmente rápida, que está mudando tudo. Mas e se aquilo que todo mundo sabe estiver errado? O Guia do Mochileiro das Galáxias foi publicado na era do “paradoxo da produtividade”, um período de duas décadas durante o qual a tecnologia parecia estar avançando rapidamente – computadores pessoais, telefones celulares, redes de computação e os estágios iniciais da Internet –, mas o crescimento econômico era lento e a renda estava estagnada. Apenas por volta de 1995, o crescimento da produtividade decolou. Mas não obtivemos um retorno sustentado a um rápido progresso econômico. Em lugar disso, tivemos um surto isolado de crescimento, que minguou cerca de uma década atrás. Desde então, vivemos em uma era de iPhones, iPads e AiMeuDeus; mas, mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e 80. Em outras palavras, a esta altura, toda a era digital, abarcando mais de quatro décadas, parece uma decepção. Novas tecnologias produziram grandes manchetes, mas resultados econômicos modestos. Por quê? Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. Tecnologia que me permite assistir na Web apresentações ao vivo dos meus músicos favoritos me propicia muito prazer, mas isso não é computado no Produto Interno Bruto (PIB). Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (Paul Krugman. Traduzido por Paulo Migliacci. Folha de S.Paulo, 25.05.2015. Adaptado)",
+   "enunciado": "Quando o autor afirma, no segundo parágrafo, “De lá para cá, avançamos para coisas muito mais significativas...”, ele está",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "corroborando a ideia de que as mudanças tecnológicas resultaram em uma rápida transformação da economia."
+    },
+    {
+     "letra": "B",
+     "texto": "introduzindo a ideia principal do texto, que focaliza o avanço gradativo da tecnologia da informação por um viés histórico."
+    },
+    {
+     "letra": "C",
+     "texto": "sugerindo que o grande avanço da tecnologia, em 2015, está em substituir produtos analógicos por digitais."
+    },
+    {
+     "letra": "D",
+     "texto": "sendo irônico, o que se torna explícito ao afirmar, no terceiro parágrafo, “Está bem, também estou sendo chato”."
+    },
+    {
+     "letra": "E",
+     "texto": "defendendo o ponto de vista de que a tecnologia digital não deve ser considerada superior à analógica."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 2,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "fbe3ed3e9eeb1f60fd9d0b2f8303bcb0d8f15b0dbe3e79f703586329e1f5ea10",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 02 a 06. Revolução tecnológica pode ter sido tremendamente superestimada Você se lembra de O Guia do Mochileiro das Galáxias, romance de Douglas Adams lançado em 1979? A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. Mas estamos falando do passado, dos primeiros estágios da revolução da tecnologia da informação. De lá para cá, avançamos para coisas muito mais significativas, a tal ponto que a grande ideia tecnológica de 2015 é, até o momento, um relógio digital. Mas este instrui o portador a se levantar se ele passar tempo demais sentado. Está bem, também estou sendo chato. Mas existe uma questão verdadeira nisso. Todo mundo sabe que vivemos em uma era de mudança tecnológica incrivelmente rápida, que está mudando tudo. Mas e se aquilo que todo mundo sabe estiver errado? O Guia do Mochileiro das Galáxias foi publicado na era do “paradoxo da produtividade”, um período de duas décadas durante o qual a tecnologia parecia estar avançando rapidamente – computadores pessoais, telefones celulares, redes de computação e os estágios iniciais da Internet –, mas o crescimento econômico era lento e a renda estava estagnada. Apenas por volta de 1995, o crescimento da produtividade decolou. Mas não obtivemos um retorno sustentado a um rápido progresso econômico. Em lugar disso, tivemos um surto isolado de crescimento, que minguou cerca de uma década atrás. Desde então, vivemos em uma era de iPhones, iPads e AiMeuDeus; mas, mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e 80. Em outras palavras, a esta altura, toda a era digital, abarcando mais de quatro décadas, parece uma decepção. Novas tecnologias produziram grandes manchetes, mas resultados econômicos modestos. Por quê? Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. Tecnologia que me permite assistir na Web apresentações ao vivo dos meus músicos favoritos me propicia muito prazer, mas isso não é computado no Produto Interno Bruto (PIB). Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (Paul Krugman. Traduzido por Paulo Migliacci. Folha de S.Paulo, 25.05.2015. Adaptado)",
+   "enunciado": "Para o autor, a revolução tecnológica parece ter sido superestimada, porque",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os avanços que obteve em quatro décadas não chegaram a produzir lucro, e a crise financeira prejudicou a área tecnológica de modo determinante."
+    },
+    {
+     "letra": "B",
+     "texto": "o progresso que promoveu nas décadas de 1970 e 1980 não se manteve estável, entrando em estagnação na última década do século 20, isso em função de o crescimento econômico ter ocorrido em áreas isoladas."
+    },
+    {
+     "letra": "C",
+     "texto": "os benefícios que produziu, apesar de terem alcançado destaque na mídia, não foram capazes de manter o progresso econômico, talvez em virtude de terem se concentrado no âmbito do entretenimento."
+    },
+    {
+     "letra": "D",
+     "texto": "os produtos e serviços que ofereceu foram acessíveis a uma porção muito reduzida da população, ocasionando um impacto diminuto sobre a sociedade no geral, embora tenham acentuado as desigualdades entre as classes sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "o crescimento econômico que gerou se concentrou no comércio de produtos supérfluos, como relógios digitais e computadores desenvolvidos especialmente para o uso doméstico, os quais deixaram de ser produzidos a partir da crise financeira."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 3,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "ab599e5491025161e20221530d9afe0d6242b61b2ccbfe8d2c5feb8cb9b056c0",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na expressão “paradoxo da produtividade”, do quarto parágrafo, o termo paradoxo deve ser interpretado com o sentido de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "expansão."
+    },
+    {
+     "letra": "B",
+     "texto": "determinismo."
+    },
+    {
+     "letra": "C",
+     "texto": "contradição."
+    },
+    {
+     "letra": "D",
+     "texto": "restabelecimento."
+    },
+    {
+     "letra": "E",
+     "texto": "involução."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 4,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "4ee4bbf75954f0287201aade12f9dd35cfb66363a1ace63d53aceb1b828e6f74",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 02 a 06. Revolução tecnológica pode ter sido tremendamente superestimada Você se lembra de O Guia do Mochileiro das Galáxias, romance de Douglas Adams lançado em 1979? A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. Mas estamos falando do passado, dos primeiros estágios da revolução da tecnologia da informação. De lá para cá, avançamos para coisas muito mais significativas, a tal ponto que a grande ideia tecnológica de 2015 é, até o momento, um relógio digital. Mas este instrui o portador a se levantar se ele passar tempo demais sentado. Está bem, também estou sendo chato. Mas existe uma questão verdadeira nisso. Todo mundo sabe que vivemos em uma era de mudança tecnológica incrivelmente rápida, que está mudando tudo. Mas e se aquilo que todo mundo sabe estiver errado? O Guia do Mochileiro das Galáxias foi publicado na era do “paradoxo da produtividade”, um período de duas décadas durante o qual a tecnologia parecia estar avançando rapidamente – computadores pessoais, telefones celulares, redes de computação e os estágios iniciais da Internet –, mas o crescimento econômico era lento e a renda estava estagnada. Apenas por volta de 1995, o crescimento da produtividade decolou. Mas não obtivemos um retorno sustentado a um rápido progresso econômico. Em lugar disso, tivemos um surto isolado de crescimento, que minguou cerca de uma década atrás. Desde então, vivemos em uma era de iPhones, iPads e AiMeuDeus; mas, mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e 80. Em outras palavras, a esta altura, toda a era digital, abarcando mais de quatro décadas, parece uma decepção. Novas tecnologias produziram grandes manchetes, mas resultados econômicos modestos. Por quê? Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. Tecnologia que me permite assistir na Web apresentações ao vivo dos meus músicos favoritos me propicia muito prazer, mas isso não é computado no Produto Interno Bruto (PIB). Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (Paul Krugman. Traduzido por Paulo Migliacci. Folha de S.Paulo, 25.05.2015. Adaptado)",
+   "enunciado": "No trecho – A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. (1o parágrafo) –, os termos destacados, por e que, estabelecem, respectivamente, relações de",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "causa e consequência."
+    },
+    {
+     "letra": "B",
+     "texto": "concessão e proporção."
+    },
+    {
+     "letra": "C",
+     "texto": "conformidade e condição."
+    },
+    {
+     "letra": "D",
+     "texto": "modo e explicação."
+    },
+    {
+     "letra": "E",
+     "texto": "alternância e finalidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "aa22502762d517f8eef2e7486e9adc90a2927b071062edef14c434d0f9432e8a",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 02 a 06. Revolução tecnológica pode ter sido tremendamente superestimada Você se lembra de O Guia do Mochileiro das Galáxias, romance de Douglas Adams lançado em 1979? A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. Mas estamos falando do passado, dos primeiros estágios da revolução da tecnologia da informação. De lá para cá, avançamos para coisas muito mais significativas, a tal ponto que a grande ideia tecnológica de 2015 é, até o momento, um relógio digital. Mas este instrui o portador a se levantar se ele passar tempo demais sentado. Está bem, também estou sendo chato. Mas existe uma questão verdadeira nisso. Todo mundo sabe que vivemos em uma era de mudança tecnológica incrivelmente rápida, que está mudando tudo. Mas e se aquilo que todo mundo sabe estiver errado? O Guia do Mochileiro das Galáxias foi publicado na era do “paradoxo da produtividade”, um período de duas décadas durante o qual a tecnologia parecia estar avançando rapidamente – computadores pessoais, telefones celulares, redes de computação e os estágios iniciais da Internet –, mas o crescimento econômico era lento e a renda estava estagnada. Apenas por volta de 1995, o crescimento da produtividade decolou. Mas não obtivemos um retorno sustentado a um rápido progresso econômico. Em lugar disso, tivemos um surto isolado de crescimento, que minguou cerca de uma década atrás. Desde então, vivemos em uma era de iPhones, iPads e AiMeuDeus; mas, mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e 80. Em outras palavras, a esta altura, toda a era digital, abarcando mais de quatro décadas, parece uma decepção. Novas tecnologias produziram grandes manchetes, mas resultados econômicos modestos. Por quê? Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. Tecnologia que me permite assistir na Web apresentações ao vivo dos meus músicos favoritos me propicia muito prazer, mas isso não é computado no Produto Interno Bruto (PIB). Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (Paul Krugman. Traduzido por Paulo Migliacci. Folha de S.Paulo, 25.05.2015. Adaptado)",
+   "enunciado": "O termo empregado com sentido figurado está destacado em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mas este instrui o portador a se levantar se ele passar tempo demais sentado. (2o parágrafo)"
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas por volta de 1995, o crescimento da produtividade decolou. (5o parágrafo)"
+    },
+    {
+     "letra": "C",
+     "texto": "... mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e\n80. (5o parágrafo)"
+    },
+    {
+     "letra": "D",
+     "texto": "Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. (último parágrafo)"
+    },
+    {
+     "letra": "E",
+     "texto": "Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (último parágrafo) 4 CJAB1501/007-AgenteAdministração"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 6,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "9c3491aa81cf155108934589aac70f9f8e323295cb71ca965dbed0c59f319f61",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a seguinte frase: O romance O Guia do Mochileiro das Galáxias apesar de publicado em 1979 permanece atual não apenas pela crítica que apresenta à sociedade pós-moderna mas também pela maneira original como é escrito. A frase está corretamente pontuada em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O romance O Guia do Mochileiro das Galáxias, apesar de publicado em 1979, permanece atual, não apenas pela crítica que apresenta à sociedade pós- -moderna mas também pela maneira original como é escrito."
+    },
+    {
+     "letra": "B",
+     "texto": "O romance O Guia do Mochileiro das Galáxias apesar de publicado em 1979, permanece atual não apenas, pela crítica que apresenta, à sociedade pós- -moderna mas também, pela maneira original como é escrito."
+    },
+    {
+     "letra": "C",
+     "texto": "O romance O Guia do Mochileiro das Galáxias, apesar de publicado em 1979 permanece atual não apenas pela crítica que apresenta, à sociedade pós- -moderna mas, também, pela maneira original como é escrito."
+    },
+    {
+     "letra": "D",
+     "texto": "O romance, O Guia do Mochileiro das Galáxias, apesar de publicado em 1979 permanece atual, não apenas pela crítica que, apresenta à sociedade pós- -moderna mas também, pela maneira original, como é escrito."
+    },
+    {
+     "letra": "E",
+     "texto": "O romance O Guia do Mochileiro das Galáxias apesar de publicado em 1979, permanece atual não apenas pela crítica, que apresenta à sociedade pós- -moderna mas também pela maneira original, como é escrito."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 7,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "30ca752019fd5b6b46baea8142f74cee2ea2a04bf4db6ae29a1bb4ee799aeb95",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": "Leia o texto para responder às questões de números 02 a 06. Revolução tecnológica pode ter sido tremendamente superestimada Você se lembra de O Guia do Mochileiro das Galáxias, romance de Douglas Adams lançado em 1979? A história começa com um chato tecnológico qualquer descartando a Terra por ser um planeta cujas formas de vida são tão primitivas que “elas ainda acham relógios digitais uma ideia bacana”. Mas estamos falando do passado, dos primeiros estágios da revolução da tecnologia da informação. De lá para cá, avançamos para coisas muito mais significativas, a tal ponto que a grande ideia tecnológica de 2015 é, até o momento, um relógio digital. Mas este instrui o portador a se levantar se ele passar tempo demais sentado. Está bem, também estou sendo chato. Mas existe uma questão verdadeira nisso. Todo mundo sabe que vivemos em uma era de mudança tecnológica incrivelmente rápida, que está mudando tudo. Mas e se aquilo que todo mundo sabe estiver errado? O Guia do Mochileiro das Galáxias foi publicado na era do “paradoxo da produtividade”, um período de duas décadas durante o qual a tecnologia parecia estar avançando rapidamente – computadores pessoais, telefones celulares, redes de computação e os estágios iniciais da Internet –, mas o crescimento econômico era lento e a renda estava estagnada. Apenas por volta de 1995, o crescimento da produtividade decolou. Mas não obtivemos um retorno sustentado a um rápido progresso econômico. Em lugar disso, tivemos um surto isolado de crescimento, que minguou cerca de uma década atrás. Desde então, vivemos em uma era de iPhones, iPads e AiMeuDeus; mas, mesmo que desconsiderados os efeitos da crise financeira, o crescimento e a tendência de renda retornaram à lentidão que caracterizou os anos 70 e 80. Em outras palavras, a esta altura, toda a era digital, abarcando mais de quatro décadas, parece uma decepção. Novas tecnologias produziram grandes manchetes, mas resultados econômicos modestos. Por quê? Uma possibilidade é que os números estejam desconsiderando a realidade, especialmente os benefícios dos novos produtos e serviços. Tecnologia que me permite assistir na Web apresentações ao vivo dos meus músicos favoritos me propicia muito prazer, mas isso não é computado no Produto Interno Bruto (PIB). Outra possibilidade é que as novas tecnologias sejam mais divertidas que fundamentais. (Paul Krugman. Traduzido por Paulo Migliacci. Folha de S.Paulo, 25.05.2015. Adaptado)",
+   "enunciado": "Quanto à regência padrão, está correta a frase:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O autor pressupõe de que o leitor tenha conhecimento do livro O Guia do Mochileiro das Galáxias."
+    },
+    {
+     "letra": "B",
+     "texto": "O contexto em que o romance de Douglas Adams nos remete diz respeito aos primeiros estágios da revolução da tecnologia da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "A era do “paradoxo da produtividade” de que o autor menciona ocorreu ao longo das décadas de 1970 e 1980."
+    },
+    {
+     "letra": "D",
+     "texto": "O surgimento de novas versões de iPhones e iPads, a cada ano, faz supor de que a evolução tecnológica se tornou muito limitada."
+    },
+    {
+     "letra": "E",
+     "texto": "A conclusão a que parece chegar o autor é a de que toda a era digital, desde a década de 1970, parece uma decepção."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 8,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "3bea5d9d058672f4726b3af414572a093a7cae8f47aab162e0890503d307cccd",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A concordância está de acordo com a norma-padrão da língua portuguesa, estabelecendo as relações de sentido de maneira clara e correta, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Considerou-se os habitantes da Terra tão primitivos que um chato tecnológico qualquer decidiu descartá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "É na década de 1970 que deve ser situados os primeiros estágios da revolução da tecnologia da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "Caso permaneçam sentado por muito tempo, os usuários do novo relógio digital receberão um aviso para que se levante."
+    },
+    {
+     "letra": "D",
+     "texto": "Em uma era de rápidas mudanças tecnológicas, esperam-se que ocorra mudanças nas mais diferentes esferas da sociedade."
+    },
+    {
+     "letra": "E",
+     "texto": "Ainda que insuficientes, são inúmeros os benefícios que as transformações tecnológicas têm proporcionado."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 9,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "c98acf83b9c1600718b29a5e5f032b6249a8370eb6b9f655e97baac87c9e9d92",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a tira. (Dik Browne. Hagar. www.folha.uol.com.br, 31.05.2015. Adaptado) As lacunas estão, correta e respectivamente, preenchidas, conforme a norma-padrão da língua, em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deixei-a ... lavá-la ... tirá-la"
+    },
+    {
+     "letra": "B",
+     "texto": "deixei-a ... lavar-lhe ... tirar-lhe"
+    },
+    {
+     "letra": "C",
+     "texto": "deixei-lhe ... lavar-lhe ... tirá-la"
+    },
+    {
+     "letra": "D",
+     "texto": "deixei-lhe ... lavá-la ... tirá-la"
+    },
+    {
+     "letra": "E",
+     "texto": "deixei-lhe ... lavar-lhe ... tirar-lhe Matemática"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ],
+   "figuras": [
+    "figuras/jcconcursos/jcconcursos-vunesp-47290-prova-gabarito-camara-municipal-vunesp-2015-47290-pdf-q10.png"
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a55e4f852265c4aee9e230dce061c847ff7ba11d2cc1e4de1e2e204cfa4c123f",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De uma verba de V reais, um sexto foi utilizado para saldar uma dívida A, 0,6 do valor não utilizado na dívida A foi utilizado para saldar uma dívida B, e os R$ 1.800,00 que sobraram foram aplicados em um projeto. Sendo assim, a diferença entre as dívidas B e A, nessa ordem, é",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "RS 1.600,00."
+    },
+    {
+     "letra": "B",
+     "texto": "R$ 1.700,00."
+    },
+    {
+     "letra": "C",
+     "texto": "R$ 1.800,00."
+    },
+    {
+     "letra": "D",
+     "texto": "R$ 1.900,00."
+    },
+    {
+     "letra": "E",
+     "texto": "R$ 2.000,00."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 11,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "a46aa1f149f9468e46a554c6c16f6ea944c90b4143253625963d2e35252b484a",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme noticiado pelos meios de comunicação, um levantamento do Ministério Público Estadual de São Paulo (MPE) revelou que sete em cada dez atos infracionais cometidos por adolescentes na cidade de São Paulo tiveram como autor um menor entre 16 e 18 anos. Considerando-se que 15,4 mil atos infracionais tenham sido cometidos por adolescentes com idades entre 16 e 18 anos, na cidade de São Paulo, é correto afirmar que o número de atos infracionais cometidos por adolescentes com idades diferentes das mencionadas, na referida cidade, foi",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "menor de 5 mil."
+    },
+    {
+     "letra": "B",
+     "texto": "6,6 mil."
+    },
+    {
+     "letra": "C",
+     "texto": "13 mil."
+    },
+    {
+     "letra": "D",
+     "texto": "19,5 mil."
+    },
+    {
+     "letra": "E",
+     "texto": "maior de 21 mil."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 12,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "def79a7aa5521b4ae05d0089e83fcb2d86d2306840200cd857afdbfdebf40bfe",
+   "cargos": [
+    "Agente Administrativo (vunesp-47290)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma pesquisa publicada em junho deste ano apresentou informações na qual se pode concluir corretamente que, em Portugal, a razão entre o número de computadores infectados com determinado vírus e o número de computadores não infectados com esse vírus pode ser representada pela fração . Supondo-se existirem, naquele país, um total de 5,4 milhões de computadores, é correto afirmar que o número de computadores não infectados com o vírus em questão supera o número de computadores infectados com tal vírus, naquele país, em",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3,98 milhões de unidades."
+    },
+    {
+     "letra": "B",
+     "texto": "4,34 milhões de unidades."
+    },
+    {
+     "letra": "C",
+     "texto": "4,6 milhões de unidades."
+    },
+    {
+     "letra": "D",
+     "texto": "4,86 milhões de unidades."
+    },
+    {
+     "letra": "E",
+     "texto": "5,12 milhões de unidades."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://jcconcursos.com.br/media/uploads/provas/provas/2015/47290.pdf",
+     "numero": 13,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "vunesp-47290"
+    }
+   ]
+  }
+ ]
+}
