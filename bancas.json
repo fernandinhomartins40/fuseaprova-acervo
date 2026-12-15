@@ -126,7 +126,8 @@
       },
       "verificado_em": "2026-12-13",
       "bloqueada": true,
-      "motivo_bloqueio": "O servidor respondeu HTTP 403 para https://concursos.cesgranrio.org.br/api/PortalEventos?page=1."
+      "motivo_bloqueio": "O servidor respondeu HTTP 403 para https://concursos.cesgranrio.org.br/api/PortalEventos?page=1.",
+      "so_local": true
     },
     {
       "slug": "ibfc",
@@ -463,12 +464,13 @@
       "prioridade": 3,
       "observacoes": "Adaptador coletor/bancas/selecon.py (plataforma selecao.net.br, bancas/selecao_net.py): subdomínios selecon e selecon-mt, /index/1|2|3 e /informacoes/N. 124 certames com caderno (2023-2026), 345 cadernos, 175 gabaritos definitivos. Testado em 13/12/2026.",
       "coleta": {
-        "max_certames": 40,
+        "max_certames": 200,
         "ano_minimo": 2021
       },
       "verificado_em": "2026-12-13",
       "bloqueada": true,
-      "motivo_bloqueio": "A página https://selecon.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login."
+      "motivo_bloqueio": "A página https://selecon.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "so_local": true
     },
     {
       "slug": "iades",
@@ -783,7 +785,7 @@
         },
         "max_paginas": 20,
         "max_certames": 300,
-        "aceitar_gabarito_oficial": false
+        "aceitar_gabarito_oficial": true
       },
       "verificado_em": "2026-12-14",
       "robots_permite": true,
@@ -873,7 +875,7 @@
         ],
         "max_paginas_por_ano": 60,
         "max_certames": 40,
-        "aceitar_gabarito_oficial": false
+        "aceitar_gabarito_oficial": true
       },
       "verificado": true,
       "verificado_em": "2026-12-14",
@@ -890,7 +892,7 @@
       ],
       "prioridade": 3,
       "coleta": {
-        "max_certames": 40,
+        "max_certames": 200,
         "ano_minimo": 2021
       },
       "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026.",
@@ -901,7 +903,8 @@
       "publica_gabarito_definitivo": true,
       "captcha_ou_login": true,
       "bloqueada": true,
-      "motivo_bloqueio": "A página https://igeduc.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login."
+      "motivo_bloqueio": "A página https://igeduc.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "so_local": true
     },
     {
       "slug": "indepac",
@@ -912,7 +915,7 @@
       ],
       "prioridade": 3,
       "coleta": {
-        "max_certames": 40,
+        "max_certames": 200,
         "ano_minimo": 2021
       },
       "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026.",
@@ -923,7 +926,8 @@
       "publica_gabarito_definitivo": true,
       "captcha_ou_login": true,
       "bloqueada": true,
-      "motivo_bloqueio": "A página https://indepac.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login."
+      "motivo_bloqueio": "A página https://indepac.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
+      "so_local": true
     },
     {
       "slug": "unioeste",

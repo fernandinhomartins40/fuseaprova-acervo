@@ -4,7 +4,7 @@ name: Coleta de provas
 
 on:
   schedule:
-    - cron: '23 * * * *' # de hora em hora (repositório público: Actions sem custo); uma de cada vez
+    - cron: '8,38 * * * *' # a cada 30 min (repositório público: Actions sem custo); uma de cada vez
   workflow_dispatch:
     inputs:
       banca:
@@ -30,12 +30,13 @@ jobs:
         env:
           BANCA: ${{ inputs.banca }}
         run: |
-          # Ativa = verificada e não bloqueada (a FAU já foi importada).
+          # Ativa = verificada e não bloqueada (a FAU já foi importada). so_local = só do PC do dono
+          # (o site recusa as máquinas do GitHub; ferramentas/coletar-local.ps1).
           python3 -I -X utf8 - >> "$GITHUB_OUTPUT" <<'PY'
           import json, os
           d = json.load(open('bancas.json', encoding='utf-8'))['bancas']
           so = os.environ.get('BANCA', '').strip()
-          ativas = [b['slug'] for b in d if b.get('verificado') and not b.get('bloqueada') and b.get('estado') != 'bloqueada' and b['slug'] != 'fau']
+          ativas = [b['slug'] for b in d if b.get('verificado') and not b.get('bloqueada') and b.get('estado') != 'bloqueada' and not b.get('so_local') and b['slug'] != 'fau']
           print('bancas=' + json.dumps([b for b in ativas if b == so] if so else ativas))
           PY
 
@@ -105,6 +106,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      novo: ${{ steps.juntar.outputs.novo }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -116,6 +119,7 @@ jobs:
           path: /tmp/resultados
           merge-multiple: true
       - name: Juntar e salvar
+        id: juntar
         run: |
           git config user.name "coleta-acervo[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -132,7 +136,20 @@ jobs:
             git reset -q -- '*.pdf' || true
             if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
             git commit -q -m "chore(coleta): coleta automática de $(date -u +%Y-%m-%d)"
-            git push -q origin HEAD:main && exit 0
+            git push -q origin HEAD:main && echo "novo=true" >> "$GITHUB_OUTPUT" && exit 0
             sleep 10
           done
           exit 1
+
+  # O agendamento do GitHub às vezes pula horários. Se esta rodada trouxe coisa nova, ainda há fila:
+  # a próxima começa logo que esta acabar (a concorrência segura uma de cada vez). Sem nada novo, espera o cron.
+  proxima:
+    needs: salvar
+    if: needs.salvar.outputs.novo == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run coleta.yml -R "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

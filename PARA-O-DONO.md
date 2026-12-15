@@ -56,3 +56,9 @@ No caderno https://conhecimento.fgv.br/sites/default/files/concursos/cirurgiao-d
 
 ## 2026-12-13 — fgv:cprm:pesquisador-em-geociencias-engenharia-ambiental:engenharia-ambiental-cns01e01-tipo-1-pdf: definitivo contradiz o preliminar
 No caderno https://conhecimento.fgv.br/sites/default/files/concursos/pesquisador-em-geociencias-engenharia-ambiental-cns01e01-tipo-1.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 58, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-15 — Decisões do dono
+- **Gabarito do JC Concursos e do Estude Grátis: ACEITO** (`aceitar_gabarito_oficial: true`). Entram como gabarito oficial. O Resolvedor (depois, pelo Duet) confere às cegas, e o que divergir vai para revisão.
+- **Coleta pelo PC do dono: SIM**, para Cesgranrio, Selecon, Igeduc e Indepac (`so_local: true` em bancas.json). O Actions pula essas bancas. O PC roda `ferramentas/coletar-local.ps1` a cada 30 min pelo Agendador de Tarefas (`ferramentas/agendar-coleta-local.ps1`). O coletor segue respeitando robots.txt e o rate limit, e para se o site pedir captcha ou login também no PC.
+- **Coleta no GitHub a cada 30 min.** Quando uma rodada traz coisa nova, a próxima já começa logo em seguida, até esvaziar a fila.
+- **Duet:** fica para depois, para revisar o que for coletado. Ninguém resolve com IA por enquanto.
