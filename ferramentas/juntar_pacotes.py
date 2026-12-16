@@ -26,6 +26,9 @@ def juntar(pacotes):
             if ref not in vistas:
                 vistas.add(ref)
                 questoes.append(dict(q))
+    for q in questoes:  # sem assunto de verdade viraria uma seção "A classificar" na trilha
+        if q['assunto'] == 'a-classificar' and q['status'] == 'publicada':
+            q['status'] = 'revisao'
     grupos = defaultdict(list)
     for q in questoes:
         if q['status'] in ('publicada', 'rascunho'):
