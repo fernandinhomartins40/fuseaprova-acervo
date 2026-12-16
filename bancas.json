@@ -117,17 +117,17 @@
       "robots_permite": true,
       "verificado": true,
       "prioridade": 1,
-      "observacoes": "Portal novo: API JSON pública concursos.cesgranrio.org.br/api/PortalEventos e /PortalEventoConteudos/publico/<id> (2023-2026: Caixa, BNDES, BNB, BASA, BANESE, Transpetro, IPEA, CMB, UNEMAT, PC-AP...); concursos anteriores (BB 2021/2022, Banrisul 2022, Caixa 2021, CFC, AgeRio...) pelas páginas www.cesgranrio.org.br/concurso/<slug>/ que linkam PDFs em inscricao.cesgranrio.com.br/storage.ashx?file=pdf/... (só o PDF; a home do host pede reCAPTCHA e não é tocada). Adaptador coletor/bancas/cesgranrio.py. CPNU 2024 (CNU) fica em cpnu.cesgranrio.org.br, que exige login: fora. Gabarito 'definitivo' = título com final/definitivo/após recurso/alterado.",
       "onda": 3,
+      "verificado_em": "2026-12-16",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "so_local": true,
       "coleta": {
         "ano_minimo": 2021,
         "max_certames": 200,
         "max_paginas": 8
       },
-      "verificado_em": "2026-12-16",
-      "bloqueada": false,
-      "motivo_bloqueio": null,
-      "so_local": true
+      "observacoes": "Portal novo: API JSON pública concursos.cesgranrio.org.br/api/PortalEventos e /PortalEventoConteudos/publico/<id> (2023-2026: Caixa, BNDES, BNB, BASA, BANESE, Transpetro, IPEA, CMB, UNEMAT, PC-AP...); concursos anteriores (BB 2021/2022, Banrisul 2022, Caixa 2021, CFC, AgeRio...) pelas páginas www.cesgranrio.org.br/concurso/<slug>/ que linkam PDFs em inscricao.cesgranrio.com.br/storage.ashx?file=pdf/... (só o PDF; a home do host pede reCAPTCHA e não é tocada). Adaptador coletor/bancas/cesgranrio.py. CPNU 2024 (CNU) fica em cpnu.cesgranrio.org.br, que exige login: fora. Gabarito 'definitivo' = título com final/definitivo/após recurso/alterado."
     },
     {
       "slug": "ibfc",
@@ -468,15 +468,15 @@
       "robots_permite": true,
       "verificado": true,
       "prioridade": 3,
-      "observacoes": "Adaptador coletor/bancas/selecon.py (plataforma selecao.net.br, bancas/selecao_net.py): subdomínios selecon e selecon-mt, /index/1|2|3 e /informacoes/N. 124 certames com caderno (2023-2026), 345 cadernos, 175 gabaritos definitivos. Testado em 13/12/2026.",
+      "verificado_em": "2026-12-16",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "so_local": true,
       "coleta": {
         "max_certames": 200,
         "ano_minimo": 2021
       },
-      "verificado_em": "2026-12-16",
-      "bloqueada": false,
-      "motivo_bloqueio": null,
-      "so_local": true
+      "observacoes": "Adaptador coletor/bancas/selecon.py (plataforma selecao.net.br, bancas/selecao_net.py): subdomínios selecon e selecon-mt, /index/1|2|3 e /informacoes/N. 124 certames com caderno (2023-2026), 345 cadernos, 175 gabaritos definitivos. Testado em 13/12/2026."
     },
     {
       "slug": "iades",
@@ -900,11 +900,6 @@
         "nacional"
       ],
       "prioridade": 3,
-      "coleta": {
-        "max_certames": 200,
-        "ano_minimo": 2021
-      },
-      "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026.",
       "verificado": true,
       "verificado_em": "2026-12-16",
       "robots_permite": true,
@@ -913,7 +908,12 @@
       "captcha_ou_login": true,
       "bloqueada": false,
       "motivo_bloqueio": null,
-      "so_local": true
+      "so_local": true,
+      "coleta": {
+        "max_certames": 200,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026."
     },
     {
       "slug": "indepac",
@@ -923,11 +923,6 @@
         "nacional"
       ],
       "prioridade": 3,
-      "coleta": {
-        "max_certames": 200,
-        "ano_minimo": 2021
-      },
-      "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026.",
       "verificado": true,
       "verificado_em": "2026-12-16",
       "robots_permite": true,
@@ -936,7 +931,12 @@
       "captcha_ou_login": true,
       "bloqueada": false,
       "motivo_bloqueio": null,
-      "so_local": true
+      "so_local": true,
+      "coleta": {
+        "max_certames": 200,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026."
     },
     {
       "slug": "unioeste",
@@ -994,11 +994,6 @@
         "SC"
       ],
       "prioridade": 1,
-      "coleta": {
-        "max_certames": 80,
-        "ano_minimo": 2021
-      },
-      "observacoes": "Adaptador coletor/bancas/ameosc.py (16/12/2026), plataforma selecao.net.br: 1 zip por cargo com tipos 1 a 4 (só entra o 1). Anexos antigos em anexos.cdn são recusados pelo robots.",
       "verificado": true,
       "verificado_em": "2026-12-16",
       "robots_permite": true,
@@ -1007,7 +1002,12 @@
       "bloqueada": false,
       "motivo_bloqueio": null,
       "captcha_ou_login": true,
-      "so_local": true
+      "so_local": true,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/ameosc.py (16/12/2026), plataforma selecao.net.br: 1 zip por cargo com tipos 1 a 4 (só entra o 1). Anexos antigos em anexos.cdn são recusados pelo robots."
     },
     {
       "slug": "univali",
@@ -1017,11 +1017,6 @@
         "SC"
       ],
       "prioridade": 1,
-      "coleta": {
-        "max_certames": 80,
-        "ano_minimo": 2021
-      },
-      "observacoes": "Adaptador coletor/bancas/univali.py (16/12/2026), plataforma selecao.net.br: 1 PDF por cargo na seção PROVAS. Anexos antigos em anexos.cdn são recusados pelo robots.",
       "verificado": true,
       "verificado_em": "2026-12-16",
       "robots_permite": true,
@@ -1030,7 +1025,12 @@
       "bloqueada": false,
       "motivo_bloqueio": null,
       "captcha_ou_login": true,
-      "so_local": true
+      "so_local": true,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/univali.py (16/12/2026), plataforma selecao.net.br: 1 PDF por cargo na seção PROVAS. Anexos antigos em anexos.cdn são recusados pelo robots."
     }
   ]
 }
