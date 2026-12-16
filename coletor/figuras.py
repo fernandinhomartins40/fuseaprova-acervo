@@ -40,6 +40,13 @@ def _inicios(doc, numeros: set) -> list:
     return achados
 
 
+def _fim_da_prova(doc, inicios) -> int:
+    """Página da última alternativa: depois dela vêm contracapa e propaganda (FEPESE), que não são da questão."""
+    com_alternativa = [pno for pno, pagina in enumerate(doc) if pno >= inicios[-1][0]
+                       and re.search(r'(?m)^\s*\(?[A-Ea-e][).]\s', pagina.get_text())]
+    return max(com_alternativa, default=len(doc))
+
+
 def _dono(pos, inicios):
     """Última questão que começou antes da posição (página, coluna, y)."""
     dono = None
@@ -58,8 +65,10 @@ def recortar(caminho_pdf, raiz, banca: str, id_caderno: str, numeros: set) -> di
         inicios = _inicios(doc, numeros)
         if not inicios:
             return {}
-        imagens = []
+        imagens, fim = [], _fim_da_prova(doc, inicios)
         for pno, pagina in enumerate(doc):
+            if pno > fim:
+                break
             meio = pagina.rect.width / 2
             for info in pagina.get_image_info(xrefs=True):
                 r = pymupdf.Rect(info['bbox']) & pagina.rect

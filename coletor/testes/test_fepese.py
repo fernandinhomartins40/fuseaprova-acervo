@@ -36,3 +36,17 @@ def test_caixa_em_icone_e_titulo_com_numero_de_questoes():
     assert cad['marcas'] == {1: 'D', 2: 'A', 3: 'E'}
     assert [[a['texto'] for a in x['alternativas']] for x in cad['questoes']] == [[f'Opção {l}.' for l in 'abcde']] * 3
     assert all(x['textoApoio'] is None for x in cad['questoes'])
+
+
+def test_contracapa_nao_vira_figura_da_ultima_questao(tmp_path):
+    import figuras
+    import pymupdf
+    d = pymupdf.open()
+    cor = pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 90, 90), False)
+    p = d.new_page()
+    p.insert_text((50, 80), '1. Pergunta?')
+    p.insert_image(pymupdf.Rect(50, 100, 150, 200), pixmap=cor)
+    p.insert_text((50, 230), 'a. um')
+    d.new_page().insert_image(pymupdf.Rect(50, 100, 250, 300), pixmap=cor)
+    d.save(tmp_path / 'a.pdf')
+    assert [len(v) for v in figuras.recortar(tmp_path / 'a.pdf', tmp_path, 'fepese', 'x', {1}).values()] == [1]
