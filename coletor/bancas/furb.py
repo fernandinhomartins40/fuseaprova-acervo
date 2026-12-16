@@ -79,7 +79,9 @@ def certame_da_pagina(cliente, html: str, url: str, ident: str, log=print) -> di
 def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
     config = banca.get('coleta') or {}
     maximo, ano_minimo = int(config.get('max_certames', 40)), int(config.get('ano_minimo', 2021))
-    prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])}
+    # Sem o definitivo ainda: relê, porque ele sai semanas depois da prova.
+    prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])
+               if any(d['tipo'] == 'gabarito_definitivo' for d in c['documentos'])}
     xml = cliente.obter_texto(f'https://{HOST}/sitemap.xml').texto
     certames = []
     for n, u in certames_do_sitemap(xml):
