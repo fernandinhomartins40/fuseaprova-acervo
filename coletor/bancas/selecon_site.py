@@ -49,7 +49,7 @@ def documentos(html: str, url: str) -> list:
                 continue
             gab = re.search(r'gabarit', modo, re.I) or re.match(r'gab\b|gab[-_ ]', nome, re.I) or re.match(r'gab\b', texto, re.I)
             if gab:
-                if re.search(r'prelim|\bpre\b', modo + ' ' + nome + ' ' + texto, re.I):
+                if re.search(r'prel|\bpre\b', modo + ' ' + nome + ' ' + texto, re.I):
                     continue
                 docs.append({'tipo': 'gabarito_definitivo', 'titulo': f'Gabarito – {texto}', 'url': href, 'cargo': texto})
             elif re.search(r'prova|caderno|quest', modo, re.I) or not modo:

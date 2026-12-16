@@ -7,6 +7,7 @@ PAGINA = '''<html><title>002/2022/GMMA - INSTITUTO SELECON</title><body><div cla
 <div class="jet-accordion__item"><div class="jet-toggle__control">Provas e Gabaritos</div><div class="jet-toggle__content"><div class="jet-toggle__content-inner">
 <p><strong>24/08/2022 – Clique nos links abaixo e acesse o Gabarito Oficial</strong></p>
 <a href="https://selecon.org.br/wp-content/uploads/2022/08/GABARITO-OFICIAL-PROVA-A-Guarda.pdf">Guarda Municipal – Prova A</a>
+<a href="https://selecon.org.br/wp-content/uploads/2022/08/GAB-PREL-NIVEL-SUPERIOR-ENGENHEIRO-FIM.pdf">Engenheiro</a>
 <p><strong>10/08/2022 – Clique nos links abaixo e acesse o Gabarito Preliminar</strong></p>
 <a href="https://selecon.org.br/wp-content/uploads/2022/08/GAB-PREL-PROVA-A-Guarda.pdf">Guarda Municipal – Prova A</a>
 <p><strong>08/08/2022 – Clique nos links abaixo e acesse as Provas</strong></p>
