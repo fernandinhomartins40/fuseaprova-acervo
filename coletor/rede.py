@@ -207,6 +207,11 @@ def situacao_pela_resposta(status: int, corpo: str) -> SituacaoRobots:
 
 # ----------------------------------------------------------------- limitador
 
+def servidor(host: str) -> str:
+    """Subdomínios contam juntos no ritmo: a FEPESE tem um por concurso, todos na mesma máquina."""
+    return '.'.join(host.split('.')[-3:])
+
+
 class Limitador:
     """Uma requisição a cada `intervalo` segundos por host (ou o Crawl-delay, se maior)."""
 
@@ -307,7 +312,7 @@ class Cliente:
         host = urlsplit(url).netloc
         ultima = None
         for tentativa in range(self.tentativas):
-            self.limitador.aguardar(host)
+            self.limitador.aguardar(servidor(host))
             self.requisicoes += 1
             try:
                 r = self.transporte(url, cab, self.timeout, self.max_bytes)
@@ -349,7 +354,7 @@ class Cliente:
             if s.tipo == 'regras':
                 atraso = crawl_delay(s.grupos, self.ua)
                 if atraso:
-                    self.limitador.definir_minimo(p.netloc, atraso)
+                    self.limitador.definir_minimo(servidor(p.netloc), atraso)
         except ErroRede as e:
             if e.ambiente:
                 raise

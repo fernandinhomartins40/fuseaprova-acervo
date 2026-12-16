@@ -13,7 +13,7 @@ LISTA = [
      'content': {'rendered': '<a href="http://velho.fepese.org.br">x</a>'}}]
 CAPA = '''<a href="?go=download&inline=1&arquivo=Gabarito_Definitivo.pdf">Gabarito Definitivo</a>
 <a href="?go=download&inline=1&arquivo=Recursos.pdf">Resultado dos Recursos Provas e Gabarito Preliminar</a>
-<a href="https://ssl.fepese.org.br/?go=provas">fora</a><a href="?go=provas&edital=1">Provas e Gabarito Provisório</a>'''
+<a href="https://ssl.fepese.org.br/?go=provas">fora</a><a href="http://2025cisamosc.fepese.org.br/?go=provas&edital=1">Provas e Gabarito Provisório</a>'''
 PROVAS = '''<a href="/?go=download&amp;path=2&amp;arquivo=S1.pdf">Contador (S1)</a>
 <a href="/?go=download&amp;path=2&amp;arquivo=S1.pdf">Caderno de Prova (S1)</a>
 <a href="/?go=download&amp;path=2&amp;arquivo=gabarito_provisorio.pdf">Gabarito Provisório</a>'''

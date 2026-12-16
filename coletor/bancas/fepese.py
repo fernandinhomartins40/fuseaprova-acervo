@@ -38,7 +38,8 @@ def sites_da_lista(registros: list) -> list:
 
 def _links(html: str, base: str):
     for a in BeautifulSoup(html, 'html.parser').find_all('a', href=True):
-        yield urljoin(base, a['href'].strip()), limpar_espacos(a.get_text(' '))
+        # Alguns links usam http://, que o servidor recusa com 403; o mesmo endereço em https abre.
+        yield re.sub(r'^http://(?=[0-9a-z-]+\.fepese\.org\.br)', 'https://', urljoin(base, a['href'].strip())), limpar_espacos(a.get_text(' '))
 
 
 def _arquivo(url: str) -> str:
@@ -104,7 +105,8 @@ def catalogar(cliente, banca: dict, log=print, raiz=None) -> list:
                 r = cliente.obter_texto(u)
                 docs += cadernos(r.texto, r.url)
         except ErroColeta as e:
-            log(f'fepese: {s["id"]} falhou ({e})')  # um site fora do ar não para os outros
+            log(f'fepese: {s["id"]} falhou ({e})')  # fica para a próxima rodada; não para os outros
+            continue
         docs = list({d['url']: d for d in docs}.values())
         certames.append({'id': s['id'], 'nome': s['nome'], 'orgao': re.sub(r'^20\d\d\s*[–-]\s*', '', s['nome']).split(' – ')[0],
                          'uf': 'SC', 'ano': s['ano'], 'urlPagina': s['url'], 'lidoEm': hoje, 'documentos': docs})

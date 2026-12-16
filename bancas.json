@@ -369,8 +369,8 @@
       "prioridade": 1,
       "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele.",
       "onda": 1,
-      "bloqueada": true,
-      "motivo_bloqueio": "O servidor respondeu HTTP 403 para http://2026seletivocomcap.fepese.org.br/?go=download&path=2&inline=1&arquivo=G1.pdf.",
+      "bloqueada": false,
+      "motivo_bloqueio": null,
       "verificado_em": "2026-12-16",
       "coleta": {
         "max_certames": 60,
@@ -1003,9 +1003,10 @@
       "robots_permite": true,
       "publica_caderno": true,
       "publica_gabarito_definitivo": true,
-      "bloqueada": true,
-      "motivo_bloqueio": "A página https://ameosc.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
-      "captcha_ou_login": true
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": true,
+      "so_local": true
     },
     {
       "slug": "univali",
@@ -1025,9 +1026,10 @@
       "robots_permite": true,
       "publica_caderno": true,
       "publica_gabarito_definitivo": true,
-      "bloqueada": true,
-      "motivo_bloqueio": "A página https://univali.selecao.net.br/index/1/?&ord=&dir=&pg=1&q=&pp=10 apresentou um desafio anti-robô (cf-mitigated: challenge). O coletor não contorna captcha nem login.",
-      "captcha_ou_login": true
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": true,
+      "so_local": true
     }
   ]
 }
