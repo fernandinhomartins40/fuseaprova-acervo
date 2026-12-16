@@ -55,7 +55,9 @@ def certame_da_pagina(html: str, url: str, id_certame: str, nome: str) -> dict:
 def catalogar_plataforma(cliente, banca: dict, hosts: list, prefixo: str, log=print, raiz=None, montar=None) -> list:
     config = banca.get('coleta') or {}
     maximo, ano_minimo = int(config.get('max_certames', 40)), int(config.get('ano_minimo', 2021))
-    prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])}
+    # Deste ano e sem o definitivo: relê, porque ele sai semanas depois da prova.
+    prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])
+               if (c.get('ano') or 0) < int(acervo.hoje()[:4]) or any(d['tipo'] == 'gabarito_definitivo' for d in c['documentos'])}
     fila = {}
     for host in hosts:
         for situacao in (1, 2, 3):  # em andamento, homologado, finalizado
