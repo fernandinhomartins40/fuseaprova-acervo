@@ -1,0 +1,1917 @@
+{
+ "lote": "lote-074",
+ "provas": {
+  "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf": {
+   "cargo": "Analista de Informática",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Brusque"
+  },
+  "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf": {
+   "cargo": "Analista de Transportes",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Brusque"
+  },
+  "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf": {
+   "cargo": "Arte Educador - Artesanato",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Brusque"
+  },
+  "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf": {
+   "cargo": "Arte Educador - Música",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Brusque"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "13d3cec89221722c6facd68c7bbcdfee665a8e4097f3180f028abf4256721263",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre administração de bancos de dados, otimização de consultas e tuning de desempenho.\n( ) A criação de índices em colunas frequentemente utilizadas em cláusulas WHERE ou JOIN pode acelerar significativamente as consultas de leitura, mas geralmente impõe um custo adicional de processamento durante operações de inserção, atualização e exclusão (DML).\n( ) O plano de execução (execution plan) gerado pelo otimizador de consultas de um SGBDR detalha a estratégia física que será utilizada para recuperar os dados, como a escolha entre um table scan ou um index seek.\n( ) O particionamento de tabelas grandes é uma técnica de tuning que divide logicamente a tabela em partes menores gerenciáveis, melhorando o desempenho de consultas e facilitando operações de manutenção, como backups.\n( ) Em bancos de dados como PostgreSQL e MySQL, a desnormalização de tabelas é estritamente proibida pelo motor de armazenamento, pois viola as regras de integridade referencial do padrão ANSI SQL.\n( ) O isolamento de transações no nível “Read Uncommitted” previne o fenômeno conhecido como leitura suja (dirty read), garantindo que uma transação apenas acesse dados que já foram confirmados (committed) por outras transações. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • V • F"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d19549a53b2ed65eb5fa824844f4f4927bac7440cc370e1c7cfd76ea699bfb04",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Relacione os diagramas da Linguagem de Modelagem Unificada (UML) listados na Coluna 1 com as suas respectivas finalidades descritas na Coluna 2. Coluna 1 Diagramas\n1. Diagrama de Casos de Uso\n2. Diagrama de Classes\n3. Diagrama de Sequência\n4. Diagrama de Atividades\n5. Diagrama de Estado Coluna 2 Finalidades\n( ) Representa as interações entre os atores externos e o sistema, ilustrando as funcionalidades de alto nível e os requisitos funcionais da aplicação.\n( ) Descreve a estrutura estática do sistema, exibindo os tipos de objetos, seus atributos, métodos e os relacionamentos estáticos entre eles.\n( ) Modela a troca de mensagens entre objetos ao longo do tempo, detalhando a ordem temporal das interações para a execução de um cenário específico.\n( ) Ilustra o fluxo de controle ou fluxo de dados passo a passo entre as ações, sendo frequentemente utilizado para modelar processos de negócio ou algoritmos complexos.\n( ) Mostra as transições e as condições que levam um objeto a mudar de uma situação para outra durante o seu ciclo de vida em resposta a eventos. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 3 • 4 • 5"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 1 • 4 • 5 • 3"
+    },
+    {
+     "letra": "C",
+     "texto": "3 • 4 • 5 • 1 • 2"
+    },
+    {
+     "letra": "D",
+     "texto": "4 • 5 • 1 • 2 • 3"
+    },
+    {
+     "letra": "E",
+     "texto": "5 • 3 • 2 • 4 • 1"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "f11462f3c3f6eab96b07af8f3b859d42387257ff735619e5a1a7b618b612abff",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As metodologias ágeis transformaram o desenvolvimento de software ao focar em entregas incrementais e adaptação a mudanças. Assinale a alternativa correta sobre os frameworks Scrum e Kanban.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No Kanban, os itens de trabalho são organizados em um quadro visual e executados em iterações de duração fixa, sendo obrigatória a realização de eventos como Sprint Planning, Sprint Review e Sprint Retrospective ao final de cada ciclo."
+    },
+    {
+     "letra": "B",
+     "texto": "O Scrum Master é responsável por garantir a correta aplicação do framework Scrum, podendo redistribuir tarefas entre os membros da equipe sempre que identificar riscos ao cumprimento da Sprint."
+    },
+    {
+     "letra": "C",
+     "texto": "A principal finalidade do limite de Trabalho em Progresso (WIP) no Kanban é assegurar que cada membro da equipe permaneça continuamente ocupado, aumentando o número de atividades executadas em paralelo."
+    },
+    {
+     "letra": "D",
+     "texto": "No Scrum, o Product Owner é o papel responsável por maximizar o valor do produto, gerenciando e priorizando o Product Backlog para garantir que a equipe de desenvolvimento trabalhe nos itens mais importantes."
+    },
+    {
+     "letra": "E",
+     "texto": "A Daily Scrum é um evento destinado ao acompanhamento do progresso da Sprint, no qual o Product Owner e os stakeholders definem diariamente a prioridade das atividades que serão executadas pela equipe de desenvolvimento."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "b769225746e1bbf6f838d2da131139c72ecb94e14981d85cefce8ddf01572933",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Git é um sistema de controle de versão distribuído, amplamente utilizado na engenharia de software moderna. Assinale a alternativa correta em relação aos seus conceitos e comandos básicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O comando git clone cria uma cópia completa de um repositório, incluindo seu histórico, sendo utilizado exclusivamente para a clonagem de repositórios remotos."
+    },
+    {
+     "letra": "B",
+     "texto": "A área de preparação (staging area) corresponde ao conjunto de alterações que serão consideradas na próxima confirmação (commit), sendo atualizada automaticamente sempre que um arquivo monitorado é salvo."
+    },
+    {
+     "letra": "C",
+     "texto": "O comando git commit registra permanentemente as alterações que estão na área de preparação (staging area) no repositório local, criando um novo snapshot no histórico do projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "O comando git merge incorpora as alterações de outra branch ao ramo atual, substituindo automaticamente o histórico divergente por um histórico linear, independentemente da existência de conflitos."
+    },
+    {
+     "letra": "E",
+     "texto": "O comando git pull realiza a atualização da branch local por meio da obtenção das alterações do repositório remoto, descartando automaticamente alterações locais ainda não confirmadas (uncommitted) para evitar conflitos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "87d32ae2497cdf4e9af9ca3ee77fc2fe898a97fc5646035d57d0a643e5ddc31e",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre os níveis e objetivos dos testes de software.\n( ) Os testes unitários verificam componentes individuais do software de forma isolada, sendo frequentemente automatizados e desenvolvidos pelos próprios programadores durante a implementação do sistema.\n( ) Os testes de integração têm como objetivo avaliar a interação entre módulos, componentes ou serviços, verificando se as interfaces e a troca de informações ocorrem conforme o especificado.\n( ) Os testes de sistema avaliam o comportamento do sistema integrado como um todo, considerando requisitos funcionais e não funcionais definidos para o produto.\n( ) Os testes de aceitação têm por finalidade verificar se o sistema atende às necessidades do usuário e aos critérios de aceitação estabelecidos, sendo obrigatoriamente executados apenas pela equipe de garantia da qualidade (QA), sem participação do cliente ou dos usuários finais.\n( ) No Desenvolvimento Orientado a Testes (Test -Driven Development – TDD), a implementação da funcionalidade é realizada integralmente antes da elaboração dos testes automatizados, permitindo que estes validem o comportamento final do sistema. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • V • F"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "70cb7d4a02d085a2322a3ab070298be43519485a7433c776dbc3f9b8202063c5",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As aplicações web estão sujeitas a diversas vulnerabilidades de segurança que podem comprometer a confidencialidade e integridade dos dados. Assinale a alternativa correta considerando os riscos de injeção e Cross-Site Scripting (XSS).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Cross-Site Scripting (XSS) refletido ocorre quando um script malicioso é armazenado permanentemente no banco de dados da aplicação e executado automaticamente sempre que outros usuários acessam o conteúdo comprometido."
+    },
+    {
+     "letra": "B",
+     "texto": "O armazenamento de senhas utilizando algoritmos criptográficos simétricos e uma chave mantida pela aplicação é considerado uma prática recomendada, pois permite recuperar a senha original do usuário, quando necessário."
+    },
+    {
+     "letra": "C",
+     "texto": "A utilização de consultas parametrizadas (Prepared Statements) elimina a necessidade de validação dos dados de entrada, uma vez que impede qualquer tipo de ataque baseado em manipulação de parâmetros enviados pelo usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "O Cross-Site Scripting (XSS) Armazenado caracteriza-se pela execução de código JavaScript exclusivamente no servidor da aplicação, antes do envio da resposta HTTP ao navegador do usuário."
+    },
+    {
+     "letra": "E",
+     "texto": "A vulnerabilidade de injeção de SQL (SQLi) ocorre quando dados não confiáveis fornecidos pelo usuário são enviados a um interpretador como parte de um comando ou consulta, permitindo que o atacante manipule o banco de dados."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "b42f05cc84bc551c42f377aa7aaadcf30dfb87a6229f8563f6e88fdbb7d57f6b",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre controle de acesso e segurança para endpoints.\n( ) A autenticação corresponde ao processo de verificação da identidade de um usuário, dispositivo ou serviço, enquanto a autorização define os recursos e operações que poderão ser acessados após a autenticação.\n( ) Soluções de Endpoint Detection and Response (EDR) realizam monitoramento contínuo dos endpoints, coletando telemetria para identificar comportamentos suspeitos, investigar incidentes e apoiar ações de contenção e resposta a ameaças.\n( ) Soluções de Extended Detection and Response (XDR) consolidam informações provenientes de múltiplas fontes, como endpoints, servidores, dispositivos de rede e serviços em nuvem, sendo utilizadas exclusivamente para geração de alertas, sem mecanismos de resposta automatizada ou orquestração.\n( ) No modelo de Controle de Acesso Baseado em Funções (Role-Based Access Control – RBAC), as permissões são atribuídas diretamente aos usuários individuais, enquanto os papéis (roles) são utilizados apenas para fins de auditoria e documentação.\n( ) A Autenticação Multifator (Multi-Factor Authentication – MFA) aumenta a segurança ao exigir fatores de autenticação pertencentes a categorias distintas, como conhecimento (algo que o usuário sabe), posse (algo que possui) e inerência (algo que é). Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • V • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "34394fc5166b7135f933ae39a25bf46d36795f4b2081bb4d803a0c1646d8d83d",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O framework ITIL (Information Technology Infrastructure Library) é amplamente adotado para o gerenciamento de serviços de TI. Assinale a alternativa correta em relação aos seus conceitos e práticas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Gerenciamento de Problemas busca identificar e eliminar as causas-raiz de incidentes, sendo executado exclusivamente de forma reativa após a abertura de um incidente crítico, não contemplando atividades preventivas."
+    },
+    {
+     "letra": "B",
+     "texto": "O Catálogo de Serviços reúne informações sobre os serviços disponibilizados aos clientes, incluindo obrigatoriamente detalhes técnicos da infraestrutura, diagramas de rede e procedimentos internos utilizados pelas equipes de suporte."
+    },
+    {
+     "letra": "C",
+     "texto": "A Central de Serviços (Service Desk) constitui o ponto único de contato entre usuários e a área de TI, sendo responsável por realizar apenas o registro e o encaminhamento de chamados, sem executar atividades de diagnóstico inicial ou resolução de incidentes."
+    },
+    {
+     "letra": "D",
+     "texto": "A prática de Gerenciamento de Incidentes tem como principal objetivo restaurar a operação normal do serviço o mais rápido possível e minimizar o impacto negativo nas operações de negócio."
+    },
+    {
+     "letra": "E",
+     "texto": "O Gerenciamento de Mudanças tem como finalidade reduzir riscos associados às alterações nos serviços de TI, sendo recomendado que mudanças de baixo impacto sejam implementadas diretamente pelas equipes técnicas, sem necessidade de avaliação ou autorização formal."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "ae7fdc17a80b9f28557cd9f1a3391acf6d00566877cc5f8674c3f31384ca09d4",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A computação em nuvem revolucionou a forma como os recursos de TI são consumidos e gerenciados pelas organizações. Assinale a alternativa correta sobre os modelos de serviço em nuvem (IaaS, PaaS, SaaS).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No modelo Infraestrutura como Serviço (Infrastructure as a Service – IaaS), o provedor disponibiliza máquinas virtuais, armazenamento e redes, permanecendo também responsável pela administração do sistema operacional convidado (guest operating system) instalado em cada instância."
+    },
+    {
+     "letra": "B",
+     "texto": "No modelo Software como Serviço (Software as a Service – SaaS), o cliente possui autonomia para modificar o código-fonte da aplicação e personalizar sua arquitetura interna, preservando apenas a responsabilidade do provedor pela infraestrutura."
+    },
+    {
+     "letra": "C",
+     "texto": "No modelo Plataforma como Serviço (PaaS), o provedor de nuvem gerencia a infraestrutura subjacente (servidores, rede, armazenamento e sistema operacional), permitindo que o cliente foque exclusivamente no desenvolvimento e na implantação de suas aplicações."
+    },
+    {
+     "letra": "D",
+     "texto": "O modelo Plataforma como Serviço (PaaS) caracteriza-se pelo fornecimento de aplicações completas acessadas por navegador, cabendo ao usuário apenas configurar parâmetros de utilização e gerenciar seus dados."
+    },
+    {
+     "letra": "E",
+     "texto": "No modelo Infraestrutura como Serviço (IaaS), o cliente pode instalar sistemas operacionais e aplicações próprias, desde que utilize exclusivamente linguagens de programação, bibliotecas e frameworks homologados pelo provedor da nuvem."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "e2752ba3e75822b9a6d62ca56eee6537052e2547bbef1018e8c302b92c01b881",
+   "cargos": [
+    "Analista de Informática (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Relacione as tecnologias emergentes listadas na Coluna 1 com as suas respectivas descrições e características na Coluna 2. Coluna 1 Tecnologias\n1. Virtualização\n2. Containerização (ex.: Docker)\n3. Internet das Coisas (IoT)\n4. Aprendizado de Máquina (Machine Learning)\n5. Tokenização de dados Coluna 2 Descrições e características\n( ) Tecnologia que permite empacotar uma aplicação e todas as suas dependências em uma unidade padronizada, compartilhando o núcleo (kernel) do sistema operacional hospedeiro para maior eficiência.\n( ) Processo de substituição de dados sensíveis (como números de cartão de crédito) por símbolos de identificação equivalentes, que não possuem valor intrínseco ou significado, caso sejam interceptados.\n( ) Rede de objetos físicos incorporados com sensores, software e outras tecnologias com o objetivo de conectar e trocar dados com outros dispositivos e sistemas pela internet.\n( ) Subcampo da inteligência artificial que se concentra no desenvolvimento de algoritmos e modelos estatísticos que permitem aos computadores aprender e melhorar o desempenho em tarefas específicas a partir de dados, sem programação explícita.\n( ) Tecnologia que cria uma abstração baseada em software de recursos físicos (como servidores, armazenamento ou redes), permitindo a execução de múltiplos sistemas operacionais independentes em um único hardware físico através de um hipervisor. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 3 • 4 • 2 • 5"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 5 • 3 • 4 • 1"
+    },
+    {
+     "letra": "C",
+     "texto": "3 • 4 • 1 • 5 • 2"
+    },
+    {
+     "letra": "D",
+     "texto": "4 • 1 • 5 • 2 • 3"
+    },
+    {
+     "letra": "E",
+     "texto": "5 • 2 • 1 • 3 • 4"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Informática",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "0f25a47faa8915e0688f1e82b825722a19ef67ae7769716d2be154f257b4be8f",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O município de Brusque planeja implantar um novo sistema tronco-alimentado. Um analista deve definir os locais para os novos terminais de integração. É correto afirmar que o principal objetivo técnico desses terminais no planejamento operacional é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reduzir a necessidade de sinalização viária nas rotas de maior demanda urbana."
+    },
+    {
+     "letra": "B",
+     "texto": "Eliminar a necessidade de pontos de parada ao longo dos itinerários das linhas alimentadoras."
+    },
+    {
+     "letra": "C",
+     "texto": "Facilitar a transferência de passageiros entre diferentes linhas e modos de transportes de forma organizada."
+    },
+    {
+     "letra": "D",
+     "texto": "Garantir que todos os veículos da frota municipal realizem o abastecimento de combustível no local."
+    },
+    {
+     "letra": "E",
+     "texto": "Centralizar o controle operacional das linhas troncais, permitindo ajustes de frequência sem necessidade de integração física entre os serviços."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "b7947f25310b33aa9f1f1e722751467adc690c375a4f31459d5e330878c39a23",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma linha de ônibus em Brusque apresenta atrasos recorrentes no cumprimento da programação horária devido ao aumento do fluxo de veículos em dias de eventos. É correto afirmar que, para garantir a regularidade e a pontualidade, o analista de transportes deve propor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A suspensão imediata da venda de passagens antecipadas durante o período do evento."
+    },
+    {
+     "letra": "B",
+     "texto": "O aumento da tarifa pública para desencorajar o uso do transporte coletivo no horário de pico."
+    },
+    {
+     "letra": "C",
+     "texto": "A redução do número de pontos de embarque para acelerar a velocidade média operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "Reforçar a frota com viagens extras mantendo o itinerário original, mesmo com vias bloqueadas pelo evento."
+    },
+    {
+     "letra": "E",
+     "texto": "A elaboração de itinerários de desvios e horários específicos para situações emergenciais."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b62f995eeee9352c6feedba4c7aca0cf67e0c9285200c6930e7204576dff0002",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o dimensionamento da oferta para uma nova área universitária, o analista identifica que a demanda de passageiros é concentrada em curtos intervalos de tempo. É correto afirmar que a capacidade operacional do sistema deve ser calculada considerando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O índice de produtividade operacional média anual de todas as linhas de transporte escolar."
+    },
+    {
+     "letra": "B",
+     "texto": "A frequência de viagens necessária para atender ao carregamento máximo nos horários de pico."
+    },
+    {
+     "letra": "C",
+     "texto": "O número total de assentos disponíveis apenas para passageiros idosos e pessoas com deficiência."
+    },
+    {
+     "letra": "D",
+     "texto": "A distância total percorrida pela frota reserva durante os finais de semana e feriados."
+    },
+    {
+     "letra": "E",
+     "texto": "O valor arrecadado com multas contratuais aplicadas por atrasos na saída da garagem."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "ee3b1dbbff194aae3babcaefc6f52a31ccce470d05441274ac9d7e74e4d47a78",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a realização de uma festa típica em Brusque, diversas ruas centrais são interditadas para o tráfego de veículos. Para manter a qualidade do atendimento no sistema de transporte coletivo, é correto afirmar que o analista deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estabelecer itinerários temporários de desvios e informar aos usuários sobre os novos pontos de embarque."
+    },
+    {
+     "letra": "B",
+     "texto": "Suspender integralmente a operação das linhas que cruzam a área central até o término do evento."
+    },
+    {
+     "letra": "C",
+     "texto": "Aumentar o valor da tarifa pública apenas para os usuários que utilizarem os terminais de integração."
+    },
+    {
+     "letra": "D",
+     "texto": "Ignorar os pontos de parada bloqueados, mantendo a frota nas garagens para evitar danos materiais."
+    },
+    {
+     "letra": "E",
+     "texto": "Ajustar apenas os horários programados, mantendo o itinerário original mesmo com vias bloqueadas pelo evento."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "3f16a7a357de6e2e499a9298e915f1b2e41eb11ee1bd0e2386489176af332d64",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), o planejamento do transporte deve ser integrado ao desenvolvimento urbano. É correto afirmar que um dos princípios fundamentais estabelecidos nessa lei é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prioridade do transporte individual motorizado sobre o transporte público coletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "Segregação tarifária obrigatória entre passageiros de diferentes rendas mensais."
+    },
+    {
+     "letra": "C",
+     "texto": "Exclusividade governamental na prestação de serviços de transporte escolar e fretado."
+    },
+    {
+     "letra": "D",
+     "texto": "Equidade no uso do espaço público de circulação, vias e logradouros."
+    },
+    {
+     "letra": "E",
+     "texto": "Manutenção de altas velocidades operacionais em detrimento da segurança dos pedestres."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 25,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "2d81d7c26e001a5b95679bcb0841193057284946d31d2d86c93e0631669bd86c",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um analista avalia o impacto de uma nova via arterial na circulação de ônibus em Brusque. De acordo com as noções aplicadas do Código de Trânsito Brasileiro (CTB), é correto afirmar que as vias arteriais são caracterizadas por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Possuir interseções em nível geralmente controladas por semáforo, ligando regiões da cidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Serem destinadas apenas ao acesso a áreas restritas e terminais de integração fechados."
+    },
+    {
+     "letra": "C",
+     "texto": "Permitirem o trânsito livre de pedestres sobre a pista de rolamento sem qualquer restrição."
+    },
+    {
+     "letra": "D",
+     "texto": "Estarem localizadas exclusivamente em áreas rurais para o deslocamento de cargas agrícolas."
+    },
+    {
+     "letra": "E",
+     "texto": "Possuir controle de acesso e ausência de interseções em nível, priorizando a fluidez contínua dos veículos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "36dc5b7cc55f903d467a1bbfa4654ff91ba6a000741cbebd706a8a7edf8c9504",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Município de Brusque pretende contratar serviços de transporte por meio de licitação. Segundo as noções da Lei nº 14.133/2021, é correto afirmar que a administração deve priorizar, na fase preparatória, a elaboração do:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cronograma de pagamento integral antecipado para a aquisição da frota pela empresa vencedora."
+    },
+    {
+     "letra": "B",
+     "texto": "Regulamento que isente a concessionária de realizar vistorias preventivas nos veículos novos."
+    },
+    {
+     "letra": "C",
+     "texto": "Termo de referência contendo a descrição dos requisitos de qualidade e indicadores de desempenho."
+    },
+    {
+     "letra": "D",
+     "texto": "Parecer técnico que proíba a utilização de sistemas de telemetria e GPS no monitoramento."
+    },
+    {
+     "letra": "E",
+     "texto": "Estudo de impacto ambiental focado exclusivamente na poluição sonora das garagens privadas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c389d2adbb38dbf82eb926fcaf19995ed98dbe015ccef527af4c0cbc9f90d989",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Município de Brusque busca aprimorar a acessibilidade em seu sistema de transportes. Segundo a Política Nacional de Mobilidade Urbana (Lei nº 12.587/2012), é correto afirmar que uma das diretrizes para as ações de planejamento é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Focagem exclusiva no transporte individual motorizado para agilizar os deslocamentos."
+    },
+    {
+     "letra": "B",
+     "texto": "Priorização dos modos de transportes não motorizados sobre os motorizados."
+    },
+    {
+     "letra": "C",
+     "texto": "Retirada de rampas de acesso em terminais para aumentar o espaço útil de circulação."
+    },
+    {
+     "letra": "D",
+     "texto": "Cobrança de taxas técnicas adicionais para usuários que necessitem de mobilidade inclusiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Exclusão de áreas periféricas do planejamento de integração entre transporte e trânsito."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "614d20ef5f2d6bb8588d0331c82213eccdf2ab0962c7643f12aed868557b1f4c",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No monitoramento da frota de transporte coletivo de Brusque, a utilização de Sistemas Inteligentes de Transporte (ITS) é uma ferramenta essencial. É correto afirmar que o uso de GPS e telemetria permite ao analista:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Alterar o valor da tarifa cobrada na bilhetagem eletrônica de acordo com a velocidade do ônibus."
+    },
+    {
+     "letra": "B",
+     "texto": "Dispensar o condutor da apresentação da documentação obrigatória do veículo em fiscalizações."
+    },
+    {
+     "letra": "C",
+     "texto": "Autorizar o transporte de passageiros excedentes à capacidade máxima permitida por lei."
+    },
+    {
+     "letra": "D",
+     "texto": "Controlar remotamente a frenagem do veículo em caso de reclamações registradas na ouvidoria."
+    },
+    {
+     "letra": "E",
+     "texto": "Monitorar em tempo real o cumprimento de viagens e o posicionamento dos veículos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 29,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c36f6fe0ad366af0521a9da997e454d1bdf6ce740155613007bc7542d83d0edc",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a análise operacional de uma linha de transporte coletivo em Brusque, o analista identifica grande variação no intervalo entre viagens ao longo do dia. Para avaliar a confiabilidade do serviço, é correto afirmar que o indicador mais adequado é o/a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Taxa de ocupação dos assentos, que avalia o percentual de passageiros sentados."
+    },
+    {
+     "letra": "B",
+     "texto": "Consumo médio de combustível por quilômetro rodado."
+    },
+    {
+     "letra": "C",
+     "texto": "Número de pneus substituídos durante o mês."
+    },
+    {
+     "letra": "D",
+     "texto": "Índice de regularidade, que mede a variação do headway em relação ao programado."
+    },
+    {
+     "letra": "E",
+     "texto": "Valor total arrecadado com publicidade nos veículos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "66de3915c69c370274ec93757b6bfcb29b7987999dc36b6c15a1a814e8e120e0",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um operador deseja propor ajustes no itinerário de uma linha para melhorar o atendimento em determinada região. Qual procedimento está de acordo com o regulamento?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Implementar imediatamente o novo itinerário e comunicar posteriormente ao Poder Concedente."
+    },
+    {
+     "letra": "B",
+     "texto": "Solicitar autorização diretamente ao Prefeito Municipal, sem necessidade de análise técnica."
+    },
+    {
+     "letra": "C",
+     "texto": "Realizar pesquisa de opinião com os usuários e aplicar o novo itinerário conforme o resultado."
+    },
+    {
+     "letra": "D",
+     "texto": "Alterar o itinerário apenas após revisão da tarifa pública."
+    },
+    {
+     "letra": "E",
+     "texto": "Encaminhar a proposta ao Poder Concedente, que deverá analisá-la e poderá aprová-la, desde que respeitada a oferta necessária para atender à demanda."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 31,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "7abfe5fd674be7c6f9b3c54910c0fafd710a75bb9ee65f1e0d30ed07540a3ab5",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A fiscalização municipal intercepta um veículo de transporte escolar para realizar uma vistoria técnica. Segundo a legislação aplicável, é correto afirmar que, para a segurança dos alunos, esse veículo deve possuir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Películas de alta opacidade em todos os vidros para impedir a visão externa."
+    },
+    {
+     "letra": "B",
+     "texto": "Sistema de som de alta potência para entretenimento durante o trajeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Equipamento registrador instantâneo inalterável de velocidade e tempo (tacógrafo)."
+    },
+    {
+     "letra": "D",
+     "texto": "Capacidade de transportar passageiros em pé em trajetos inferiores a cinco quilômetros."
+    },
+    {
+     "letra": "E",
+     "texto": "Dispensa de uso de cintos de segurança em assentos localizados na parte traseira."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "34d1d13286a0558ffec2a01aec1adecd6439a452e4ca91f321fefbf80f51882e",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao projetar a sinalização viária aplicada à operação do transporte coletivo em um cruzamento perigoso, o engenheiro de transportes deve priorizar a segurança viária. É correto afirmar que a medida técnica adequada para reduzir sinistros é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Retirar as faixas de pedestres próximas aos pontos de embarque para agilizar o fluxo."
+    },
+    {
+     "letra": "B",
+     "texto": "Implantar sinalização vertical e horizontal que discipline os movimentos e dê prioridade ao ônibus."
+    },
+    {
+     "letra": "C",
+     "texto": "Permitir o estacionamento de veículos particulares em toda a extensão das faixas exclusivas."
+    },
+    {
+     "letra": "D",
+     "texto": "Desativar a iluminação pública nos trechos de menor movimento durante o período noturno."
+    },
+    {
+     "letra": "E",
+     "texto": "Ajustar o tempo semafórico para aumentar a fluidez dos veículos particulares, mesmo que isso reduza a segurança dos pedestres e a prioridade operacional do transporte coletivo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "2bef30d5eb73f11038eae20a233dd3032b26f7f9eb58acdf8249d41a76c2d071",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O analista de transportes estuda os impactos operacionais de uma grande obra de pavimentação em uma via central de Brusque. É correto afirmar que, para mitigar impactos na logística urbana, o planejamento deve prever:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rotas alternativas para o deslocamento de cargas e itinerários temporários para o transporte coletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "A proibição total de circulação de emergência nas proximidades do canteiro de obras."
+    },
+    {
+     "letra": "C",
+     "texto": "O encerramento definitivo das atividades comerciais localizadas na via em intervenção."
+    },
+    {
+     "letra": "D",
+     "texto": "A isenção de taxas para veículos que circularem com excesso de peso durante a obra."
+    },
+    {
+     "letra": "E",
+     "texto": "A suspensão da coleta de resíduos sólidos urbanos até a finalização da camada asfáltica."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "9dde94432623dc5f5c6cf2b11b9cdda2456b6e7e06e21c0f46868b3c202cfa69",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A sustentabilidade é um fundamento importante na engenharia de transportes moderna. É correto afirmar que uma ação que exemplifica corretamente a busca por uma mobilidade sustentável em Brusque é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O incentivo ao uso individual de veículos antigos movidos exclusivamente a combustíveis fósseis."
+    },
+    {
+     "letra": "B",
+     "texto": "Priorizar estacionamentos rotativos em áreas centrais sem integração ao transporte coletivo."
+    },
+    {
+     "letra": "C",
+     "texto": "A redução do investimento em transporte público coletivo para priorizar o transporte por motocicletas."
+    },
+    {
+     "letra": "D",
+     "texto": "O planejamento de acessos e terminais que favoreçam a integração com modos não motorizados."
+    },
+    {
+     "letra": "E",
+     "texto": "Ampliar vias para veículos particulares sem prever infraestrutura cicloviária ou integração ao transporte coletivo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "e6fe45612171c74ed7a0bd81c2ca41e4f5ce1ecc36cb792ee41a573f713142ff",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para garantir a segurança e priorizar o fluxo do transporte coletivo em um cruzamento próximo a um terminal, o projeto de engenharia deve incluir sinalização específica. É correto afirmar que a sinalização viária aplicada à operação do transporte coletivo visa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumentar a velocidade máxima permitida para veículos particulares nas faixas exclusivas."
+    },
+    {
+     "letra": "B",
+     "texto": "Decorar a paisagem urbana com painéis luminosos que não possuem função regulamentar."
+    },
+    {
+     "letra": "C",
+     "texto": "Organizar a circulação e reduzir o risco de sinistros entre diferentes modais."
+    },
+    {
+     "letra": "D",
+     "texto": "Substituir todos os agentes de trânsito por barreiras físicas permanentes e intransponíveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Impedir que pedestres realizem a travessia das vias em qualquer ponto do perímetro urbano."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "99bc6d4d2215a312385d28147781afa9f21b0f066c403f189528a99ec475c993",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O analista de transportes recebe um relatório contendo diversos indicadores operacionais de uma linha. É correto afirmar que, para avaliar a qualidade do atendimento aos usuários, o analista deve interpretar prioritariamente os dados sobre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O custo de aquisição de novos computadores para a sede administrativa da prefeitura."
+    },
+    {
+     "letra": "B",
+     "texto": "O índice de reclamações da ouvidoria por passageiro transportado e o nível de lotação."
+    },
+    {
+     "letra": "C",
+     "texto": "A marca e o modelo dos veículos utilizados exclusivamente no transporte de carga privada."
+    },
+    {
+     "letra": "D",
+     "texto": "O valor total das multas de trânsito aplicadas a veículos de outros estados da federação."
+    },
+    {
+     "letra": "E",
+     "texto": "A quantidade de dias em que houve precipitação pluviométrica acima da média histórica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "00e6367e98a053f4b029d20d185e736b973ea47f01e2f7fb1f6dca308701bd09",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No estudo da demanda de passageiros em Brusque, o analista utiliza noções de estatística aplicada. É correto afirmar que, ao calcular a média de passageiros transportados por viagem, o profissional está buscando identificar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A taxa de disponibilidade da frota, sem considerar o cumprimento de viagens."
+    },
+    {
+     "letra": "B",
+     "texto": "O endereço residencial exato de todos os condutores habilitados na categoria D."
+    },
+    {
+     "letra": "C",
+     "texto": "A cor predominante dos uniformes utilizados pelos auxiliares operacionais dos terminais."
+    },
+    {
+     "letra": "D",
+     "texto": "O valor da inflação acumulada nos últimos dez anos para o setor de autopeças."
+    },
+    {
+     "letra": "E",
+     "texto": "A produtividade e o desempenho operacional médio da linha em análise."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "b247bb177a00a92b507bade4fd0d87220a4fb3870b1020b1894a80edc9e8d561",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A prefeitura de Brusque utiliza ferramentas de geoprocessamento para o planejamento de transportes. É correto afirmar que a aplicação da análise espacial é fundamental para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mapear a cobertura territorial do sistema e identificar áreas com carência de atendimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Calcular o valor exato da folha de pagamento dos funcionários terceirizados das garagens."
+    },
+    {
+     "letra": "C",
+     "texto": "Imprimir os bilhetes físicos que serão vendidos manualmente no interior dos veículos escolares."
+    },
+    {
+     "letra": "D",
+     "texto": "Substituir a necessidade de realização de assembleias públicas sobre o plano de mobilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Verificar se os veículos possuem o motor de popa necessário para o transporte hidroviário."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "06d533f75b43459438e28f3032ead3c683d4a6ef5d1d8cd677b448bd6c7acc4b",
+   "cargos": [
+    "Analista de Transportes (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A prefeitura de Brusque deseja avaliar o tempo de acesso dos usuários aos terminais de integração. Para isso, o analista utiliza ferramentas de geoprocessamento para gerar isócronas. É correto afirmar que as isócronas permitem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Calcular o número exato de passageiros transportados por viagem."
+    },
+    {
+     "letra": "B",
+     "texto": "Determinar o valor da tarifa pública com base na distância percorrida."
+    },
+    {
+     "letra": "C",
+     "texto": "Identificar exclusivamente o número de pontos de parada existentes em cada bairro."
+    },
+    {
+     "letra": "D",
+     "texto": "Representar áreas alcançáveis em determinado tempo de deslocamento a partir de um ponto."
+    },
+    {
+     "letra": "E",
+     "texto": "Verificar a idade média da frota de veículos da concessionária."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Transportes",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "911903a1120616cbd6cd63c1465d0f8940661d100ce6effc920406f69a1860e5",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma sequência de aulas de Arte, a turma desenvolveu pesquisa de referências, experimentação de materiais, criação individual, conversa coletiva, registro em diário visual e apresentação dos processos. Considerando a avaliação em Arte Educação, assinale a alternativa mais adequada para esse contexto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Avaliar cada etapa com pontuação própria, somando pesquisa, experimentação, produção final, apresentação e entrega do diário visual."
+    },
+    {
+     "letra": "B",
+     "texto": "Combinar portfólio, observação, autoavaliação e conversa sobre o processo, articulando experimentação, escolhas poéticas, registros, participação e reflexão sobre o percurso."
+    },
+    {
+     "letra": "C",
+     "texto": "Utilizar o diário visual como instrumento central de avaliação, atribuindo maior valor à quantidade de registros, à organização das páginas e à regularidade das anotações."
+    },
+    {
+     "letra": "D",
+     "texto": "Considerar a pesquisa de referências e o produto final como eixos da avaliação, relacionando repertório visual, acabamento, domínio técnico e adequação ao tema proposto."
+    },
+    {
+     "letra": "E",
+     "texto": "Avaliar a apresentação dos processos por meio de critérios de clareza, domínio da fala, coerência do relato e capacidade de explicar as referências utilizadas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "80bbc86322d08e7d5b6144f0f25aa08bdc370723c2c207eca2f80054853a3d6d",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com a legislação educacional brasileira e com a Base Nacional Comum Curricular (BNCC).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Artes visuais, dança, música e teatro constituem linguagens do componente Arte, e Artes Integradas é trabalhada como unidade temática."
+    },
+    {
+     "letra": "B",
+     "texto": "Artes visuais, dança, música e teatro constituem campos de experiência da Educação Infantil, e Artes Integradas é trabalhada como componente curricular próprio."
+    },
+    {
+     "letra": "C",
+     "texto": "Música e artes visuais constituem a base do componente Arte, enquanto teatro e dança aparecem como Artes Integradas."
+    },
+    {
+     "letra": "D",
+     "texto": "Artes Integradas substitui as linguagens específicas quando a atividade articula corpo, imagem, som, espaço e práticas culturais no componente Arte."
+    },
+    {
+     "letra": "E",
+     "texto": "As linguagens do componente Arte devem ser definidas pelo repertório disponível na escola, considerando materiais, formação docente e calendário cultural de cada região."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "648a41e32bbc8cbdb4b9eeae8911e901963288478f4098897e14780151b43616",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Base Nacional Comum Curricular (BNCC) apresenta dimensões do conhecimento que orientam o ensino de Arte, entre elas, criação, crítica, estesia, expressão, fruição e reflexão. Assinale a alternativa correta sobre essas dimensões.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A criação corresponde ao estudo das biografias de artistas, enquanto a expressão organiza a classificação histórica das obras."
+    },
+    {
+     "letra": "B",
+     "texto": "A reflexão ocorre na etapa final da atividade, enquanto a fruição é a elaboração teórica do contato com as obras de arte."
+    },
+    {
+     "letra": "C",
+     "texto": "A crítica corresponde ao julgamento de qualidade das produções, enquanto a estesia define os conteúdos técnicos de cada linguagem artística."
+    },
+    {
+     "letra": "D",
+     "texto": "A expressão corresponde ao uso adequado de técnicas, enquanto a criação indica a reprodução de procedimentos apresentados."
+    },
+    {
+     "letra": "E",
+     "texto": "A fruição envolve a abertura sensível para obras e práticas artísticas, enquanto a reflexão favorece a elaboração de sentidos sobre essas experiências."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "cd0ecd621eb59c2c71a22d181bd3ba0e32e7300a1500013073f8b184d9faac31",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A produção artística se relaciona a contextos históricos, culturais e sociais. Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre esse tema.\n( ) As produções artísticas podem expressar modos de vida, repertórios simbólicos, memórias e relações sociais de diferentes grupos.\n( ) A experiência estética envolve percepção, sensibilidade, interpretação e contato com formas diversas de produção cultural.\n( ) O ensino de Arte pode favorecer o diálogo entre produções locais, regionais, nacionais e internacionais.\n( ) A leitura de uma obra artística ocorre por sentidos definidos pelo artista no momento da produção. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • V • F • V"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "2aa98212aad67badc78ee281bda14cc8c12c9b1b8d5de1e6d290915bc88821d2",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ensino de Arte, o trabalho com matrizes estéticas e culturais permite aproximar estudantes de diferentes modos de criação, circulação e significação das práticas artísticas. As matrizes estéticas e culturais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "organizam critérios de comparação entre obras, considerando acabamento, domínio técnico e semelhança com modelos reconhecidos."
+    },
+    {
+     "letra": "B",
+     "texto": "orientam a escolha de materiais conforme a disponibilidade da escola, a faixa etária da turma e o tempo previsto para a atividade."
+    },
+    {
+     "letra": "C",
+     "texto": "favorecem o estudo de produções artísticas em relação a saberes, repertórios, valores, modos de vida e contextos de diferentes grupos sociais."
+    },
+    {
+     "letra": "D",
+     "texto": "definem a sequência de conteúdos em Arte, partindo de técnicas simples para procedimentos de maior complexidade formal."
+    },
+    {
+     "letra": "E",
+     "texto": "correspondem ao conjunto de estilos artísticos estudados em ordem cronológica, com identificação de autores, datas e movimentos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "88c7ee794d3ddd1103ba2de7a69a711f31eb979701f1bc0c30f9c4dd8908f19b",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o texto abaixo: Na Abordagem Triangular, de Ana Mae Barbosa, referência no ensino de Arte no Brasil, o trabalho pedagógico em Arte articula , leitura ou apreciação de imagens e obras, e . Esses eixos permitem relacionar experiência prática, interpretação e compreensão dos da produção artística. Assinale a alternativa que completa corretamente as lacunas do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "desenho livre • catalogação • formatos"
+    },
+    {
+     "letra": "B",
+     "texto": "fazer artístico • contextualização • contextos"
+    },
+    {
+     "letra": "C",
+     "texto": "treinamento técnico • classificação • materiais"
+    },
+    {
+     "letra": "D",
+     "texto": "cópia orientada • memorização • estilos"
+    },
+    {
+     "letra": "E",
+     "texto": "exposição final • repetição • suportes"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "dfb97b76f8cf045ac97c2d2476ee3be8595f1e316c4774ff0f3f2aadbcaad835",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei nº 11.645/2008 alterou a Lei de Diretrizes e Bases da Educação Nacional (LDB), tornando obrigatório o estudo da história e cultura afro-brasileira e indígena no ensino fundamental e médio. Analise as afirmativas abaixo sobre essa Lei, no ensino da Arte.\n1. As orientações da Lei favorecem o trabalho com produções, saberes, referências visuais, sonoras, corporais e culturais afro-brasileiras e indígenas, articulando criação, estudo e contextualização.\n2. A Lei propõe relacionar produções artísticas aos povos, territórios, memórias, resistências, cosmologias, espiritualidades, técnicas e modos de vida, mencionando o estudo da participação de negros e indígenas na formação da sociedade brasileira em todos os seus aspectos.\n3. As orientações organizam atividades culturais em datas comemorativas, com apresentação de imagens, músicas e objetos ligados às tradições afro-brasileiras e indígenas, com trabalhos sobre costumes, rituais e vestimentas. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "6ddb01b1611c526f02ff5769584a554b09aa923c90c97d132036d335fd488706",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A educação inclusiva envolve acessibilidade, participação, recursos pedagógicos e eliminação de barreiras. Analise as afirmativas abaixo em relação ao tema.\n1. A acessibilidade no ensino de Arte envolve materiais, espaços, comunicação, tempo de realização e formas de participação compatíveis com as necessidades dos estudantes.\n2. Barreiras podem estar presentes na arquitetura, na comunicação, nas atitudes, nos materiais e na organização das atividades escolares.\n3. Recursos de acessibilidade podem ampliar a experiência artística e favorecer a participação em processos de criação, apreciação e registro. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "1f2e6c900d41a7748fb4f535976652e26f78d5448e3b4ac95b5fee58e3214d91",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A interdisciplinaridade no ensino de Arte envolve o diálogo entre linguagens artísticas, práticas culturais e outros campos de conhecimento. Uma prática interdisciplinar em Arte:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "utiliza imagens, músicas ou objetos para ilustrar conteúdos de outras disciplinas, concentrando o trabalho na fixação desses conteúdos."
+    },
+    {
+     "letra": "B",
+     "texto": "reúne conteúdos de várias disciplinas em uma atividade, utilizando a produção artística como síntese visual dos assuntos estudados."
+    },
+    {
+     "letra": "C",
+     "texto": "ocorre quando diferentes áreas trabalham o mesmo tema, com produções separadas e critérios próprios de cada componente."
+    },
+    {
+     "letra": "D",
+     "texto": "mobiliza criação, apreciação e reflexão artística em diálogo com outros campos de conhecimento, sendo a experiência estética parte da atividade."
+    },
+    {
+     "letra": "E",
+     "texto": "organiza a atividade a partir de datas comemorativas, combinando registros visuais, textos informativos e apresentações da turma."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "e3e2a145aa3dc02739bd6fa32faea56a8b4a2f8ccb42284d589de0ebca50af80",
+   "cargos": [
+    "Arte Educador - Artesanato (fepese-2026cpbrusque)",
+    "Arte Educador - Música (fepese-2026cpbrusque)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma turma de Arte, há estudantes com perfis distintos: uma estudante com TEA que se organiza melhor com rotina visual, um estudante com deficiência motora que utiliza materiais adaptados e uma estudante com altas habilidades/superdotação em desenho. Relacione as situações às estratégias pedagógicas. Coluna 1 Situação\n1. Estudante com TEA que se beneficia de previsibilidade.\n2. Estudante com deficiência motora que participa de atividade de modelagem.\n3. Estudante com altas habilidades em desenho.\n4. Turma com diferentes formas de comunicação e participação. Coluna 2 Estratégia\n( ) Oferecer ferramentas adaptadas, apoio postural e alternativas de manipulação do material.\n( ) Utilizar diferentes modos de expressão, registro e compartilhamento dos processos.\n( ) Apresentar etapas da atividade com apoio visual, tempo organizado e combinados claros.\n( ) Propor aprofundamento, desafios de criação, investigação de referências e ampliação do projeto. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 4 • 2 • 3"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 1 • 3 • 4"
+    },
+    {
+     "letra": "C",
+     "texto": "2 • 4 • 1 • 3"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 2 • 4 • 1"
+    },
+    {
+     "letra": "E",
+     "texto": "4 • 3 • 1 • 2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arte Educador - Artesanato",
+     "certame": "fepese-2026cpbrusque"
+    },
+    {
+     "url": "https://2026cpbrusque.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arte Educador - Música",
+     "certame": "fepese-2026cpbrusque"
+    }
+   ]
+  }
+ ]
+}

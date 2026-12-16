@@ -1,0 +1,1822 @@
+{
+ "lote": "lote-047",
+ "provas": {
+  "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf": {
+   "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+   "ano": 2026,
+   "orgao": "Celesc Distribuição S.A"
+  },
+  "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf": {
+   "cargo": "M�dico - Medicina do Trabalho",
+   "ano": 2026,
+   "orgao": "Celesc Distribuição S.A"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a498216b27c4c5c316cdd887381ce1d23e2a682001f932061c01e94680e0fe83",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre as tecnologias e conceitos listados abaixo, assinale a alternativa que apresenta corretamente uma característica introduzida de forma exclusiva na interface de rádio do 5G (5G NR), distinguindo-se do padrão 4G (LTE).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "OFDM"
+    },
+    {
+     "letra": "B",
+     "texto": "MIMO"
+    },
+    {
+     "letra": "C",
+     "texto": "SDN"
+    },
+    {
+     "letra": "D",
+     "texto": "Numerologia flexível"
+    },
+    {
+     "letra": "E",
+     "texto": "Virtualização de Funções de Rede (NFV)"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "d36e9d5b12f4c30dc10fe3381f65d9f41d2b704696eaa4696ea1d805e079f8c6",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Comumente, três cenários principais de uso estão associados às redes 5G (definições do IMT-2020 / UIT): eMBB, mMTC e URLLC. Relacione os cenários apresentados na Coluna 2 às suas respectivas características e requisitos na Coluna 1. Coluna 1 Características e requisitos\n1. eMBB (Enhanced Mobile Broadband)\n2. mMTC (Massive Machine Type Communications)\n3. URLLC (Ultra-Reliable Low Latency Communications) Coluna 2 Cenários\n( ) Cenário voltado às aplicações de Internet das Coisas (IoT) de forma massiva, cujo requisito inclui o suporte a uma altíssima densidade de conexões (na ordem de 1.000.000 de dispositivos por km²).\n( ) Cenário voltado para aplicações que demandam a oferta de maiores taxas de dados para os usuários. Um dos requisitos de desempenho definidos pela UIT para esse cenário é a taxa de dados experimentada pelo usuário na ordem de 100 Mbps (no enlace de descida/ downlink).\n( ) Cenário cujos requisitos de desempenho incluem uma latência de plano de usuário rigorosamente baixa (na ordem de 1 ms) e altíssima confiabilidade (probabilidade de sucesso na entrega do pacote de 99,999%). Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 3"
+    },
+    {
+     "letra": "B",
+     "texto": "1 • 3 • 2"
+    },
+    {
+     "letra": "C",
+     "texto": "2 • 1 • 3"
+    },
+    {
+     "letra": "D",
+     "texto": "2 • 3 • 1"
+    },
+    {
+     "letra": "E",
+     "texto": "3 • 1 • 2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "3432befe416ce90e794d8fb91bdb99d77bb8e68aefe7d8c39e3aba2af1f79743",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A implementação das Redes Elétricas Inteligentes (Smart Grids) é frequentemente citada como um dos principais impulsionadores tecnológicos da tecnologia 5G, pois engloba operações com perfis de tráfego e requisitos de rede radicalmente distintos. Para atender a essa diversidade, o 5G utiliza os cenários de serviço padronizados pela UIT: eMBB , mMTC e URLLC. Analise as duas aplicações de Smart Grid descritas a seguir:\n\n Aplicação 1 Medição Inteligente (Smart Metering): Envolve milhares de medidores residenciais e industriais em uma cidade, que reportam, periodicamente e de forma automatizada, pequenos pacotes de dados sobre o consumo de energia, exigindo baixo consumo de bateria dos sensores.\n\n Aplicação 2 Teleproteção e Controle em Tempo Real: Envolve o monitoramento crítico da rede de transmissão e distribuição para detectar curtos-circuitos, exigindo o envio de comandos de isolamento de falhas em milissegundos para evitar apagões em cascata. Assinale a alternativa que correlaciona corretamente cada aplicação ao seu cenário de serviço 5G adequado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Aplicação 1 é atendida pelo cenário mMTC, enquanto a Aplicação 2, pelo cenário URLLC."
+    },
+    {
+     "letra": "B",
+     "texto": "A Aplicação 1 é atendida pelo cenário URLLC, devido ao alto volume de medidores e a Aplicação 2 é atendida pelo cenário eMBB."
+    },
+    {
+     "letra": "C",
+     "texto": "Ambas as aplicações (1 e 2) são estritamente atendidas pelo cenário mMTC."
+    },
+    {
+     "letra": "D",
+     "texto": "A Aplicação 1 requer o cenário eMBB, enquanto a Aplicação 2 requer o cenário mMTC."
+    },
+    {
+     "letra": "E",
+     "texto": "Ambas as aplicações (1 e 2) exigem obrigatoriamente os parâmetros do cenário URLLC."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 48,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "bd6f6fbbc0c771c4c55935af0169469efd4a4eba0622e9822baac0fe8df097de",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura baseada em serviços do núcleo 5G (5G Core), as funcionalidades são divididas em diferentes Funções de Rede (NFs). Assinale a alternativa que indica corretamente a NF responsável por atuar como um gateway para permitir a integração de redes de acesso não-3GPP (como redes Wi-Fi públicas ou corporativas) ao núcleo 5G.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "AMF"
+    },
+    {
+     "letra": "B",
+     "texto": "N3IWF"
+    },
+    {
+     "letra": "C",
+     "texto": "SMF"
+    },
+    {
+     "letra": "D",
+     "texto": "UPF"
+    },
+    {
+     "letra": "E",
+     "texto": "NRF"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "f668fa0882441780a982785e407c1fc4c44d4e29075f8208abd19cb768afbb9b",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta em relação aos padrões IEEE 802.1Q e 802.1p para redes locais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A especificação 802.1Q foi desenvolvida exclusivamente para padronizar a forma de priorizar o tráfego na rede, não tendo relação com a separação lógica de domínios de broadcast."
+    },
+    {
+     "letra": "B",
+     "texto": "A especificação 802.1p é o padrão principal responsável por definir e identificar VLANs através da inserção de um identificador numérico nos quadros."
+    },
+    {
+     "letra": "C",
+     "texto": "A especificação 802.1p tem como objetivo principal definir classes de serviço (CoS) na Camada 2, atendendo às necessidades de tráfegos sensíveis a atrasos, como voz e vídeo."
+    },
+    {
+     "letra": "D",
+     "texto": "No padrão 802.1Q, a etiqueta (tag) de marcação é adicionada imediatamente antes do endereço MAC de destino do quadro Ethernet."
+    },
+    {
+     "letra": "E",
+     "texto": "O padrão IEEE 802.1Q define um formato estendido de quadros, que permite identificar VLANs em um campo de 12 bits e definir 32 níveis de prioridade, utilizando um campo de 5 bits."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "3428e52801633ff86f9d5358f7d9d33b96bb9d76379346ea6b2aa3d2244d3afd",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo, com base nos princípios das fibras ópticas.\n1. A casca da fibra óptica deve ter um índice de refração maior que o índice de refração do núcleo.\n2. A fibra multimodo com índice Gradual possui maior número de modos que uma fibra multimodo com índice Degrau.\n3. A razão entre a velocidade da luz no vácuo (c) e a velocidade (s) em um material é chamada de índice de refração (n), sendo n = c/s.\n4. A fibra multimodo com índice Degrau permite o uso de fontes luminosas de baixa potência, tais como LEDs. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 51,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "f65105af4bb0acbd75f1d75b343f13a72a9e1ebb7e99faea7d10777fd1fedff6",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras (V) e falsas (F) a respeito dos sistemas de transmissão óptica multiplexada (WDM, CWDM, DWDM) e das redes ópticas passivas (GPON e EPON).\n( ) A tecnologia WDM possibilita a multiplexação e a transmissão simultânea de várias portadoras ópticas em uma mesma fibra física.\n( ) Os sistemas DWDM caracterizam-se por utilizar um espaçamento largo entre os canais ópticos, tipicamente superior a 200 GHz.\n( ) O CWDM é um sistema de menor custo em relação ao DWDM, caracterizado por utilizar espaçamentos muito estreitos entre os comprimentos de onda, tipicamente na ordem de 0,1 GHz.\n( ) Enquanto as redes EPON são nativamente projetadas para o tráfego Ethernet, as redes GPON são incapazes de transportar tráfego Ethernet, sendo restritas a outros tipos de protocolos.\n( ) O padrão IEEE 802.3av, que especifica as redes 10G-EPON, define exclusivamente a operação simétrica, fixando a velocidade de transmissão em 10 Gbit/s tanto para o enlace de descida (downstream) quanto para o de subida (upstream). Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "V • F • F • F • F"
+    },
+    {
+     "letra": "E",
+     "texto": "F • V • V • F • V"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 52,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "cdc99ec3454d921f55c0d77193b082eae07fd8326fa651c3f254f916ce89c933",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma estação terrena de transmissão satelital, cujo Amplificador de Alta Potência (HPA) fornece exatamente 100 W de potência de saída. Esse sinal é conduzido até uma antena parabólica que possui um ganho de 48 dBi. Sabendo que as perdas no cabo e nos guias de onda (entre o amplificador e a antena) totalizam 3 dB, qual é o valor da EIRP (Potência Isotrópica Radiada Equivalente) transmitida por essa estação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "45 dBW"
+    },
+    {
+     "letra": "B",
+     "texto": "66 dBW"
+    },
+    {
+     "letra": "C",
+     "texto": "65 dBW"
+    },
+    {
+     "letra": "D",
+     "texto": "67 dBW"
+    },
+    {
+     "letra": "E",
+     "texto": "143 dBW"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 53,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "8fb959c21dd00b53c70cfdf24771d5ce907140845744aaf3bff1cf923409e2b1",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo, com base nos princípios de comunicação satelital, suas terminologias e componentes.\n1. O satélite atua como uma estação rádio-repetidora em órbita. Na prática, existem várias repetidoras dentro de um mesmo satélite, sendo que cada módulo de repetição é chamado de transponder.\n2. As frequências de descida são mais altas que as de subida, proporcionando menor atenuação no espaço livre (trajeto do satélite para a Terra) e menor consumo de potência do satélite, que é limitada.\n3. A alocação das frequências no contexto nacional é responsabilidade do Ministério das Comunicações. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "É correto apenas a afirmativa 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 54,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ea8cebbf4eab69e24705c4aa0c336a844b94838b59059daf26c207fe387869c2",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta em relação aos conceitos, características e meios físicos das Redes Industriais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O padrão AS-Interface (AS-i) foi concebido para interligar elementos periféricos (sensores e atuadores) binários, tais como chaves fim de curso e relés, utilizando nativamente o controle de acesso ao meio do tipo CSMA/CD."
+    },
+    {
+     "letra": "B",
+     "texto": "No protocolo Modbus RTU, a transmissão de mensagens ocorre por meio de uma comunicação serial, baseada tipicamente em padrões de interface física como o RS-485 ou o RS-232."
+    },
+    {
+     "letra": "C",
+     "texto": "O protocolo ZigBee tem como uma de suas principais características o alto consumo de energia por parte dos dispositivos da rede."
+    },
+    {
+     "letra": "D",
+     "texto": "Na camada de enlace, a rede CAN (Controller Area Network) utiliza o método de acesso ao meio CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)."
+    },
+    {
+     "letra": "E",
+     "texto": "O protocolo PROFIBUS (em sua variante DP) utiliza tipicamente o padrão Ethernet (IEEE 802.3) como meio físico, enquanto o PROFINET utiliza o padrão serial RS-485."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 55,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "0fa232605e0b21680c6949227c7cc94ac0ad4f572b565ecc9c8433efbc5e76d0",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual é o protocolo padrão definido pelo IEEE especificamente para comunicação em redes Brobband over Powerline (BPL)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IEEE 802.3"
+    },
+    {
+     "letra": "B",
+     "texto": "IEEE 802.11ax"
+    },
+    {
+     "letra": "C",
+     "texto": "IEEE 802.16"
+    },
+    {
+     "letra": "D",
+     "texto": "IEEE 1905.1"
+    },
+    {
+     "letra": "E",
+     "texto": "IEEE 1901"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 56,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "a7b2bd28697476812860f6de514ce556aec981206607548d84be8bc9fa33207c",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Aplicações industriais frequentemente requerem sistemas com características de tempo real. Com relação ao comportamento temporal, podemos classificar os protocolos de acesso ao meio em determinísticos e não determinísticos. Assinale a alternativa que apresenta corretamente um protocolo não determinístico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "token-passing"
+    },
+    {
+     "letra": "B",
+     "texto": "token-bus"
+    },
+    {
+     "letra": "C",
+     "texto": "token-ring"
+    },
+    {
+     "letra": "D",
+     "texto": "CSMA/CD"
+    },
+    {
+     "letra": "E",
+     "texto": "CSMA/DCR"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d69409079b3148ee3720c7e06639bd648d4ce88f86bf2ea2a9d5321595c9c1a0",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) em relação à Qualidade de Serviço (QoS) em redes IP e suas principais arquiteturas.\n( ) QoS é a capacidade de definir ou prever o desempenho de uma rede e oferecer um serviço melhor para uma classe de tráfego específico.\n( ) A arquitetura IntServ é mais escalável que a arquitetura DiffServ.\n( ) A arquitetura DiffServ atua em conjunto com o MPLS para oferecer QoS.\n( ) O RSVP é um protocolo de sinalização que permite que as aplicações reservem recursos na rede. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • V"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • F"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 58,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "3e08edf679b9c15cb02c31fba9fc22e55f13a8e5f6e17e24f94eed847f3c1577",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a figura abaixo, que representa um diagrama de blocos simplificado de um sistema de energia ininterrupta (UPS) do tipo online dupla conversão. Para que o sistema opere corretamente nessa topologia, recebendo energia da rede elétrica (linha) e condicionando-a para alimentar a carga, os blocos identificados pelas letras X, Y e Z devem corresponder, respectivamente, aos dispositivos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Retificador • Banco de Baterias • Inversor"
+    },
+    {
+     "letra": "B",
+     "texto": "Retificador • Inversor • Banco de Baterias"
+    },
+    {
+     "letra": "C",
+     "texto": "Inversor • Banco de Baterias • Retificador"
+    },
+    {
+     "letra": "D",
+     "texto": "Banco de Baterias • Inversor • Retificador"
+    },
+    {
+     "letra": "E",
+     "texto": "Banco de Baterias • Retificador• Inversor"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 59,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ],
+   "figuras": [
+    "figuras/fepese/fepese-fepese-2026cpcelesc-engenheiro-engenharia-de-telecomunica-es-download-path-2-inline-q59.png"
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "13ceb23f86326d7fe016c011bd0159ca83b8100ded202882cd31ab43e525888c",
+   "cargos": [
+    "Engenheiro - Engenharia de Telecomunica��es (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta em relação às diferenças entre os protocolos SIP e H.323.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O SIP foi desenvolvido pelo ITU-T (International Telecommunication Union), enquanto o H.323 foi criado pelo IETF (Internet Engineering Task Force)."
+    },
+    {
+     "letra": "B",
+     "texto": "O SIP utiliza mensagens baseadas em texto (formato legível, semelhante ao HTTP), enquanto o H.323 utiliza mensagens codificadas em formato binário (ASN.1)."
+    },
+    {
+     "letra": "C",
+     "texto": "O H.323 utiliza URIs semelhantes a endereços de e-mail (ex.: sip:usuario@dominio) como identificação, enquanto o SIP utiliza preferencialmente endereços IP ou números de telefonia padrão E.164."
+    },
+    {
+     "letra": "D",
+     "texto": "A arquitetura do SIP é estritamente centralizada, enquanto o H.323 adota um modelo descentralizado (peer-to-peer), onde os terminais gerenciam o roteamento sem o uso de Gatekeepers."
+    },
+    {
+     "letra": "E",
+     "texto": "O SIP foi projetado nativamente com Unidades de Controle Multiponto (MCUs), enquanto o H.323 requer protocolos externos proprietários para realizar o controle de conferências de áudio e vídeo."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S4.pdf",
+     "numero": 60,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro - Engenharia de Telecomunica��es",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "11587a1c93a590dc7bec293f7db50af49f1251d948fe1f628d9eb793f6c20f7f",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Norma Regulamentadora nº 7 (NR-7) e as recomendações do Ministério da Saúde e da Sociedade Brasileira de Imunizações (SBIm), no Programa de Controle Médico de Saúde Ocupacional (PCMSO) de uma empresa de distribuição de energia elétrica, como deve ser a imunização ocupacional?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizar as vacinas previstas para serviços de saúde, usando-as como referência suficiente para os demais trabalhadores, inclusive eletricistas de linha viva."
+    },
+    {
+     "letra": "B",
+     "texto": "Avaliar o estado vacinal e providenciar as vacinas indicadas no Programa de Gerenciamento de Riscos (PGR), como a dupla adulto para risco de ferimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "Seguir apenas o calendário vacinal do adulto, sem necessidade de vincular imunobiológicos específicos aos riscos identificados no gerenciamento de riscos da empresa."
+    },
+    {
+     "letra": "D",
+     "texto": "Dar preferência à vacina contra hepatite B por sua importância ocupacional, deixando as demais indicações para o acompanhamento clínico individual fora do PCMSO."
+    },
+    {
+     "letra": "E",
+     "texto": "Registrar no Atestado de Saúde Ocupacional (ASO) apenas a informação de que o esquema vacinal foi avaliado, mantendo os detalhes das doses fora do prontuário ocupacional."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "e3d6ad635140f98c3f44ceadd791aec8d0735544c7785e45b70d2089dd31a3f7",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O nexo causal entre um agravo à saúde e o trabalho refere-se à:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Relação de causa e efeito estabelecida no caso concreto entre as condições de trabalho e o dano ou doença do trabalhador, podendo o trabalho atuar como causa necessária, fator contributivo ou agravante de condição preexistente."
+    },
+    {
+     "letra": "B",
+     "texto": "Associação estatística automática entre o código da Classificação Nacional de Atividades Econômicas (CNAE) da empresa e o código da Classificação Internacional de Doenças, 10ª Revisão (CID-\n10) do agravo, configurando por si só o Nexo Técnico Epidemiológico Previdenciário (NTEP)."
+    },
+    {
+     "letra": "C",
+     "texto": "Comprovação exclusiva de exposição a agente nocivo constante das listas oficiais de doenças relacionadas ao trabalho, sem a história ocupacional individual."
+    },
+    {
+     "letra": "D",
+     "texto": "Identificação de risco ocupacional presente no ambiente de trabalho, independentemente da ocorrência efetiva de dano ou doença no indivíduo exposto e sem necessidade de estabelecimento de relação causal individualizada."
+    },
+    {
+     "letra": "E",
+     "texto": "Presunção legal decorrente exclusivamente da emissão da Comunicação de Acidente de Trabalho (CAT) pela empresa, dispensando qualquer avaliação médico-pericial posterior."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "841d7adbf79645f90e66853bf64f240f5444bba5d0e794d97c2f6f38d045d4ae",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A capacidade laboral é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um estado geral de saúde sem limitação funcional aparente, considerado suficiente para manter o trabalhador na função sem análise das exigências específicas do posto."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma medida do rendimento do trabalhador em relação às metas do setor, usada como principal critério para definir se ele está ou não em condições de permanecer na atividade."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma aptidão registrada no exame admissional e presumida como válida enquanto o trabalhador permanecer no mesmo cargo, salvo se houver afastamento prolongado."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma condição física e mental que habilita o indivíduo a desempenhar as atividades inerentes ao seu cargo, função ou emprego, considerando a repercussão de eventual doença ou lesão sobre o desempenho laboral."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma incapacidade ampla para o trabalho, entendida como equivalente à invalidez previdenciária, independentemente das tarefas específicas atribuídas ao empregado."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "88f840f8bdb6b0fac8d8981a50244abfb818b49ea4b50618e45e6e5d90651c9b",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Como deve fundamentar-se a aptidão ou inaptidão do trabalhador para a função, consignada no Atestado de Saúde Ocupacional (ASO)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Com a constatação de ausência de doença clínica descompensada ou alteração laboratorial relevante, considerada suficiente para liberar o trabalhador para a função."
+    },
+    {
+     "letra": "B",
+     "texto": "Por meio da decisão exclusiva do médico perito do Instituto Nacional do Seguro Social (INSS), cabendo ao médico do trabalho apenas registrar os resultados dos exames complementares sem emitir juízo sobre a aptidão."
+    },
+    {
+     "letra": "C",
+     "texto": "Por meio da classificação padronizada de apto ou inapto para grupos de funções semelhantes, sem necessidade de avaliar as exposições particulares de cada posto."
+    },
+    {
+     "letra": "D",
+     "texto": "Com a presunção de inaptidão quando houver doença crônica diagnosticada, ainda que o quadro esteja controlado e não interfira nas tarefas essenciais."
+    },
+    {
+     "letra": "E",
+     "texto": "Com a análise da compatibilidade entre as condições de saúde do empregado e os riscos ocupacionais inerentes às tarefas específicas a serem desempenhadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "694f21780f8ca52b7ce0791dbdbfc6dbb6229707e9cfd40a5a3d4fd094daaf7e",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Como se constitui o Perfil Profissiográfico Previdenciário (PPP)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É um laudo técnico que descreve a exposição a agentes nocivos no ambiente de trabalho e pode subsidiar informações previdenciárias sobre condições especiais."
+    },
+    {
+     "letra": "B",
+     "texto": "É um programa obrigatório de saúde ocupacional que estabelece a periodicidade dos exames médicos admissionais, periódicos, de retorno ao trabalho e demissionais, conforme a Norma Regulamentadora nº 7 (NR-7)."
+    },
+    {
+     "letra": "C",
+     "texto": "É um documento histórico-laboral do trabalhador que reúne, entre outras informações, dados administrativos da empresa e do segurado, registros ambientais e resultados de monitoração biológica, referentes a todo o período em que este exerceu suas atividades."
+    },
+    {
+     "letra": "D",
+     "texto": "É um formulário de comunicação de acidente de trabalho ou doença ocupacional que deve ser emitido pela empresa e encaminhado ao Instituto Nacional do Seguro Social (INSS) no prazo legal de um dia útil."
+    },
+    {
+     "letra": "E",
+     "texto": "É um documento individual de controle de imunizações e de exames complementares específicos, destinado exclusivamente ao registro de intervenções de promoção da saúde do trabalhador em serviços de atenção básica."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "e44f4125e0a0c5b47db52e3217bc6701a00de1f1148e39d681dbf3b46715053f",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um trabalhador da Celesc Distribuição S.A. apresenta incapacidade laborativa por dorsalgia, código M54 da Classificação Internacional de Doenças, 10ª Revisão (CID-10). Quando houver associação CNAE-CID, o Nexo Técnico Epidemiológico Previdenciário (NTEP):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Depende de laudo individual que demonstre exposição ergonômica relevante no posto de trabalho, usando a associação entre atividade econômica e diagnóstico apenas como informação complementar."
+    },
+    {
+     "letra": "B",
+     "texto": "Pode ser presumido pela associação estatística entre a atividade econômica da empresa e a entidade mórbida, gerando presunção relativa de nexo causal que caracteriza a natureza acidentária do benefício, salvo prova em contrário apresentada pela empresa."
+    },
+    {
+     "letra": "C",
+     "texto": "Aplica-se sobretudo às doenças profissionais clássicas previstas em listas oficiais, não sendo usualmente utilizado para agravos osteomusculares de origem multifatorial."
+    },
+    {
+     "letra": "D",
+     "texto": "Costuma ser analisado após a emissão da Comunicação de Acidente de Trabalho (CAT), que seria o documento inicial para a perícia reconhecer o caráter ocupacional do benefício."
+    },
+    {
+     "letra": "E",
+     "texto": "Gera presunção de nexo que, uma vez estabelecida pela perícia, não poderia ser revista pela empresa nem reconsiderada diante de novos elementos técnicos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "f733770f37b64147e7d99875db5b696d9cf519d863f10b037af1fce7dbc3f325",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A asma pode ser caracterizada como doença relacionada ao trabalho quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fica mais bem caracterizada quando há teste de broncoprovocação específica positivo, de modo que sintomas típicos e melhora nos afastamentos teriam valor apenas indiciário."
+    },
+    {
+     "letra": "B",
+     "texto": "Pode ser reconhecida como relacionada ao trabalho apenas pelo fato de ter início na vida adulta, independentemente de exposição ocupacional compatível, variação dos sintomas conforme o trabalho ou investigação clínica funcional."
+    },
+    {
+     "letra": "C",
+     "texto": "Tem início no trabalho por exposição a sensibilizante ou irritante, com ou sem período de latência, ou corresponde à piora de asma prévia em condições reais de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "Torna-se pouco provável quando os sintomas aparecem após longo período de exposição, pois a relação ocupacional seria mais evidente nos quadros de instalação imediata."
+    },
+    {
+     "letra": "E",
+     "texto": "É mais bem enquadrada como síndrome de disfunção reativa das vias aéreas (RADS), ficando a asma por sensibilização reservada aos casos sem doença respiratória prévia."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "5236c6fb923fdae6b2dc7c35f3d93e782a83b663093d101afbf2f7fa43d2f998",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para o Ministério da Saúde, os Distúrbios Osteomusculares Relacionados ao Trabalho (DORT) são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Síndromes musculoesqueléticas e neurais relacionadas ao trabalho, que podem ser causadas, mantidas ou agravadas por exigências físicas, organização da tarefa e fatores psicossociais."
+    },
+    {
+     "letra": "B",
+     "texto": "Doenças que costumam exigir exame de imagem ou eletroneuromiografia alterados para confirmação do nexo, ficando a história ocupacional e a análise da tarefa em posição secundária."
+    },
+    {
+     "letra": "C",
+     "texto": "Síndromes que abrangem principalmente membros superiores submetidos a movimentos repetitivos, sendo menos relacionados a quadros lombares ou situações de sobrecarga estática."
+    },
+    {
+     "letra": "D",
+     "texto": "Doenças reconhecidas com maior segurança quando há lesão estrutural demonstrável, pois dor e limitação funcional isoladas teriam menor peso na avaliação ocupacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Síndromes que podem ser atribuídas ao ofício informado pelo trabalhador quando houver compatibilidade geral com a função, mesmo antes de avaliação detalhada do posto e da organização do trabalho."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "797818ccfc3d499ef8e749567f529830d064a5060c3472c1debe2e6447349ad4",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na Lista de Doenças Relacionadas ao Trabalho do Ministério da Saúde, dermatose ocupacional é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma lesão que corresponde, na prática, às dermatites de contato alérgicas ou irritativas, ficando acne ocupacional e câncer de pele em categorias distintas de agravos cutâneos."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma alteração de pele que depende da correlação entre exposição e lesões, mas o teste epicutâneo positivo costuma ser tomado como principal elemento para confirmar o nexo ocupacional."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma alteração de pele que deve ser registrada nos serviços de saúde ocupacional da empresa, cabendo a notificação no sistema público apenas quando houver afastamento ou incapacidade laboral."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma alteração de pele, mucosa ou anexos, como unhas, cabelos e pelos, relacionada a agente presente no trabalho, ainda que esse agente apenas agrave quadro preexistente."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma lesão considerada ocupacional quando o agente do trabalho for determinante direto, com menor relevância para suscetibilidade individual ou agravamento de dermatose anterior."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "d5e5f2da4e9a81e68c3b413315cdb54c0e0529d0ab88cbfd96f84d75c64d88bc",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Pneumoconiose relacionada ao trabalho é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma doença do parênquima por inalação de poeira mineral, com reação tissular apoiada na história de exposição e radiografia interpretada segundo a classificação da Organização Internacional do Trabalho (OIT)."
+    },
+    {
+     "letra": "B",
+     "texto": "Um quadro que tende a melhorar ou curar com o afastamento da exposição em determinadas situações, a depender do tipo de poeira mineral, da intensidade da exposição e do período de latência."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma condição geralmente investigada com apoio de tomografia computadorizada de alta resolução e prova funcional respiratória, atribuindo menor peso à radiografia interpretada pela classificação da Organização Internacional do Trabalho (OIT)."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma doença restrita à silicose e à asbestose, excluindo pneumoconioses por carvão, siderose e estanhose do conceito de doença relacionada ao trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "Um caso de notificação no Sistema de Informação de Agravos de Notificação (SINAN) quando houver confirmação diagnóstica e repercussão clínica relevante."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "5fa23c3fcfc3f391475165d3523b98d77529724cb9ff33aeb833269aae23611b",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Perda Auditiva Induzida por Níveis de Pressão Sonora Elevados (PAINPSE) é um agravo à saúde decorrente da exposição contínua a ruídos excessivos no ambiente de trabalho. Analise as afirmativas abaixo sobre essa condição.\n1. Trata-se de uma perda auditiva do tipo neurossensorial.\n2. É uma condição geralmente bilateral e irreversível.\n3. O dano ocorre preferencialmente nas frequências sonoras mais altas, especificamente em 3.000, 4.000 e/ou 6.000 Hz.\n4. Caracteriza-se por perda auditiva predominantemente condutiva, com instalação variável e maior repercussão inicial em frequências da fala. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "e73c34b9394dbad2a94d7492d003d2d16a1afabd934fe59b43efef82dc7beee0",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As queimaduras elétricas ocupacionais por alta e baixa tensão diferem porque:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A profundidade da lesão depende principalmente do tempo de contato e da resistência dos tecidos, com menor influência da tensão quando a área cutânea atingida é pequena."
+    },
+    {
+     "letra": "B",
+     "texto": "As correntes de alta e baixa tensão produzem padrão semelhante de necrose e risco cardíaco, variando apenas a extensão visível da queimadura na pele."
+    },
+    {
+     "letra": "C",
+     "texto": "Nas lesões por alta tensão, o dano costuma ser profundo, com maior risco de síndrome compartimental e rabdomiólise; nas de baixa tensão, a lesão tende a ser mais localizada, embora possa haver arritmias."
+    },
+    {
+     "letra": "D",
+     "texto": "A queimadura elétrica grave ocorre principalmente em corrente contínua de baixa tensão, enquanto a corrente alternada costuma limitar -se a marcas superficiais de entrada e saída."
+    },
+    {
+     "letra": "E",
+     "texto": "A gravidade deve ser estimada apenas pela porcentagem da superfície corporal queimada, sem considerar tensão, tipo de corrente, trajeto, duração do contato ou repercussões sistêmicas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "044c48231ee817037c2730a75f5a92a20297fffd81aea6a1cdb56f4316f40b27",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual o caminho seguido pela corrente elétrica nos tecidos em queimaduras com ponto de entrada e de saída?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Segue preferencialmente por ossos e gordura, por serem tecidos de maior resistência, poupando músculos, vasos e nervos durante o trajeto entre os pontos de entrada e saída."
+    },
+    {
+     "letra": "B",
+     "texto": "Distribui-se de maneira uniforme por todos os tecidos atravessados, permitindo que a área externa da queimadura seja usada como medida fiel do dano interno."
+    },
+    {
+     "letra": "C",
+     "texto": "Utiliza exclusivamente sangue e nervos como condutores, sem produzir aquecimento relevante em músculos, tendões ou ossos próximos ao trajeto da corrente."
+    },
+    {
+     "letra": "D",
+     "texto": "Segue preferencialmente o trajeto de menor resistência, mas produz maior aquecimento onde há maior resistência tecidual e maior densidade de corrente, podendo causar dano profundo, apesar de lesões cutâneas discretas."
+    },
+    {
+     "letra": "E",
+     "texto": "Permanece restrita à pele entre os pontos de entrada e saída, sem atravessar planos profundos, provocar necrose muscular ou comprometer estruturas internas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "275b9255104f08811f0dd1bc160dfc98cc9751321767d2ca10b790d3b03ac4a9",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual o principal evento cardíaco nas queimaduras elétricas com passagem de corrente pelo corpo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bradicardia sinusal extrema em corrente contínua, especialmente quando o choque ocorre nos membros, sendo esse o mecanismo cardíaco mais comum de morte imediata."
+    },
+    {
+     "letra": "B",
+     "texto": "Fibrilação ventricular, especialmente em choques por corrente alternada de baixa tensão com passagem pelo tórax, podendo causar morte imediata."
+    },
+    {
+     "letra": "C",
+     "texto": "Bloqueio atrioventricular total como evento habitual, decorrente da interrupção da condução nodal, com menor importância da fibrilação ventricular nos choques elétricos."
+    },
+    {
+     "letra": "D",
+     "texto": "Taquicardia ventricular monomórfica sustentada como ritmo predominante, principalmente em queimaduras extensas, independentemente da passagem da corrente pelo tórax."
+    },
+    {
+     "letra": "E",
+     "texto": "Dissociação eletromecânica como apresentação típica, relacionada à perda de contratilidade miocárdica após o choque, antes de qualquer arritmia ventricular relevante."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5299ff237de213415f657ba3ac26f79cffb2f7317a762868deefaa88b4461f04",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Gerenciamento de Riscos Ocupacionais (GRO), previsto na Norma Regulamentadora nº 1 (NR-1), o Programa de Gerenciamento de Riscos (PGR) deve contemplar, de forma documentada e contínua:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os riscos físicos e químicos quantificáveis, priorizando os agentes com possibilidade de mensuração ambiental e deixando outros fatores para análise em programas específicos."
+    },
+    {
+     "letra": "B",
+     "texto": "O inventário dos riscos ambientais já mensurados na Norma Regulamentadora nº 9 (NR-9), acompanhado de registros complementares quando houver necessidade de aprofundar a análise de outros fatores ocupacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "Os riscos classificados como altos ou extremos, com registro dos demais riscos em controles complementares vinculados ao Programa de Controle Médico de Saúde Ocupacional (PCMSO)."
+    },
+    {
+     "letra": "D",
+     "texto": "A listagem genérica de Equipamento de Proteção Individual (EPI) sem vínculo com a análise de riscos específica de cada atividade ou área da organização."
+    },
+    {
+     "letra": "E",
+     "texto": "A identificação, avaliação, classificação e controle dos riscos ocupacionais, com inventário de riscos e plano de ação mantidos atualizados, contemplando os perigos e fatores relacionados às condições e à organização do trabalho quando aplicáveis ao contexto laboral."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 35,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "add15095c3f740a058a09dd46818f6b35020448e5296df01f7b8af6f6a71b678",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para dimensionar o Serviço Especializado em Segurança e em Medicina do Trabalho (SESMT) de uma filial regional da Celesc Distribuição S.A., o que a Norma Regulamentadora nº 4 (NR-4) considera?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O número de empregados e o grau de risco da atividade econômica, observadas as regras de dimensionamento da NR-4 e as possibilidades de organização do SESMT por estabelecimento, regionalização ou compartilhamento, conforme o caso."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas o número de empregados do estabelecimento, desconsiderando o grau de risco da atividade e a possibilidade de SESMT compartilhado ou regionalizado."
+    },
+    {
+     "letra": "C",
+     "texto": "Exclusivamente a Classificação Nacional de Atividades Econômicas (CNAE) principal da empresa, independentemente do número de trabalhadores e da existência de atividades de risco superior."
+    },
+    {
+     "letra": "D",
+     "texto": "O grau de risco da atividade preponderante isoladamente, desconsiderando o número de empregados e o grau de risco da atividade econômica principal quando este for menor."
+    },
+    {
+     "letra": "E",
+     "texto": "A Classificação Nacional de Atividades Econômicas (CNAE) do estabelecimento matriz, aplicada uniformemente a todos os estabelecimentos da organização, independentemente do grau de risco local e do efetivo de cada unidade."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "4606a42172adeb33a1ead2a57fb186842109a12db798f51af156a3aab753ae0f",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente atribuição da CIPA, segundo a Norma Regulamentadora nº 5 (NR-5), que trata da Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Restringir-se exclusivamente à elaboração do mapa de riscos ambientais, sem qualquer participação em temas relacionados ao assédio ou à violência no trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "Elaborar e aprovar o Programa de Gerenciamento de Riscos (PGR) e o Programa de Controle Médico de Saúde Ocupacional (PCMSO), cabendo aos Serviços Especializados em Segurança e em Medicina do Trabalho (SESMT) apenas a execução operacional das medidas já definidas pela comissão."
+    },
+    {
+     "letra": "C",
+     "texto": "Deliberar sobre a aptidão ou inaptidão do trabalhador, homologando o Atestado de Saúde Ocupacional (ASO) emitido pelo médico responsável pelo Programa de Controle Médico de Saúde Ocupacional (PCMSO)."
+    },
+    {
+     "letra": "D",
+     "texto": "Incluir, em suas atividades e práticas, a prevenção e o combate ao assédio sexual e a outras formas de violência no trabalho, além da prevenção de acidentes e doenças."
+    },
+    {
+     "letra": "E",
+     "texto": "Restringir sua atuação à investigação de acidentes já ocorridos, sem atribuição de acompanhar medidas de prevenção nem de tratar o assédio e a violência no trabalho."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "995b332fa935cefd99e7a7f761e8ed884c639c8113c97ae6661f2f701861113c",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Conforme a Norma Regulamentadora nº 6 (NR- 6), como deve ser feita a seleção do Equipamento de Proteção Individual (EPI)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Com base no Certificado de Aprovação (CA) vigente, após escolha administrativa do modelo, dispensada a análise da atividade, dos riscos específicos e da opinião dos usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "Por ato exclusivo do médico do trabalho, a partir dos exames ocupacionais, sem necessidade de considerar o Programa de Gerenciamento de Riscos (PGR), a avaliação do posto ou a participação dos trabalhadores usuários."
+    },
+    {
+     "letra": "C",
+     "texto": "Por escolha de um modelo único para todos os setores da empresa, desde que seja confortável, tenha Certificado de Aprovação (CA) válido e seja entregue com treinamento básico aos trabalhadores."
+    },
+    {
+     "letra": "D",
+     "texto": "Pelo técnico de segurança, de forma autônoma, desde que registre a entrega, confira o Certificado de Aprovação (CA) e substitua o equipamento quando houver desgaste, dano ou perda de validade."
+    },
+    {
+     "letra": "E",
+     "texto": "Pela organização, com apoio do Serviço Especializado em Segurança e em Medicina do Trabalho (SESMT), quando houver, após ouvir a Comissão Interna de Prevenção de Acidentes e de Assédio (CIPA) ou o nomeado da CIPA e os trabalhadores usuários, considerando riscos, atividade executada e adequação do Equipamento de Proteção Individual (EPI)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "aae56f774d91cd65a6ae285dccb859950ed51147677f02f040a56948dd9d87e6",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a Norma Regulamentadora nº 7 (NR-7), como deve ser elaborado o Programa de Controle Médico de Saúde Ocupacional (PCMSO)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "De forma independente do Programa de Gerenciamento de Riscos (PGR), com exames padronizados iguais para todos os trabalhadores, independentemente da exposição."
+    },
+    {
+     "letra": "B",
+     "texto": "A partir de uma bateria mínima padronizada de exames clínicos e laboratoriais definida pela Norma Regulamentadora nº 7 (NR-7), à qual se somam exames específicos somente quando houver exposição acima do nível de ação."
+    },
+    {
+     "letra": "C",
+     "texto": "Considerando os riscos ocupacionais identificados e classificados pelo Programa de Gerenciamento de Riscos (PGR), com plano de exames clínicos e complementares adequados a esses riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "Pelo médico examinador que realiza os exames clínicos, independentemente de designação de médico responsável pelo Programa de Controle Médico de Saúde Ocupacional (PCMSO) e de integração com o Programa de Gerenciamento de Riscos (PGR)."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente para empresas de grau de risco 3 e 4, sendo dispensado nas demais independentemente dos riscos presentes."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "2c886b7fc7b80e4df8250fd5675119daa1946c83e0b487668e608415268873de",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Norma Regulamentadora nº 9 (NR-9), que trata da avaliação e do controle das exposições ocupacionais a agentes físicos, químicos e biológicos, estabelece requisitos para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Riscos ergonômicos e psicossociais identificados no processo de trabalho, tratando os agentes físicos, químicos e biológicos como temas secundários de outras normas."
+    },
+    {
+     "letra": "B",
+     "texto": "Agentes químicos previstos nos anexos de insalubridade, deixando a avaliação de ruído, calor e agentes biológicos para programas específicos da organização."
+    },
+    {
+     "letra": "C",
+     "texto": "Ruídos e calor, por serem os agentes físicos mais frequentemente mensurados, com avaliação dos demais agentes apenas quando houver queixa clínica ou afastamento."
+    },
+    {
+     "letra": "D",
+     "texto": "A avaliação de agentes físicos, químicos e biológicos identificados no Programa de Gerenciamento de Riscos (PGR), definindo metodologias para subsidiar medidas preventivas."
+    },
+    {
+     "letra": "E",
+     "texto": "Agentes com limite de tolerância definido, entendendo que a ausência de limite numérico dispensa a etapa preliminar de reconhecimento da exposição."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "605da5ec33555d2022f5d8fb8b2277a55c2538037d6f829d0376fbf938bc03ae",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um eletricista de linha viva da Celesc Distribuição S.A. vai intervir em rede energizada. O que a Norma Regulamentadora nº 10 (NR-10) exige para autorizá-lo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atestado de Saúde Ocupacional (ASO) periódico válido, considerado suficiente quando o trabalhador já possui experiência anterior em atividades com eletricidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Experiência prática comprovada pelo supervisor da equipe, com treinamento formal indicado apenas para trabalhadores recém-admitidos ou sem vivência na função."
+    },
+    {
+     "letra": "C",
+     "texto": "Capacitação básica em Norma Regulamentadora nº 10 (NR-10), entendida como suficiente para atividades energizadas quando acompanhada do uso correto dos equipamentos de proteção."
+    },
+    {
+     "letra": "D",
+     "texto": "Fornecimento de Equipamento de Proteção Individual (EPI) adequado, com autorização informal da chefia imediata e registro posterior da atividade executada."
+    },
+    {
+     "letra": "E",
+     "texto": "Capacitação específica, avaliação de saúde compatível com a atividade e autorização formal da empresa, com registro e controle periódicos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 41,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "8fd94923d2576680543ce9adfea80fc915c627a1ef0f39d3b012c368bd2d2c65",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Norma Regulamentadora nº 15 (NR-15), que trata de atividades e operações insalubres, estabelece que a caracterização de atividade ou operação como insalubre ocorre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na exposição habitual a agente físico, químico ou biológico, ainda que a intensidade não ultrapasse limites de tolerância nem se enquadre nas hipóteses qualitativas previstas."
+    },
+    {
+     "letra": "B",
+     "texto": "Quando a exposição ultrapassa os limites de tolerância estabelecidos nos anexos da norma ou quando a atividade é enquadrada qualitativamente em situações previstas, gerando direito ao adicional."
+    },
+    {
+     "letra": "C",
+     "texto": "Na necessidade de uso contínuo de Equipamento de Proteção Individual (EPI), interpretada como evidência suficiente de exposição insalubre no setor avaliado."
+    },
+    {
+     "letra": "D",
+     "texto": "Na presença de risco de acidente relevante, ainda que não haja exposição a agente insalubre previsto nos anexos específicos da NR-15."
+    },
+    {
+     "letra": "E",
+     "texto": "No registro do agente no Programa de Gerenciamento de Riscos (PGR), mesmo quando a avaliação técnica indica exposição controlada ou sem enquadramento nos anexos da norma."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 42,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "59b5362f1cd67ff783382536b9d41f8ee0db1f94d6010a3bae34294c0c937e79",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Norma Regulamentadora nº 16 (NR-16), que trata de atividades e operações perigosas, essas atividades e operações são aquelas que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Geram adicional de insalubridade quando a exposição envolve agentes agressivos à saúde, aproximando-se dos critérios usados para limites de tolerância."
+    },
+    {
+     "letra": "B",
+     "texto": "Decorrem de exposição intermitente a agentes químicos ou físicos de maior gravidade, ainda que não haja contato com inflamáveis, explosivos, energia elétrica ou outra hipótese prevista."
+    },
+    {
+     "letra": "C",
+     "texto": "Por sua natureza ou métodos de trabalho, implicam risco acentuado em virtude de exposição permanente a inflamáveis, explosivos, energia elétrica ou outras situações previstas na norma."
+    },
+    {
+     "letra": "D",
+     "texto": "Incluem atividades em altura moderada quando houver possibilidade de queda, tomando o risco de acidente como critério suficiente para caracterizar periculosidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Abrangem o trabalho acima de 2 metros quando houver risco de queda, hipótese em que o adicional de periculosidade seria analisado em conjunto com a Norma Regulamentadora nº 35 (NR-35)."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "35fef31ffb1d3a64583476e2b960d318b078293c7b9e434cb505a19c5d8ab889",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Norma Regulamentadora nº 17 (NR-17), que trata de ergonomia, prevê, para a análise das situações de trabalho, a realização de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um mapa de riscos ambientais elaborado pela comissão interna, utilizado como referência principal para adequações ergonômicas quando não há queixas formais dos trabalhadores."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma avaliação ergonômica preliminar (AEP) e, quando necessário, Análise Ergonômica do Trabalho (AET), integradas ao gerenciamento de riscos da Norma Regulamentadora nº 1 (NR-1)."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma avaliação Ergonômica Preliminar (AEP) em todos os casos, com Análise Ergonômica do Trabalho (AET) reservada para situações de litígio, afastamento ou solicitação da fiscalização."
+    },
+    {
+     "letra": "D",
+     "texto": "Um laudo técnico de insalubridade quando houver sobrecarga física ou mental, usando seus resultados para substituir a análise específica das condições ergonômicas."
+    },
+    {
+     "letra": "E",
+     "texto": "Um dimensionamento do Serviço Especializado em Segurança e em Medicina do Trabalho (SESMT), considerado suficiente para indicar se os postos e ritmos de trabalho estão adequados."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "cae73535c487f40dfeeaffd9c07ab8e3e217e53f5e79ffca4261bdaea4a4e118",
+   "cargos": [
+    "M�dico - Medicina do Trabalho (fepese-2026cpcelesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Norma Regulamentadora nº 32 (NR-32), aplicável aos serviços de saúde, estabelece medidas de proteção à segurança e à saúde dos trabalhadores expostos a quais riscos e situações?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "De riscos ergonômicos e organizacionais pelos instrumentos gerais da empresa, mantendo a Norma Regulamentadora nº 32 (NR-32) voltada apenas aos riscos biológicos e químicos."
+    },
+    {
+     "letra": "B",
+     "texto": "De riscos biológicos apenas, com exclusão de agentes químicos e de radiações ionizantes, por serem objeto de outras normas."
+    },
+    {
+     "letra": "C",
+     "texto": "De riscos biológicos, químicos, radiações ionizantes e outras situações específicas dos serviços de saúde, incluindo vacinação indicada, manejo seguro de materiais perfurocortantes e medidas previstas no Programa de Controle Médico de Saúde Ocupacional (PCMSO) e no gerenciamento de riscos."
+    },
+    {
+     "letra": "D",
+     "texto": "De riscos físicos clássicos — ruído, calor e vibração — e de acidentes mecânicos, típicos de qualquer estabelecimento industrial."
+    },
+    {
+     "letra": "E",
+     "texto": "Aquelas restritas ao manejo de perfurocortantes e à vacinação contra hepatite B, sem incluir radiações ionizantes nem o conjunto de agentes químicos dos serviços de saúde."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2026cpcelesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=S5.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "M�dico - Medicina do Trabalho",
+     "certame": "fepese-2026cpcelesc"
+    }
+   ]
+  }
+ ]
+}

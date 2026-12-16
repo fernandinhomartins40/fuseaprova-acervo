@@ -1,0 +1,4413 @@
+{
+ "lote": "lote-175",
+ "provas": {
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf": {
+   "cargo": "Técnico de Tecnologia da Informação",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf": {
+   "cargo": "Agente Administrativo",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf": {
+   "cargo": "Assistente Social",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf": {
+   "cargo": "Auditor de Tributos",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf": {
+   "cargo": "Consultor Jurídico",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf": {
+   "cargo": "Contador",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf": {
+   "cargo": "Controlador Interno",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf": {
+   "cargo": "Enfermeiro",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf": {
+   "cargo": "Enfermeiro de Saúde da Família (ESF)",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf": {
+   "cargo": "Engenheiro Agrônomo",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf": {
+   "cargo": "Farmacêutico",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf": {
+   "cargo": "Fiscal de Obras e Meio Ambiente",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf": {
+   "cargo": "Fisioterapeuta",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf": {
+   "cargo": "Odontólogo Cirurgião Dentista PSB",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf": {
+   "cargo": "Orientador Social",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  },
+  "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf": {
+   "cargo": "Psicólogo",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Urubici"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "eb786f6554b137ab11f490dfef34e168fc148a6f937980a0acd50faa02e0491c",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos sistemas operacionais modernos, as aplicações em modo usuário não executam operações privilegiadas diretamente. Quando precisam realizar ações, como ler/gravar em disco, ou ainda transmitir dados pela rede, devem solicitar esse serviço ao núcleo (kernel) por meio de qual mecanismo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chamada de Sistema (System Call): É uma interface programática pela qual o processo em modo usuário solicita ao kernel a execução de serviços privilegiados."
+    },
+    {
+     "letra": "B",
+     "texto": "Troca de Contexto (Context Switching): refere-se ao procedimento de salvar o estado de um processo para que outro possa ser executado pela CPU, não configurando uma interface para requisição de serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Vetor de Interrupção (Interrupt Vector): refere -se à tabela que armazena os endereços das rotinas de tratamento de sinais enviados pelo hardware ou software ao processador."
+    },
+    {
+     "letra": "D",
+     "texto": "Barramento de Controle (Control Bus): é um componente físico da arquitetura de computadores utilizado para transmitir sinais de comando entre o processador e outros dispositivos."
+    },
+    {
+     "letra": "E",
+     "texto": "Escalonamento de Processos (CPU Scheduling): trata-se do algoritmo responsável por decidir qual processo, em estado de pronto, receberá o tempo de uso do processador em um momento específico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "b68c7c6744cbb16412320d2fa581923c471f3b98f308890a936570da73f4d271",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em ambientes corporativos, a gestão de identidades e acessos sugere o uso de grupos de segurança para facilitar a administração de permissões e garantir a conformidade. Em um serviço de diretório (como o Active Directory), a forma correta de conceder privilégios a um novo colaborador é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Atribuir permissões de controle total diretamente ao nome do usuário em cada recurso compartilhado na rede, para assegurar autonomia."
+    },
+    {
+     "letra": "B",
+     "texto": "Tornar o usuário membro permanente do grupo de administradores locais da rede e das estações de trabalho, a fim de reduzir chamados ao suporte."
+    },
+    {
+     "letra": "C",
+     "texto": "Criar credenciais de acesso genéricas e compartilhadas entre todos os funcionários que atuam no mesmo setor, visando simplificar a troca de senhas."
+    },
+    {
+     "letra": "D",
+     "texto": "Incluir a conta do usuário nos grupos de segurança que já possuem as permissões necessárias às suas funções, observando o princípio do privilégio mínimo."
+    },
+    {
+     "letra": "E",
+     "texto": "Excluir registros de acesso do usuário para economizar espaço de armazenamento nos servidores de controladores de domínio e melhorar a performance."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "dfccacecc4fca78d41bba413b9e6b84f07913665c463b5c2754fcca7ac15db38",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma pasta disponibilizada para acesso via rede, a diversos usuários, em um servidor Windows que utiliza o sistema de arquivos NTFS. As permissões de acesso foram configuradas tanto no nível de compartilhamento (Share Permissions) quanto no nível de segurança do sistema de arquivos (NTFS). Considerando o acesso pela rede, qual é a regra correta para determinar a permissão efetiva de um usuário ao abrir um arquivo nessa pasta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A permissão efetiva é sempre definida apenas pelas permissões de compartilhamento, desconsiderando as permissões NTFS quando o acesso é realizado pela rede."
+    },
+    {
+     "letra": "B",
+     "texto": "A permissão efetiva é o resultado da soma de todos os privilégios configurados, tanto no compartilhamento quanto no NTFS, de forma que o usuário herde sempre o maior nível de acesso disponível entre eles."
+    },
+    {
+     "letra": "C",
+     "texto": "A permissão efetiva depende exclusivamente das permissões NTFS atribuídas ao grupo Usuários Autenticados, independentemente das permissões de compartilhamento e de outras associações de grupo do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "A permissão efetiva é definida pela primeira permissão identificada na sequência de avaliação da Lista de Controle de Acesso (ACL), levando à desconsideração imediata das demais permissões após a primeira correspondência positiva."
+    },
+    {
+     "letra": "E",
+     "texto": "A permissão efetiva resultada da combinação das permissões de compartilhamento e das permissões NTFS, sendo aplicado, para o acesso via rede, o nível mais restritivo entre ambas (Share x NTFS)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "1c5970d7ad2a1a85be044038c7fc7999747c1798373b6b76d6883dee3cdb8334",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No serviço de suporte técnico de uma instituição pública, os atendimentos são registrados e classificados como incidente ou requisição de serviço, de acordo com as boas práticas de gestão de serviços de TI. Assinale a alternativa que diferencia corretamente esses dois tipos de registro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Incidente é qualquer evento que provoque interrupção ou degradação não planejada de um serviço de TI, ou ameaça de interrupção, exigindo ação para restaurar o funcionamento normal; requisição de serviço é um pedido formal do usuário por algo padronizado e autorizado no catálogo de serviços, como criação de conta, instalação de software padrão, reset de senha ou solicitação de informação."
+    },
+    {
+     "letra": "B",
+     "texto": "Incidente é qualquer contato do usuário com o suporte técnico, incluindo dúvidas, reclamações e sugestões, independentemente de haver falha no serviço; requisição de serviço é o registro reservado a pedidos encaminhados pela chefia imediata, mesmo quando não se trata de solicitações previstas no catálogo de serviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Incidente compreende exclusivamente as falhas críticas que resultam na parada total de sistemas centrais do órgão, não incluindo problemas de lentidão; requisição de serviço é a categoria que agrupa todas as falhas menores ou intermitentes que não afetam a produtividade geral dos servidores públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "Incidente é o tipo de registro utilizado para mudanças planejadas em sistemas, como atualizações de versão e ajustes de configuração previamente aprovados; requisição de serviço é utilizada para falhas inesperadas e interrupções não planejadas, ainda que não haja qualquer procedimento descrito no catálogo de serviços."
+    },
+    {
+     "letra": "E",
+     "texto": "Incidente é a denominação aplicada a problemas relacionados a hardware, como falhas em estações de trabalho e impressoras, independentemente do impacto no serviço de TI; requisição de serviço é a denominação aplicada a questões de software, como instalação de programas e dúvidas de utilização, mesmo quando causam indisponibilidade ao usuário."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "1a2827c9320913d948d000187ddfd195555afb1bac82c8d2bf387d91e4fa287b",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma pequena rede corporativa, são utilizados os seguintes dispositivos: switch Ethernet, roteador, ponto de acesso sem fio (access point), modem e firewall. Considerando as funções típicas que esses equipamentos desempenham em uma rede TCP/IP, assinale a alternativa que descreve corretamente seus papéis principais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O switch atribui nomes de domínio (DNS) aos hosts, o roteador desempenha um papel exclusivo na interconexão de redes sem fio, o access point é responsável pela modulação de sinais analógicos, o modem filtra pacotes maliciosos e o firewall opera como repetidor de sinal."
+    },
+    {
+     "letra": "B",
+     "texto": "O switch opera na camada de rede, via protocolo de enlace, enquanto o roteador atua na camada de aplicação para gerenciar o tráfego multicast e a criptografia de túneis VPN. O access point substitui a necessidade de firewalls, o modem gerencia as permissões de acesso dos usuários, e o firewall fornece endereços IP via DHCP."
+    },
+    {
+     "letra": "C",
+     "texto": "O switch comuta quadros dentro da LAN, enquanto o roteador encaminha pacotes entre redes distintas. O access point possibilita a conexão de dispositivos sem fio à rede cabeada, o modem converte o sinal da operadora para o padrão da rede interna, e o firewall atua filtrando o tráfego com base em políticas de segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "O switch é utilizado para ampliar o alcance do sinal Wi-Fi, enquanto o roteador realiza backups automáticos dos dados da rede. O access point gerencia as tabelas de endereços MAC da rede cabeada o modem funciona como um servidor de impressão, e o firewall autentica usuários em nível de aplicação."
+    },
+    {
+     "letra": "E",
+     "texto": "O switch realiza a criptografia de ponta a ponta de todos os dados, enquanto o roteador controla apenas o acesso físico às portas do prédio. O access point traduz endereços IP em endereços físicos, o modem funciona como servidor de nomes e o firewall converte sinais digitais em analógicos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "d36f0b86b37536d2ed595ec2b9845abf42740e644702e81143a603c2c5624788",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um departamento de TI gerencia aproximadamente 60 computadores que são amplamente utilizados em um ambiente corporativo. O gestor solicita um plano de manutenção que reduza paradas inesperadas, sem gerar custos excessivos ou indisponibilidade desnecessária. Considerando as boas práticas de configuração, bem como a manutenção preventiva e corretiva de computadores, qual procedimento se alinha a uma estratégia de manutenção preventiva adequada?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Centralizar a estratégia na automação de patches de segurança e atualizações de antivírus via rede, permitindo o desligamento aleatório das estações pelos usuários e priorizando a manutenção corretiva imediata apenas quando o hardware apresentar parada total de funcionamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Definir um padrão de configuração (imagem base) para os computadores, agendar janelas periódicas para atualizar sistema operacional, drivers críticos e antivírus, monitorar logs e alertas de hardware (como temperatura e setores defeituosos em disco), realizar limpeza física planejada e só abrir manutenção corretiva quando forem detectados indícios de falha ou relatos consistentes de anomalia."
+    },
+    {
+     "letra": "C",
+     "texto": "Estabelecer um cronograma trimestral focado exclusivamente na higienização física interna dos componentes e testes de carga em nobreaks, mantendo as atualizações de sistema em modo manual para evitar que mudanças de versão de software gerem instabilidades imprevistas no fluxo de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "Adotar a reinstalação integral do sistema operacional a partir de uma imagem padrão a cada seis meses como técnica principal de prevenção, dispensando rotinas intermediárias de verificação de logs de sistema ou monitoramento preventivo de integridade de hardware e temperatura."
+    },
+    {
+     "letra": "E",
+     "texto": "Implementar uma política de substituição integral do parque tecnológico a cada vinte e quatro meses de uso, visando eliminar custos com rotinas de limpeza técnica e atualizações de drivers, tratando qualquer lentidão ou travamento por meio da substituição imediata do equipamento."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "a705576e37073a16627f8f3c054ba83b2e2f5b8740a24fda9d3e131c772d398e",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No exercício de suas atribuições em um órgão público, o técnico de informática é solicitado por um superior hierárquico a encaminhar, para um endereço de correio eletrônico pessoal, arquivos contendo dados sensíveis e registros financeiros de servidores, sob a justificativa de urgência institucional e impossibilidade temporária de acesso à conta corporativa. Diante desse cenário, e considerando os princípios da ética no serviço público, o uso consciente dos recursos tecnológicos e o compromisso com o sigilo, a conduta correta do técnico deve ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Responder ao pedido com agilidade, considerando a urgência e a posição hierárquica, enviando o arquivo para o endereço pessoal indicado, desde que esteja compactado com uma senha simples, assegurando que apenas o gestor tenha acesso ao conteúdo."
+    },
+    {
+     "letra": "B",
+     "texto": "Realizar o envio do arquivo conforme solicitado para evitar prejuízos ao cronograma do órgão, mantendo uma cópia oculta do e-mail em sua própria conta pessoal para fins de comprovação futura da demanda recebida."
+    },
+    {
+     "letra": "C",
+     "texto": "Recusar o envio por correio eletrônico externo para evitar rastreamento pela rede, mas disponibilizar os dados ao gestor por meio de um dispositivo de armazenamento removível (pen drive) de uso pessoal, transferindo a responsabilidade pela proteção do arquivo ao solicitante."
+    },
+    {
+     "letra": "D",
+     "texto": "Atender ao pedido de forma parcial, filtrando e enviando apenas os nomes e CPFs dos servidores para o e-mail pessoal, sob o entendimento de que a redução do volume de dados transmitidos elimina o risco de quebra de sigilo e de infração ética."
+    },
+    {
+     "letra": "E",
+     "texto": "Esclarecer ao gestor que o envio de informações confidenciais ou dados pessoais para contas de e-mail não oficiais está em desacordo com as diretrizes, recusando essa prática insegura e sugerindo alternativas ágeis dentro das normas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "654c370bd89c54715ff51c71ee013b75458d77131d8981b2ef6761ebf03942cb",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de uma organização que adota uma política formal de segurança da informação, os colaboradores são instruídos sobre o uso adequado de contas, senhas, sistemas corporativos e armazenamento em nuvem. Considerando a rotina de trabalho, qual conduta está aderente a essas boas práticas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Utilizar um gerenciador de senhas pessoal para centralizar todas as credenciais, anotar a senha mestra em local físico de acesso restrito e permitir o acesso temporário ao cofre de senhas à chefia imediata caso seja necessário realizar tarefas em nome do servidor."
+    },
+    {
+     "letra": "B",
+     "texto": "Usar senhas fortes e diferentes nos sistemas, não compartilhá-las, ativar autenticação em dois fatores quando disponibilizada, bloquear o computador ao se ausentar, usar apenas ferramentas e nuvens homologadas e informar imediatamente à TI qualquer suspeita de incidente."
+    },
+    {
+     "letra": "C",
+     "texto": "Estabelecer uma senha complexa de longa duração que seja reutilizada em sistemas pessoais e corporativos para evitar o esquecimento e configurar o preenchimento automático em navegadores web para agilizar o acesso aos portais administrativos."
+    },
+    {
+     "letra": "D",
+     "texto": "Realizar o armazenamento de documentos institucionais em nuvens corporativas, mas permitir o compartilhamento de pastas com colaboradores externos via links públicos sem necessidade de autenticação, desde que os arquivos não contenham marcações de sigilo."
+    },
+    {
+     "letra": "E",
+     "texto": "Habilitar a autenticação de dois fatores nas contas de rede e manter os códigos de recuperação de acesso armazenados em um arquivo de texto criptografado dentro de uma conta de nuvem pessoal para garantir a recuperação em caso de perda do dispositivo móvel."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "1b5153a07322c77792b09ca8a5219fbd4942d31b1ed62df4455247e62880685a",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A implantação de uma infraestrutura de rede de dados e voz fundamentada no conceito de cabeamento estruturado deve seguir normas técnicas padronizadas para garantir flexibilidade e escalabilidade ao ambiente corporativo. Sobre as características essenciais desse tipo de instalação, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para cada novo computador ou telefone é passado um cabo exclusivo diretamente do switch ou do PABX até o equipamento, sem necessidade de tomadas de telecomunicações nem de patch panel, a fim de reduzir o custo de materiais."
+    },
+    {
+     "letra": "B",
+     "texto": "Os cabos de rede e de energia elétrica são lançados na mesma canaleta e, sempre que possível, no mesmo eletroduto, aproveitando o mesmo espaço físico para simplificar o projeto e reduzir interferências eletromagnéticas."
+    },
+    {
+     "letra": "C",
+     "texto": "Utiliza cabos permanentes em topologia estrela partindo de um ponto de distribuição central (rack/patch panel) até tomadas de telecomunicações nas áreas de trabalho, permitindo o uso flexível dos mesmos pontos para dados ou voz por meio de patch cords na sala de distribuição."
+    },
+    {
+     "letra": "D",
+     "texto": "A instalação é baseada quase exclusivamente em conexões sem fio, com poucos pontos cabeados apenas no CPD, dispensando infraestrutura padronizada de cabos, racks e patch panels nas áreas de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "O projeto é dimensionado para um único tipo de serviço, como apenas telefonia analógica, devendo ser totalmente substituído caso a organização decida migrar para dados ou telefonia IP em outro momento."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "6bc75ef416335035aa639b41f9ff620522c793ddb13b295a5fdd91da7b724b82",
+   "cargos": [
+    "Técnico de Tecnologia da Informação (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A manutenção técnica de impressoras a laser fundamenta-se na preservação de componentes críticos e na eficiência do ciclo de impressão. No que diz respeito às boas práticas de manutenção preventiva e corretiva para esses dispositivos, a estratégia correta consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Utilizar jatos de ar comprimido de alta pressão para remover os resíduos de toner que se acumulam na cavidade interna do equipamento, além de realizar a limpeza do cilindro fotossensível com álcool isopropílico para garantir a aderência do pó na próxima impressão."
+    },
+    {
+     "letra": "B",
+     "texto": "Estabelecer uma rotina de manutenção baseada na agitação vigorosa dos cartuchos de toner a cada 500 páginas impressas, com o intuito de preservar a homogeneidade da mistura e aplicar lubrificantes à base de petróleo nas engrenagens da unidade fusora, prevenindo eventuais ruídos."
+    },
+    {
+     "letra": "C",
+     "texto": "Programar a substituição preventiva dos com Coluna em Branco. (rascunho) ponentes eletrônicos da placa lógica principal com base exclusivamente no tempo de utilização do equipamento, sem considerar falhas ou a qualidade da imagem gerada, visando evitar paradas inesperadas do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "Efetuar a limpeza externa e de componentes de fácil acesso em intervalos definidos, garantir uma ventilação adequada ao redor da impressora, monitorar os contadores de páginas para programar a troca de toner e os kits sugeridos pelo fabricante e, em caso de falhas recorrentes, registrar um chamado e consultar o manual técnico ou a assistência autorizada."
+    },
+    {
+     "letra": "E",
+     "texto": "Efetuar a reinicialização manual dos contadores de vida útil da unidade fusora e dos roletes de tração sempre que o sistema sinalizar alertas de manutenção, buscando prolongar o uso dos componentes até que uma falha física visível na impressão se manifeste."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=M10.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Tecnologia da Informação",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "c4ea4767f7e53f153ab4ba3da93a64183e608c796262823493af7fdf8f16e46e",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": "Leia o texto abaixo: “Sob a Lua, num velho trapiche abandonado, as crianças dormem. Antigamente aqui era o mar. Nas grandes e negras pedras dos alicerces do trapiche as ondas ora se rebentavam fragosas, ora vinham se bater mansamente. A água passava por baixo da ponte sob a qual muitas crianças repousam agora, iluminadas por uma réstia amarela de lua. Desta ponte saíram inúmeros veleiros carregados, alguns eram enormes e pintados de estranhas cores, para a aventura das travessias marítimas. Aqui vinham encher os porões e atracavam nesta ponte de tábuas, hoje comidas. Antigamente diante do trapiche se estendia o mistério do mar-oceano, as noites diante dele eram um verde-escuro, quase negras, daquela cor misteriosa que é a cor do mar à noite”. Jorge Amado, Capitães de Areia.",
+   "enunciado": "No trecho: “[…] Nas grandes e negras pedras dos alicerces do trapiche as ondas ora se rebentavam fragosas, ora vinham se bater mansamente. […]” Assinale a alternativa correta relacionada ao período destacado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Oração coordenada assindética"
+    },
+    {
+     "letra": "B",
+     "texto": "Oração coordenada sindética aditiva"
+    },
+    {
+     "letra": "C",
+     "texto": "Oração coordenada sindética alternativa"
+    },
+    {
+     "letra": "D",
+     "texto": "Oração coordenada sindética conclusiva"
+    },
+    {
+     "letra": "E",
+     "texto": "Oração coordenada sindética explicativa"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "52e702ab126543b4e188ebeeec68a3eebbccb537e821c48ac24715fbab2f2212",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": "Leia o texto abaixo: “Sob a Lua, num velho trapiche abandonado, as crianças dormem. Antigamente aqui era o mar. Nas grandes e negras pedras dos alicerces do trapiche as ondas ora se rebentavam fragosas, ora vinham se bater mansamente. A água passava por baixo da ponte sob a qual muitas crianças repousam agora, iluminadas por uma réstia amarela de lua. Desta ponte saíram inúmeros veleiros carregados, alguns eram enormes e pintados de estranhas cores, para a aventura das travessias marítimas. Aqui vinham encher os porões e atracavam nesta ponte de tábuas, hoje comidas. Antigamente diante do trapiche se estendia o mistério do mar-oceano, as noites diante dele eram um verde-escuro, quase negras, daquela cor misteriosa que é a cor do mar à noite”. Jorge Amado, Capitães de Areia.",
+   "enunciado": "No trecho: “[…] Antigamente diante do trapiche se estendia o mistério do mar-oceano, as noites diante dele eram um verde-escuro, quase negras, daquela cor misteriosa que é a cor do mar à noite. […]” Assinale a alternativa que indica corretamente o plural das palavras em destaque na frase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mar-oceanos • verdes-escuro"
+    },
+    {
+     "letra": "B",
+     "texto": "mar-oceanos • verdes-escuros"
+    },
+    {
+     "letra": "C",
+     "texto": "mares-oceano • verdes-escuro"
+    },
+    {
+     "letra": "D",
+     "texto": "mares-oceanos • verdes-escuro"
+    },
+    {
+     "letra": "E",
+     "texto": "mares-oceanos • verdes-escuros"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "1350f294f05d633fcffdc3af48d0ecc83d30f287aa9840aa627b6f43833acf0a",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as palavras a seguir: Aterrar • Enterrar • Desenterrar Assinale a alternativa correta quanto ao processo de formação dessas palavras.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Derivação sufixal • Parassintética • Derivação prefixal"
+    },
+    {
+     "letra": "B",
+     "texto": "Derivação regressiva • Derivação sufixal • Parassintética"
+    },
+    {
+     "letra": "C",
+     "texto": "Derivação prefixal • Parassintética • Derivação sufixal"
+    },
+    {
+     "letra": "D",
+     "texto": "Parassintética • Derivação prefixal • Parassintética"
+    },
+    {
+     "letra": "E",
+     "texto": "Parassintética • Parassintética • Derivação prefixal"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "6992b3aa25fc29a8d664f9ff9d2ad82684a0e28a4f5812d934c51a725e365bfb",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": "Leia o texto abaixo: “Sob a Lua, num velho trapiche abandonado, as crianças dormem. Antigamente aqui era o mar. Nas grandes e negras pedras dos alicerces do trapiche as ondas ora se rebentavam fragosas, ora vinham se bater mansamente. A água passava por baixo da ponte sob a qual muitas crianças repousam agora, iluminadas por uma réstia amarela de lua. Desta ponte saíram inúmeros veleiros carregados, alguns eram enormes e pintados de estranhas cores, para a aventura das travessias marítimas. Aqui vinham encher os porões e atracavam nesta ponte de tábuas, hoje comidas. Antigamente diante do trapiche se estendia o mistério do mar-oceano, as noites diante dele eram um verde-escuro, quase negras, daquela cor misteriosa que é a cor do mar à noite”. Jorge Amado, Capitães de Areia.",
+   "enunciado": "Complete a frase abaixo: Aquele cartaz dizia que ninguém seria permitida entrada nas salas de reunião, não ser com autorização escrita. Assinale a alternativa que completa correta e sequencialmente as lacunas do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a • a • a"
+    },
+    {
+     "letra": "B",
+     "texto": "a • à • à"
+    },
+    {
+     "letra": "C",
+     "texto": "à • a • a"
+    },
+    {
+     "letra": "D",
+     "texto": "à • a • à"
+    },
+    {
+     "letra": "E",
+     "texto": "à • à • à"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "dd98c0add7d73eed3524c295baef07db613a661d2b9cb37c2823553b5439d8e8",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a única alternativa que pode ter o espaço preenchido corretamente por lhe, de acordo com a norma culta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O pai é a pessoa que mais estima."
+    },
+    {
+     "letra": "B",
+     "texto": "Entenda que ainda quero bem."
+    },
+    {
+     "letra": "C",
+     "texto": "Nunca mais convido para minha festa."
+    },
+    {
+     "letra": "D",
+     "texto": "Acredito que hoje todos deixem viajar."
+    },
+    {
+     "letra": "E",
+     "texto": "Não vi levar as crianças cedo para escola."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 5,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "b981a6d63c21ee30bd35b02c23e707ec16ae6300939e79dc03fda092b39c7fb9",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Antes da implantação de um novo sistema, 10 servidores concluíam 200 processos em 5 dias, trabalhando 4 horas por dia, com produtividade constante. Após a implantação, a produtividade por servidor -hora aumentou em 20% (mantendo-se constante). Quantos servidores são necessários, após a implantação do novo sistema, para concluir 432 processos em 6 dias, trabalhando 6 horas por dia?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "6"
+    },
+    {
+     "letra": "B",
+     "texto": "8"
+    },
+    {
+     "letra": "C",
+     "texto": "9"
+    },
+    {
+     "letra": "D",
+     "texto": "10"
+    },
+    {
+     "letra": "E",
+     "texto": "12"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 6,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "b644cb0745f563877c62cd60b54f5e37ade213deed94645a8223cac78efbaee8",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tempo médio de resposta (em minutos) de um sistema de chamados foi modelado por uma função logarítmica:\n\n T(n) = a·log10(n) + b onde: n é o número de chamados no dia (n ≥ 1) e log10 é o logaritmo na base 10. Sabendo que T(100) = 3 e T(10.000) = 7, qual deve ser o número n para que T(n) = 5?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "100"
+    },
+    {
+     "letra": "B",
+     "texto": "500"
+    },
+    {
+     "letra": "C",
+     "texto": "1.000"
+    },
+    {
+     "letra": "D",
+     "texto": "2.000"
+    },
+    {
+     "letra": "E",
+     "texto": "10.000"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "3fe15438f679e461ae8b13cd334cae645310975ff2fe3101be7f27302ea988c1",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um indicador interno (sem unidade), um setor modelou uma relação algébrica que levou à equação, para x > 0 e x ≠ 2: (x 1) (x 2) 5 (x 2) (x 1) 2 + − + = − + O valor de x é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Maior que 13."
+    },
+    {
+     "letra": "B",
+     "texto": "Maior que 10 e menor que 13."
+    },
+    {
+     "letra": "C",
+     "texto": "Maior que 7 e menor que 10."
+    },
+    {
+     "letra": "D",
+     "texto": "Maior que 4 e menor que 7."
+    },
+    {
+     "letra": "E",
+     "texto": "Maior que zero e menor que 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "3eb609c2a7a6ce898c811d4e321ed5d2ab9eefc962a3c15442e9ebb56230688b",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um setor registrou o número de atendimentos concluídos por dia em uma semana útil (5 dias): seg ter qua qui sex 12 15 15 18 20 Considerando esses dados, assinale a alternativa que apresenta a soma da mediana com a moda.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "27"
+    },
+    {
+     "letra": "B",
+     "texto": "30"
+    },
+    {
+     "letra": "C",
+     "texto": "32"
+    },
+    {
+     "letra": "D",
+     "texto": "35"
+    },
+    {
+     "letra": "E",
+     "texto": "40"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "5da0fe4a8b8959cb6b3961c602d0bb1ee6dd0d0ab8f329a569802d56bb0e24bc",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um setor de tecnologia de uma secretaria estadual está implantando um módulo de simulação financeira. Em parte dos cálculos, o sistema usa a constante π (um número irracional) para rotinas de modelagem, enquanto os valores lançados no orçamento são registrados em reais com duas casas decimais (números racionais). Analise as afirmativas abaixo sobre as propriedades de números racionais e irracionais.\n1. Ao multiplicar um número racional não nulo por π, o resultado é um número irracional.\n2. Existem dois números irracionais x e y tais que x − y é um número racional.\n3. Para quaisquer dois números racionais distintos a e b, com a < b, existem infinitos números irracionais x tais que a < x < b. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "9fce97801c4bce5e80e7ccde0cb8c31ac917575664b969cd526d37b0a3c71b77",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Organização Mundial da Saúde (OMS) desempenha papel fundamental na coordenação global de políticas de saúde pública. Considerando sua atuação, assinale a alternativa que indica corretamente suas principais atribuições.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Coordenar a resposta internacional a emergências sanitárias e estabelecer normas de saúde."
+    },
+    {
+     "letra": "B",
+     "texto": "Financiar exclusivamente sistemas de saúde de países desenvolvidos."
+    },
+    {
+     "letra": "C",
+     "texto": "Regular o comércio internacional de medicamentos entre países."
+    },
+    {
+     "letra": "D",
+     "texto": "Administrar diretamente hospitais em territórios de conflito."
+    },
+    {
+     "letra": "E",
+     "texto": "Determinar políticas econômicas relacionadas ao setor farmacêutico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "fc9b84f7811a0b890d4f2ecb3cd4ca3aaebfc3f05e49ceb93cbed162b5b8bb81",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os deslocamentos forçados de pessoas (refugiados, solicitantes de refúgio e deslocados internos) vêm crescendo nos últimos anos. Assinale a alternativa correta à luz de relatórios recentes da agência da ONU para Refugiados (ACNUR).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A maioria dos refugiados encontra-se em países ricos e industrializados da Europa Ocidental."
+    },
+    {
+     "letra": "B",
+     "texto": "Houve forte redução do número de pessoas refugiadas em relação aos anos anteriores, revertendo a tendência de alta."
+    },
+    {
+     "letra": "C",
+     "texto": "O número de pessoas forçadas a se deslocar no mundo superou a marca de 100 milhões, e a maior parte delas encontra-se em países de baixa e média renda."
+    },
+    {
+     "letra": "D",
+     "texto": "As situações de deslocamento forçado estão restritas a uma única região do planeta, principalmente a Europa."
+    },
+    {
+     "letra": "E",
+     "texto": "Os deslocamentos forçados atuais decorrem exclusivamente de desastres naturais, sem relação com conflitos armados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "e282b40a40a0f590dadab44c4a9f38bd91e6d368a0778344baef2bb671f1ca15",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Urubici possui denominação que reflete sua principal atividade econômica. Assinale a alternativa que indica corretamente a denominação oficial do município.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Terra das Flores"
+    },
+    {
+     "letra": "B",
+     "texto": "Terra das Águas"
+    },
+    {
+     "letra": "C",
+     "texto": "Terra dos Pinhais"
+    },
+    {
+     "letra": "D",
+     "texto": "Terra dos Vinhedos"
+    },
+    {
+     "letra": "E",
+     "texto": "Terra das Hortaliças"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 13,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "a948073a2fba40e7f08f990ba23e5b5aa41d723d44e36dde7f8df482cc1117d9",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O relevo de Santa Catarina é caracterizado por diversidades geográficas significativas. Assinale a alternativa correta sobre as características do relevo catarinense.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Presença de planaltos, serras e planície costeira com variações altitudinais."
+    },
+    {
+     "letra": "B",
+     "texto": "Relevo exclusivamente montanhoso sem áreas de planície."
+    },
+    {
+     "letra": "C",
+     "texto": "Predominância absoluta de áreas de baixada litorânea."
+    },
+    {
+     "letra": "D",
+     "texto": "Terreno uniformemente plano sem variações significativas."
+    },
+    {
+     "letra": "E",
+     "texto": "Relevo composto apenas por formações vulcânicas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "aa0c9b883e023d466c1b5125db006697c015315162ef085eff130e9bc98667ea",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A população de Urubici, segundo dados do Censo 2022, apresenta características demográficas específicas. O contingente populacional atual do município é de aproximadamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "7.200 habitantes."
+    },
+    {
+     "letra": "B",
+     "texto": "8.500 habitantes."
+    },
+    {
+     "letra": "C",
+     "texto": "10.800 habitantes."
+    },
+    {
+     "letra": "D",
+     "texto": "12.500 habitantes."
+    },
+    {
+     "letra": "E",
+     "texto": "15.000 habitantes."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 15,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "24cbba63513bf842187e69c5c48604cc58e629f6d0d4bbabf82af3f6c2efc735",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Morro da Igreja é um dos principais marcos geográficos e turísticos de Urubici. Assinale a alternativa correta sobre esse acidente geográfico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Situa-se no litoral catarinense e é conhecido por suas extensas praias de areia fina."
+    },
+    {
+     "letra": "B",
+     "texto": "Localiza-se no município de Urubici, integra o Parque Nacional de São Joaquim e abriga uma estação meteorológica e instalações da Aeronáutica em uma das maiores altitudes da Região Sul do Brasil."
+    },
+    {
+     "letra": "C",
+     "texto": "Localiza-se na divisa entre Santa Catarina e o Paraná, e constitui o ponto mais baixo do estado."
+    },
+    {
+     "letra": "D",
+     "texto": "É formado exclusivamente por rochas vulcânicas recentes e permanece totalmente inacessível ao público."
+    },
+    {
+     "letra": "E",
+     "texto": "Trata-se de um pequeno morro urbano situado na área central da cidade de Urubici, cercado por edificações residenciais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9c19c2af680d1eedf0866c5ad92c48b52eef885460d981e60dd01b21ffb9b58b",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A localização geográfica de Urubici apresenta características específicas importantes para seu desenvolvimento. Assinale a alternativa correta considerando sua posição geográfica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Situa-se no Vale do Rio Itajaí"
+    },
+    {
+     "letra": "B",
+     "texto": "Localiza-se no Vale do Rio Canoas"
+    },
+    {
+     "letra": "C",
+     "texto": "Encontra-se no Vale do Rio Tubarão"
+    },
+    {
+     "letra": "D",
+     "texto": "Posiciona-se no Vale do Rio Iguaçu"
+    },
+    {
+     "letra": "E",
+     "texto": "Situa-se no Vale do Rio Uruguai"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 17,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "b18f350bff253243b9f5922124a6ca46c439ec9ccf85ad890de1c29feca67d81",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O turismo em Urubici beneficia-se de características geográficas únicas da região. Assinale a alternativa que descreve corretamente um dos principais atrativos naturais do município.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Campos de dunas e vegetação de mangue"
+    },
+    {
+     "letra": "B",
+     "texto": "Cavernas calcárias e formações espeleológicas"
+    },
+    {
+     "letra": "C",
+     "texto": "Grandes lagos navegáveis e balneários lacustres"
+    },
+    {
+     "letra": "D",
+     "texto": "Presença de canyons, vales e pontos culminantes da serra catarinense"
+    },
+    {
+     "letra": "E",
+     "texto": "Extensas praias oceânicas e restingas preservadas"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 18,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "0494fb427416ee1a69c216c41c7e41115bdd7083ad5be9f8e8c8713f25b92fc7",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tecnologia e suas implicações sociais têm ocupado papel central no debate público recente no Brasil. Assinale a alternativa que apresenta corretamente uma questão recorrente nas discussões sobre ambiente digital e sociedade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A disseminação de desinformação e boatos nas redes sociais, incluindo notícias falsas sobre temas, como o Pix e outros serviços financeiros, tem levantado preocupações sobre os impactos da fake news na opinião pública."
+    },
+    {
+     "letra": "B",
+     "texto": "As políticas públicas atuais eliminaram completamente qualquer forma de vigilância ou coleta de dados na internet."
+    },
+    {
+     "letra": "C",
+     "texto": "O debate público considera as redes sociais ferramentas neutras, sem qualquer influência sobre comportamento político ou eleitoral."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso de tecnologias digitais foi abandonado em larga escala, sendo substituído exclusivamente por meios analógicos de comunicação."
+    },
+    {
+     "letra": "E",
+     "texto": "A proibição total do uso de inteligência artificial no país já foi implementada e é consenso entre especialistas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "bd08c5b890826a957acb0bc94ca89cec17ae7f53d0a584462e96a44496e986fa",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)",
+    "Assistente Social (fepese-2025cpurubici)",
+    "Auditor de Tributos (fepese-2025cpurubici)",
+    "Consultor Jurídico (fepese-2025cpurubici)",
+    "Contador (fepese-2025cpurubici)",
+    "Controlador Interno (fepese-2025cpurubici)",
+    "Enfermeiro (fepese-2025cpurubici)",
+    "Enfermeiro de Saúde da Família (ESF) (fepese-2025cpurubici)",
+    "Engenheiro Agrônomo (fepese-2025cpurubici)",
+    "Farmacêutico (fepese-2025cpurubici)",
+    "Fiscal de Obras e Meio Ambiente (fepese-2025cpurubici)",
+    "Fisioterapeuta (fepese-2025cpurubici)",
+    "Odontólogo Cirurgião Dentista PSB (fepese-2025cpurubici)",
+    "Orientador Social (fepese-2025cpurubici)",
+    "Psicólogo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O contexto econômico internacional influenciou as políticas brasileiras em 2024-2025. Considerando as organizações internacionais, assinale a alternativa correta sobre a participação brasileira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Brasil aderiu ao G7 como membro permanente."
+    },
+    {
+     "letra": "B",
+     "texto": "O Brasil renunciou à participação no MERCOSUL."
+    },
+    {
+     "letra": "C",
+     "texto": "O Brasil saiu definitivamente de todas as organizações multilaterais."
+    },
+    {
+     "letra": "D",
+     "texto": "O Brasil assumiu presidência rotativa do BRICS realizando cúpula no Rio de Janeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "O Brasil criou nova organização econômica bilateral com os Estados Unidos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Auditor de Tributos",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Consultor Jurídico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Contador",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S06.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Controlador Interno",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S07.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S08.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Enfermeiro de Saúde da Família (ESF)",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S09.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Engenheiro Agrônomo",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S10.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Farmacêutico",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S11.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fiscal de Obras e Meio Ambiente",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S12.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Fisioterapeuta",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S16.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Odontólogo Cirurgião Dentista PSB",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S17.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Orientador Social",
+     "certame": "fepese-2025cpurubici"
+    },
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S18.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Psicólogo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "f13e9c29a7343ddc7259274609559373d10d390e7ce73edc44cdd4ba5af73af6",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na administração pública municipal, os princípios constitucionais guiam as ações dos servidores. Assinale a alternativa que descreve corretamente o princípio da impessoalidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prioriza decisões baseadas em preferências pessoais."
+    },
+    {
+     "letra": "B",
+     "texto": "Permite tratamento diferenciado por laços familiares."
+    },
+    {
+     "letra": "C",
+     "texto": "Trata as pessoas de forma igual, sem favoritismos."
+    },
+    {
+     "letra": "D",
+     "texto": "Enfatiza benefícios exclusivos para grupos específicos."
+    },
+    {
+     "letra": "E",
+     "texto": "Ignora a igualdade em prol de eficiência rápida."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b751f5a18290bd69380f6c201f2ebf6e49829471093e007d01e0a571f00059db",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A ética no serviço público orienta a conduta dos agentes. Assinale a alternativa que representa corretamente uma prática ética fundamental.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizar interesses pessoais em decisões."
+    },
+    {
+     "letra": "B",
+     "texto": "Ocultar informações para agilizar processos."
+    },
+    {
+     "letra": "C",
+     "texto": "Favorecer fornecedores por relações amigáveis."
+    },
+    {
+     "letra": "D",
+     "texto": "Ignorar normas para alcançar metas rápidas."
+    },
+    {
+     "letra": "E",
+     "texto": "Manter transparência em todas as ações."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "7ce5fc2f7ea39f449e1894fb3318f7e86a16d035c373ef646f53d52626cc0dac",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No planejamento administrativo municipal, o controle é uma função-chave. Assinale a alternativa que descreve corretamente seu papel principal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ignora desvios para manter o fluxo de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "Verifica o cumprimento de metas estabelecidas."
+    },
+    {
+     "letra": "C",
+     "texto": "Substitui o planejamento por ações improvisadas."
+    },
+    {
+     "letra": "D",
+     "texto": "Limita-se a relatórios anuais sem monitoramento."
+    },
+    {
+     "letra": "E",
+     "texto": "Prioriza custos sobre resultados alcançados."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "6996e2d1b5335d007af05cce327636388447de3d7a6af88c725e0f64ccc36458",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A melhoria contínua em processos administrativos visa eficiência. Assinale a alternativa que ilustra corretamente esse conceito.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Avalia e ajusta procedimentos regularmente."
+    },
+    {
+     "letra": "B",
+     "texto": "Mantém processos inalterados por tradição."
+    },
+    {
+     "letra": "C",
+     "texto": "Ignora feedback para evitar mudanças."
+    },
+    {
+     "letra": "D",
+     "texto": "Limita ajustes a casos de crise extrema."
+    },
+    {
+     "letra": "E",
+     "texto": "Prioriza quantidade sobre qualidade de serviços."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "c27a4ce77516834bbf2db9dac199310985f15126abc19fb1be3ecdc0aa2ac808",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O trabalho em equipe no setor público promove colaboração. Assinale a alternativa que destaca corretamente seu principal benefício.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reduz a necessidade de comunicação entre membros."
+    },
+    {
+     "letra": "B",
+     "texto": "Prioriza tarefas individuais sobre metas coletivas."
+    },
+    {
+     "letra": "C",
+     "texto": "Melhora resultados por meio de esforços conjuntos."
+    },
+    {
+     "letra": "D",
+     "texto": "Limita o compartilhamento de responsabilidades."
+    },
+    {
+     "letra": "E",
+     "texto": "Ignora contribuições para focar em hierarquia."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "705ba91f60536b3f6511d9cea31129d3282b999f83b88d1b648a8c25298d09f6",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A comunicação organizacional facilita o fluxo de informações. Assinale a alternativa que descreve corretamente sua importância no atendimento público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Restringe o acesso a dados para segurança excessiva."
+    },
+    {
+     "letra": "B",
+     "texto": "Prioriza mensagens internas sobre demandas externas."
+    },
+    {
+     "letra": "C",
+     "texto": "Limita interações para evitar mal-entendidos."
+    },
+    {
+     "letra": "D",
+     "texto": "Garante clareza e eficiência no serviço prestado."
+    },
+    {
+     "letra": "E",
+     "texto": "Ignora feedback para manter rotinas fixas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "05fc6751f4899654ba9baaba58a5dc136b1dd8103342ba31a15050e72bb2980a",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na administração pública, a fiscalização contratual atua como mecanismo essencial para assegurar a observância dos princípios de legalidade, moralidade e eficiência, integrando-se a processos de controle interno e externo. Considerando as atribuições do fiscal de contrato, que incluem monitoramento contínuo, avaliação de desempenho e possibilidade de aplicação de medidas corretivas, assinale a alternativa que descreve corretamente o papel primordial da fiscalização contratual, distinguindo-o de abordagens meramente burocráticas ou superficiais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dispensar análises aprofundadas em contratos de menor complexidade, priorizando a rapidez nos pagamentos para otimizar o fluxo operacional da administração, desde que haja uma declaração inicial de adequação."
+    },
+    {
+     "letra": "B",
+     "texto": "Enfatizar a supervisão de prazos de entrega em detrimento da avaliação qualitativa dos serviços ou bens, restringindo intervenções a situações de descumprimento evidente, em favor da agilidade administrativa."
+    },
+    {
+     "letra": "C",
+     "texto": "Limitar o escopo a documentos iniciais de contratação e propostas, sem exigência de verificações presenciais ou acompanhamento dinâmico, transferindo ao contratado a responsabilidade pela autoavaliação."
+    },
+    {
+     "letra": "D",
+     "texto": "Tolerar irregularidades secundárias ou isoladas para fomentar relações colaborativas de longo prazo, aplicando critérios de proporcionalidade apenas em casos de danos significativos ao interesse público."
+    },
+    {
+     "letra": "E",
+     "texto": "Verificar o cumprimento integral das cláusulas contratuais, abrangendo qualidade, prazos, conformidade técnica e impactos éticos, com autoridade para recomendar ajustes, sanções ou interrupções, promovendo a responsabilidade do contratado perante os recursos públicos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "8fb7a9444ec4b06250de1493d9ca3acd71cc47c9c575aa017eab5d9fcbaad942",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O controle de bens patrimoniais no município envolve inventário. Assinale a alternativa que explica corretamente sua finalidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ignora atualizações para simplificar processos."
+    },
+    {
+     "letra": "B",
+     "texto": "Prioriza aquisição sobre manutenção de itens."
+    },
+    {
+     "letra": "C",
+     "texto": "Limita o registro a bens de alto valor."
+    },
+    {
+     "letra": "D",
+     "texto": "Registra e protege o patrimônio público existente."
+    },
+    {
+     "letra": "E",
+     "texto": "Substitui o inventário por estimativas anuais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "04c1fb976516f48f90d957e57379d7dd15ece1634a04f8264f11aed9656daa0c",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na administração pública, a segurança da informação, alinhada aos princípios de Confidencialidade, Integridade e Disponibilidade (CID) previstos na LGPD (Lei Geral de Proteção de Dados), é essencial para proteger dados administrativos sensíveis, como cadastros de cidadãos e registros fiscais. Considerando cenários de risco cibernético em ambientes municipais, assinale a alternativa que descreve corretamente uma medida básica e eficaz de proteção, integrando prevenção e manutenção contínua.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Implementa senhas fortes, multifatoriais, combinadas com atualizações regulares de software e auditorias periódicas para mitigar vulnerabilidades conhecidas."
+    },
+    {
+     "letra": "B",
+     "texto": "Facilita o compartilhamento de acessos em plataformas colaborativas, priorizando a agilidade operacional sobre restrições individuais para fomentar o trabalho em equipe."
+    },
+    {
+     "letra": "C",
+     "texto": "Otimiza a velocidade de processos digitais, subordinando verificações de segurança a prazos administrativos, desde que não haja incidentes prévios reportados."
+    },
+    {
+     "letra": "D",
+     "texto": "Concentra proteções exclusivamente em dispositivos pessoais dos servidores, dispensando políticas institucionais para redes compartilhadas ou servidores centrais."
+    },
+    {
+     "letra": "E",
+     "texto": "Omite a realização de backups regulares em prol da redução de custos operacionais, confiando em recuperações manuais em casos de perda de dados críticos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "303dd9da6bc9e24ed3c1324e57cebcc17a4449ed5c2b9e5d85a32e3106e3d19d",
+   "cargos": [
+    "Agente Administrativo (fepese-2025cpurubici)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No âmbito da administração pública municipal, o conceito de melhoria contínua, inspirado em modelos como o ciclo PDCA (Plan-Do-Check-Act) e o Kaizen, busca otimizar processos para maior eficiência e efetividade, integrando avaliação sistemática e ajustes iterativos. Considerando sua aplicação em contextos de gestão de qualidade, assinale a alternativa que ilustra corretamente esse conceito em cenários administrativos complexos, como o monitoramento de serviços públicos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Preserva processos tradicionais com mínimas intervenções, priorizando a estabilidade organizacional e a adesão a normas históricas para evitar riscos associados a inovações desnecessárias."
+    },
+    {
+     "letra": "B",
+     "texto": "Realiza avaliações periódicas e ajustes incrementais nos procedimentos, com base em indicadores de desempenho e feedback contínuo, visando a adaptação proativa a demandas variáveis sem interrupções radicais."
+    },
+    {
+     "letra": "C",
+     "texto": "Desconsidera feedbacks operacionais rotineiros, focando em reestruturações totais apenas quando evidências de ineficiência acumulada indicam a necessidade de uma reengenharia completa."
+    },
+    {
+     "letra": "D",
+     "texto": "Restringe os ajustes a situações de crise emergencial, utilizando análises reativas para correções pontuais, sem ênfase em prevenção ou monitoramento contínuo de métricas."
+    },
+    {
+     "letra": "E",
+     "texto": "Enfatiza a maximização da quantidade de outputs administrativos, subordinando a qualidade e a inovação a metas volumétricas, mesmo que isso implique em repetição de erros sistêmicos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cpurubici.fepese.org.br/?go=download&inline=1&arquivo=S01.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Administrativo",
+     "certame": "fepese-2025cpurubici"
+    }
+   ]
+  }
+ ]
+}

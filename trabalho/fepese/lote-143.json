@@ -1,0 +1,1819 @@
+{
+ "lote": "lote-143",
+ "provas": {
+  "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf": {
+   "cargo": "Analista de Sistemas",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Florianópolis"
+  },
+  "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf": {
+   "cargo": "Assistente Jurídico",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Florianópolis"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "b9b081aa97428df8562038f562f2b1710cabe1e4a78b58b92f6c082f28fd2159",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os fluxogramas são ferramentas gráficas utilizadas para representar algoritmos e processos, facilitando a visualização da sequência de atividades e das decisões envolvidas. Assinale a alternativa correta considerando os conceitos e elementos dos fluxogramas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O losango é o símbolo utilizado para representar operações de entrada e saída de dados."
+    },
+    {
+     "letra": "B",
+     "texto": "O retângulo representa decisões lógicas, nas quais o fluxo pode seguir por caminhos alternativos."
+    },
+    {
+     "letra": "C",
+     "texto": "O uso de fluxogramas elimina a necessidade de algoritmos, pois substitui totalmente a lógica do sistema."
+    },
+    {
+     "letra": "D",
+     "texto": "O fluxograma permite representar a sequência lógica de um processo, utilizando símbolos padronizados para indicar início, processamento, decisão e término."
+    },
+    {
+     "letra": "E",
+     "texto": "Fluxogramas são utilizados apenas na fase de codificação, não sendo aplicáveis à análise ou ao projeto de sistemas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 43,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2a42faea31871bb2f0bcc195806aa46c9614754bbe132d2b47df2ba13fbe8e30",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo representa um processo utilizando o padrão BPMN. Evento Início Atividade 1 Gateway 1 Atividade 2 Atividade 4 Atividade 3 Gateway 2 Atividade 5 Evento fim Observação: a disposição vertical do diagrama deve-se exclusivamente à formatação da prova, não havendo alteração na lógica, sequência ou interpretação do fluxo do processo. Analise as afirmativas abaixo com relação a esse diagrama.\n1. A Atividade 5 será executada 3 vezes;\n2. As Atividades 2, 3 e 4 podem ser executadas em paralelo;\n3. A Atividade 5 será executada somente 1 vez. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "dcc82ca5e600d195a5a886d95f12415bf5d3ef8b48fd8bb37304651a1cc9120a",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da Segurança da Informação, o princípio da integridade visa garantir que as informações não sejam alteradas de forma não autorizada durante o armazenamento ou a transmissão. Uma das técnicas utilizadas para esse fim é a função de resumo criptográfico (hash). Assinale a alternativa correta considerando o uso de funções de resumo criptográfico para garantir a integridade das informações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O valor de hash resultante de uma função de resumo criptográfico permite reconstruir o conteúdo original da informação."
+    },
+    {
+     "letra": "B",
+     "texto": "A integridade de uma mensagem pode ser verificada comparando o hash calculado no envio com o hash recalculado no recebimento da informação."
+    },
+    {
+     "letra": "C",
+     "texto": "A função de resumo criptográfico garante a confidencialidade da informação ao criptografar totalmente o conteúdo original."
+    },
+    {
+     "letra": "D",
+     "texto": "Funções de resumo criptográfico dispensam o uso de assinaturas digitais e certificados digitais em sistemas seguros."
+    },
+    {
+     "letra": "E",
+     "texto": "O uso de funções de resumo criptográfico impede qualquer tipo de ataque, independentemente do algoritmo utilizado."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "2d4b2de90aaa5dc4544c1d68a2a75b19f154d10ac63f490bcf124270cd97640e",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere ao Processamento de Dados e Arquitetura de Sistemas, a integração entre diferentes sistemas governamentais exige padrões de interoperabilidade. Ao avaliar a eficiência e a confiabilidade de uma arquitetura de sistemas, o analista deve considerar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A interoperabilidade depende da adoção de padrões abertos e protocolos de comunicação que permitam a troca de informações entre sistemas heterogêneos de forma íntegra."
+    },
+    {
+     "letra": "B",
+     "texto": "A entrada de dados deve ser validada apenas na saída do sistema, para não sobrecarregar o processamento automático inicial."
+    },
+    {
+     "letra": "C",
+     "texto": "O desempenho de um sistema é medido exclusivamente pela capacidade de armazenamento do banco de dados, ignorando o tempo de resposta das consultas."
+    },
+    {
+     "letra": "D",
+     "texto": "A estruturação de sistemas integrados dispensa a preocupação com a redundância de dados, já que o processamento automático corrige inconsistências de forma autônoma."
+    },
+    {
+     "letra": "E",
+     "texto": "A padronização de informações é um obstáculo à inovação tecnológica e deve ser aplicada apenas em sistemas estratégicos, e não nos operacionais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "cd8e1d01109579ff2200318a8da1a27d048beaa043a9d0f232664110355ebd15",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os requisitos de software descrevem os serviços que o sistema deve fornecer e as restrições sob as quais ele deve operar. Considerando essa classificação, assinale a alternativa correta sobre requisitos funcionais e requisitos não funcionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Requisitos não funcionais são opcionais e não influenciam significativamente a arquitetura ou a qualidade do sistema de software."
+    },
+    {
+     "letra": "B",
+     "texto": "Requisitos funcionais descrevem as restrições de desempenho, segurança e usabilidade do sistema, enquanto os requisitos não funcionais especificam as funcionalidades que o sistema deve executar."
+    },
+    {
+     "letra": "C",
+     "texto": "Requisitos funcionais definem o que o sistema deve fazer, enquanto requisitos não funcionais estabelecem restrições e atributos de qualidade que afetam como o sistema executa suas funções."
+    },
+    {
+     "letra": "D",
+     "texto": "Requisitos funcionais e não funcionais possuem a mesma finalidade e nível de abstração, diferindo apenas na forma como são documentados no projeto."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente os requisitos funcionais devem ser considerados durante a fase de análise, ficando os requisitos não funcionais restritos à fase de implementação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "965ed4568a87efb2cb59f723754d855854f28552d297508f573e82c1c45cf2c6",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a modelagem de dados de um sistema, verificou-se a necessidade de representar relações hierárquicas entre indivíduos da mesma entidade. Para isso, foi adotado o conceito de autorelacionamento no Modelo Entidade Relacionamento (MER). Assinale a alternativa correta considerando os princípios da modelagem conceitual e o uso correto do autorelacionamento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O autorelacionamento ocorre quando duas entidades diferentes se relacionam entre si, sendo obrigatório o uso de uma entidade associativa."
+    },
+    {
+     "letra": "B",
+     "texto": "A utilização do autorelacionamento elimina a necessidade de cardinalidades, uma vez que a entidade relacionada é a mesma."
+    },
+    {
+     "letra": "C",
+     "texto": "Autorelacionamentos são utilizados apenas para representar relacionamentos do tipo muitos para muitos (N:N), não sendo aplicáveis a relacionamentos 1:1 ou 1:N."
+    },
+    {
+     "letra": "D",
+     "texto": "No Modelo Entidade Relacionamento, autorelacionamentos não admitem atributos próprios, pois estes devem ser associados exclusivamente à entidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Em um autorelacionamento, uma entidade se relaciona consigo mesma, assumindo papéis distintos, sendo necessário explicitar esses papéis para evitar ambiguidade na interpretação do modelo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2389d4609b17b36be0e30ec27264b56f0392c6b1e3122ebb0377e906acfc6eb6",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere o diagrama MER (Modelo Entidade Relacionamento) abaixo: Compra Item_Compra ID_Compra PK ID_Item PK ID_Compra FK Data Nome_Produto Quantidade Assinale a alternativa correta considerando o diagrama apresentado e os conceitos de entidade forte e entidade fraca.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O conceito de entidade fraca não se aplica a esse modelo, pois o relacionamento é do tipo 1:N."
+    },
+    {
+     "letra": "B",
+     "texto": "Ambas as entidades são fracas, pois dependem uma da outra para existir no banco de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "COMPRA é uma entidade fraca, pois só pode existir se houver pelo menos um ITEM_COMPRA associado."
+    },
+    {
+     "letra": "D",
+     "texto": "COMPRA é uma entidade forte, enquanto ITEM_ COMPRA é uma entidade fraca, pois sua existência depende obrigatoriamente de uma COMPRA."
+    },
+    {
+     "letra": "E",
+     "texto": "ITEM_COMPRA é uma entidade forte, pois possui chave primária própria e não depende de COMPRA."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "50d6577cc863c34c71c74b8a63a610e7fda32f26def8f31fee370a561fa0681e",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processo de software define um conjunto estruturado de atividades necessárias para desenvolver, entregar e manter um sistema de software, servindo como base para o planejamento, acompanhamento e controle do desenvolvimento. Assinale a alternativa correta considerando os conceitos de processo de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processos de software são aplicáveis exclusivamente a modelos tradicionais, como o cascata, não sendo utilizados em abordagens ágeis."
+    },
+    {
+     "letra": "B",
+     "texto": "Segundo a Engenharia de Software, um processo de software é fixo e imutável, devendo ser seguido da mesma forma para qualquer tipo de projeto."
+    },
+    {
+     "letra": "C",
+     "texto": "Um processo de software descreve apenas as atividades técnicas de programação, não incluindo aspectos como gerenciamento, validação ou manutenção."
+    },
+    {
+     "letra": "D",
+     "texto": "O processo de software elimina a necessidade de adaptação às características do projeto, pois garante qualidade, independentemente do contexto organizacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Atividades como especificação, desenvolvimento, validação e evolução estão presentes, de alguma forma, na maioria dos processos de software."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 50,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "da4542a12b80444fa2d0573a9743c6abd23cc8faf97f43735891905016076b5a",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da Segurança da Informação no setor público, a assinatura digital é amplamente utilizada em processos eletrônicos, documentos oficiais e sistemas de governo digital, sendo regulamentada no Brasil por meio da Infraestrutura de Chaves Públicas Brasileira (ICP Brasil). Assinale a alternativa correta considerando os conceitos de assinatura digital e seus objetivos no setor público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A assinatura digital e a assinatura eletrônica possuem o mesmo valor jurídico e utilizam exatamente os mesmos mecanismos criptográficos."
+    },
+    {
+     "letra": "B",
+     "texto": "A assinatura digital utiliza criptografia assimétrica e certificação digital para garantir autenticidade, integridade, não repúdio e validade jurídica dos documentos no setor público."
+    },
+    {
+     "letra": "C",
+     "texto": "A assinatura digital garante apenas a confidencialidade do documento, impedindo que terceiros tenham acesso ao seu conteúdo."
+    },
+    {
+     "letra": "D",
+     "texto": "No setor público, a assinatura digital é utilizada exclusivamente para proteger documentos sigilosos, não sendo aplicável a processos administrativos comuns."
+    },
+    {
+     "letra": "E",
+     "texto": "A assinatura digital substitui completamente a necessidade de controles de acesso e políticas de segurança da informação nos órgãos públicos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 51,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "dc80b4e335d29c0b48fe953d6b4585acc8b9024d940d28e82b451e6814cb5d1e",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados relacional, a correta definição de chaves e restrições de integridade é fundamental para garantir consistência e confiabilidade das informações armazenadas. Assinale a alternativa correta considerando os conceitos de chave primária, chave estrangeira e integridade referencial.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A chave estrangeira tem a função de identificar unicamente cada registro de uma tabela, não podendo se repetir."
+    },
+    {
+     "letra": "B",
+     "texto": "A chave primária de uma tabela pode assumir valores nulos, desde que esses valores não se repitam entre os registros."
+    },
+    {
+     "letra": "C",
+     "texto": "A integridade referencial é a condição de um conjunto de tabelas em um banco de dados no qual todas as referências de uma tabela para outra são válidas. A integridade referencial garante que os valores de uma chave estrangeira correspondam a valores existentes em uma chave primária ou candidata da tabela referenciada."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma tabela pode possuir várias chaves primárias simultaneamente, desde que representem entidades diferentes."
+    },
+    {
+     "letra": "E",
+     "texto": "A integridade referencial impede qualquer tipo de exclusão ou atualização de registros em tabelas relacionadas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "795f7b2b2af687ffa6f80c0daab6879fe3d47f668fc19bcc445cfc595d2f7a36",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da modelagem de dados relacional, a normalização tem como objetivo reduzir redundâncias e evitar anomalias de inserção, atualização e exclusão. A Primeira Forma Normal (1FN) estabelece requisitos fundamentais para a estrutura das tabelas. Assinale a alternativa correta considerando os princípios da Primeira Forma Normal.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma tabela encontra-se na Primeira Forma Normal quando todos os seus atributos possuem valores atômicos, não repetitivos, e não existem grupos de atributos repetidos."
+    },
+    {
+     "letra": "B",
+     "texto": "A Primeira Forma Normal elimina dependências funcionais parciais entre atributos não chave e a chave primária."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma tabela está na Primeira Forma Normal apenas quando todas as anomalias de atualização forem eliminadas."
+    },
+    {
+     "letra": "D",
+     "texto": "A Primeira Forma Normal permite atributos multivalorados, desde que estes sejam separados por delimitadores, como vírgulas ou ponto e vírgula."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma tabela está na Primeira Forma Normal quando possui pelo menos uma chave primária, independentemente da organização de seus atributos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "ef4bce9466e852235445b838f4cbf4574c69b8bb23ba68ae36e8320718861541",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da interoperabilidade de sistemas, padrões abertos de troca de informações são amplamente utilizados para integrar sistemas desenvolvidos em diferentes plataformas e tecnologias. O XML (eXtensible Markup Language) é um desses padrões frequentemente adotados. Assinale a alternativa correta considerando o uso do XML no contexto da interoperabilidade de sistemas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O XML só pode ser utilizado para interoperabilidade entre sistemas pertencentes a um mesmo órgão ou organização."
+    },
+    {
+     "letra": "B",
+     "texto": "O XML é utilizado exclusivamente para apresentação visual de dados em aplicações web, não sendo adequado para integração entre sistemas."
+    },
+    {
+     "letra": "C",
+     "texto": "A interoperabilidade baseada em XML permite que sistemas compartilhem dados estruturados de forma padronizada, independentemente da linguagem de programação ou do sistema operacional utilizado."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso de XML garante automaticamente a segurança da informação, dispensando a adoção de mecanismos de controle de acesso e criptografia."
+    },
+    {
+     "letra": "E",
+     "texto": "Sistemas que utilizam XML para interoperabilidade não necessitam de acordos semânticos, uma vez que a estrutura do documento é suficiente para garantir o entendimento dos dados."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 54,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "571076bc7b262b1b00de0ac50bad13a737f4d5ea87f02c4a7e1a1a487bcfdc7e",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da Engenharia de Software, a segurança é um requisito que exerce influência direta sobre decisões arquiteturais, especialmente em sistemas que lidam com dados sensíveis ou operações críticas. Assinale a alternativa correta considerando o requisito segurança e sua relação com a arquitetura de software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A segurança é um requisito funcional, pois define diretamente as funcionalidades principais oferecidas pelo sistema aos usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "A segurança de um sistema está relacionada apenas a mecanismos criptográficos, não impactando a organização estrutural da arquitetura."
+    },
+    {
+     "letra": "C",
+     "texto": "O requisito de segurança é tratado exclusivamente na fase de implementação, não sendo necessário considerá-lo durante o projeto arquitetural."
+    },
+    {
+     "letra": "D",
+     "texto": "Arquiteturas altamente distribuídas e com acesso irrestrito entre componentes são as mais adequadas para atender requisitos elevados de segurança."
+    },
+    {
+     "letra": "E",
+     "texto": "A segurança é um requisito não funcional, e quando a segurança é um requisito crítico, recomenda-se uma arquitetura em camadas, na qual os ativos mais sensíveis são protegidos nas camadas internas, com controles rigorosos de acesso e validação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2b90bc89edfd95fac22863a55436d163f95bcc905b77d3dac4774cbd3e4a8b06",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um analista técnico de um órgão público foi incumbido de avaliar a viabilidade de implementação de um novo sistema digital. Após análise detalhada, ele produziu dois documentos distintos: um relatório técnico e um parecer técnico. Assinale a alternativa correta considerando as características desses gêneros de comunicação técnica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O parecer técnico dispensa fundamentação, desde que apresente uma conclusão clara e objetiva."
+    },
+    {
+     "letra": "B",
+     "texto": "Tanto o relatório quanto o parecer técnico têm a mesma finalidade e estrutura, diferenciando -se apenas pelo nível de detalhamento."
+    },
+    {
+     "letra": "C",
+     "texto": "O relatório técnico deve apresentar obrigatoriamente a opinião conclusiva do autor, enquanto o parecer técnico limita-se à exposição objetiva dos dados coletados."
+    },
+    {
+     "letra": "D",
+     "texto": "O parecer técnico é um documento opinativo e conclusivo, fundamentado em análise técnica, enquanto o relatório técnico pode ter caráter descritivo, analítico ou informativo."
+    },
+    {
+     "letra": "E",
+     "texto": "O relatório técnico é sempre mais breve que o parecer, pois se restringe a conclusões, enquanto o parecer exige detalhamento metodológico. O relatório técnico, quando elaborado por especialista, assume automaticamente caráter opinativo equivalente ao parecer técnico."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 56,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "84b85cef9b64374597a39f8044b119674198d19102861ecec991d76f92aa4279",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Brasil, a ABNT (Associação Brasileira de Normas Técnicas) adota normas baseadas em padrões internacionais para orientar a implementação, a gestão e a melhoria contínua da Segurança da Informação nas organizações. Assinale a alternativa correta considerando as normas ABNT NBR ISO/IEC 27001 e ABNT NBR ISO/IEC 27002.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ABNT NBR ISO/IEC 27001 especifica os requisitos para estabelecer, implementar, manter e melhorar continuamente um Sistema de Gestão da Segurança da Informação dentro do contexto da organização."
+    },
+    {
+     "letra": "B",
+     "texto": "A ABNT NBR ISO/IEC 27001 define um conjunto de controles técnicos detalhados que devem ser obrigatoriamente implementados pelas organizações."
+    },
+    {
+     "letra": "C",
+     "texto": "A ABNT NBR ISO/IEC 27002 estabelece os requisitos para certificação de Sistemas de Gestão da Segurança da Informação (SGSI)."
+    },
+    {
+     "letra": "D",
+     "texto": "As normas ABNT de segurança da informação aplicam-se exclusivamente a organizações públicas, não sendo recomendadas para o setor privado."
+    },
+    {
+     "letra": "E",
+     "texto": "As normas ABNT de segurança da informação visam proteger informações confidenciais de ameaças, vulnerabilidades e riscos cibernéticos, tratando apenas de controles tecnológicos, não abrangendo aspectos organizacionais ou humanos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 57,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "c011887e6ca2988bde53cdba347d627abeb7627191646ebd7f67bbd31be2e3a1",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um posto de saúde municipal utiliza um sistema informatizado que registra diariamente o atendimento de pacientes, incluindo dados como identificação do paciente, data e horário da consulta, profissional responsável, procedimentos realizados e medicamentos dispensados. O sistema atualiza automaticamente os registros, gera comprovantes de atendimento e armazena informações detalhadas para posterior consolidação e análise pela gestão da secretaria de saúde. Assinale a alternativa correta considerando o cenário apresentado e a classificação dos sistemas de informação segundo Laudon e Laudon.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Trata-se de um Sistema de Apoio à Decisão (DSS), uma vez que utiliza modelos analíticos para apoiar decisões não estruturadas."
+    },
+    {
+     "letra": "B",
+     "texto": "O sistema caracteriza-se como um Sistema Gerencial (MIS), pois trabalha exclusivamente com dados agregados e relatórios resumidos."
+    },
+    {
+     "letra": "C",
+     "texto": "O sistema descrito é um Sistema de Suporte Executivo (ESS), pois fornece informações estratégicas para definição de políticas públicas de saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "O sistema não pode ser classificado como Sistema de Processamento de Transações (TPS), pois sistemas desse tipo não são utilizados no setor público nem na área da saúde."
+    },
+    {
+     "letra": "E",
+     "texto": "O sistema descrito é um Sistema de Processamento de Transações (TPS em inglês), pois apoia o nível operacional, registra transações rotineiras, utiliza dados detalhados e sustenta decisões estruturadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 58,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "f74462aee6454b4fee4d616ffcad3f1c0f305a3642a487741830b9704a95b8fd",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O desenvolvimento rápido de software, conhecido como desenvolvimento ágil, é caracterizado por práticas que visam a entrega frequente de software funcional, com forte interação entre desenvolvedores e usuários. Analise as afirmativas abaixo com base nas características dos métodos ágeis de desenvolvimento de software.\n1. Nos métodos ágeis, a ausência de uma especificação detalhada inicial implica que os requisitos são voláteis e refinados continuamente, sendo documentados de forma leve e suficientes para orientar o desenvolvimento dos incrementos.\n2. O software é desenvolvido de forma incremental, com a participação de usuários e stakeholders na avaliação de cada incremento e na proposição de mudanças e novos requisitos.\n3. Os métodos ágeis minimizam o uso de ferramentas, pois priorizam exclusivamente a comunicação informal entre os membros da equipe. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 59,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "35c4cc6046fe66f8851e8b98c4e4364946fdd58f81c753553d466a57ee1dd119",
+   "cargos": [
+    "Analista de Sistemas (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ciclo de vida de desenvolvimento de software na Administração Pública, o Analista de Sistemas atua como um facilitador entre as necessidades governamentais e a implementação técnica. Ao elaborar a documentação técnica para orientar a equipe de programadores, é fundamental que o analista:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Utilize uma linguagem estritamente informal e sem padronização, para facilitar a compreensão entre as áreas técnicas e administrativas, independentemente das normas de documentação."
+    },
+    {
+     "letra": "B",
+     "texto": "Elabore manuais de usuário final antes mesmo da definição dos métodos e procedimentos operacionais, visando acelerar a entrega do projeto conforme o cronograma."
+    },
+    {
+     "letra": "C",
+     "texto": "Restrinja a documentação aos pareceres de viabilidade econômica, uma vez que detalhes técnicos sobre integração de sistemas não competem à função de análise e sim apenas à execução."
+    },
+    {
+     "letra": "D",
+     "texto": "Forneça especificações técnicas detalhadas, Coluna em Branco. (rascunho) incluindo diagramas de classes ou de fluxo de dados, para garantir que a codificação esteja alinhada aos requisitos funcionais e às regras de negócio estabelecidas."
+    },
+    {
+     "letra": "E",
+     "texto": "Evite o uso de diagramas e modelos visuais, priorizando apenas comunicações verbais para permitir que os programadores tenham total liberdade criativa sobre a arquitetura do banco de dados."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S02.pdf",
+     "numero": 60,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "ba364a8b12077bb3d6d79a6d6648140cd33f0303ef7bbf6b02f6df5c7d0b7e62",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente matérias que competem privativamente à União legislar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "previdência social • procedimentos em matéria processual • consumo • educação • orçamento"
+    },
+    {
+     "letra": "B",
+     "texto": "direito tributário • desapropriação • direito processual • consumo • propaganda comercial"
+    },
+    {
+     "letra": "C",
+     "texto": "seguridade social • trânsito • desapropriação • direito processual • propaganda comercial"
+    },
+    {
+     "letra": "D",
+     "texto": "seguridade social • responsabilidade por dano ao meio ambiente • registro público • propaganda comercial • sistema de consórcios"
+    },
+    {
+     "letra": "E",
+     "texto": "previdência social • transporte • procedimentos em matéria • responsabilidade por dano ao meio ambiente • propaganda comercial"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "7867798dd6702a3d2153e0a09fa3185870a49aa75d4939bcaafb9ef0b720281f",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os valores sociais do trabalho e da livre iniciativa são princípios que regem a República Federativa do Brasil nas relações internacionais, de modo a demonstrar que o Estado brasileiro buscará a integração econômica e social do seu povo."
+    },
+    {
+     "letra": "B",
+     "texto": "Os três poderes – Legislativo, Executivo e Judiciário – deverão trabalhar em harmonia, ou seja, em colaboração e cooperação, visando assegurar os propósitos do pacto federativo."
+    },
+    {
+     "letra": "C",
+     "texto": "A soberania nacional, princípio fundamental previsto na Constituição Federal, assegura que nenhum poder da federação – Legislativo, Executivo e Judiciário – terá hierarquia ou dependência para com outro."
+    },
+    {
+     "letra": "D",
+     "texto": "O pluralismo político, um dos objetivos da República Federativa do Brasil, consiste em assegurar aos cidadãos a ampla participação popular nas decisões políticas do Estado."
+    },
+    {
+     "letra": "E",
+     "texto": "A dignidade da pessoa humana é o objetivo fundamental que busca a inclusão dos diferentes grupos sociais na comunidade local, assegurando aos cidadãos a liberdade de convicção política, filosófica e religiosa."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "a22960ff78677e0082bfc29aed59522adaa97b389e29ff654b9f0f9719a50135",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A criação, a incorporação, a fusão e o desmembramento de Municípios deverão preencher os seguintes requisitos:\n1. lei complementar estadual para regular o período de criação de municípios.\n2. realização e divulgação de estudos de viabilidade municipal.\n3. edição de lei federal ordinária para instituir a criação, a incorporação, a fusão e o desmembramento.\n4. consulta prévia, mediante plebiscito, à população diretamente interessada. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "d8a47a8e733199008d0b6e8085ee6b60de689f7fb05b451418b2a71bea7e99f3",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A legitimidade ativa no controle de constitucionalidade é taxativa."
+    },
+    {
+     "letra": "B",
+     "texto": "A ação direta de inconstitucionalidade não admite a intervenção de terceiros."
+    },
+    {
+     "letra": "C",
+     "texto": "Medidas provisórias não poderão ser objeto de controle de constitucionalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Dentro do prazo de 2 anos, a decisão de mérito proferida em sede de controle de constitucionalidade poderá ser questionada por meio de ação rescisória."
+    },
+    {
+     "letra": "E",
+     "texto": "Qualquer ato normativo, federal, estadual ou municipal, quando dotado de vigência e eficácia, poderá ser objeto de controle concentrado de constitucionalidade perante o Supremo Tribunal Federal."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 26,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "947c4b11a87ee00dcc5b01f90b25e17d94362407251c9434844de7df81f5026a",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o prazo máximo administrativo no processo de licenciamento ambiental, contado da entrega do estudo ambiental pertinente e das demais informações ou de documentos requeridos na legislação pertinente, de análise para a emissão da Licença Prévia.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "três meses"
+    },
+    {
+     "letra": "B",
+     "texto": "quatro meses"
+    },
+    {
+     "letra": "C",
+     "texto": "seis meses"
+    },
+    {
+     "letra": "D",
+     "texto": "dez meses"
+    },
+    {
+     "letra": "E",
+     "texto": "doze meses"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "9940e71d5a48ed6bd08b25d936bab60a63388ff3bbd906ae876bbf9794f6a884",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A delegação de competência somente poderá ocorrer para algum agente administrativo de hierarquia superior ao delegante."
+    },
+    {
+     "letra": "B",
+     "texto": "A transferência da competência para a execução do ato administrativo ocorre por meio de delegação ou avocação."
+    },
+    {
+     "letra": "C",
+     "texto": "Qualquer agente público poderá avocar a prática de um ato administrativo, desde que os motivos e as finalidades sejam devidamente justificados."
+    },
+    {
+     "letra": "D",
+     "texto": "O ato administrativo não depende de formas próprias, sendo válidos os atos informais que atingiram a finalidade da sua prática, bem como ao interesse público."
+    },
+    {
+     "letra": "E",
+     "texto": "A situação de fato e de direito é o elemento do ato jurídico que cria o motivo para que o agente público pratique determinado ato administrativo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "02e395e3b444c748d66b3ce7314b09fe50da2285c489c02a61e97cb20b41c092",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para manter a integridade dos servidores investigados, o processo administrativo disciplinar deverá correr em sigilo."
+    },
+    {
+     "letra": "B",
+     "texto": "Por se tratar de procedimento inquisitório, o contraditório e a ampla defesa poderão ser mitigados no processo administrativo disciplinar."
+    },
+    {
+     "letra": "C",
+     "texto": "Ao final do processo administrativo disciplinar, em havendo o reconhecimento da falta funcional, o réu será condenado ao pagamentos das despesas do processo."
+    },
+    {
+     "letra": "D",
+     "texto": "O processo administrativo disciplinar poderá ser instaurado de ofício pela autoridade que tomar conhecimento dos fatos a serem apurados."
+    },
+    {
+     "letra": "E",
+     "texto": "A penalidade no processo administrativo disciplinar será aplicada conforme o grau de reprovabilidade da conduta do réu e com base na expertise da autoridade que conduzir os atos do processo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "1fa9ec7c3b2a7c6d4b778116298a1a2b90a4c434fede4fab76546ea89fbdb562",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o vício do ato administrativo praticado com desvio de poder.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "forma"
+    },
+    {
+     "letra": "B",
+     "texto": "objeto"
+    },
+    {
+     "letra": "C",
+     "texto": "motivo"
+    },
+    {
+     "letra": "D",
+     "texto": "finalidade"
+    },
+    {
+     "letra": "E",
+     "texto": "competência"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "9f5d751fa1b9784ccd927e001f0cfbf5be9b74163d0c70821e37566dda0f3285",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para fins de desapropriação, consideram-se casos de utilidade pública:\n1. a exploração ou a conservação dos serviços públicos.\n2. o aproveitamento industrial das minas e das jazidas minerais, das águas e da energia hidráulica.\n3. a proteção do solo e a preservação de cursos e mananciais de água e de reservas florestais.\n4. a construção de casas populares. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "b7587ad6e02a8d4279a730d120dea61909925c31fc2edd1d1ca0d27297a7402c",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Não se admitirá a instituição de servidão ambiental de caráter perpétuo."
+    },
+    {
+     "letra": "B",
+     "texto": "É de vinte anos o prazo máximo para a servidão temporária ambiental."
+    },
+    {
+     "letra": "C",
+     "texto": "A servidão ambiental não se aplica às Áreas de Preservação Permanente e à Reserva Legal mínima exigida."
+    },
+    {
+     "letra": "D",
+     "texto": "A servidão ambiental perderá a sua vigência em caso de alteração da destinação da área decorrente de transmissão, alienação ou retificação dos limites do imóvel."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente terá validade a servidão ambiental constituída por meio de instrumento público firmado perante órgão ambiental competente."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "0d7f178e8c3adfdfa12bc09e43b10ee7dc745121e3e565406929935a2b88be21",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente qual o mecanismo de reconhecimento da aquisição originária do direito real de propriedade sobre unidade imobiliária objeto de Regularização Fundiária Urbana.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ocupação"
+    },
+    {
+     "letra": "B",
+     "texto": "legitimação fundiária"
+    },
+    {
+     "letra": "C",
+     "texto": "demarcação urbanística"
+    },
+    {
+     "letra": "D",
+     "texto": "núcleo urbano informal"
+    },
+    {
+     "letra": "E",
+     "texto": "certidão de regularização fundiária"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "025afca47d5a3853c0bd016420ec0c9c9694fef30e5f50f581d027b934f56e6f",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "São consideradas diretrizes para o licenciamento ambiental:\n1. a participação pública.\n2. a autonomia dos entes federados para determinar as medidas condicionantes.\n3. a realização da avaliação de impactos ambientais segundo procedimentos técnicos que busquem o desenvolvimento sustentável.\n4. o fortalecimento das relações interinstitucionais e dos instrumentos de mediação e conciliação, a fim de garantir segurança jurídica e evitar judicialização de conflitos. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 34,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "5484be312cabc39eeedba0ac0f039010dc9b5e090dc0ba40db48e70579b0b2b1",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O auto de infração ambiental tramitará em sigilo até o resultado final da sua apuração."
+    },
+    {
+     "letra": "B",
+     "texto": "O auto de infração ambiental que apresentar vício sanável poderá ser convalidado de ofício pela autoridade julgadora, mediante despacho saneador, devidamente justificado."
+    },
+    {
+     "letra": "C",
+     "texto": "Os bens apreendidos durante a fiscalização ambiental deverão ficar sob a guarda do órgão ou da entidade responsável pela fiscalização, podendo, por meio de decisão fundamentada, ficar sob a tutela do infrator até o julgamento do processo administrativo."
+    },
+    {
+     "letra": "D",
+     "texto": "Após lavrado auto de infração ambiental, deverá, sob pena de nulidade, ser dada ciência pessoal ao autuado para o exercício do contraditório e a ampla defesa."
+    },
+    {
+     "letra": "E",
+     "texto": "O erro no enquadramento legal da infração implica na ocorrência de vício insanável, devendo a autoridade julgadora, mediante decisão fundamentada, anular de ofício o auto de infração."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 35,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "392bf6563f307598a848e9e527e70006246e1280c1977c19e1d9801c21fa0005",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A boa-fé objetiva, de cunho individual, é aquela que exprime o estado psicológico do contratante, estando, portanto, limitada à conclusão e execução de determinado negócio jurídico."
+    },
+    {
+     "letra": "B",
+     "texto": "É anulável a cláusula que não observar o princípio da função social do contrato."
+    },
+    {
+     "letra": "C",
+     "texto": "O contrato, por se tratar de ato exclusivo entre partes, poderá desconsiderar as regras gerais coletivas."
+    },
+    {
+     "letra": "D",
+     "texto": "O contrato deve representar a vontade das partes, exigindo-se o equilíbrio da relação contratual, seja na sua origem seja durante a sua execução."
+    },
+    {
+     "letra": "E",
+     "texto": "Considera-se absoluto o princípio da força vinculante do contrato, não podendo a parte se insurgir contra os termos do negócio jurídico durante a sua execução."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "159f5e20d4e9177e986a67839feb46026c40bbf9a160a63d5b5dacc3bfc82c4d",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No direito de descoberta, aquele que restituir a coisa achada e devolvê-la, terá direito a uma recompensa em valor não inferior a cinco por cento do seu valor."
+    },
+    {
+     "letra": "B",
+     "texto": "Após diligenciar na busca pelo dono ou legítimo possuidor da coisa perdida, e não logrando êxito em achá-la, poderá o achador guardar a coisa para si."
+    },
+    {
+     "letra": "C",
+     "texto": "O proprietário da coisa perdida sempre terá direito a ser indenizado pelos danos causados pelo achador da coisa perdida."
+    },
+    {
+     "letra": "D",
+     "texto": "A autoridade competente pela guarda da descoberta poderá alienar a coisa alheia perdida somente após cento e oitenta dias de divulgações nos meios oficiais em busca do proprietário ou do legítimo possuidor."
+    },
+    {
+     "letra": "E",
+     "texto": "Após findas as diligenciadas em busca do proprietário ou do legítimo possuidor, a coisa alheia perdida será, obrigatoriamente, destruída pelo município em cuja circunscrição se deparou o objeto perdido."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "99215c0e941ca2cbfae3c478fddb21e441d1d1ac038d08a7e11df29aaa2d8cb2",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O usucapião familiar tem como requisitos:\n1. imóvel urbano ou rural de até duzentos e cinquenta metros quadrados.\n2. exercício, com exclusividade, da posse direta e sem oposição pelo prazo de dois anos.\n3. imóvel com propriedade dividida com ex-cônjuge ou ex-companheiro que abandonou o lar\n4. ser o único imóvel da família. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "0a4cd5fd2f53fa2269a0b369627017bcce3ee0108dcdbf37c0a7aedf5da5afb4",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "São causas de improcedência liminar os pedidos formulados pelas partes que contrariarem:\n1. enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de Justiça.\n2. acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento plenário.\n3. entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência.\n4. enunciado de súmula de tribunal de justiça sobre direito local. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "6cdce4dcc903802f76ce0dd85467cfd2240f3bbd4d77993a720d101f62f69c6b",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Da decisão que indeferir a petição inicial caberá recurso de apelação."
+    },
+    {
+     "letra": "B",
+     "texto": "É facultado ao juiz, no prazo de até quinzes dias, retratar-se da decisão que indeferiu a petição inicial."
+    },
+    {
+     "letra": "C",
+     "texto": "O recurso interposto contra a decisão que indeferiu a petição inicial será, imediatamente, encaminhado ao Tribunal Superior para que analise o cabimento da ação, sendo dispensada a intimação da parte contrária para a formação do contraditório."
+    },
+    {
+     "letra": "D",
+     "texto": "Não interposto recurso contra a decisão que indeferiu a petição inicial, antes de certificar o trânsito em julgado, deverá o juiz dar ciência da decisão à parte contrária."
+    },
+    {
+     "letra": "E",
+     "texto": "O prazo para interposição de recurso contra a decisão que indefere a petição inicial será de cinco dias."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "0d2d6612f94c6ed3e97199338026db43204685f69c64502978eaf8515554b219",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A audiência de conciliação dispensa a presença de advogados."
+    },
+    {
+     "letra": "B",
+     "texto": "A intimação do autor para a audiência será feita na pessoa de seu advogado."
+    },
+    {
+     "letra": "C",
+     "texto": "Após recebida a petição inicial, será obrigatória a realização de audiência de conciliação."
+    },
+    {
+     "letra": "D",
+     "texto": "Por se tratar de ato informal, a parte poderá não comparecer à audiência de conciliação."
+    },
+    {
+     "letra": "E",
+     "texto": "A parte não poderá ser representada na audiência de conciliação, devendo estar presente ao ato."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "3b0ac9bced7919cae7be2e533f1abecfd0a1c49297568f2404faa0f12d1519d1",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Cabe agravo de instrumento contra as decisões interlocutórias que versarem sobre:\n1. tutelas provisórias.\n2. exclusão de litisconsorte.\n3. rejeição da alegação de convenção de arbitragem.\n4. rejeição do pedido de gratuidade da justiça ou acolhimento do pedido de sua revogação. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "a08a5399620bbff9d9395219808807c3cd4b558c5e31ee31f412bce95bbf52e8",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Lei nº 14.133/2021 (Lei de licitações e contratos administrativos), a observância do princípio da segregação de funções busca evitar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Administração adote mecanismos de controle interno durante o processo licitatório."
+    },
+    {
+     "letra": "B",
+     "texto": "o gestor público delegue competências administrativas a outros servidores."
+    },
+    {
+     "letra": "C",
+     "texto": "o mesmo agente público atue simultaneamente em funções do processo de contratação mais suscetíveis a riscos, de modo a reduzir a possibilidade de ocultação de erros e de ocorrência de fraudes na respectiva contratação."
+    },
+    {
+     "letra": "D",
+     "texto": "a autoridade administrativa responsável pela licitação revise decisões anteriormente adotadas por agentes subordinados no curso regular do procedimento licitatório."
+    },
+    {
+     "letra": "E",
+     "texto": "diferentes agentes públicos participem simultaneamente das diversas etapas do processo licitatório, ainda que possuam atribuições administrativas semelhantes no âmbito da Administração."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "55aab306554bccd42d50df11eeabc14f8140a4c98febefbb251bfab65feb5860",
+   "cargos": [
+    "Assistente Jurídico (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No processo licitatório disciplinado pela Lei nº 14.133/2021, o agente de contratação atua:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "exclusivamente como autoridade responsável pela homologação do procedimento licitatório."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas na fase de execução contratual, após a assinatura do instrumento administrativo."
+    },
+    {
+     "letra": "C",
+     "texto": "como responsável pela fiscalização da execução material do objeto contratado."
+    },
+    {
+     "letra": "D",
+     "texto": "exclusivamente como representante da empresa vencedora perante a Administração."
+    },
+    {
+     "letra": "E",
+     "texto": "conduzindo as etapas do certame e praticando os atos necessários ao seu regular desenvolvimento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Assistente Jurídico",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  }
+ ]
+}

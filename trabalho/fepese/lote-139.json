@@ -1,0 +1,1819 @@
+{
+ "lote": "lote-139",
+ "provas": {
+  "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf": {
+   "cargo": "Técnico de Informática",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Florianópolis"
+  },
+  "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf": {
+   "cargo": "Técnico de Prótese Dentária",
+   "ano": 2025,
+   "orgao": "Prefeitura Municipal de Florianópolis"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "bdae0c702b577818f10dae47e09f6b03e63f3c7ee9d41d36c5c9893946ef41b0",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o cenário: Um técnico de informática recebe a tarefa de configurar um servidor Linux para atualização automática de pacotes. Ele deve escolher entre os seguintes comandos no sistema Ubuntu Server: # Opção 1 apt update && apt upgrade -y # Opção 2 apt update && apt dist-upgrade -y # Opção 3 apt update && apt full-upgrade -y Assinale a alternativa correta sobre as diferenças entre esses comandos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os três comandos são equivalentes e produzem exatamente o mesmo resultado em qualquer situação."
+    },
+    {
+     "letra": "B",
+     "texto": "O apt dist-upgrade é exclusivo para atualização da distribuição Linux para uma versão mais nova, como de Ubuntu 22.04 para 24.04."
+    },
+    {
+     "letra": "C",
+     "texto": "O apt full-upgrade é o único comando que atualiza o kernel do sistema operacional."
+    },
+    {
+     "letra": "D",
+     "texto": "O apt update já realiza a instalação das atualizações disponíveis, tornando os demais comandos desnecessários."
+    },
+    {
+     "letra": "E",
+     "texto": "O apt upgrade atualiza pacotes sem remover dependências existentes, enquanto o apt distupgrade e apt full-upgrade podem instalar ou remover pacotes para resolver dependências de forma mais agressiva."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "bff1cecbaa85ae012fb96b763a5989a65d5becdc9dbfdebdbd92ce6699cedf84",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática precisa configurar uma rede sem fio corporativa. Analise as afirmativas abaixo sobre os padrões e segurança de redes Wi-Fi.\n1. O padrão IEEE 802.11ac (Wi-Fi 5) opera exclusivamente na faixa de 5 GHz, oferecendo maiores velocidades em comparação ao 802.11n.\n2. O protocolo WPA3 é considerado mais seguro do que o WPA2, pois utiliza o método de autenticação SAE (Simultaneous Authentication of Equals) em substituição ao PSK.\n3. O SSID (Service Set Identifier) é o nome da rede Wi-Fi; ocultá-lo impede completamente que usuários não autorizados a detectem.\n4. Em redes corporativas, o padrão WPA2/WPA 3-Enterprise utiliza um servidor RADIUS para autenticação individual de usuários, sendo mais seguro do que o modo Personal. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "eaa0d22f2ff1fdf9c58ad75f31fd1153ae2e2f30a94757e352051896fe13109e",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico recebe a tarefa de criar um usuário no sistema Linux com permissões limitadas. Qual comando é utilizado para criar um novo usuário no Linux?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adduser nome_usuario"
+    },
+    {
+     "letra": "B",
+     "texto": "newuser nome_usuario"
+    },
+    {
+     "letra": "C",
+     "texto": "createuser nome_usuario"
+    },
+    {
+     "letra": "D",
+     "texto": "usermod nome_usuario"
+    },
+    {
+     "letra": "E",
+     "texto": "useradd nome_usuario"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "b2f6a1cb620f80806fb3a7baae943db124103d7fb5f0b7ea5d6d96edd28f228c",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico recebe um chamado relatando que um computador não inicializa o sistema operacional e exibe a mensagem: “BOOTMGR is missing. Press Ctrl+Alt+Del to restart”. Analise as afirmativas abaixo sobre esse cenário.\n1. Essa mensagem indica que o gerenciador de inicialização do Windows está corrompido ou ausente na partição de boot.\n2. Uma possível solução é utilizar a mídia de instalação do Windows para acessar as opções de recuperação e executar o reparo de inicialização (Startup Repair).\n3. O comando bootrec /fixmbr pode ser utilizado no ambiente de recuperação para reparar o Master Boot Record.\n4. A única solução possível para esse problema é a formatação completa do sistema e reinstalação do Windows. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "0187ec0f2cb1c1d677ea724a282e865dff48f829bb3bc05d59d58da40b01b9ae",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre o gerenciamento de usuários e permissões em sistemas operacionais.\n1. Um usuário com privilégios administrativos (root/admin) pode acessar e modificar qualquer arquivo do sistema.\n2. As permissões de arquivo no Linux (rwx) são independentes para proprietário, grupo e outros usuários.\n3. A autenticação de um usuário é o processo de verificar a identidade do usuário antes de conceder acesso aos recursos.\n4. A autorização determina quais recursos um usuário autenticado pode acessar e quais operações pode realizar. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "13ba5f5ac72346a4bcebc83c8bed846d3ff0443fb9ff1aa123838156240d9ffd",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) em relação ao suporte técnico.\n( ) O suporte de primeiro nível (N1) é responsável pelo atendimento inicial, triagem e resolução de problemas simples, escalando para níveis superiores, quando necessário.\n( ) O suporte de segundo nível (N2) lida com problemas mais complexos que não foram resolvidos no N1, geralmente envolvendo configurações avançadas de sistemas.\n( ) A documentação de um chamado técnico deve incluir apenas o problema relatado pelo usuário, sem necessidade de registrar as ações tomadas para resolução.\n( ) O suporte remoto elimina completamente a necessidade de suporte presencial em qualquer situação.\n( ) A comunicação clara e acessível com o usuário, evitando jargões técnicos excessivos, é uma boa prática no atendimento de suporte. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • F • V • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "V • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • V • V • F • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "5c477ef30672a6a3c02bebf17e4a9a73a550e817f8daccc3b4f099cb237594c3",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre o protocolo HTTP (HyperText Transfer Protocol) e sua versão segura HTTPS.\n1. O HTTPS utiliza a porta 443 por padrão, enquanto o HTTP utiliza a porta 80.\n2. O HTTPS é obrigatório apenas para transações financeiras, sendo opcional para outros tipos de sites.\n3. O certificado digital utilizado no HTTPS garante que o servidor é legítimo e que a comunicação é criptografada.\n4. O HTTP transmite dados em texto plano, sem criptografia, enquanto o HTTPS utiliza criptografia SSL/TLS para proteger os dados em trânsito. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "ab8cff61bd2f9c08528a23e18217f571c0aadb88674b16a3192757eddc697b50",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre o protocolo DHCP (Dynamic Host Configuration Protocol).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O DHCP é um protocolo que automatiza a configuração de parâmetros de rede, como endereço IP, máscara de sub-rede, gateway padrão e servidores DNS, por meio de concessões temporárias (leases) aos dispositivos clientes."
+    },
+    {
+     "letra": "B",
+     "texto": "O DHCP substitui completamente a necessidade de configuração manual de rede, inclusive em cenários que exigem endereçamento fixo, eliminando a possibilidade de definição estática de IP por parte do administrador."
+    },
+    {
+     "letra": "C",
+     "texto": "O DHCP é restrito a domínios de broadcast em redes locais, sendo tecnicamente inviável sua utilização em ambientes WAN, mesmo com o uso de mecanismos de encaminhamento como agentes de retransmissão (DHCP relay)."
+    },
+    {
+     "letra": "D",
+     "texto": "O DHCP realiza a atribuição de endereços IP de forma estática por padrão, garantindo que um mesmo dispositivo sempre receba o mesmo endereço, independentemente do tempo de conexão ou renovação de concessão."
+    },
+    {
+     "letra": "E",
+     "texto": "O DHCP opera exclusivamente na camada de aplicação e estabelece comunicação direta sem o uso de protocolos de transporte, utilizando mecanismos próprios de entrega confiável de pacotes."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "a478a4b5d187d3f07519997310162cf03b3b1b5ec102369a9a4897a891a09930",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática precisa configurar um firewall para proteger a rede interna da prefeitura. Analise as afirmativas abaixo sobre as funcionalidades de um firewall.\n1. Um firewall de rede monitora e controla o tráfego de dados entre a rede interna e a internet, permitindo conexões não autorizadas.\n2. Um firewall pode ser configurado para permitir ou bloquear tráfego com base em regras definidas (endereço IP, porta, protocolo).\n3. Um firewall pessoal (host-based) protege apenas o computador em que está instalado, enquanto um firewall de rede protege toda a rede.\n4. Um firewall elimina completamente a necessidade de antivírus e outras medidas de segurança. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "6b69108c43ab82ea58a5059fc7f6e9725d40a9bba4cb8e4b5077188aa94c2c80",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) em relação à segurança da informação.\n( ) Um firewall é um dispositivo ou software que monitora e controla o tráfego de rede com base em regras de segurança predefinidas.\n( ) O protocolo HTTPS utiliza criptografia TLS/SSL para proteger a comunicação entre o navegador e o servidor web, garantindo confidencialidade e integridade dos dados.\n( ) Antivírus e antimalware são suficientes, por si sós, para garantir a segurança completa de um sistema de informação.\n( ) A engenharia social é uma técnica de ataque que explora vulnerabilidades técnicas do sistema operacional, sem envolver o fator humano.\n( ) A política de segurança da informação é um documento que estabelece diretrizes, responsabilidades e procedimentos para proteger os ativos de informação de uma organização. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "B",
+     "texto": "F • V • V • V • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • V • V • F • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "V • V • F • F • V"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 35,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "dd80bb7c533d5794fe49ae3a2882d13a544fa1f9867ec35f9754ccf4d640c270",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre o protocolo SSH (Secure Shell) e sua aplicação em administração remota de servidores.\n1. O SSH é menos seguro do que o Telnet, pois transmite dados em texto plano.\n2. O SSH utiliza criptografia de chave pública e privada para estabelecer uma conexão segura entre cliente e servidor.\n3. O SSH opera na porta 22 por padrão e permite a execução de comandos remotamente de forma segura.\n4. A autenticação SSH pode ser realizada por senha ou por par de chaves criptográficas (chave pública/privada). Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "18a0d195481623a941c097a0328cad251750e0531a5900190d1360e820699e57",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática precisa implementar uma política de segurança de dados em uma prefeitura. Analise as afirmativas abaixo sobre os princípios dessa política.\n1. A classificação de dados (público, interno, confidencial, restrito) facilita a definição de controles de acesso apropriados.\n2. O princípio do menor privilégio determina que cada usuário deve ter apenas as permissões mínimas necessárias para realizar suas funções.\n3. A segregação de funções (separation of duties) previne que um único usuário execute operações críticas que poderiam comprometer a integridade dos dados.\n4. Uma política de segurança de dados não necessita ser revisada regularmente, pois as ameaças de segurança não mudam. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "fd9367444ca7fb729cd8055b2ec3367ec00a285a249ef504239d2c3fdd4405e4",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre a responsabilidade ética e legal do técnico de informática no serviço público.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O técnico de informática deve manter o sigilo das informações acessadas durante o exercício de suas funções, mesmo após o término de seu contrato, conforme determinado pela legislação e pelas normas éticas da profissão."
+    },
+    {
+     "letra": "B",
+     "texto": "O técnico de informática pode compartilhar informações confidenciais com colegas de trabalho, desde que seja para fins educacionais."
+    },
+    {
+     "letra": "C",
+     "texto": "A utilização de recursos tecnológicos públicos para fins pessoais é permitida, desde que não cause impacto no desempenho dos sistemas."
+    },
+    {
+     "letra": "D",
+     "texto": "O técnico de informática não possui responsabilidade legal por atos realizados sob ordens de superiores hierárquicos."
+    },
+    {
+     "letra": "E",
+     "texto": "O acesso a dados pessoais de cidadãos é permitido sem restrições, pois o técnico trabalha para o órgão público."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 38,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a80b79825179ee1e58a6521c0ab07ea64b04e4a231853495c9d39ff73aa2e317",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico precisa configurar uma conexão de rede sem fio (Wi-Fi) em um computador. Qual é o padrão de segurança mais moderno e recomendado para redes Wi-Fi?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SSID (Service Set Identifier)"
+    },
+    {
+     "letra": "B",
+     "texto": "WEP (Wired Equivalent Privacy)"
+    },
+    {
+     "letra": "C",
+     "texto": "Open Network (sem criptografia)"
+    },
+    {
+     "letra": "D",
+     "texto": "WPA2 (Wi-Fi Protected Access 2)"
+    },
+    {
+     "letra": "E",
+     "texto": "WPA3 (Wi-Fi Protected Access 3)"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e9be69962d97ddbc0c30d8b56c575f60109c2e2f91312f65c051f032db3abf68",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre as rotinas de manutenção preventiva de equipamentos de informática.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A limpeza periódica de componentes internos, a inspeção de cabos e conectores, bem como a atualização de drivers e firmwares, constituem práticas de manutenção preventiva que visam reduzir a probabilidade de falhas e aumentar a vida útil dos equipamentos."
+    },
+    {
+     "letra": "B",
+     "texto": "A manutenção preventiva caracteriza-se por intervenções realizadas após a identificação de falhas operacionais, com o objetivo de restabelecer o funcionamento normal do equipamento e evitar recorrência de problemas."
+    },
+    {
+     "letra": "C",
+     "texto": "Em ambientes climatizados, a presença de sistemas de ar-condicionado elimina a necessidade de limpeza interna dos equipamentos, uma vez que há controle adequado de partículas e umidade no ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "Atualizações de firmware são classificadas exclusivamente como manutenção corretiva, pois implicam alteração do funcionamento do equipamento apenas quando há falha previamente identificada."
+    },
+    {
+     "letra": "E",
+     "texto": "A execução de rotinas de manutenção preventiva em equipamentos de informática é atribuição exclusiva do fabricante, sendo vedada a intervenção por equipes técnicas internas sem perda de garantia contratual."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "d1461a65992e894167f1c7d9008338137b113baa02ff4a27a5186df8d0089a8f",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Relacione abaixo os conceitos de lógica de programação na Coluna 1 com suas respectivas definições na Coluna 2. Coluna 1 Conceito\n1. Variável\n2. Laço de repetição (Loop)\n3. Função/Procedimento\n4. Estrutura condicional Coluna 2 Definição\n( ) Estrutura que repete um bloco de código enquanto uma condição for verdadeira\n( ) Espaço na memória que armazena um valor que pode ser alterado durante a execução\n( ) Estrutura que avalia uma condição e executa blocos diferentes conforme o resultado\n( ) Bloco de código reutilizável que realiza uma tarefa específica e pode receber parâmetros Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 4 • 3"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 1 • 3 • 4"
+    },
+    {
+     "letra": "C",
+     "texto": "2 • 1 • 4 • 3"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 4 • 1 • 2"
+    },
+    {
+     "letra": "E",
+     "texto": "4 • 3 • 2 • 1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "2028c22adf6745e60c7e15f42b395c3cbc677cbeda18d4c5f81f17a5cb3bd318",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre os softwares corporativos e sistemas de informação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um ERP (Enterprise Resource Planning) é um sistema integrado que centraliza e automatiza processos organizacionais, como vendas, compras, recursos humanos e contabilidade, em uma única plataforma, promovendo consistência e compartilhamento de dados entre os setores."
+    },
+    {
+     "letra": "B",
+     "texto": "Um CRM (Customer Relationship Management) é um sistema voltado prioritariamente ao controle logístico de produtos, abrangendo funções como armazenagem, inventário e rastreamento de mercadorias ao longo da cadeia de suprimentos."
+    },
+    {
+     "letra": "C",
+     "texto": "Softwares corporativos, após sua implantação e estabilização em ambiente de produção, tornam-se autossuficientes, dispensando atividades contínuas de suporte técnico, atualização ou correção de falhas."
+    },
+    {
+     "letra": "D",
+     "texto": "Sistemas de informação corporativos modernos incorporam mecanismos nativos de redundância que tornam desnecessária a realização de rotinas periódicas de backup, uma vez que os dados permanecem integralmente protegidos contra falhas."
+    },
+    {
+     "letra": "E",
+     "texto": "A manutenção de softwares corporativos restringe-se à equipe de desenvolvimento responsável pela sua criação, não envolvendo profissionais de infraestrutura ou suporte técnico na gestão operacional do sistema."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "809e62eced71563f1cbf921c59362b81055b317ce1c6c2a20599e6abf479df7d",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) em relação à infraestrutura de TI.\n( ) Um nobreak (UPS – Uninterruptible Power Supply) fornece energia temporária aos equipamentos em caso de queda de energia elétrica, protegendo contra perda de dados e danos ao hardware.\n( ) O rack é um armário padronizado utilizado para organizar e acomodar equipamentos de rede, servidores e outros dispositivos de TI.\n( ) A manutenção corretiva é sempre mais econômica do que a preventiva, pois só é realizada quando há necessidade.\n( ) O patch panel é um painel de conexões utilizado no cabeamento estruturado para organizar e facilitar a gestão dos cabos de rede.\n( ) A temperatura e a umidade do ambiente não influenciam no desempenho e na vida útil dos equipamentos de informática. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • V • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "c07028ab96e1eb72ca009b656b9913d8e93fbaf4eb48d6a8a9dc5ec2a4f14b21",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de sistemas precisa implementar uma estratégia de redundância e alta disponibilidade para um servidor crítico. Analise as afirmativas abaixo sobre esse cenário.\n1. A implementação de RAID (Redundant Array of Independent Disk) impede que o servidor continue funcionando mesmo com a falha de um ou mais discos.\n2. Um cluster de servidores distribui a carga de trabalho entre múltiplos servidores, aumentando a disponibilidade do serviço.\n3. A replicação de dados em tempo real para um servidor de backup garante que, em caso de falha do servidor principal, os dados não sejam perdidos.\n4. A redundância de energia através de UPS (Uninterruptible Power Supply) protege o servidor contra falhas de energia, permitindo seu funcionamento contínuo. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "f753330ce95ba8cc66a40c1764f453552c10f27bbf6bbdf80e2eb5b0b39dc2fd",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) em relação à legislação, normas e ética profissional.\n( ) A LGPD (Lei nº 13.709/2018) prevê a figura do Encarregado de Proteção de Dados (DPO — Data Protection Officer), responsável por atuar como canal de comunicação entre o controlador, os titulares e a ANPD.\n( ) O Marco Civil da Internet (Lei nº 12.965/2014) estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil, incluindo a neutralidade de rede.\n( ) As normas de higiene, saúde e segurança do trabalho não se aplicam ao ambiente de trabalho do técnico de informática, pois este não realiza atividades de risco físico.\n( ) O sigilo profissional do técnico de informática inclui a obrigação de não divulgar informações confidenciais obtidas no exercício de suas funções, mesmo após o encerramento do vínculo empregatício.\n( ) A responsabilidade civil do servidor público por danos causados a terceiros no exercício de suas funções é sempre pessoal e direta, sem possibilidade de responsabilização do Estado. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • V • F • V • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "6ea73cc273ed4ef066c7242fa5308366f65efbc74cd3f28e234483f06462852d",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico recebe um chamado sobre um computador que está com desempenho muito lento. Ao investigar, identifica que o disco rígido está com 95% de capacidade utilizada. Analise as afirmativas abaixo sobre esse cenário.\n1. A falta de espaço em disco pode causar lentidão no sistema operacional, pois o sistema operacional necessita de espaço livre para operações temporárias.\n2. A desfragmentação do disco rígido em sistemas modernos com SSD é recomendada para melhorar o desempenho.\n3. O arquivo de paginação (pagefile/swap) utiliza espaço em disco quando a memória RAM está cheia, e a falta de espaço em disco afeta seu funcionamento.\n4. A limpeza de arquivos temporários e a remoção de programas desnecessários são ações que liberam espaço em disco e podem melhorar o desempenho. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "d6018ac0440665dd11a966b39949ff672a4d06b05f33b2af9db34539f34856ab",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando a correspondência entre os modelos de referência TCP/IP e OSI, relacione as camadas da Coluna 1 com suas respectivas funções descritas na Coluna 2. Coluna 1 Camadas do modelo TCP/IP\n1. Aplicação\n2. Transporte\n3. Internet\n4. Acesso à Rede Coluna 2 Funções no modelo OSI\n( ) Responsável pelo endereçamento lógico e roteamento de pacotes entre redes distintas\n( ) Provê comunicação fim a fim, com controle de fluxo e confiabilidade opcional\n( ) Realiza a interface com o meio físico, incluindo transmissão de bits e enquadramento de dados\n( ) Oferece serviços de alto nível ao usuário, incluindo protocolos de comunicação entre aplicações Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 • 3 • 4 • 1"
+    },
+    {
+     "letra": "B",
+     "texto": "3 • 2 • 1 • 4"
+    },
+    {
+     "letra": "C",
+     "texto": "3 • 2 • 4 • 1"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 4 • 2 • 1"
+    },
+    {
+     "letra": "E",
+     "texto": "4 • 2 • 3 • 1"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 47,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "9fd5748d279ab23648a8ede083125b7a9a19df00ef2f996f92f7070096ac459d",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática da prefeitura de Florianópolis precisa documentar o processo de configuração de uma nova estação de trabalho. Analise as afirmativas abaixo sobre as boas práticas de documentação nesse contexto.\n1. A documentação deve incluir as versões exatas dos sistemas operacionais e softwares instalados, pois versões diferentes podem ter comportamentos distintos.\n2. O uso de capturas de tela (screenshots) é uma boa prática para ilustrar etapas de configuração em manuais técnicos.\n3. A organização dos arquivos de documentação em uma estrutura lógica de pastas e com nomenclatura padronizada facilita a localização e o acesso às informações.\n4. Uma vez criada, a documentação técnica não precisa ser atualizada, pois as configurações de TI raramente mudam. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "4f1edf7346b7f0f8b326d054cbf0b842fc3e61c09deb59aa97c48aadeef0d87e",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre a Lei Geral de Proteção de Dados (LGPD) e a responsabilidade do técnico de informática.\n1. O técnico de informática tem responsabilidade em implementar medidas técnicas de segurança para proteger dados pessoais contra acessos não autorizados.\n2. A LGPD se aplica apenas a empresas privadas que coletam dados de clientes, não abrangendo órgãos públicos.\n3. O direito ao esquecimento (right to be forgotten) garante que o titular dos dados pode solicitar a exclusão de seus dados pessoais.\n4. A LGPD não impõe sanções administrativas a organizações que descumprem suas disposições. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "4b65fb694e11e7e7f5e79dd0d7a63ee37d167ad3e87e5f09f7dfbf8483425264",
+   "cargos": [
+    "Técnico de Informática (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática precisa realizar o diagnóstico de um problema de hardware em um computador que não inicializa. Considerando boas práticas de troubleshooting, assinale a alternativa que apresenta a sequência correta de etapas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizar a substituição da placa-mãe como primeira medida diagnóstica, considerando que falhas de inicialização estão, na maioria dos casos, associadas a defeitos no chipset ou no circuito de alimentação da placa principal."
+    },
+    {
+     "letra": "B",
+     "texto": "Verificar conexões de energia e integridade dos cabos, testar a fonte de alimentação, inspecionar e testar módulos de memória RAM, avaliar dispositivos de armazenamento e, se necessário, realizar substituição gradual de componentes para isolamento da falha."
+    },
+    {
+     "letra": "C",
+     "texto": "Executar a formatação do disco rígido ou SSD como procedimento inicial, visando eliminar possíveis inconsistências lógicas que impeçam a inicialização do sistema operacional, independentemente da verificação de hardware."
+    },
+    {
+     "letra": "D",
+     "texto": "Classificar o equipamento como irrecuperável após falha de inicialização sem emissão de vídeo, uma vez que a ausência de POST (Power -On Self Test) indica dano irreversível nos componentes críticos."
+    },
+    {
+     "letra": "E",
+     "texto": "Realizar exclusivamente a atualização de BIOS/ UEFI como medida corretiva primária, assumindo que falhas de inicialização decorrem predominantemente de incompatibilidades de firmware."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M08.pdf",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "e3fae3b8725c0b62e4c0e5596078161a5c9a19cc605da425154b17f7cd733b6e",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na etapa de montagem dos dentes artificiais em prótese total, a correta determinação da dimensão vertical de oclusão é fundamental para garantir resultados clínicos satisfatórios. Nesse contexto, o restabelecimento adequado da dimensão vertical de oclusão está relacionado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ao equilíbrio entre função mastigatória, estética facial e conforto muscular."
+    },
+    {
+     "letra": "B",
+     "texto": "Ao aumento da pressão sobre o rebordo alveolar."
+    },
+    {
+     "letra": "C",
+     "texto": "À eliminação dos movimentos excursivos."
+    },
+    {
+     "letra": "D",
+     "texto": "À redução do espaço funcional livre."
+    },
+    {
+     "letra": "E",
+     "texto": "À ausência de guia anterior."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "bed0d1ec442d15a6a602258fcbfba70c3a26ab25862f1006baf65e0c7751209e",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na confecção da prótese total superior, o conhecimento das áreas de suporte, vedamento periférico e estruturas anatômicas limitantes são determinantes para a adequada retenção, estabilidade e preservação dos tecidos de suporte. Assinale a alternativa correta considerando esses aspectos anatômico-funcionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A papila incisiva deve ser totalmente comprimida na moldagem funcional."
+    },
+    {
+     "letra": "B",
+     "texto": "As rugas palatinas representam área de suporte primário devido à sua anatomia irregular, que aumenta o atrito mecânico."
+    },
+    {
+     "letra": "C",
+     "texto": "A área do selado posterior envolve a região do limite entre palato duro e palato mole."
+    },
+    {
+     "letra": "D",
+     "texto": "A rafe palatina mediana é área de suporte primário."
+    },
+    {
+     "letra": "E",
+     "texto": "A tuberosidade não participa da estabilidade protética."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "3c9d72defd1b3a1d78fc8a025bb2de7b91b5b12549e291b7e549e26d023a6787",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao confeccionar uma moldeira individual feita sob medida para um paciente, é fundamental considerar corretamente os limites da área a ser recoberta na mandíbula. Nesse contexto, um dos referenciais anatômicos mais importantes a ser observado é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Linha alveolar superior."
+    },
+    {
+     "letra": "B",
+     "texto": "Linha de Spee."
+    },
+    {
+     "letra": "C",
+     "texto": "Protuberância genial."
+    },
+    {
+     "letra": "D",
+     "texto": "Linha milo-hióidea."
+    },
+    {
+     "letra": "E",
+     "texto": "Margem gengival posterior."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 25,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "62e3af429f57bbcc7e90e1e4d202e21e6b13fc6f27e8f832737b7c9d4c0752dc",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O desenho do arco protético em prótese parcial removível é essencial para garantir estabilidade e conforto ao paciente. Assinale a alternativa correta sobre esse aspecto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O arco protético deve sobrecarregar apenas os dentes remanescentes posteriores."
+    },
+    {
+     "letra": "B",
+     "texto": "O arco deve ser desenhado de modo que se apoie somente em dentes pilares, sem contato com os tecidos moles, para evitar qualquer movimento da prótese."
+    },
+    {
+     "letra": "C",
+     "texto": "O arco deve concentrar a maior parte da carga sobre os dentes remanescentes anteriores, mesmo que sobrecarregue os tecidos posteriores."
+    },
+    {
+     "letra": "D",
+     "texto": "O arco pode ser projetado sem considerar a anatomia do rebordo alveolar, já que apenas os dentes fornecem suporte funcional."
+    },
+    {
+     "letra": "E",
+     "texto": "O desenho do arco deve permitir distribuição uniforme das cargas sobre os dentes remanescentes e os tecidos de suporte."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "c5ffa0a0ce96e7343a0f0ecc4352fcf789e6436fd1ed7668039c960e3a640efd",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na função protética, os grampos são elementos de retenção passiva. Assinale a alternativa correta considerando seu papel funcional em prótese parcial removível.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A função primária dos grampos é limitar a excursão mandibular, evitando movimentos laterais durante a mastigação."
+    },
+    {
+     "letra": "B",
+     "texto": "Os grampos resistem a deslocamentos indesejáveis da prótese durante movimentos mastigatórios e fonéticos."
+    },
+    {
+     "letra": "C",
+     "texto": "Os grampos devem transferir toda a carga mastigatória para os dentes remanescentes, sem distribuir forças para os tecidos de suporte."
+    },
+    {
+     "letra": "D",
+     "texto": "A função dos grampos é impedir qualquer movimento da prótese, mesmo durante funções fisiológicas, como fala e mastigação."
+    },
+    {
+     "letra": "E",
+     "texto": "Os grampos devem ser posicionados de forma a evitar qualquer contato com os tecidos gengivais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "29fa1d24aea89cb77ff0cf602f11e497d45d9dfad02aa638c532ab277a3fd1b8",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O vibrador de gesso é um equipamento essencial no laboratório de prótese dentária, utilizado principalmente para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aumentar a velocidade de endurecimento do gesso sem interferir na sua porosidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Reduzir a viscosidade do gesso para facilitar a inserção em moldes profundos."
+    },
+    {
+     "letra": "C",
+     "texto": "Possibilitar a secagem rápida do gesso por meio de aquecimento controlado."
+    },
+    {
+     "letra": "D",
+     "texto": "Promover a expansão do gesso para melhorar o encaixe das próteses."
+    },
+    {
+     "letra": "E",
+     "texto": "Minimizar a formação de bolhas de ar durante a moldagem ou vazamento de gesso, garantindo maior densidade e adaptação do material."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "b634b79d1ba802b05b5ec24fd39c63001dfd95cf190eda898659e197cd169cab",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O gesso odontológico tipo III, amplamente utilizado na confecção de modelos em prótese dentária, sofre um processo químico de presa quando misturado à água. Assinale a alternativa correta considerando esse processo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O gesso tipo III apresenta reação exotérmica intensa, tornando-o inadequado para uso com moldes de silicone."
+    },
+    {
+     "letra": "B",
+     "texto": "A adição de retardadores acelera a formação de cristais e aumenta a resistência final do modelo."
+    },
+    {
+     "letra": "C",
+     "texto": "O tempo de presa do gesso não sofre influência da temperatura ambiente, mantendo-se constante."
+    },
+    {
+     "letra": "D",
+     "texto": "A transformação do hemihidrato de sulfato de cálcio em di-hidrato de sulfato de cálcio gera cristais entrelaçados, conferindo resistência mecânica ao modelo."
+    },
+    {
+     "letra": "E",
+     "texto": "O processo de presa do gesso tipo III é reversível, permitindo remodelagem do material após a solidificação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "44fb6137b60ffa2b1402be6dfe15704574795a44af2f1de2feb253b8a234e462",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que descreve corretamente o comportamento de ceras utilizadas em escultura diagnóstica no consultório odontológico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mantêm sempre a forma, mesmo após aquecimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Alterações de cor indicam mudanças em sua plasticidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Reagem quimicamente com o gesso, alterando sua consistência."
+    },
+    {
+     "letra": "D",
+     "texto": "São altamente elásticas, voltando sempre à forma original após deformação."
+    },
+    {
+     "letra": "E",
+     "texto": "Ficam maleáveis quando aquecidas e endurecem à temperatura ambiente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "8ccf001905a96a43300f1d165f635ef00b207c28dd8765061806309f31eb8039",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre a demuflagem das próteses totais superior e inferior.\n1. A demuflagem inadequada pode causar lesões em mucosa e rebordos, especialmente quando há reabsorção óssea significativa.\n2. Movimentos bruscos ou tração vertical direta na prótese superior podem causar dor devido ao vácuo formado entre a base protética e a mucosa palatina.\n3. Na prótese total inferior, a retenção está mais relacionada à musculatura periférica e ao equilíbrio funcional do que ao selamento posterior.\n4. A demuflagem inadequada pode provocar ulcerações traumáticas, especialmente em rebordos reabsorvidos.\n5. Na prótese total inferior, a retenção é exclusivamente garantida pelo selamento posterior, independentemente da musculatura periférica e do equilíbrio funcional. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2, 4 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "ba6070cd419f0ec26cf8abb06932ccb14c140276b48721490a6134beac4be3b5",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um paciente de 52 anos comparece à clínica odontológica para planejamento de prótese parcial removível. Ao exame clínico e radiográfico, observa-se ausência dos dentes 36 e 37. Os dentes 35 e 38 estão presentes, delimitando o espaço protético. Não há outras áreas edêntulas no arco. Assinale a alternativa correta considerando a classificação de Kennedy para arcos parcialmente edêntulos neste caso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Classe I de Kennedy."
+    },
+    {
+     "letra": "B",
+     "texto": "Classe II de Kennedy."
+    },
+    {
+     "letra": "C",
+     "texto": "Classe III de Kennedy."
+    },
+    {
+     "letra": "D",
+     "texto": "Classe IV de Kennedy."
+    },
+    {
+     "letra": "E",
+     "texto": "Classe V de Kennedy."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "4ee4e4097fa09e7eb97f65f64d5d8e483ed21c0badb232b0c008c6e253d245f3",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta quanto ao protocolo de descontaminação de moldagens antes do envio ao Técnico em Prótese Dentária, no fluxo de trabalho entre a Clínica Odontológica e o Laboratório de Prótese Dentária, considerando os princípios de biossegurança estabelecidos pela Agência Nacional de Vigilância Sanitária",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A moldagem deve ser encaminhada ao laboratório em recipiente fechado, cabendo ao Técnico em Prótese Dentária realizar a primeira etapa de lavagem e desinfecção química, como medida de controle centralizado de biossegurança."
+    },
+    {
+     "letra": "B",
+     "texto": "A moldagem deve ser submetida à remoção mecânica de detritos sob água corrente, seguida de desinfecção com agente químico de nível intermediário compatível com o material de moldagem, respeitando concentração e tempo de contato preconizados pelo fabricante, antes do acondicionamento em embalagem selada e identificada."
+    },
+    {
+     "letra": "C",
+     "texto": "A imersão prolongada em solução de hipoclorito de sódio a 5% constitui procedimento universal indicado para todos os materiais de moldagem, independentemente de sua composição."
+    },
+    {
+     "letra": "D",
+     "texto": "A fricção com gaze embebida em álcool etílico 70% é método suficiente para descontaminação de moldagens elastoméricas, dispensando controle do tempo de contato."
+    },
+    {
+     "letra": "E",
+     "texto": "A desinfecção de moldagens é procedimento facultativo quando o paciente apresenta anamnese negativa para doenças infectocontagiosas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "bfb61bb0d1a38999c757773655bbf04a3c378fb00b2c87b8740806ce185edc04",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os attachments (dispositivos de retenção extracoronários ou intracoronários) são utilizados principalmente para substituir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o grampo convencional, proporcionando retenção com melhor resultado estético."
+    },
+    {
+     "letra": "B",
+     "texto": "a base acrílica da prótese, responsável pelo suporte dos dentes artificiais."
+    },
+    {
+     "letra": "C",
+     "texto": "o conector maior, que une os diferentes segmentos da estrutura metálica."
+    },
+    {
+     "letra": "D",
+     "texto": "o conector menor, que faz a ligação entre o conector maior e os demais componentes."
+    },
+    {
+     "letra": "E",
+     "texto": "a sela protética, área que recobre o rebordo alveolar edêntulo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "6dc4ed5e607ec11165f47a37913200309c3ac82ef016649e976eec38554b3053",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as normas vigentes da Agência Nacional de Vigilância Sanitária relativas ao gerenciamento de Resíduos de Serviços de Saúde (RSS), e considerando que o Laboratório de Prótese Dentária manipula dispositivos oriundos do atendimento clínico, assinale a alternativa que está em conformidade com as exigências técnicas e legais aplicáveis.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A responsabilidade pelo gerenciamento dos resíduos gerados no Laboratório de Prótese Dentária restringe-se à etapa de acondicionamento interno, sendo o transporte externo e a destinação final atribuições exclusivas do serviço clínico remetente do material."
+    },
+    {
+     "letra": "B",
+     "texto": "A elaboração do Plano de Gerenciamento de Resíduos de Serviços de Saúde pode ser substituída por protocolos operacionais internos simplificados, desde que o estabelecimento possua contrato formal com empresa licenciada para coleta e tratamento de resíduos."
+    },
+    {
+     "letra": "C",
+     "texto": "Materiais perfurocortantes, como lâminas, fios metálicos e fragmentos contaminados, devem ser descartados imediatamente após o uso, em recipientes rígidos, resistentes à perfuração e devidamente identificados, conforme previsto no Plano de Gerenciamento de Resíduos de Serviços de Saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "Resíduos contendo vestígios de sangue seco podem ser classificados como resíduos comuns, desde que acondicionados em embalagem plástica dupla e mantidos separados de resíduos orgânicos."
+    },
+    {
+     "letra": "E",
+     "texto": "A segregação dos resíduos pode ser realizada após a sua geração, desde que realizada em área específica ao final do expediente, com supervisão técnica."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "b61960d612c3d80cb39ed8386de6b6c4db8bd2793650eb021c7c54cfcaede8c8",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No processo de manipulação da resina acrílica para próteses odontológicas, existe um momento em que a mistura polimérica perde a pegajosidade, passa a fluir de maneira homogênea e permite o manuseio sem aderência, sendo esse estágio denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fase de escoamento."
+    },
+    {
+     "letra": "B",
+     "texto": "Fase sólida."
+    },
+    {
+     "letra": "C",
+     "texto": "Fase resiliente."
+    },
+    {
+     "letra": "D",
+     "texto": "Fase de ligação."
+    },
+    {
+     "letra": "E",
+     "texto": "Fase plástica."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "15cd97c2e37b26266d64728fb1bbda1287ad9c153b01369173b80f0345c74b69",
+   "cargos": [
+    "Técnico de Prótese Dentária (fepese-2025cppmf)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O preparo adequado do gesso para confecção de modelos de trabalho envolve técnicas específicas de mistura e adensamento. Assinale a alternativa correta sobre essas técnicas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A adição de água extra após o início da presa aumenta resistência final e melhora a superfície do modelo."
+    },
+    {
+     "letra": "B",
+     "texto": "A temperatura ambiente não exerce influência sobre o tempo de presa ou a estabilidade dimensional do gesso."
+    },
+    {
+     "letra": "C",
+     "texto": "A homogeneização prolongada da massa diminui o tempo de presa e produz modelos com resistência superior à especificação do fabricante."
+    },
+    {
+     "letra": "D",
+     "texto": "A adição gradual do pó à água, associada à mistura controlada e vigorosa, reduz a formação de bolhas e assegura homogeneidade da massa."
+    },
+    {
+     "letra": "E",
+     "texto": "A incorporação de grandes volumes de pó de uma única vez aumenta uniformemente a resistência mecânica e acelera o tempo de presa."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cppmf.fepese.org.br/?go=download&inline=1&arquivo=M09.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Prótese Dentária",
+     "certame": "fepese-2025cppmf"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1833 @@
+{
+ "lote": "lote-185",
+ "provas": {
+  "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf": {
+   "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+   "ano": 2025,
+   "orgao": "Companhia Integrada de Desenvolvimento Agrícola de Santa Catarina"
+  },
+  "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf": {
+   "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+   "ano": 2025,
+   "orgao": "Companhia Integrada de Desenvolvimento Agrícola de Santa Catarina"
+  },
+  "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf": {
+   "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+   "ano": 2025,
+   "orgao": "Companhia Integrada de Desenvolvimento Agrícola de Santa Catarina"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "ae86e52576097349846faf4dc2757b76e966c3d09fc11c2dc810d273347b7bea",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre controle de concorrência em bancos de dados.\n1. O bloqueio (locking) é um mecanismo utilizado para impedir que múltiplas transações acessem o mesmo dado simultaneamente de forma conflitante.\n2. O controle de concorrência otimista assume que conflitos são raros e verifica a ocorrência de conflitos apenas no momento do commit da transação.\n3. O nível de isolamento SERIALIZABLE é o mais restritivo e garante que o resultado da execução concorrente de transações seja o mesmo de alguma execução serial. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "87db005169fc856f7cb33532883bf1f3f5d6105061dc85bc805abc63ab95d81d",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre segurança de dados em bancos de dados.\n( ) A autenticação é o processo de verificar a identidade de um usuário que tenta se conectar ao banco de dados.\n( ) O controle de concorrência tem como objetivo principal impedir acessos não autorizados aos dados armazenados no banco de dados.\n( ) A autorização é o processo somente de negar permissões a um usuário autenticado para executar determinadas ações em objetos do banco de dados.\n( ) A criptografia de dados em repouso (at rest) protege os arquivos de dados armazenados no disco contra acesso não autorizado. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • V • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • V"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "d9e6f50e23ccec497d50a2cbfe1ce8240a3dcbc33dfc506ab8b4f3a818725b6a",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A alta disponibilidade de bancos de dados pode ser alcançada através de técnicas de clusterização e replicação. Qual a principal diferença entre clusterização e replicação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A clusterização envolve múltiplos servidores trabalhando juntos como um único sistema (geralmente com armazenamento compartilhado), enquanto a replicação envolve a cópia de dados de um servidor para outro."
+    },
+    {
+     "letra": "B",
+     "texto": "A clusterização é empregada exclusivamente para balanceamento de carga de operações de leitura, enquanto a replicação é utilizada apenas para failover automático, não sendo aplicável a cenários de escalabilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "A clusterização exige que todos os servidores estejam obrigatoriamente no mesmo data center físico, ao passo que a replicação permite apenas a comunicação entre ambientes geograficamente distribuídos."
+    },
+    {
+     "letra": "D",
+     "texto": "A clusterização constitui uma tecnologia exclusiva de determinados bancos de dados, como o Microsoft SQL Server, enquanto a replicação é restrita a soluções específicas, como o PostgreSQL."
+    },
+    {
+     "letra": "E",
+     "texto": "A clusterização não permite a execução de consultas simultâneas em múltiplos nós, enquanto a replicação possibilita esse tipo de execução de forma nativa."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e5b4933133d597dce35a7c8cf83d5ba6575697277ba45b1ef0b2d902b66644a7",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Padrões de Projeto (Design Patterns) são soluções reutilizáveis para problemas comuns no design de software. O padrão “Singleton” pertence a qual categoria de padrões de projeto?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Arquitetural, pois define a estrutura fundamental de todo o sistema de software."
+    },
+    {
+     "letra": "B",
+     "texto": "de Concorrência, pois lida com os desafios de programação em ambientes multithread."
+    },
+    {
+     "letra": "C",
+     "texto": "Criacional, pois garante que uma classe tenha apenas uma instância e fornece um ponto de acesso global a ela."
+    },
+    {
+     "letra": "D",
+     "texto": "Estrutural, pois se concentra em como as classes e objetos são compostos para formar estruturas maiores."
+    },
+    {
+     "letra": "E",
+     "texto": "Comportamental, pois se preocupa com algoritmos e a atribuição de responsabilidades entre os objetos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "cc602e2694a4b23c95c48635a3d52600c272dd25f5d8f3f08fd7717051926df2",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um Data Warehouse é um componente central em uma arquitetura de Business Intelligence. Qual é a principal característica que diferencia um Data Warehouse de um banco de dados transacional (OLTP)?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um Data Warehouse armazena exclusivamente dados em tempo real, sendo alimentado continuamente pelos sistemas operacionais, enquanto um banco de dados OLTP mantém apenas dados históricos consolidados."
+    },
+    {
+     "letra": "B",
+     "texto": "Um Data Warehouse utiliza modelos de dados desnormalizados, como o esquema em estrela, enquanto um banco de dados OLTP utiliza sempre um modelo totalmente normalizado, independentemente do tipo de aplicação."
+    },
+    {
+     "letra": "C",
+     "texto": "Um Data Warehouse dispensa a definição formal de schema, permitindo o armazenamento de dados não estruturados de forma livre, ao passo que um banco de dados OLTP exige esquemas rigidamente definidos."
+    },
+    {
+     "letra": "D",
+     "texto": "Um Data Warehouse é otimizado para consultas analíticas complexas e leitura de grandes volumes de dados, enquanto um banco de dados OLTP é otimizado para um grande número de transações curtas de escrita e leitura."
+    },
+    {
+     "letra": "E",
+     "texto": "Um Data Warehouse é atualizado de forma constante e transacional pelos sistemas operacionais, enquanto um banco de dados OLTP é carregado apenas por meio de processos em lote (batch)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "dce5dfb2850b1d69af64245537f7f24b30607bf9b4d42f7e3f9e99e4a2bad133",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O aprendizado de máquina (Machine Learning) é um campo da inteligência artificial que permite que os sistemas aprendam com os dados. Qual é o objetivo principal de um modelo de aprendizado de máquina?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Identificar padrões nos dados de treinamento para fazer previsões ou tomar decisões sobre novos dados não vistos."
+    },
+    {
+     "letra": "B",
+     "texto": "Armazenar e recuperar grandes volumes de dados de forma eficiente e segura."
+    },
+    {
+     "letra": "C",
+     "texto": "Visualizar dados de forma interativa através de gráficos e dashboards."
+    },
+    {
+     "letra": "D",
+     "texto": "Executar uma sequência de regras de negócio predefinidas para automatizar um processo."
+    },
+    {
+     "letra": "E",
+     "texto": "Transmitir dados em tempo real entre diferentes sistemas com baixa latência."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 45,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "ea12cc918d46052628703d949376026ee390d794b75e618062a1a2524ab312b6",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre Cubos OLAP (Online Analytical Processing).\n1. Um Cubo OLAP é uma estrutura de dados multidimensional que permite a análise rápida de dados a partir de diferentes perspectivas.\n2. As dimensões de um cubo representam as entidades de negócio pelas quais os dados podem ser analisados (ex.: Tempo, Produto, Geografia).\n3. As medidas de um cubo são os valores numéricos que podem ser agregados (ex.: Vendas, Quantidade, Custo). Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 46,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d9afed8fc77f9c712483639adc82ebcaa069b671032927bb60eb6a14edf8eb6d",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os algoritmos de aprendizado de máquina são frequentemente categorizados em supervisionados e não supervisionados. Qual é a principal característica do aprendizado supervisionado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O algoritmo aprende a partir de um conjunto de dados não rotulados, tentando encontrar estruturas ou padrões ocultos nos próprios dados."
+    },
+    {
+     "letra": "B",
+     "texto": "O algoritmo aprende a partir de um conjunto de dados de treinamento que contém exemplos de entrada e as saídas corretas correspondentes (rótulos)."
+    },
+    {
+     "letra": "C",
+     "texto": "O algoritmo aprende por meio de tentativa e erro, recebendo recompensas ou punições por suas ações em um ambiente (aprendizado por reforço)."
+    },
+    {
+     "letra": "D",
+     "texto": "O algoritmo é utilizado exclusivamente para agrupar dados em clusters com base em sua similaridade."
+    },
+    {
+     "letra": "E",
+     "texto": "O algoritmo não requer uma fase de treinamento e faz previsões com base em regras predefinidas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "30689d367c859b11d8588383a28e7877136525fb01362ac1f1cf88371bb6620e",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)",
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O ciclo de vida do software descreve as fases pelas quais um sistema de software passa, desde a sua concepção até a sua descontinuação. Qual modelo de ciclo de vida é caracterizado por uma abordagem sequencial e linear, onde cada fase deve ser concluída antes que a próxima comece?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelo em V (V-Model)."
+    },
+    {
+     "letra": "B",
+     "texto": "Modelo Ágil (Agile Model)."
+    },
+    {
+     "letra": "C",
+     "texto": "Modelo Espiral (Spiral Model)."
+    },
+    {
+     "letra": "D",
+     "texto": "Modelo em Cascata (Waterfall Model)."
+    },
+    {
+     "letra": "E",
+     "texto": "Modelo Incremental (Incremental Model)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    },
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "86b692baadd3347882208cc3a55381241bcb8b083294a89e7c6eb403e5c49781",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Relacione a Coluna 1 com a Coluna 2 e assinale a alternativa que apresenta a sequência numérica correta. Coluna 1 Ferramentas\n1. Apache Spark\n2. Apache Kafka\n3. Power BI Coluna 2 Descrição\n( ) é um framework de computação distribuída de alta velocidade para processamento de Big Data.\n( ) é uma plataforma de streaming de eventos distribuída, utilizada para construir pipelines de dados em tempo real.\n( ) é uma ferramenta de Business Intelligence da Microsoft para visualização de dados e criação de dashboards interativos. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 3"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 1 • 3"
+    },
+    {
+     "letra": "C",
+     "texto": "2 • 3 • 1"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 1 • 2"
+    },
+    {
+     "letra": "E",
+     "texto": "3 • 2 • 1"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "205aa7f8921d3342273d97d2c39a65a954d644926d28bac221f27997ef1eb894",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Banco de Dados (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em arquiteturas de microsserviços, a comunicação assíncrona é frequentemente utilizada. Um Message Broker (intermediário de mensagens) é um componente central nesse tipo de arquitetura. Qual é a principal função de um Message Broker como o RabbitMQ?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Armazenar a configuração centralizada para todos os microsserviços."
+    },
+    {
+     "letra": "B",
+     "texto": "Expor um ponto de acesso único (API Gateway) para todos os microsserviços."
+    },
+    {
+     "letra": "C",
+     "texto": "Descobrir a localização de instâncias de serviços em um ambiente dinâmico (Service Discovery)."
+    },
+    {
+     "letra": "D",
+     "texto": "Receber mensagens de um serviço (produtor), armazená-las em filas e entregá-las a um ou mais serviços (consumidores) de forma confiável."
+    },
+    {
+     "letra": "E",
+     "texto": "Controlar o fluxo de requisições entre os serviços, implementando políticas de segurança e cache."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S03.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Banco de Dados",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "08fead5ae805463a3d1b2be4d078ea90286eb81f8170cb47049ad1778ae7333e",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre o Active Directory Domain Services do Microsoft Windows Server 2025.\n1. Implementa segurança Zero Trust de forma nativa com o dMSA (contas de serviço gerenciadas e delegadas).\n2. Implementa páginas de banco de dados de 64 k, no lugar do formato tradicional de 32 k, o que possibilita o armazenamento de objetos maiores e atributos mais complexos.\n3. Permite aplicar atualizações de segurança via patches sem necessidade de reiniciar o serviço ou servidor, ou seja, suporta “hotpatching” on-premises. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "4996602fcc2c23d963d36dee869d6e1d7bf7606a94b31177237d6ec3eb4fc61e",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual a palavra-chave de instrução em um Dockerfile responsável por definir a pasta de trabalho ou diretório no container?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "WORKDIR"
+    },
+    {
+     "letra": "B",
+     "texto": "FROM"
+    },
+    {
+     "letra": "C",
+     "texto": "CD"
+    },
+    {
+     "letra": "D",
+     "texto": "SETDIR"
+    },
+    {
+     "letra": "E",
+     "texto": "RUNFROM"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "fb6061a8a02ff0e4d99450b9987264fdaa3b7a7a6b61421ffec6210d12422d70",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação à autenticação Kerberos no Windows Server.\n1. Com autenticação Kerberos em um domínio ou em uma floresta, o Kerberos gerencia as credenciais em todo o domínio ou toda a floresta sempre que há requisições de acesso a recursos, após o logon inicial no domínio.\n2. É possível utilizar a autenticação Kerberos no Windows Server com outras redes em que o protocolo é utilizado para autenticação, uma vez que a implementação da Microsoft é baseada em especificações padrão IETF, permitindo a interoperabilidade.\n3. A autenticação Kerberos foi projetada para um ambiente de rede no qual supõe-se que os servidores sejam genuínos, ao contrário da implementação NTLM, e é isso que torna a autenticação Kerberos mais segura. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "1092325438b4aa44750e1d216cac3d53eeb2415e3978305600412befd77c8c27",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente qual binário ou comando da distribuição Rocky Linux implementa a sincronização (mirroring) de arquivos e pastas entre computadores distintos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rsyncd"
+    },
+    {
+     "letra": "B",
+     "texto": "mirrord"
+    },
+    {
+     "letra": "C",
+     "texto": "lmirrord"
+    },
+    {
+     "letra": "D",
+     "texto": "msyncd"
+    },
+    {
+     "letra": "E",
+     "texto": "lsyncd"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "c039baf63e09e9baddf329d31b0f9b1476ad85f74a4731cff99ccab3fcfae358",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o gerenciador de pacotes principal em distribuições Linux Rocky Linux.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "yay"
+    },
+    {
+     "letra": "B",
+     "texto": "apt"
+    },
+    {
+     "letra": "C",
+     "texto": "dnf"
+    },
+    {
+     "letra": "D",
+     "texto": "yum"
+    },
+    {
+     "letra": "E",
+     "texto": "pacman"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "4f7265bfd73c9aa48e3c611a3c2a4e3531e477593ce4fdc2543cac2aee6b637c",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quantos processadores lógicos ou virtuais a edição Data Center Azure do Microsoft Hyper-V 2025 suporta?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Até 64"
+    },
+    {
+     "letra": "B",
+     "texto": "Até 512"
+    },
+    {
+     "letra": "C",
+     "texto": "Até 1.024"
+    },
+    {
+     "letra": "D",
+     "texto": "Até 2.048"
+    },
+    {
+     "letra": "E",
+     "texto": "Até 4.096"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "600fbbe96252d484e1a4c3388ae67b39e58dd6b8de397fa1c15b54abe5999550",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quais são os tipos de vSwitch do Hypervisor Microsoft Hyper-V 2025?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "LAN • WAN • local"
+    },
+    {
+     "letra": "B",
+     "texto": "local • externo • global"
+    },
+    {
+     "letra": "C",
+     "texto": "privado • público • global"
+    },
+    {
+     "letra": "D",
+     "texto": "camada 2 • camada 3 • bridge"
+    },
+    {
+     "letra": "E",
+     "texto": "interno • externo • privado"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "7e107908b1ebf4a32ac48cc2a235a1c967a197a5c7fee8f7f85ad29e0ccf31b7",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual funcionalidade, tecnologia ou característica do Windows que, quando disponível, busca garantir consistência de dados em backups online, isto é, permite que aplicações interajam com o Windows de modo a pausar operações de E/S, persistir dados em disco e garantir que transações sejam completadas ao realizar backups, sem interromper as aplicações ou serviços?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "VPS – MS Volume Persistent Copy Service"
+    },
+    {
+     "letra": "B",
+     "texto": "VSC – MS Volume Secure Copy Service"
+    },
+    {
+     "letra": "C",
+     "texto": "VSS – MS Volume Shadow Copy Service"
+    },
+    {
+     "letra": "D",
+     "texto": "SVB – MS Secure Volume Backup Service"
+    },
+    {
+     "letra": "E",
+     "texto": "SRW – MS Secure Requestor Writer Volume Services"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "ea520d2fbbd801976ce878e519a840e43caab467911337cd96ecf5e066d21bda",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual o comando do Windows PowerShell é equivalente ao comando do Windows ipconfig /all?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Get-IPAddressAll"
+    },
+    {
+     "letra": "B",
+     "texto": "Get-NetIPAddress"
+    },
+    {
+     "letra": "C",
+     "texto": "Get-NetIPAddressAll"
+    },
+    {
+     "letra": "D",
+     "texto": "Get-IPAddressDetails"
+    },
+    {
+     "letra": "E",
+     "texto": "Get-NetIPConfiguration"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "82c165e4345755215d2a7ac834ce8a6d60e6c1f2af2d0ec440a46341ff8e00f1",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um controlador de domínio do Windows Server com o módulo do Active Directory para PowerShell instalado, qual comando PowerShell é válido para habilitar uma conta de usuário de Active Directory?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enable-ADAccount"
+    },
+    {
+     "letra": "B",
+     "texto": "Enable-ADUser"
+    },
+    {
+     "letra": "C",
+     "texto": "Enable-User"
+    },
+    {
+     "letra": "D",
+     "texto": "Enable-AuthUser"
+    },
+    {
+     "letra": "E",
+     "texto": "Enable-AuthAccount"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "e53c1b9fc94c883065c2630223c3a08dfabbc6b33e85aedefce3449d91d2d6a4",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre Group Policy Objects do Windows Server trabalhando em conjunto com Active Directory em um domínio Windows.\n1. Para computadores, a política de grupo é aplicada ao iniciar o computador; e o computador não inicia até aplicar as políticas de grupo aplicáveis, sempre.\n2. Para usuários, a política de grupo é aplicada ao realizar o log-in, cuja conclusão ocorre somente após a aplicação das políticas de grupo pertinentes, sempre.\n3. O sistema pode aplicar atualizações periódicas das políticas de grupo aplicáveis em background. Durante atualizações de políticas de grupo, as instruções da política são aplicadas de modo assíncrono. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d8626fbc5009b19aec604c4d43db78b81c4471765ba52e5cbb99b0ec6169cbcc",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre o protocolo de roteamento EIGRP.\n1. É considerado eficiente, pois opera enviando atualizações completas e periódicas, garantindo consistência em grandes redes corporativas.\n2. É classificado como um protocolo de roteamento de vetor de distância avançado, estabelecendo vizinhança com outros roteadores adjacentes.\n3. Trabalha com todas as rotas anunciadas pelos vizinhos, classificando-as como sucessores (melhor rota) e sucessores viáveis (rotas de backup).\n4. Para que seja possível trocar rotas, roteadores EIGRP devem pertencer ao mesmo sistema autônomo (AS). Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "84a42a154eef7e3908d790fe022319929ef13cce9d31b2a7afb1aaee44446b93",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre RFID.\n1. RFID ativo é um tipo de RFID que contém uma pilha ou bateria, o que possibilita comunicações RFID de longo alcance, podendo atingir comunicações de até 100 metros e broadcasts periódicos dos dados.\n2. RFID NFC possui alcance baixo e implementa características de segurança adicionais e mecanismos de interação com usuário para troca de dados.\n3. RFID UHF emprega ondas de alta frequência, o que limita seu alcance e o torna lento e incapaz de carregar grandes volumes de dados, uma vez que a frequência é inversamente proporcional à robustez da onda. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "0e47c4e258b4c60e7e6e02cfc1cd49dac82c4078856b42e6f8292866cc372aa1",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre systemd em distribuições Linux.\n1. sysv é o primeiro processo a iniciar no Linux, com PID 1, e é ele que invoca o systemd que assume a inicalização do sistema operacional.\n2. systemctl é o comando que deve ser usado para interagir com e controlar o estado do sistema systemd e gerenciar os serviços.\n3. systemd incrementa substancialmente a velocidade de inicialização do sistema através da paralelização da inicialização dos serviços durante a inicialização do sistema operacional. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "ad727c1a6e1cb8289682510620bba3f0aaf440afe3af6b24cbc3640b9bcbb055",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre a interface de gerenciamento remoto iDRAC.\n1. Através de agentes, o iDRAC permite gerenciar vários servidores de forma remota.\n2. O iDRAC oferece APIs RESTful com suporte a Redfish, que habilitam uma gestão escalável e automatizada de servidores PowerEdge.\n3. O iDRAC permite monitorar, atualizar, configurar e controlar remotamente servidores suportados, inclusive quando o sistema operacional dos servidores estiverem desligados. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "2fb8eb1440911e1136f6b1237d3e71222ec3af78426f776edb5a941590a470fb",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação à ferramenta de monitoramento de redes e sistemas Zabbix, para implementações seguras que envolvem criptografia e/ou certificados digitais.\n1. O Zabbix pode usar certificados RSA contanto que sejam assinados por autoridades certificadoras públicas.\n2. Um componente Zabbix pode possuir certificados distintos associados, para gatilhos ou ações distintas.\n3. O Zabbix pode trabalhar com chaves pré -compartilhadas (PSK), sendo cada chave um par de uma string não secreta de identificação PSK e um valor PSK secreto. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "bae014cd3be98b7dbf78af245e83bd38086853ebb771348dc0edbfa89902a8af",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As funções principais do framework de segurança cibernética NIST CSF 2.0 são:\n1. Governar\n2. Prevenir\n3. Identificar\n4. Proteger\n5. Detectar\n6. Responder\n7. Recuperar\n8. Monitorar Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Apenas as funções 1, 2, 4, 5, 6 e 7."
+    },
+    {
+     "letra": "B",
+     "texto": "Apenas as funções 1, 3, 4, 5, 6 e 7."
+    },
+    {
+     "letra": "C",
+     "texto": "Apenas as funções 2, 3, 4, 6, 7 e 8."
+    },
+    {
+     "letra": "D",
+     "texto": "Apenas as funções 2, 4, 5, 6, 7 e 8."
+    },
+    {
+     "letra": "E",
+     "texto": "Apenas as funções 3, 4, 5, 6, 7 e 8."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "36fe12d55e7a432b92441d052f5d2aed2311f156e52915ca882969d678d760d7",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "São casos de usos válidos quando se trata de Privileged Access Management (PAM):\n1. Proteger o acesso remoto.\n2. Controlar o acesso de terceiros.\n3. Prevenir roubo de credenciais.\n4. Estar em conformidade ao padrões de segurança da organização.\n5. Automatizar o ciclo de vida do usuário (criação, provisionamento e descontinuidade de contas). Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2, 4 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3, 4 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 48,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "550469753c2f1a6ff79df13c72322388fd007aa0bb94e80ffcd26b6e40779207",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo no contexto de hardening de sistemas operacionais Linux.\n1. SELinux é um módulo ou mecanismo de segurança que pode ser utilizado em distribuições Red Hat e atua no nível de segurança do Kernel do Linux.\n2. Dentre as práticas mais comuns de hardening, está o hardening de SSH, que emprega senhas fortes, especialmente para logins com privilégios de administrador.\n3. Pode-se configurar alguns parâmetros a nível do Kernel via sysctl de modo a melhorar a segurança geral do sistema operacional. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 49,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "58648d0806590056d144c611e4d510f06bf976e312dda4848a0b00ff714ed8be",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo sobre autenticação e autenticação multifator.\n1. TOTP, ou Time-based One-Time Password, é um método de autenticação que gera códigos temporários e de rápida expiração, e pode ser implementado via Google Authenticator, por exemplo.\n2. Ory é um ecossistema de código aberto (open source) que contém componentes e sistemas que implementam IAM e MFA.\n3. Tanto RBAC quanto ABAC atribuem permissões com base em usuários, recursos ou funções predefinidas. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S04.pdf",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Redes e Telecomunicações",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "0805eb76d99b033287e11749822745c9646d5ff2d34834d09c54e75fdc6b420e",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Analista de Negócios desempenha um papel fundamental na ponte entre as áreas de negócio e a equipe de tecnologia. Assinale a alternativa que indica corretamente uma competência considerada essencial para esse profissional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A capacidade de elicitar, analisar, especificar, validar e gerenciar requisitos das partes interessadas (stakeholders)."
+    },
+    {
+     "letra": "B",
+     "texto": "O conhecimento profundo e especializado em linguagens de programação de baixo nível, como Assembly e C, voltado à manipulação direta de memória e ao desenvolvimento de sistemas de base."
+    },
+    {
+     "letra": "C",
+     "texto": "A habilidade de administrar servidores de banco de dados, incluindo atividades técnicas, como otimização de consultas, configuração de rotinas de backup e recuperação de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "A experiência em configuração e gerenciamento de redes de computadores, abrangendo a administração de roteadores, switches e políticas de segurança de rede."
+    },
+    {
+     "letra": "E",
+     "texto": "O domínio de ferramentas de automação de infraestrutura, como Ansible e Puppet, com foco na orquestração e manutenção de ambientes computacionais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f2c695aab26b914b24f835e37ffe17064f8527791e4d495c94174d0cc5f5835b",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A análise estratégica de negócio é crucial para alinhar os projetos de TI com os objetivos da organização. Relacione os elementos de análise estratégica na Coluna 1 com suas definições na Coluna 2: Coluna 1 Elementos\n1. Forças\n2. Fraquezas\n3. Oportunidades\n4. Ameaças Coluna 2 Definições\n( ) Fatores externos positivos que podem ser explorados\n( ) Capacidades internas positivas da organização\n( ) Fatores externos negativos que podem prejudicar\n( ) Limitações internas da organização Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 3 • 4"
+    },
+    {
+     "letra": "B",
+     "texto": "1 • 3 • 4 • 2"
+    },
+    {
+     "letra": "C",
+     "texto": "3 • 1 • 4 • 2"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 1 • 2 • 4"
+    },
+    {
+     "letra": "E",
+     "texto": "3 • 4 • 1 • 2"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "27343cd6dbe43491b7871564441c1c88076f73c72a492809f716abc3e7da30a7",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A engenharia de usabilidade foca em projetar interfaces de usuário que sejam fáceis de usar e eficientes. Assinale a alternativa que indica corretamente o princípio de design de usabilidade, popularizado por Jakob Nielsen, que sugere que o sistema deve sempre manter os usuários informados sobre o que está acontecendo, através de feedback apropriado em tempo hábil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Prevenção de erros."
+    },
+    {
+     "letra": "B",
+     "texto": "Consistência e padrões."
+    },
+    {
+     "letra": "C",
+     "texto": "Controle e liberdade do usuário."
+    },
+    {
+     "letra": "D",
+     "texto": "Visibilidade do status do sistema."
+    },
+    {
+     "letra": "E",
+     "texto": "Correspondência entre o sistema e o mundo real."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "d5e525377e1fe88461e14d9d81d7b24b7c148deb5c72ab46dcf82eadfd7bf84d",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A análise das partes interessadas (stakeholders) é uma atividade crítica para o sucesso de qualquer projeto. Identifique abaixo as afirmativas verdadeiras ( V ) e falsas ( F ) sobre a análise de stakeholders.\n( ) A análise de stakeholders identifica todas as pessoas que podem ser afetadas pelo projeto.\n( ) Stakeholders internos nunca podem ter interesses conflitantes com stakeholders externos.\n( ) A análise de stakeholders é realizada apenas no início do projeto, não sendo necessária durante sua execução.\n( ) O mapeamento de poder e interesse dos stakeholders ajuda a definir estratégias de comunicação.\n( ) Todos os stakeholders devem ter o mesmo nível de influência nas decisões do projeto. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • F • F"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "eae4bf4685e2e31327793016470bc45d466e2843b00b545a41e7649cf3656b21",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A melhoria de processos é um esforço contínuo para otimizar os processos de negócio. Identifique abaixo as afirmativas verdadeiras ( V ) e falsas\n( F ) sobre as metodologias de melhoria de processos.\n( ) O Lean Manufacturing foca na eliminação de desperdícios e na melhoria contínua.\n( ) A melhoria de processos deve ser realizada apenas uma vez por ano.\n( ) O Six Sigma é uma metodologia que busca reduzir variações e defeitos nos processos.\n( ) A automação de processos sempre resulta em melhor desempenho sem necessidade de análise prévia.\n( ) A transformação de processos (BPR) envolve mudanças radicais e fundamentais na forma como o trabalho é feito. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • V • V"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V • F"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • F • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "02a1d291f1dc9ce73f8437b7884ba592898aac604b13cfde727eea07751920d5",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Técnicas de investigação (elicitação de requisitos) são essenciais para compreender as necessidades das partes interessadas. Observe a figura abaixo que representa o ciclo de uma técnica de investigação: — Técnica de Investigação —\n1. Planejamento \n2. Coleta de Informações \n3. Análise e Síntese \n4. Validação com Stakeholders \n5. Documentação de Requisitos Assinale a alternativa que indica corretamente a técnica que melhor segue esse ciclo de investigação",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entrevista estruturada com roteiro predefinido, coleta de informações diretas, análise das respostas, apresentação dos requisitos aos stakeholders e documentação final."
+    },
+    {
+     "letra": "B",
+     "texto": "Observação passiva e não estruturada do ambiente organizacional, sem interação com os usuários, seguida de análise imediata e documentação dos resultados sem validação junto às partes interessadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Envio de questionários eletrônicos por e-mail, com posterior análise automática das respostas e publicação direta dos requisitos, sem etapas formais de revisão ou feedback dos stakeholders."
+    },
+    {
+     "letra": "D",
+     "texto": "Realização de uma única reunião com todos os stakeholders, baseada em discussões livres e não guiadas, resultando em documentação informal e sem consolidação sistemática das informações coletadas."
+    },
+    {
+     "letra": "E",
+     "texto": "Leitura de documentação histórica de projetos anteriores, sem contato direto com stakeholders atuais, utilizando a reutilização integral de requisitos como principal fonte de levantamento."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "2ed2f35eddd78e0a34e5c225a24d65f9a7817ba45fc6f5c3f4e9f704ab3c8c95",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A modelagem de processos de negócio é uma atividade central no Gerenciamento de Processos de Negócio (BPM). Qual é o principal objetivo da modelagem de processos?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Escrever e manter o código-fonte responsável pela automação completa do processo, substituindo integralmente a fase de análise e documentação por implementação direta."
+    },
+    {
+     "letra": "B",
+     "texto": "Definir de forma definitiva os indicadores -chave de desempenho (KPIs) que serão utilizados para monitorar a eficiência do processo, independentemente de sua modelagem ou contexto organizacional."
+    },
+    {
+     "letra": "C",
+     "texto": "Realizar testes de estresse e simulações operacionais no processo, com o objetivo exclusivo de identificar gargalos e falhas de execução em ambiente produtivo."
+    },
+    {
+     "letra": "D",
+     "texto": "Conduzir o processo de contratação e alocação de recursos humanos, selecionando os funcionários responsáveis pela execução das atividades mapeadas."
+    },
+    {
+     "letra": "E",
+     "texto": "Criar uma representação visual e compreensível de um processo de negócio, mostrando a sequência de atividades, os pontos de decisão e os responsáveis, para facilitar a análise e a comunicação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "756534883a3cb54dea06e56f7ef2b323fd5c3493cd1bde4a437b308bb25be2e9",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O GIT é um sistema de controle de versão distribuído. Qual é o propósito principal do comando git merge no fluxo de trabalho com GIT?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enviar as alterações de um branch local para um repositório remoto."
+    },
+    {
+     "letra": "B",
+     "texto": "Listar todos os branches existentes no repositório local."
+    },
+    {
+     "letra": "C",
+     "texto": "Criar um novo branch a partir de um commit específico no histórico do repositório."
+    },
+    {
+     "letra": "D",
+     "texto": "Descartar todas as alterações locais no diretório de trabalho e restaurar a versão do último commit."
+    },
+    {
+     "letra": "E",
+     "texto": "Integrar o histórico de alterações de um branch em outro, combinando as modificações realizadas em ambos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "69a39fb6c3ae936b60856fd42075fe4a5ca00a6b6284550e13fb0398d3bc36bb",
+   "cargos": [
+    "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios (fepese-2025cidasc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "HTML (HyperText Markup Language) e CSS (Cascading Style Sheets) são as tecnologias fundamentais para a construção de páginas web. Assinale a alternativa que indica corretamente a função principal de cada uma delas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O HTML é responsável por estruturar o conteúdo da página (títulos, parágrafos, links), enquanto o CSS é responsável por estilizar a apresentação visual (cores, fontes, layout)."
+    },
+    {
+     "letra": "B",
+     "texto": "O HTML é empregado principalmente para implementar a lógica de programação da página, controlando fluxos de execução e regras de negócio no lado do cliente, enquanto o CSS é utilizado para definir a estrutura hierárquica do conteúdo, organizando os elementos que compõem o documento web."
+    },
+    {
+     "letra": "C",
+     "texto": "O HTML tem como finalidade principal a definição da aparência visual da página, incluindo cores, tipografia e posicionamento dos elementos, ao passo que o CSS é responsável por estabelecer a estrutura lógica do conteúdo, definindo títulos, parágrafos, listas e hyperlinks."
+    },
+    {
+     "letra": "D",
+     "texto": "O HTML é utilizado predominantemente para interagir diretamente com o servidor, realizando requisições e processamento de dados, enquanto o CSS é destinado à criação de animações e efeitos dinâmicos, substituindo linguagens de script na manipulação do comportamento da página."
+    },
+    {
+     "letra": "E",
+     "texto": "O HTML e o CSS exercem funções equivalentes e sobrepostas, sendo ambos responsáveis, de forma simultânea, pela estruturação do conteúdo e pela estilização visual das páginas web, não havendo uma separação clara de responsabilidades entre essas tecnologias."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2025cidasc.fepese.org.br/?go=download&inline=1&arquivo=S05.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Tecnologia da Informação e Comunicação Sistemas e Negócios",
+     "certame": "fepese-2025cidasc"
+    }
+   ]
+  }
+ ]
+}
