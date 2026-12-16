@@ -254,7 +254,8 @@ class Resposta:
         try:
             return self.conteudo.decode(charset)
         except (LookupError, UnicodeDecodeError):
-            return self.conteudo.decode('utf-8', errors='replace')
+            # Site antigo em iso-8859-1 sem avisar no cabeçalho (FEPESE).
+            return self.conteudo.decode('cp1252', errors='replace')
 
 
 Transporte = Callable[[str, dict, float, int], Resposta]

@@ -44,6 +44,11 @@ def juntar(raiz, partida_dir, resultados) -> list:
         nova = acervo.banca(res, slug)
         for k, b in enumerate(bancas['bancas']):
             if b['slug'] == slug and nova:
+                # A configuração é da main: rodada que começou antes não desfaz uma mudança feita à mão.
+                for campo in ('so_local', 'coleta', 'observacoes'):
+                    nova.pop(campo, None)
+                    if campo in b:
+                        nova[campo] = b[campo]
                 bancas['bancas'][k] = nova
         for nome in ('PARA-O-DONO.md', 'CUSTO.md'):  # só o que a coleta acrescentou no fim
             antes, texto = _ler(partida_dir / nome), _ler(res / nome)

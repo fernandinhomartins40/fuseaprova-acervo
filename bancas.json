@@ -367,7 +367,7 @@
       "robots_permite": true,
       "verificado": true,
       "prioridade": 1,
-      "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele.",
+      "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele. Os sites de 2021 a 2024 não abrem do GitHub (o endereço não é encontrado lá), mas abrem do PC.",
       "onda": 1,
       "bloqueada": false,
       "motivo_bloqueio": null,
@@ -375,7 +375,8 @@
       "coleta": {
         "max_certames": 60,
         "ano_minimo": 2021
-      }
+      },
+      "so_local": true
     },
     {
       "slug": "ieses",

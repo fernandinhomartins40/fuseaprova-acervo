@@ -23,7 +23,7 @@ def test_junta_bancas_sem_desfazer_o_resolvedor(tmp_path):
     bancas = [{'slug': 'a'}, {'slug': 'b'}]
     base = [item('a1', 'a', 'extraido'), item('a2', 'a', 'descoberto'), item('b1', 'b', 'descoberto')]
     atual = [item('a1', 'a', 'conferido'), *base[1:]]  # o Resolvedor andou durante a coleta
-    _acervo(tmp_path / 'raiz', atual, bancas)
+    _acervo(tmp_path / 'raiz', atual, [{'slug': 'a'}, {'slug': 'b', 'so_local': True}])  # marcada durante a coleta
     _acervo(tmp_path / 'partida', base, bancas)
     _acervo(tmp_path / 'r' / 'a', [base[0], item('a2', 'a', 'extraido'), base[2], item('a3', 'a', 'baixado')],
             bancas, 'base\nnota a\n', ['a'])
@@ -35,4 +35,5 @@ def test_junta_bancas_sem_desfazer_o_resolvedor(tmp_path):
     assert fila == {'a1': 'conferido', 'a2': 'extraido', 'b1': 'revisao', 'a3': 'baixado'}
     assert (raiz / 'PARA-O-DONO.md').read_text(encoding='utf-8') == 'base\nnota a\nnota b\n'
     assert json.loads((raiz / 'bancas.json').read_text(encoding='utf-8'))['bancas'][1]['bloqueada']
+    assert json.loads((raiz / 'bancas.json').read_text(encoding='utf-8'))['bancas'][1]['so_local']
     assert (raiz / 'trabalho' / 'a' / 'lote-001.json').exists() and (raiz / 'catalogo' / 'b.json').exists()
