@@ -356,21 +356,26 @@
     {
       "slug": "fepese",
       "nome": "Fepese",
-      "site": "https://www.fepese.org.br",
+      "site": "https://fepese.org.br",
       "uf_atuacao": [
         "SC"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
       "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
-      "prioridade": 2,
-      "observacoes": "Universidade e prefeituras de SC.",
+      "robots_permite": true,
+      "verificado": true,
+      "prioridade": 1,
+      "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele.",
       "onda": 1,
-      "bloqueada": true,
-      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroBloqueio: A página https://fepese.org.br/ pede um captcha (reCAPTCHA). O coletor não contorna captcha nem login."
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "verificado_em": "2026-12-16",
+      "coleta": {
+        "max_certames": 60,
+        "ano_minimo": 2021
+      }
     },
     {
       "slug": "ieses",

@@ -26,6 +26,7 @@ RE_RODAPE_TIPO = re.compile(r'(?:^|(?<=\f))[ \t]*([A-ZÀ-Þ][A-ZÀ-Þ0-9ªº .,/
 
 def sem_rodape_com_tipo(texto: str) -> str:
     """AMEOSC: "AUXILIAR DE ENSINO - 1 / 2" (cargo - tipo / página) cai no meio do texto em duas colunas."""
+    texto = re.sub(r'(?m)(?:^|(?<=\f))[ \t]*Página \d{1,3}[ \t]*(?:\n|(?=\f)|\Z)', '', texto)  # FEPESE, em duas colunas
     vezes: dict[str, int] = {}
     for r in RE_RODAPE_TIPO.findall(texto):
         vezes[r] = vezes.get(r, 0) + 1
@@ -207,10 +208,15 @@ def preparar(texto: str) -> tuple[str, dict]:
     marcas, seq = {}, []
 
     def caixa(m):
-        seq.append((m.group(1).upper(), bool(m.group(2).strip())))
+        seq.append((m.group(1).upper(), bool((m.group(2) or m.group(3) or '').strip())))
         return f'{m.group(1)}) '
 
-    texto = re.sub(r'(?m)^[^\S\n]*([A-Ea-e])[.)][^\S\n]*\([^\S\n]*([Xx]?)[^\S\n]*\)[^\S\n]*', caixa, texto)
+    # FEPESE: a caixa é um ícone, que o PDF devolve pelo nome ("SQUARE" vazia, "Check-square" marcada).
+    texto = re.sub(r'(?m)^[^\S\n]*([A-Ea-e])[.)][^\S\n]*(?:\([^\S\n]*([Xx]?)[^\S\n]*\)|(?i:(check-)?square)\b)[^\S\n]*',
+                   caixa, texto)
+    # FEPESE: "Língua Portuguesa" + "5 questões" é o título da seção.
+    texto = re.sub(r'(?m)(?:^|(?<=\f))[^\S\n]*([A-ZÀ-Þ][^\n.?!]{3,75}?)[^\S\n]*\n[^\S\n]*\d{1,2} quest(?:ões|ão)[^\S\n]*(?=\n|\f|\Z)',
+                   lambda m: m.group(1).upper(), texto)
     setas = {}
     if '►' in texto:  # NC-UFPR: a prova definitiva traz a correta como "►d) texto", ligada ao número da questão
         atual = None
