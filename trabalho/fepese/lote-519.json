@@ -1,0 +1,1845 @@
+{
+ "lote": "lote-519",
+ "provas": {
+  "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf": {
+   "cargo": "Assistente Administrativo",
+   "ano": 2023,
+   "orgao": "Prefeitura Municipal de Paraíso do Tocantins"
+  },
+  "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S02.pdf": {
+   "cargo": "Analista de Sistemas",
+   "ano": 2023,
+   "orgao": "Prefeitura Municipal de Paraíso do Tocantins"
+  },
+  "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf": {
+   "cargo": "Analista Técnico Administrativo",
+   "ano": 2023,
+   "orgao": "Prefeitura Municipal de Paraíso do Tocantins"
+  },
+  "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf": {
+   "cargo": "Analista Técnico Jurídico II",
+   "ano": 2023,
+   "orgao": "Prefeitura Municipal de Paraíso do Tocantins"
+  },
+  "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf": {
+   "cargo": "Arquiteto",
+   "ano": 2023,
+   "orgao": "Prefeitura Municipal de Paraíso do Tocantins"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "cca1edcc826cbc15292877b64de4faf587929995ad56f4097affd0038f9c9b03",
+   "cargos": [
+    "Analista de Sistemas (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um banco de dados, quando um atributo A depende de outro atributo B que não pertence à chave primária, mas é dependente funcional desta, dizemos que A tem uma dependência com B, do tipo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Funcional."
+    },
+    {
+     "letra": "B",
+     "texto": "Funcional Total."
+    },
+    {
+     "letra": "C",
+     "texto": "Funcional Parcial."
+    },
+    {
+     "letra": "D",
+     "texto": "Funcional Transitiva."
+    },
+    {
+     "letra": "E",
+     "texto": "Multivalorada."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S02.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0215f8c29f4851de33ce494587477426d995e1501f7f389504ac49526b6b8f6a",
+   "cargos": [
+    "Analista de Sistemas (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as Tabelas A e B abaixo. Tabela A Tabela B Assinale a alternativa que retorna os dados da Tabela A, conforme apresentado na tabela B.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "select sum(Quantidade) as ‘Soma Quantidade’, Produto, Cidade from Vendas group by Cidade;"
+    },
+    {
+     "letra": "B",
+     "texto": "select sum(Quantidade) as ‘Soma Quantidade’, Produto from Vendas group by Cidade;"
+    },
+    {
+     "letra": "C",
+     "texto": "select sum(Quantidade) as ‘Soma Quantidade’, Produto, Cidade from Vendas group by Cidade, Produto;"
+    },
+    {
+     "letra": "D",
+     "texto": "select avg(Quantidade) as ‘Soma Quantidade’, Produto, Cidade from Vendas group by Produto;"
+    },
+    {
+     "letra": "E",
+     "texto": "select avg(Quantidade) as ‘Soma Quantidade’, Produto from Vendas group by Produto;"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S02.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-paraisotocantins"
+    }
+   ],
+   "figuras": [
+    "figuras/fepese/fepese-fepese-paraisotocantins-analista-de-sistemas-download-path-2-inline-1-arquivo-s02-p-q34.png",
+    "figuras/fepese/fepese-fepese-paraisotocantins-analista-de-sistemas-download-path-2-inline-1-arquivo-s02-p-q34-2.png"
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "e8ca93ed458d5f3ef55f96f3eb8104c587edc78d8fa44abdec9017049588c32c",
+   "cargos": [
+    "Analista de Sistemas (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dado o código java abaixo: Coluna em Branco. (rascunho) Assinale a alternativa que indica corretamente a saída para o usuário, após a execução do código.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Resultado 10000"
+    },
+    {
+     "letra": "B",
+     "texto": "Resultado 10001"
+    },
+    {
+     "letra": "C",
+     "texto": "Resultado 10010"
+    },
+    {
+     "letra": "D",
+     "texto": "Resultado 10100"
+    },
+    {
+     "letra": "E",
+     "texto": "Resultado 10110"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S02.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas",
+     "certame": "fepese-paraisotocantins"
+    }
+   ],
+   "figuras": [
+    "figuras/fepese/fepese-fepese-paraisotocantins-analista-de-sistemas-download-path-2-inline-1-arquivo-s02-p-q35.png"
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "19ecc355a109fbe30425e7d73800467d6fceb59c92708bb52d91027df8802816",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre a gestão e etapas do ciclo de políticas públicas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A etapa de formulação da agenda é o momento em que são elaborados métodos, programas, estratégias ou ações que poderão alcançar os objetivos estabelecidos."
+    },
+    {
+     "letra": "B",
+     "texto": "Em contraste com modelos racionais de tomada de decisão, o modelo de fluxos contínuos acredita que problemas e soluções são definidos, revisados e redefinidos simultaneamente e em vários momentos da tomada de decisão."
+    },
+    {
+     "letra": "C",
+     "texto": "O modelo bottom-up (de baixo para cima) de implementação de políticas públicas parte da visão de que elas devem ser elaboradas e decididas pela esfera política e que a implementação deve ser um esforço administrativo de achar meios para fins estabelecidos."
+    },
+    {
+     "letra": "D",
+     "texto": "Regulamentação, subsídio e incentivo fiscal, prêmios e concursos e certificados e selos são exemplos de instrumentos de políticas públicas utilizados na fase de implementação."
+    },
+    {
+     "letra": "E",
+     "texto": "Segundo o modelo da racionalidade limitada para a escolha de alternativas de solução para problemas públicos, a decisão é considerada uma atividade puramente racional, em que custos e benefícios das alternativas são calculados pelos atores políticos para encontrar a melhor opção possível."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "9fa29a3905a4469ddd736adaf5a3d810431c479a738b901e7367820b814fa7b8",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo em relação à forma, ao tempo e ao lugar dos atos do processo administrativo, conforme dispõe a Lei nº 9.784, de 29 de janeiro de 1999.\n1. Os atos do processo administrativo não dependem de forma determinada senão quando a lei expressamente a exigir.\n2. Os atos do processo devem ser produzidos por escrito, em vernáculo, com a data e o local de sua realização e a assinatura da autoridade responsável.\n3. Salvo imposição legal, o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade.\n4. A autenticação de documentos exigidos em cópia poderá ser feita pelo órgão administrativo.\n5. O processo deverá ter suas páginas numeradas sequencialmente e rubricadas. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 3 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "553a7a9f5274a2ff526c1ff616f20639ea1e0608f92b74b2aefe64ad4ce93250",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das grandes tarefas políticas dos anos 1990 foi a reforma ou a reconstrução do Estado, cujo objetivo foi de fortalecê-lo. Analise as afirmativas abaixo em relação ao assunto.\n1. Uma das percepções que fundamentou a Reforma do Estado de 1995 é de que Estado e mercado não mais podiam ser vistos como alternativas polares.\n2. A limitação da governança do Estado, ou seja, da sua capacidade de tornar efetivas as decisões do governo, esteve entre os processos básicos almejados pela Reforma do Estado dos anos 1990.\n3. Para a Reforma do Estado da década de 1990, o Estado estava sendo considerado como o mecanismo de alocação eficiente de recursos por excelência.\n4. Para delimitar com clareza as funções do Estado previstas na Reforma dos anos 1990, foi necessário delimitar e distinguir três áreas de atuação: (a) as atividades exclusivas do Estado; (b) os serviços sociais e científicos do Estado; e (c) a produção de bens e serviços para o mercado.\n5. Um dos argumentos que justifica a existência de atividades não exclusivas do Estado é o de que envolve direitos humanos fundamentais que qualquer sociedade deve ofertar a seus cidadãos. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "ef2b3a5225175f8a595f30183d2816f8d0f80c50637249f4ad2d0c084e63b73a",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Independentemente da definição que se adote para a Administração Pública, é fato que existem diferentes formas ou modelos de gerenciar assuntos públicos. Assinale a alternativa correta em relação ao assunto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Nova Gestão Pública é um modelo normativo que deriva das preocupações com uma Administração Pública que promova valores de cidadania, participação e o envolvimento da população na definição e prestação de serviços públicos."
+    },
+    {
+     "letra": "B",
+     "texto": "Teorias do desenvolvimento tratam a governança pública como um conjunto adequado de práticas democráticas e de gestão que ajuda os países a melhorar suas condições de desenvolvimento econômico e social."
+    },
+    {
+     "letra": "C",
+     "texto": "Entre as características principais do gerencialismo estão a formalidade, a impessoalidade, o profissionalismo e a separação entre propriedade pública e privada."
+    },
+    {
+     "letra": "D",
+     "texto": "O modelo burocrático é baseado em valores de produtividade, orientação ao serviço, descentralização, eficiência na prestação de serviços e accountability."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma das estratégias para a Nova Gestão Pública é a coprodução, na qual o aparato público do Estado, as organizações privadas e as organizações do terceiro setor, além de arranjos comunitários e cidadãos, compartilham entre si responsabilidades e poder pela produção de serviços públicos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "03bd35e9fc5bd9a364ffb274b5b10e2ea77c8be16adef43d92b7c41370d13c2a",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e as falsas ( F ), considerando o que dispõe a Lei nº 2192, de 03 de janeiro de 2022, que Institui o Plano Plurianual - PPA para o período de 2022 a 2025 do município de Paraíso do Tocantins.\n( ) O PPA é um instrumento de planejamento governamental que estabelece diretrizes, objetivos e metas com a finalidade de viabilizar a implementação e a gestão das políticas públicas, convergir a dimensão estratégica da ação governamental, orientar a definição de prioridades e ampliar as condições para o desenvolvimento sustentável e o bem-estar social.\n( ) Programa Temático é aquele que reúne um conjunto de ações destinadas ao apoio, à gestão e à manutenção da atuação governamental.\n( ) Programa de Gestão, Manutenção e Serviços ao Município é aquele que expressa a agenda de governo por meio de políticas públicas, orientando a ação governamental para a entrega de bens e serviços à sociedade.\n( ) O Indicador é um instrumento que permite identificar e aferir, periodicamente, a efetividade a um Programa, auxiliando o seu monitoramento e avaliação dos seus resultados.\n( ) Caberá à Secretaria Municipal de Administração e Finanças definir as normas, os prazos, as diretrizes e as orientações técnicas para a gestão, o monitoramento e a avaliação do PPA 2022/2025. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • F • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • V • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V • F"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • V • F"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "3c7ae806aa53ed10c768df7a976348227f1a25ff4d3da874cd01eb1b7ef15669",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Decreto nº 648, de 9 de junho de 2021, dispõe sobre a Política de Governança Pública, risco e Compliance no âmbito do Poder Executivo do Município de Paraíso do Tocantins. Assinale a alternativa correta em relação a essa Política.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Entre os princípios da governança pública estão: pessoalidade, discricionariedade, integridade e capacidade de resposta."
+    },
+    {
+     "letra": "B",
+     "texto": "Compliance público é o conjunto de mecanismos de liderança, estratégia e controle voltadas para avaliar, direcionar e monitorar a gestão, com vistas à condução e geração de resultados nas políticas públicas e à prestação de serviços de interesse da sociedade."
+    },
+    {
+     "letra": "C",
+     "texto": "Valor público refere-se ao alinhamento e adesão a valores, princípios e normas para sustentar e priorizar a entrega de valor público e o interesse público em relação ao interesse privado no setor público."
+    },
+    {
+     "letra": "D",
+     "texto": "Liderança é um dos mecanismos de governança pública relacionada à definição de diretrizes, objetivos, planos e ações, além de critérios de priorização e alinhamento entre os órgãos e entidades e as partes interessadas, de maneira que os serviços e produtos de responsabilidade do órgão ou entidade alcancem o resultado pretendido."
+    },
+    {
+     "letra": "E",
+     "texto": "Os órgãos e entidades do Poder Executivo devem atuar alinhados aos padrões de compliance e probidade da gestão pública, estruturando controles internos baseados em evidências auditáveis, na gestão de riscos, e garantindo a prestação de serviços públicos de qualidade."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ec96fa7b9f0d85df92cd3e6f79da3ab62fccf6c933ac69aa1796aa271f99dd18",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tempo é um elemento crítico no processo de definição de agenda das políticas públicas. Sobre a formação de agenda e os tipos de janelas de oportunidades, associe os termos listados na coluna 1 com as definições apresentadas na coluna 2. Coluna 1 Tipos de Janelas\n1. Janela rotineira\n2. Janela discricionária\n3. Janela aleatória\n4. Janela induzida\n5. Agenda política\n6. Agenda institucional Coluna 2 Definições/exemplos\n( ) Aquela que elenca os problemas ou temas que o poder público já decidiu enfrentar.\n( ) Questões relacionadas são atraídas para as janelas já abertas em outros setores ou áreas de problemas.\n( ) O comportamento político individual por parte dos tomadores de decisão determina aberturas de janelas.\n( ) Quando acontecimentos imprevistos, como desastres ou escândalos, abrem janelas.\n( ) Quando eventos processuais, tais como ciclos orçamentários, ditam aberturas de janelas.\n( ) Problemas ou temas que a comunidade política percebe como merecedor de intervenção pública. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 • 2 • 5 • 3 • 4 • 6"
+    },
+    {
+     "letra": "B",
+     "texto": "1 • 3 • 6 • 2 • 4 • 5"
+    },
+    {
+     "letra": "C",
+     "texto": "6 • 4 • 2 • 3 • 1 • 5"
+    },
+    {
+     "letra": "D",
+     "texto": "6 • 4 • 5 • 3 • 1 • 2"
+    },
+    {
+     "letra": "E",
+     "texto": "6 • 3 • 2 • 1 • 4 • 5"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "b3dcbb35ad87752cfcd789ce91c3fb985a656c7514a85982c04c1bb848317324",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e as falsas ( F ) considerando o que dispõe o Decreto nº 665, de 11 de agosto de 2021, que regulamenta a licitação, na modalidade pregão, na forma eletrônica, para a aquisição de bens e a contratação de serviços comuns, incluídos os serviços comuns de engenharia, e dispõe sobre o uso da dispensa eletrônica, no âmbito do Município de Paraíso do Tocantins.\n( ) O pregão, na forma eletrônica, é condicionado aos princípios da legalidade, da impessoalidade, da moralidade, da igualdade, da publicidade, da eficiência, da probidade administrativa, do desenvolvimento sustentável, da vinculação ao instrumento convocatório, do julgamento objetivo, da razoabilidade, da competitividade, da proporcionalidade e aos que lhes são correlatos.\n( ) Lances intermediários são lances iguais ou superiores ao menor já ofertado, porém inferiores ao último lance dado pelo próprio licitante.\n( ) O pregão, na forma eletrônica, aplica-se a: contratações de obras; locações imobiliárias e alienações; e bens e serviços especiais, incluídos serviços de engenharia.\n( ) O pregão, na forma eletrônica, será conduzido pela Pregoeira e Equipe de Apoio previamente nomeados pelo Prefeito.\n( ) O prazo fixado para a apresentação das propostas e dos documentos de habilitação não será inferior a três dias úteis, contados da data de publicação do aviso do edital. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • F • V • F"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • F • F • V"
+    },
+    {
+     "letra": "C",
+     "texto": "F • V • V • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • V • V"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "964e6e584a3783d5ad35fe11def616718070fc3048a7213bc9540876fdfff4ec",
+   "cargos": [
+    "Analista Técnico Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta segundo o Decreto Municipal nº 654, de 21 de junho de 2021, que regulamenta a Lei nº 14.133, de 1º de abril de 2021, em seus artigos 72, 74, 75, inciso I do artigo 78 e artigo 79, que dispõe sobre o processo de contratação direta e dos procedimentos auxiliares, no Município de Paraíso do Tocantins (TO).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O disposto neste Decreto abrange somente os órgãos da administração direta do Poder Executivo Municipal de Paraíso do Tocantins - TO."
+    },
+    {
+     "letra": "B",
+     "texto": "Em âmbito municipal, a obrigação de elaborar Estudo Técnico Preliminar é dispensável na aquisição de bens, contratação de serviços e obras e locação e contratações de soluções de Tecnologia da Informação e Comunicação – TIC."
+    },
+    {
+     "letra": "C",
+     "texto": "Adotar-se-á, para a obtenção do preço estimado ou menor preço, o cálculo que incida sobre um conjunto de dois ou mais preços, desconsiderados os valores inexequíveis, inconsistentes e os excessivamente elevados."
+    },
+    {
+     "letra": "D",
+     "texto": "A designação de agente público para atuar como Fiscal ou Gestor de contratos deverá considerar a sua formação acadêmica ou técnica, ou seu conhecimento em relação ao objeto contratado."
+    },
+    {
+     "letra": "E",
+     "texto": "Em âmbito municipal, é permitida a adoção do sistema de registro de preços nas hipóteses de dispensa e inexigibilidade de licitação e no procedimento auxiliar regulamentados pelo referido Decreto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S03.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "1389fd2d975289faf40550ce20ae4861a688b0c535658d47ec859c58321b2dcf",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com o Plano de Cargos, Carreira e Remuneração dos servidores efetivos integrantes do Quadro Geral do Poder Executivo do Município de Paraíso do Tocantins.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os ocupantes dos cargos do quadro geral poderão ter exercício em quaisquer dos órgãos do Poder Executivo, mediante lotação do órgão responsável pela gestão de recursos humanos."
+    },
+    {
+     "letra": "B",
+     "texto": "O conjunto de atribuições e responsabilidades cometidas a um servidor público é denominado referência funcional do cargo."
+    },
+    {
+     "letra": "C",
+     "texto": "O concurso público para provimento dos cargos do grupo ocupacional de técnico de nível médio será, obrigatoriamente, de provas e títulos."
+    },
+    {
+     "letra": "D",
+     "texto": "Durante o estágio probatório, o servidor público que obtiver avaliação funcional de desempenho favorável, com média superior a sessenta por cento, terá direito a desenvolvimento na carreira por meio de progressão horizontal."
+    },
+    {
+     "letra": "E",
+     "texto": "A avaliação do desempenho funcional, que não se confunde com avaliação de estágio probatório, será utilizada exclusivamente para fins de aferição do desempenho e progressão funcional do servidor."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "2f3f09930c7f630be4025ebf649881b177392d43005e0004eeccb0f1694fde75",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com o regime jurídico dos servidores públicos civil do Município de Paraíso do Tocantins.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Após empossado, o servidor público terá o prazo de até trinta dias para entrar em exercício."
+    },
+    {
+     "letra": "B",
+     "texto": "Se durante o estágio probatório o servidor precisar se afastar por meio de licença para tratamento de saúde, o período que exceder a noventa dias não será computado como tempo de avaliação para ingressos nos quadros de servidor efetivo."
+    },
+    {
+     "letra": "C",
+     "texto": "Para fins de gratificação natalina, a fração igual ou superior a quinze dias será considerada como mês integral, devendo a gratificação ser paga integralmente até o dia vinte e cinco de dezembro de cada ano."
+    },
+    {
+     "letra": "D",
+     "texto": "Após empossado, o servidor público submete -se a regime de integral dedicação ao serviço, podendo ser convocado sempre que houver interesse da Administração Pública."
+    },
+    {
+     "letra": "E",
+     "texto": "O servidor público que precisar se afastar por período superior a três dias por motivo de saúde deverá ter seu pedido de licença analisado e concedido pela Junta Médica Oficial do Município."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "86a142b9d50982193bf45ff891e4f6df1e90e44434ad4aec2ff442e75d885f48",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com a Constituição Federal de 1988, são considerados patrimônio do meio ambiente nacional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mata Ciliar Ribeirinha, Zona Costeira, Floresta Amazônica e Cerrado Mato-Grossense."
+    },
+    {
+     "letra": "B",
+     "texto": "Serra do Curral, Zona da Mata, Mata de Mangaratiba e Floresta Amazônica."
+    },
+    {
+     "letra": "C",
+     "texto": "Serra do Mar, Zona Costeira, Mata Atlântica e Pantanal Mato-Grossense."
+    },
+    {
+     "letra": "D",
+     "texto": "Zona da Mata, Área Costeira, Mata Araucária e Pantanal Mato-Grossense."
+    },
+    {
+     "letra": "E",
+     "texto": "Pampas Gaúcho, Zona Costeira, Mata Ombrófila e Pantanal Mato-Grossense."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "f86f4387d0791176b2ae719561c341f23ed6e01ecba84d4e96f28ffb87a22e0c",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a jornada de trabalho dos empregados da atividade privada, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O tempo de deslocamento do empregado de sua residência para o local de trabalho, quando fornecido pelo empregador, será considerado como jornada de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "Considera-se jornada de trabalho extraordinária qualquer variação excedente à duração normal do trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "O labor prestado além da jornada normal de trabalho deverá remunerado com acréscimo de até 50% sobre o salário hora normal."
+    },
+    {
+     "letra": "D",
+     "texto": "O regime de compensação de jornada somente poderá ser acordado por meio de convenção coletiva ou acordo coletivo de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "As horas suplementares da jornada de trabalho normal poderão ser compensadas diretamente até a semana imediatamente posterior à da sua execução, devendo ser feita a sua quitação na folha de pagamento do mês subsequênte, caso não sejam compensadas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "0a5575c3ea5a89a9e8e7d135fcfe550755b4dc134c6a95a43bfb3cf3fd9218dc",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com a Consolidação das Leis do Trabalho.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A época da concessão das férias será a que melhor consulte os interesses do empregado."
+    },
+    {
+     "letra": "B",
+     "texto": "A critério do empregador, poderá ser anotado no livro ou nas fichas de registro do empregado o usufruto das férias."
+    },
+    {
+     "letra": "C",
+     "texto": "O empregado poderá aguardar o vencimento do período aquisitivo de férias para poder gozá-lo em dobro."
+    },
+    {
+     "letra": "D",
+     "texto": "É vedado o início das férias no período de dois dias que antecede feriado ou dia de repouso semanal remunerado."
+    },
+    {
+     "letra": "E",
+     "texto": "Em caso de trabalhador estudante, será obrigatório o gozo das férias em período que coincida com suas férias escolares."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "f0062f737559b0532c12c23b8acb92f8e2db0d5b2bedba1a357971909344423f",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com a Constituição Federal de 1988.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É facultado aos Estados e ao Distrito Federal vincular parcela de sua receita orçamentária a entidades públicas de fomento ao ensino e à pesquisa científica e tecnológica."
+    },
+    {
+     "letra": "B",
+     "texto": "As atividades de pesquisa científica e tecnológica serão objeto de articulação nas diversas esferas de governo, sendo vedada a participação do setor privado."
+    },
+    {
+     "letra": "C",
+     "texto": "Por razões de segurança nacional, é vedada a atuação no exterior das instituições públicas de ciência, tecnologia e inovação."
+    },
+    {
+     "letra": "D",
+     "texto": "A pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas globais e para o desenvolvimento do sistema produtivo internacional."
+    },
+    {
+     "letra": "E",
+     "texto": "Os Estados, o Distrito Federal e os Municípios são livres para legislar sobre normas gerais de incentivo ao desenvolvimento científico, à pesquisa, à capacitação científica e tecnológica e à inovação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "f652f2e5d4ea1876e91500f7e4c781d872d5fa7aaf794e604fc602a7e636dacc",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Código de Defesa do Consumidor, são consideradas práticas abusivas:\n1. elevar sem justa causa o preço de produtos ou serviços.\n2. aplicar fórmula ou índice de reajuste diverso do legal ou contratualmente estabelecido.\n3. aplicar fórmula ou índice de reajuste diverso do legal ou contratualmente estabelecido.\n4. repassar informação valorativa, referente a ato praticado pelo consumidor no exercício de seus direitos. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "00a267dde590fefb8fff79ff68853242fcee3794f57f03befcefdae6a4667e9f",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A prescrição para a pretensão de reparação civil ocorre em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "um ano."
+    },
+    {
+     "letra": "B",
+     "texto": "dois anos."
+    },
+    {
+     "letra": "C",
+     "texto": "três anos."
+    },
+    {
+     "letra": "D",
+     "texto": "cinco anos."
+    },
+    {
+     "letra": "E",
+     "texto": "dez anos."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "c19a6b6e9bedac67504c4b6487cba299a0c0909c746c68c210425f2a8eb3c702",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente a espécie normativa, em direito tributário, adequada para estabelecer normas gerais em matéria de legislação tributária, especialmente sobre obrigação, lançamento, crédito, prescrição e decadência tributários.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "decreto executivo"
+    },
+    {
+     "letra": "B",
+     "texto": "lei delegada"
+    },
+    {
+     "letra": "C",
+     "texto": "lei ordinária"
+    },
+    {
+     "letra": "D",
+     "texto": "lei complementar"
+    },
+    {
+     "letra": "E",
+     "texto": "emenda à constituição"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "e274a40ca9d338f4ff63ad4ec0a4dcfbabd21b73ca5631fb0bca5dabe27b5f96",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o princípio constitucional tributário em que a lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "princípio da legalidade"
+    },
+    {
+     "letra": "B",
+     "texto": "princípio da seletividade"
+    },
+    {
+     "letra": "C",
+     "texto": "princípio da transparência"
+    },
+    {
+     "letra": "D",
+     "texto": "princípio da capacidade contributiva"
+    },
+    {
+     "letra": "E",
+     "texto": "princípio da uniformidade geográfica"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "642cb52fa1d0068ef01dd3de9151bdaf06e867f62c3f351033f704418bbf67e1",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta de acordo com a Lei da Ação Civil Pública.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na defesa do interesse público, todos os recursos durante o tramitar de uma ação civil pública serão dotados de efeito suspensivo."
+    },
+    {
+     "letra": "B",
+     "texto": "A legitimidade ativa para propor a ação principal e a cautelar restrita ao Ministério Público e à Defensoria Pública."
+    },
+    {
+     "letra": "C",
+     "texto": "A ação civil pública poderá ser proposta no foro do local onde ocorrer o dano, no foro da capital do ente público demandado ou, a critério do autor, em se tratando de direito coletivo, no local do seu domicílio."
+    },
+    {
+     "letra": "D",
+     "texto": "A ação civil somente poderá ter por objeto o cumprimento de obrigação de fazer ou não fazer, vedada a condenação em pecúnia."
+    },
+    {
+     "letra": "E",
+     "texto": "Fica facultado ao Poder Público e a outras associações legitimadas nos termos deste artigo habilitar-se como litisconsortes de qualquer das partes."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "6e9a7fc79cacc24154f2208315c8833f36d52693990f2ece8db15cae634d3bc3",
+   "cargos": [
+    "Analista Técnico Jurídico II (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Código Civil, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os prazos serão computados incluindo o dia de início e excluindo o do vencimento."
+    },
+    {
+     "letra": "B",
+     "texto": "Os prazos fixados por hora contar-se-ão de minuto a minuto."
+    },
+    {
+     "letra": "C",
+     "texto": "Os prazos de meses e anos expiram sempre no dia antecedente ao número do dia de início, ou no imediato, se faltar exata correspondência."
+    },
+    {
+     "letra": "D",
+     "texto": "Em qualquer prazo, se o dia do vencimento cair em feriado ou finais de semana, considerar-se-á antecipado para o primeiro dia útil anterior."
+    },
+    {
+     "letra": "E",
+     "texto": "A expressão meado significa que o prazo somente terá início após o décimo quinto dia do mês."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S04.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista Técnico Jurídico II",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "708b15d8daad7d2d7afc22c8cf646a3ddbce6d41903c2d007b21f7b0071fdb9a",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise os conceitos abaixo relacionados a instalações prediais sanitárias.\n1. caixa sifonada: recipiente sem proteção hídrica, dotado de grelha na parte superior, destinado a receber águas de lavagem de piso ou chuveiro.\n2. fecho hídrico: dispositivo destinado a reter, na sua parte superior, as gorduras, graxas e óleos contidos no esgoto, formando camadas que devem ser removidas periodicamente, evitando que estes componentes escoem livremente pela rede, obstruindo a mesma.\n3. ramal de ventilação: tubo ventilador que interliga o desconector, ou ramal de descarga, ou ramal de esgoto de um ou mais aparelhos sanitários a uma coluna de ventilação ou a um tubo ventilador primário. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "ff75949b3eabc2283551b455f20a80438ccdc77c39c99d8e86b55a2bff3c77ef",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A representação técnica de projetos arquitetônicos e urbanísticos apresenta aspectos relevantes de cada elemento e, por esse motivo, é de fundamental importância a padronização. Cada linha tem uso específico, como por exemplo, a linha tracejada estreita, conforme representação abaixo: Tem aplicação geral para:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "curvas de níveis principais."
+    },
+    {
+     "letra": "B",
+     "texto": "linhas de cota."
+    },
+    {
+     "letra": "C",
+     "texto": "linhas de eixo."
+    },
+    {
+     "letra": "D",
+     "texto": "arestas não visíveis."
+    },
+    {
+     "letra": "E",
+     "texto": "contornos de peças adjacentes."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "e8125a857db411007da6dd2b78e1dbbbc70766cac37ee3ead5ae83b56a041511",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Plano Diretor, no macrozoneamento, o território municipal fica subdividido em área:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rural, social e urbana."
+    },
+    {
+     "letra": "B",
+     "texto": "urbana, de expansão urbana e rural."
+    },
+    {
+     "letra": "C",
+     "texto": "de expansão agroindustrial, rural e urbana."
+    },
+    {
+     "letra": "D",
+     "texto": "agroindustrial, urbana e de expansão rural."
+    },
+    {
+     "letra": "E",
+     "texto": "de interesse ambiental, de interesse social e de interesse agroindustrial."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "c1c4d5efbd024e9d7630e529e941ecf764fabe6d21ac81f2d69bd6684db7736d",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o texto abaixo: A Lei Municipal nº 2033/2019, de 27 de junho de 2019, institui o Plano Municipal de Saneamento Básico, e estabelece que o mesmo será avaliado (1) e revisado (2) , sempre anteriormente à elaboração do Plano Plurianual. Assinale a alternativa que completa corretamente as lacunas numeradas do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(1) semestralmente • (2) a cada dois anos"
+    },
+    {
+     "letra": "B",
+     "texto": "(1) anualmente • (2) a cada dois anos"
+    },
+    {
+     "letra": "C",
+     "texto": "(1) anualmente • (2) a cada quatro anos"
+    },
+    {
+     "letra": "D",
+     "texto": "(1) a cada dois anos • (2) a cada quatro anos"
+    },
+    {
+     "letra": "E",
+     "texto": "(1) a cada quatro anos • (2) anualmente"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "427415afd9e6921835b5ad43cbbe2200b7aa9a063eb898b5afd8066cbec5055b",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na elaboração do orçamento de reforma de uma escola, um dos serviços contemplados será a pintura da área externa. Esta área totaliza 7.200 m2, sendo necessárias, de acordo com o termo de referência, 2 demãos de pintura para melhor acabamento. De acordo com a especificação da tinta, o rendimento será de 10 m2/litro. Desta forma, no orçamento deste item, quantas latas de 18 litros deverão ser consideradas para realização do serviço?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "40"
+    },
+    {
+     "letra": "B",
+     "texto": "80"
+    },
+    {
+     "letra": "C",
+     "texto": "800"
+    },
+    {
+     "letra": "D",
+     "texto": "400"
+    },
+    {
+     "letra": "E",
+     "texto": "1.440"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "e4e204f868435caea59895b44b5316bc51e9a4cd948a9ad82bef5f4e180afa37",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No AutoCAD, alguns comandos podem ser realizados localizando o botão na barra de ferramentas superior, como por exemplo as representações esquemáticas abaixo: Assinale a alternativa que identifica corretamente o comando de cada figura.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "explodir • ampliar • rotacionar"
+    },
+    {
+     "letra": "B",
+     "texto": "aumentar • bloco • duplicar"
+    },
+    {
+     "letra": "C",
+     "texto": "explodir • escala • duplicar"
+    },
+    {
+     "letra": "D",
+     "texto": "mover • escala • copiar"
+    },
+    {
+     "letra": "E",
+     "texto": "mover • ampliar • copiar"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "eafaba56ea865e0111bb945b8466214e5ade062a8a875df15ac6799e06cea231",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o texto abaixo: O aumento do índice construtivo do terreno é dado , através da compra do solo criado adicional, em metros quadrados definidos pelo interessado, limitando-se à área máxima atribuída pelo índice específico do terreno considerando o preço do metro quadrado do terreno original, conforme Valores Venais dos Terrenos (VVT), da zona fiscal a que se insere na parcela na Planta Genérica de Valores vigente. Assinale a alternativa que completa corretamente a lacuna do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo direito de preempção"
+    },
+    {
+     "letra": "B",
+     "texto": "pela operação urbana consorciada"
+    },
+    {
+     "letra": "C",
+     "texto": "pela dação em pagamento de dívidas"
+    },
+    {
+     "letra": "D",
+     "texto": "pelo usucapião especial de imóvel urbano"
+    },
+    {
+     "letra": "E",
+     "texto": "pela outorga onerosa do direito de construir"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "81143b9de143b033bdbcb0f15ccedab76360f11e0fbb7eef821b5c7b21cb3598",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere a composição de custo unitário do revestimento cerâmico, para a execução de 1m2: Custo Custo Insumo Un. Índice Unit. Total (R$) Argamassa assentamento kg 4,0 1,05 4,20 Revestimento cerâmico 10x10 cm, cor branca m2 1,10 151,60 166,76 (R$) Rejuntamento com argamassa, junta 6 mm m2 1,00 10,08 10,08 Azulejista ou ladrilhista h 0,72 18,09 13,02 Servente h 0,72 10,92 7,86 Total 201,92 Considere as afirmativas abaixo:\n1. O custo do material é R$ 162,73 por m2 de revestimento cerâmico.\n2. O mão de obra representa aproximadamente 20% do total do custo da composição.\n3. Para uma obra de 150 m2 de revestimento cerâmico serão necessários 150 h de azulejista. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 29,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "392615c7530a8aaf5b502f7364b0fc45791b0318c4f8d24f6e00586cd4ad3bfe",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No quesito sistemas de segurança das edificações, uma parte fundamental é o entendimento das classes de fogo para correta especificação do extintor para combate ao princípio de incêndio. Neste contexto, o fogo em materiais, equipamentos e instalações elétricas energizadas é considerado como fogo classe:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A."
+    },
+    {
+     "letra": "B",
+     "texto": "B."
+    },
+    {
+     "letra": "C",
+     "texto": "C."
+    },
+    {
+     "letra": "D",
+     "texto": "D."
+    },
+    {
+     "letra": "E",
+     "texto": "K."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "9994f3afc9c001ab676847a492fe6ad7db4b9c5497e328c4bfdfe2e63f4b3570",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em instalações hidrossanitárias, faz-se necessário o entendimento de termos e definições específicas deste contexto. Assinale a alternativa correta em relação ao assunto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Retrossifonagem é o refluxo de água usada, proveniente de um reservatório, aparelho sanitário ou de qualquer outro recipiente, para o interior de uma tubulação, pelo fato de sua pressão ser superior à atmosférica."
+    },
+    {
+     "letra": "B",
+     "texto": "Restritor de vazão é um componente instalado a jusante do alimentador predial em sistema indireto, destinado a controlar a admissão de água e limitar o máximo nível operacional do reservatório predial."
+    },
+    {
+     "letra": "C",
+     "texto": "Tubulação de extravasão é destinada ao esvaziamento do reservatório para permitir sua limpeza e manutenção."
+    },
+    {
+     "letra": "D",
+     "texto": "Sistema de recalque é o conjunto de componentes destinado a bombear a água de um reservatório inferior para um reservatório superior."
+    },
+    {
+     "letra": "E",
+     "texto": "Barrilete é a tubulação destinada a conduzir parte do excesso de água para um local visível, servindo de alerta de falha no sistema de reserva do edifício."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "8d4e20ffd2381466f7e60b718d9a62778f7a0b8a974dc287334f391543d2f8dc",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente um dos dispositivos legais que o poder público federal, estadual e municipal dispõe para preservar a memória nacional. Também pode ser definido como o ato administrativo que tem por finalidade proteger, por intermédio da aplicação de leis específicas, bens de valor histórico, cultural, arquitetônico, ambiental e também de valor afetivo para a população, impedindo que venham a ser destruídos ou descaracterizados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "registro"
+    },
+    {
+     "letra": "B",
+     "texto": "chancela"
+    },
+    {
+     "letra": "C",
+     "texto": "manifesto"
+    },
+    {
+     "letra": "D",
+     "texto": "inventário"
+    },
+    {
+     "letra": "E",
+     "texto": "tombamento"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "6dfc28dd4a6aff0d7034acb7c427b44ccacc17c955840963ff9c74a4ddef1ed6",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando da licitação de obras públicas, alguns termos específicos são utilizados e é de fundamental importância o entendimento dos mesmos para que os processos sejam realizados de forma correta. Analise as afirmativas abaixo em relação ao assunto.\n1. Contratação por tarefa: regime de contratação de mão de obra para pequenos trabalhos por preço certo, com ou sem fornecimento de materiais.\n2. Pregão: modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance.\n3. Ata de registro de preços: processo administrativo de chamamento público em que a Administração Pública convoca interessados em prestar serviços ou fornecer bens para que, preenchidos os requisitos necessários, se credenciem no órgão ou na entidade para executar o objeto quando convocados. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "0c08471826894781ac6756ae9480612efba45ce2aa197698c6c1fba0b53de7aa",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os Equipamentos Comunitários a serem edificados em Áreas Públicas Municipais (APM), independentemente do nível de incomodidade, devem respeitar alguns índices urbanísticos de ocupação do solo, de acordo com a Lei Complementar nº 058/2019. Analise as afirmativas abaixo em relação ao assunto.\n1. Taxa de ocupação máxima – 70% de todos os pavimentos, incluindo-se o subsolo.\n2. Coeficiente de aproveitamento máximo – 1,0\n3. Taxa de permeabilidade – 15% Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "9292898f13a25ee1e68f345394e2bc344c4a11494830d39c284880af38d41aec",
+   "cargos": [
+    "Arquiteto (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na programação de determinada obra de ampliação, as atividades a serem realizadas a cada mês e respectivos orçamentos totais seguem apresentados: Atividade Mês Orçamento (R$) 1o 2 o 3 o 4 o 5 o 6 o\n1. Projeto 100% 115.000,00\n2. Serviços iniciais - Estrutura 10% 40% 50% 205.000,00\n3. Alvenaria 40% 50% 10% 95.000,00\n4. Instalações 40% 40% 20% 165.000,00\n5. Revestimentos 40% 40% 20% 245.000,00\n6. Limpeza 10% 50% 40% 75.000,00 Total 900.000,00 Considere as informações acima:\n1. A atividade de “Revestimentos” representa aproximadamente 27% do total do orçamento.\n2. Ao final do primeiro mês, as atividades terão utilizado aproximadamente 25% do orçamento total.\n3. No último mês, o desembolso programado é de R$ 79.000. Coluna em Branco. (rascunho) Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=S05.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Arquiteto",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "710e3ab291580b9a0110ef5abcd6c9bf5623c4ec878fdb2d27a8a2e289c90b2b",
+   "cargos": [
+    "Assistente Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que lista método de arquivamento tipicamente utilizado na administração pública brasileira.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Acrobático"
+    },
+    {
+     "letra": "B",
+     "texto": "Criminal"
+    },
+    {
+     "letra": "C",
+     "texto": "Lucrativo"
+    },
+    {
+     "letra": "D",
+     "texto": "Alfabético"
+    },
+    {
+     "letra": "E",
+     "texto": "Político-ideológico"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "449f43ace588c648d729df7359f15a2e4d050720c67f4375dc966f2cdfcf4c63",
+   "cargos": [
+    "Assistente Administrativo (fepese-paraisotocantins)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e as falsas ( F ) sobre uso de correio eletrônico na administração pública.\n( ) O e-mail pode ser considerado um documento oficial, assim como o ofício.\n( ) É necessário usar nos textos das mensagens eletrônicas abreviações como “vc”, “pq”, usuais das conversas na internet, ou neologismos, como “naum”, “eh”, “aki”.\n( ) O endereço eletrônico (e-mail) utilizado pelos servidores públicos deve ser oficial.\n( ) Recomenda-se o uso de manifestações emocionais, assim como de ícones e emoticons. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • V"
+    },
+    {
+     "letra": "B",
+     "texto": "V • F • V • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • F • V"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • F • V"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • F • V"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://paraisotocantins.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Administrativo",
+     "certame": "fepese-paraisotocantins"
+    }
+   ]
+  }
+ ]
+}

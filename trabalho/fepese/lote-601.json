@@ -1,0 +1,1780 @@
+{
+ "lote": "lote-601",
+ "provas": {
+  "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf": {
+   "cargo": "Técnico em Informática",
+   "ano": 2022,
+   "orgao": "Prefeitura Municipal de São Carlos"
+  },
+  "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf": {
+   "cargo": "Agente Educativo (AE)",
+   "ano": 2022,
+   "orgao": "Prefeitura Municipal de Pinhalzinho"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e281e061dffee40c1163c89b5b128194df9933d619e908842bf56012395eff18",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre as Camadas OSI, temos a camada de Transporte, que é responsável por verificar erros e controlar o fluxo de dados. Nessa camada são utilizados os protocolos TCP e UDP. Sobre o protocolo TCP, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É um protocolo não orientado à conexão."
+    },
+    {
+     "letra": "B",
+     "texto": "Transmite pacotes sem bit de reconhecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "É mais lento que UDP e garante entrega de pacotes."
+    },
+    {
+     "letra": "D",
+     "texto": "É um protocolo considerado mais rápido que o UDP."
+    },
+    {
+     "letra": "E",
+     "texto": "É um protocolo mais rápido que UDP e nada confiável."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "0903609c79effbdde918a3bce3bd7be1f1815499a1ab8c7fedff469a29768121",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma rede com 5 Hosts com a seguinte configuração:\n\n Host A (IP: 192.168.0.5, Máscara: 255.255.255.0, Hardware: MC1)\n\n Host B (IP: 192.168.1.3, Máscara: 255.255.255.0, Hardware: JL14)\n\n Host C (IP: 192.168.1.6, Máscara: 255.255.255.0, Hardware: KL2)\n\n Host D (IP: 192.168.1.9, Máscara: 255.255.255.0, Hardware: MC3)\n\n Host E (IP: 192.168.0.7, Máscara: 255.255.255.0, Hardware: KL3) Quando o envio de um datagrama nesta rede seria considerado de destino local?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quando Host A envia para Host B ou Host C."
+    },
+    {
+     "letra": "B",
+     "texto": "Quando Host A envia para Host B ou Host D."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando Host A envia para Host D ou Host B."
+    },
+    {
+     "letra": "D",
+     "texto": "Quando Host B envia para Host C ou Host D."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando Host C envia para Host A ou Host E."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "4ecdc1e411c4082e506e7cdc177d3d6de1bbf264aed781706da207a7e57b380f",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas Windows que utilizam de sistema de arquivo FAT, as partições são limitadas em tamanhos máximos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 GB em Windows NT e 4 GB em MS DOS."
+    },
+    {
+     "letra": "B",
+     "texto": "4 GB em Windows NT e 2 GB em MS DOS."
+    },
+    {
+     "letra": "C",
+     "texto": "4 GB em Windows NT e 4 GB em MS DOS."
+    },
+    {
+     "letra": "D",
+     "texto": "8 GB em Windows NT e 2 GB em MS DOS."
+    },
+    {
+     "letra": "E",
+     "texto": "8 GB em Windows NT e 4 GB em MS DOS."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "f78103a41c8372e9446d8a60a082cda33de8e931c1102493e28e2225336d252f",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o equipamento de comunicação de dados que permite unir duas redes que utilizam a mesma arquitetura e os mesmos protocolos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hub"
+    },
+    {
+     "letra": "B",
+     "texto": "Bridge"
+    },
+    {
+     "letra": "C",
+     "texto": "Repetidor"
+    },
+    {
+     "letra": "D",
+     "texto": "Transceive"
+    },
+    {
+     "letra": "E",
+     "texto": "Modem"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8e603079dcf9384302e5c1ba8b34994c67f02bf1e9fb6ded9417cb31c7f49ecb",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o equipamento de comunicação de dados que permite concentrar conexões, comutando dados, enviando o datagrama da porta de origem para a porta de destino.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hub"
+    },
+    {
+     "letra": "B",
+     "texto": "Modem"
+    },
+    {
+     "letra": "C",
+     "texto": "Transceiver"
+    },
+    {
+     "letra": "D",
+     "texto": "Switch"
+    },
+    {
+     "letra": "E",
+     "texto": "Vlan"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "9a3fc1cbd9853ebc454cb068a2d1216779bc24f5c012efd4eed77b552aa19e5a",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um Switch é um equipamento de comunicação de dados. Ao utilizar 1 único switch para conectar computadores em uma rede, qual topologia é tipicamente escolhida?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Topologia Estrela"
+    },
+    {
+     "letra": "B",
+     "texto": "Topologia em Grafo"
+    },
+    {
+     "letra": "C",
+     "texto": "Topologia Token Ring"
+    },
+    {
+     "letra": "D",
+     "texto": "Topologia em Árvore"
+    },
+    {
+     "letra": "E",
+     "texto": "Topologia em Barra"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "75c9b22d880426ccd189c03f3e8ec0424cd786d76eec0f2591dea6f55ee15e89",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Muitos dispositivos de comunicação de dados funcionam sobre determinadas camadas do modelo OSI. Assinale a alternativa que indica corretamente o dispositivo que opera na camada 2 e na camada 3 da OSI.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Hub"
+    },
+    {
+     "letra": "B",
+     "texto": "Brouter"
+    },
+    {
+     "letra": "C",
+     "texto": "WinSCP"
+    },
+    {
+     "letra": "D",
+     "texto": "Modem"
+    },
+    {
+     "letra": "E",
+     "texto": "Placa de Rede"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "1e76aace3a08ae58ea18a9460b74ea8216fcc2d136b4a88747ceca32710827b1",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o quadro abaixo: Par Posição Branco-laranja 1 Laranja 2 Branco-verde 3 Azul 4 Par Posição Branco-azul 5 Verde 6 Branco-marrom 7 Marrom 8 Ao efetuar o cabeamento de um RJ45 (macho) com o padrão de conectorização apresentado no quadro, qual padrão foi utilizado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "T567A"
+    },
+    {
+     "letra": "B",
+     "texto": "T567B"
+    },
+    {
+     "letra": "C",
+     "texto": "T568A"
+    },
+    {
+     "letra": "D",
+     "texto": "T568B"
+    },
+    {
+     "letra": "E",
+     "texto": "T568C"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "dea063b30f01c049cb3820cbf53cae76d03c60f00e2eea15ea4f1a18facf3d12",
+   "cargos": [
+    "Técnico em Informática (fepese-2022saocarlos)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em cabeamento estruturado, um MUTO (Tomada de telecomunicações multiusuário) é um conjunto de tomadas que atendem a mais de uma área de trabalho, montadas em uma caixa. A ABNT NBR 14565:2019 especifica a quantidade quantidade máxima de áreas de trabalho que o MUTO pode atender, bem como uma distância mínima que deve estar do distribuidor de piso. Assinale a alternativa que indica, respectivamente, a quantidade de áreas de trabalho e a distância mínima, segundo a norma.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Máximo de 10 áreas de trabalho e distância mínima de 10 metros."
+    },
+    {
+     "letra": "B",
+     "texto": "Máximo de 10 áreas de trabalho e distância mínima de 12 metros."
+    },
+    {
+     "letra": "C",
+     "texto": "Máximo de 12 áreas de trabalho e distância mínima de 15 metros."
+    },
+    {
+     "letra": "D",
+     "texto": "Máximo de 18 áreas de trabalho e distância mínima de 12 metros."
+    },
+    {
+     "letra": "E",
+     "texto": "Máximo de 20 áreas de trabalho e Coluna em Branco. (rascunho) distância mínima de 15 metros."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022saocarlos.fepese.org.br/?go=download&path=2&inline=1&arquivo=S15.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2022saocarlos"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "a6d6d298a6689250df95e31118711809f62a57207351bb44f2379c697a402270",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": "Texto 1 Nas férias de dezembro, conheça o Museu dos Dinossauros de Peirópolis, MG O espaço conta com exposições que contemplam réplicas e acervos didáticos de paleontologia Lucas Rocha, da CNN 10/12/2022 Peirópolis, no distrito rural de Uberaba, em Minas Gerais, é o lar de um conjunto de dinossauros de várias espécies. O local, que fica próximo à região do morro da Serra do Veadinho, é bastante conhecido pelos achados de vários fósseis de vertebrados em bom estado de conservação. Para caracterizar uma nova espécie, os pesquisadores do campo da taxonomia, a ciência que envolve a descrição e classificação dos organismos, buscam encontrar detalhes na fisiologia de cada espécime. Entusiastas do período Jurássico podem visitar, em Peirópolis, o Museu dos Dinossauros da Universidade Federal do Triângulo Mineiro (UFTM). O espaço conta com exposições que contemplam acervos didáticos de paleontologia. A partir da mostra, os visitantes realizam uma viagem no tempo com a observação de fósseis e réplicas dos dinossauros. O horário de funcionamento é de terça-feira a domingo, das 8h às 17h. A entrada é gratuita e não há necessidade de agendamento prévio. O museu está localizado no bairro de Peirópolis, situado nas margens da BR-262 no km 784. Está distante de Uberaba aproximadamente 22 km, sentido Belo Horizonte. fonte: https://www.cnnbrasil.com.br/entretenimento/nas-ferias -de-dezembro-conheca-o-museu-dos-dinossauros-de-peiropolis -em-mg/",
+   "enunciado": "Identifique abaixo as afirmativas verdadeiras ( V ) e as falsas ( F ) de acordo com as informações apresentadas na notícia (texto 1).\n( ) O estado de Minas Gerais é um berço arqueológico muito rico e tem pesquisa de taxonomia.\n( ) A riqueza arqueológica do distrito rural de Uberaba, Peirópolis, tem o Museu dos Dinossauros.\n( ) A taxonomia é uma ciência que estuda a classificação e descrição de organismos, detalhando aspectos fisiológicos das espécies.\n( ) O Museu dos dinossauros está aberto ao público na Universidade Federal do Triângulo Mineiro, em Belo Horizonte. Assinale a alternativa que indica a sequência correta, de cima para baixo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V • V • V • V"
+    },
+    {
+     "letra": "B",
+     "texto": "V • V • F • F"
+    },
+    {
+     "letra": "C",
+     "texto": "V • F • V • F"
+    },
+    {
+     "letra": "D",
+     "texto": "F • V • V • F"
+    },
+    {
+     "letra": "E",
+     "texto": "F • F • V • V"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 1,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "78543faa7fc46a5e5d923426ca2a993354f36992cba0ab6d169a9dd6baf70875",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": "Texto 1 Nas férias de dezembro, conheça o Museu dos Dinossauros de Peirópolis, MG O espaço conta com exposições que contemplam réplicas e acervos didáticos de paleontologia Lucas Rocha, da CNN 10/12/2022 Peirópolis, no distrito rural de Uberaba, em Minas Gerais, é o lar de um conjunto de dinossauros de várias espécies. O local, que fica próximo à região do morro da Serra do Veadinho, é bastante conhecido pelos achados de vários fósseis de vertebrados em bom estado de conservação. Para caracterizar uma nova espécie, os pesquisadores do campo da taxonomia, a ciência que envolve a descrição e classificação dos organismos, buscam encontrar detalhes na fisiologia de cada espécime. Entusiastas do período Jurássico podem visitar, em Peirópolis, o Museu dos Dinossauros da Universidade Federal do Triângulo Mineiro (UFTM). O espaço conta com exposições que contemplam acervos didáticos de paleontologia. A partir da mostra, os visitantes realizam uma viagem no tempo com a observação de fósseis e réplicas dos dinossauros. O horário de funcionamento é de terça-feira a domingo, das 8h às 17h. A entrada é gratuita e não há necessidade de agendamento prévio. O museu está localizado no bairro de Peirópolis, situado nas margens da BR-262 no km 784. Está distante de Uberaba aproximadamente 22 km, sentido Belo Horizonte. fonte: https://www.cnnbrasil.com.br/entretenimento/nas-ferias -de-dezembro-conheca-o-museu-dos-dinossauros-de-peiropolis -em-mg/",
+   "enunciado": "Analise o texto abaixo: “Para caracterizar uma nova espécie, os pesquisadores do campo da taxonomia, a ciência que envolve a descrição e classificação dos organismos, buscam encontrar detalhes na fisiologia de cada espécime.” No trecho, a oração em destaque classifica-se como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Oração coordenada conclusiva."
+    },
+    {
+     "letra": "B",
+     "texto": "Oração coordenada explicativa."
+    },
+    {
+     "letra": "C",
+     "texto": "Oração subordinada adverbial final."
+    },
+    {
+     "letra": "D",
+     "texto": "Oração subordinada adverbial causal."
+    },
+    {
+     "letra": "E",
+     "texto": "Oração subordinada adverbial consecutiva."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 2,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "3a523fdd156004b1678bb7df3da01e595ebc93248b09c605b77bba61d4978ef5",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta o uso correto da crase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Precisamos solicitar os documentos à alguém."
+    },
+    {
+     "letra": "B",
+     "texto": "O documento foi entregue à Vossa Excelência."
+    },
+    {
+     "letra": "C",
+     "texto": "À partir de agora, depois de tantas dificuldades, começava uma nova era de paz."
+    },
+    {
+     "letra": "D",
+     "texto": "Todo o comércio iniciava o mês do Natal com melhores preços à prazo."
+    },
+    {
+     "letra": "E",
+     "texto": "Às horas do costume, ele chegava para ajudar a mãe adoentada."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "fe3666d079e93b9dde987ba346b9b333751d4b1a743e3a3a97cf1491b798478a",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise a frase abaixo: “O espaço conta com exposições que contemplam acervos didáticos de paleontologia.” Assinale a alternativa correta para a classificação do termo em destaque.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pronome relativo"
+    },
+    {
+     "letra": "B",
+     "texto": "pronome adverbial"
+    },
+    {
+     "letra": "C",
+     "texto": "conjunção explicativa"
+    },
+    {
+     "letra": "D",
+     "texto": "conjunção integrante"
+    },
+    {
+     "letra": "E",
+     "texto": "partícula de realce"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "5f6e683102755ea15fdf4a6f097bf4903a94188cac253ba0f0b5e29fd0692257",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": "Texto 1 Nas férias de dezembro, conheça o Museu dos Dinossauros de Peirópolis, MG O espaço conta com exposições que contemplam réplicas e acervos didáticos de paleontologia Lucas Rocha, da CNN 10/12/2022 Peirópolis, no distrito rural de Uberaba, em Minas Gerais, é o lar de um conjunto de dinossauros de várias espécies. O local, que fica próximo à região do morro da Serra do Veadinho, é bastante conhecido pelos achados de vários fósseis de vertebrados em bom estado de conservação. Para caracterizar uma nova espécie, os pesquisadores do campo da taxonomia, a ciência que envolve a descrição e classificação dos organismos, buscam encontrar detalhes na fisiologia de cada espécime. Entusiastas do período Jurássico podem visitar, em Peirópolis, o Museu dos Dinossauros da Universidade Federal do Triângulo Mineiro (UFTM). O espaço conta com exposições que contemplam acervos didáticos de paleontologia. A partir da mostra, os visitantes realizam uma viagem no tempo com a observação de fósseis e réplicas dos dinossauros. O horário de funcionamento é de terça-feira a domingo, das 8h às 17h. A entrada é gratuita e não há necessidade de agendamento prévio. O museu está localizado no bairro de Peirópolis, situado nas margens da BR-262 no km 784. Está distante de Uberaba aproximadamente 22 km, sentido Belo Horizonte. fonte: https://www.cnnbrasil.com.br/entretenimento/nas-ferias -de-dezembro-conheca-o-museu-dos-dinossauros-de-peiropolis -em-mg/",
+   "enunciado": "Analise a frase abaixo: “A partir da mostra, os visitantes realizam uma viagem no tempo com a observação de fósseis e réplicas dos dinossauros.” Assinale a alternativa que indica o pronome que substitui corretamente o trecho em destaque na frase.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a"
+    },
+    {
+     "letra": "B",
+     "texto": "o"
+    },
+    {
+     "letra": "C",
+     "texto": "na"
+    },
+    {
+     "letra": "D",
+     "texto": "lha"
+    },
+    {
+     "letra": "E",
+     "texto": "lhe Aspectos históricos, geográficos, econômicos e culturais brasileiros 5 questões"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 5,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "70ffe00bc1844ae4e73e4ac50453c9da1a1746e3bfe2d47efd5755c406cc8760",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As populações humanas encontram-se espalhadas pelos continentes ao redor do globo. As diferentes culturas acarretam diferentes explorações, imprescindíveis para satisfazer as necessidades de cada nação. Sobre o tema poluição, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A poluição marítima é pouco perceptível no Oceano Atlântico."
+    },
+    {
+     "letra": "B",
+     "texto": "Apesar das preocupações e debates, o meio ambiente continua sendo afetado de maneira negativa por várias sociedades."
+    },
+    {
+     "letra": "C",
+     "texto": "A poluição atmosférica ocorre apenas no continente asiático, agravando a respiração humana e escurecendo as cidades."
+    },
+    {
+     "letra": "D",
+     "texto": "A emissão de dióxido de carbono é pouco prejudicial aos seres vivos, alterando minimamente as condições climáticas."
+    },
+    {
+     "letra": "E",
+     "texto": "Os crimes ambientais ocorridos no Brasil são vigiados de perto, acarretando multas altíssimas e prisões aos que desrespeitam a lei. O Brasil vem se tornando o país mais preservado do planeta devido às fiscalizações governamentais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 6,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "1744d833cdfca93dcac5c9cc0a31f1cdcfd92cf0cf55d09bd8661c9b63717303",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nosso país está classificado entre os mais extensos do mundo, fato que ocasiona características naturais e humanas distintas. Devido a este fator, estabeleceu-se uma regionalização por todo o país. Assinale a alternativa correta sobre a divisão do espaço brasileiro.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nosso país é composto por 25 estados mais o Distrito Federal. A capital do Brasil localiza-se na região Sudeste, fato este que acarreta um PIB mais desenvolvido quando comparado às demais regiões."
+    },
+    {
+     "letra": "B",
+     "texto": "Todos os estados nordestinos sofrem com a falta de água nos períodos de inverno, tendo em vista as chuvas são mais recorrentes durante os meses de verão."
+    },
+    {
+     "letra": "C",
+     "texto": "O maior estado do Nordeste é o Maranhão e sua capital é Fortaleza."
+    },
+    {
+     "letra": "D",
+     "texto": "A Região Centro-Oeste foi a última a se desenvolver, fato este observado até os dias atuais, já que é a mais subdesenvolvida de todo o país."
+    },
+    {
+     "letra": "E",
+     "texto": "O território brasileiro é dividido em 5 regiões (Norte, Nordeste, Sul, Sudeste e Centro-Oeste). A maior região em extensão territorial é a Norte, porém a que apresenta maior número de estados é a Nordeste."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 7,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "59107846c8763fb9456faf9eb91edda12f20d7a296cbd4572740cbcd8850fa06",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Além de sermos um dos maiores países do mundo, estamos entre os que possuem mais habitantes, acarretando em um país populoso. Acerca do tema, assinale a alternativa que caracteriza corretamente a situação vivida no brasil.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A região mais povoada é a Norte, tendo em vista que é a maior do país."
+    },
+    {
+     "letra": "B",
+     "texto": "O Brasil possui uma população relativamente pequena, isso devido ao tamanho territorial do país e às regiões pouco habitadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Atualmente observa-se que a população brasileira está crescendo, tendo em vista o número de habitantes que vem sofrendo um aumento nas últimas décadas."
+    },
+    {
+     "letra": "D",
+     "texto": "Observa-se que o IDH (Índice de Desenvolvimento Humano) do Brasil é de 0,9. Esse fator mostra que o país tornou-se desenvolvido e consequentemente com melhores condições de vida."
+    },
+    {
+     "letra": "E",
+     "texto": "Atualmente as políticas de inclusão social combateram totalmente as desigualdades sociais vividas no país, acarretando saúde pública acessível e educação de qualidade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 8,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "339e0c62531c665f5ac80cb616ac0d70bfd9253f9f1f77c0729bbb2c0ac03f65",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Santa Catarina é um Estado localizado no Sul do Brasil, fazendo divisa com os estados do Paraná e Rio Grande do Sul e fronteira com a Argentina. Observando a localização territorial do Estado mencionado, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Santa Catarina é o menor Estado em território do sul do País, apresentando uma extensão territorial de 95,4 mil km²."
+    },
+    {
+     "letra": "B",
+     "texto": "O Estado catarinense faz fronteira com o Paraná (ao Leste), Rio Grande do Sul (ao Norte), Oceano Pacífico (Leste) e Argentina (Oeste). As águas do Oceano Pacífico acarretam um clima seco e com baixos índices pluviométricos."
+    },
+    {
+     "letra": "C",
+     "texto": "A Capital Florianópolis localiza-se na porção oeste do Estado, sendo um local com grande poder turístico."
+    },
+    {
+     "letra": "D",
+     "texto": "As praias são muito visadas para o turismo, porém todas são impróprias para o banho."
+    },
+    {
+     "letra": "E",
+     "texto": "Santa Catarina é o Estado mais rico do país, sendo seguido por São Paulo e Rio de Janeiro respectivamente."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 9,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "08b97527162a115727e2c7b157d6e44d3c0408556bcb6f56fc2a25f51a7a5ee4",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O acesso à água potável é um direito de todos os seres humanos. O estoque de água disponível no planeta Terra não sofre alteração, tendo em vista que o mesmo permanece constante devido ao ciclo hidrológico. Assinale a alternativa correta sobre a temática água.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os aquíferos são reservatórios de água potável. Mesmo o ser humano possuindo acesso a esse recurso, as águas permanecem limpas e não são consumidas para nenhuma atividade antrópica."
+    },
+    {
+     "letra": "B",
+     "texto": "Os usos de defensivos agrícolas não são capazes de poluir as águas, tendo em vista que são meios adequados de limpeza."
+    },
+    {
+     "letra": "C",
+     "texto": "A água potável é encontrada em pequenas quantidades no continente americano, tendo em vista os baixos índices pluviométricos que ocorrem nas regiões."
+    },
+    {
+     "letra": "D",
+     "texto": "O volume de água potável vem sofrendo alterações nos últimos anos devido às atividades antrópicas."
+    },
+    {
+     "letra": "E",
+     "texto": "O chorume é um líquido originado pela decomposição de matéria orgânica presente no lixo, não sendo prejudicial à saúde humana e à matéria orgânica."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 10,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "d656f396c1c4d5a4d5d8f15c64f6b096891d07cd30bc03e9a74af92bf0b2ca20",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o texto abaixo: As Diretrizes Curriculares Nacionais para a Educação Infantil articulam-se às Diretrizes Curriculares Nacionais da Educação Básica e reúnem princípios, fundamentos e procedimentos para orientar as políticas públicas e a elaboração, planejamento, execução e avaliação de propostas pedagógicas e curriculares de Educação Infantil, definidos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo Senado Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "pela Secretaria da Educação Básica."
+    },
+    {
+     "letra": "C",
+     "texto": "pelo Fórum Nacional das Licenciaturas."
+    },
+    {
+     "letra": "D",
+     "texto": "pelos Conselhos Municipais de Educação."
+    },
+    {
+     "letra": "E",
+     "texto": "pela Câmara de Educação Básica do Conselho Nacional de Educação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 11,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "88abe5974d2252e091d8de431df12bc8e60c718bf6f66578006c57244f53f693",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as Diretrizes Curriculares Nacionais para a Educação Infantil, a Educação Infantil é a primeira etapa da educação básica, oferecida em creches e pré-escolas, as quais se caracterizam como espaços institucionais não domésticos que constituem estabelecimentos educacionais públicos ou privados que educam e cuidam de crianças de 0 a 5 anos de idade no período diurno, em jornada integral ou parcial, regulados e supervisionados por órgão competente do sistema de ensino e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Submetidos a controle social."
+    },
+    {
+     "letra": "B",
+     "texto": "Conduzidos com o rigor da lei."
+    },
+    {
+     "letra": "C",
+     "texto": "Organizados pelos governos locais."
+    },
+    {
+     "letra": "D",
+     "texto": "Avaliados pela Câmera de Veradores."
+    },
+    {
+     "letra": "E",
+     "texto": "Avaliados pela Câmara de Deputados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 12,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "c1f138933e1cdf5bfa7a2317c87c1b316b9a08d2cb61077036ad6272e8fe61ac",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Consta nas Diretrizes Curriculares Nacionais para a Educação Infantil: É dever do Estado garantir a oferta de Educação Infantil pública, gratuita e , sem requisito de seleção. Assinale a alternativa que completa corretamente a lacuna do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cristã"
+    },
+    {
+     "letra": "B",
+     "texto": "holística"
+    },
+    {
+     "letra": "C",
+     "texto": "de qualidade"
+    },
+    {
+     "letra": "D",
+     "texto": "meritocrática"
+    },
+    {
+     "letra": "E",
+     "texto": "conformadora"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 13,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d9d193e085841e8890166fc0f5d7a13f0c754a7eda6488fea7ba41e16ed1b0ce",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as Diretrizes Curriculares Nacionais para a Educação Infantil, a criança é concebida como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ser dócil e incapaz."
+    },
+    {
+     "letra": "B",
+     "texto": "Ser humano de pouca idade."
+    },
+    {
+     "letra": "C",
+     "texto": "Sujeito histórico e de direitos."
+    },
+    {
+     "letra": "D",
+     "texto": "Sujeito totalmente dependente dos adultos."
+    },
+    {
+     "letra": "E",
+     "texto": "Sujeito com capacidades intelectuais reduzidas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 14,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "9e3062066097cfd552b9fd840388cfac4caf4e8a00b2ddda980397869d657e85",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As Diretrizes Curriculares Nacionais para a Educação Infantil sinalizam que o Currículo é um conjunto de práticas que buscam articular as experiências e os saberes das crianças com os conhecimentos que fazem parte do patrimônio cultural, artístico, ambiental, científico e tecnológico, de modo a promover nas crianças de 0 a 5 anos de idade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A conformação dos corpos."
+    },
+    {
+     "letra": "B",
+     "texto": "O desenvolvimento integral."
+    },
+    {
+     "letra": "C",
+     "texto": "A moral e os bons costumes."
+    },
+    {
+     "letra": "D",
+     "texto": "O desenvolvimento corporal."
+    },
+    {
+     "letra": "E",
+     "texto": "A capacidade de memorizar os conteúdos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 15,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "fca035c4f71ae0ab8220625ecdc0ca4a3767525033f4b92f51f323da6c1854a9",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com as Diretrizes Curriculares Nacionais para a Educação Infantil, a proposta pedagógica ou o projeto político-pedagógico é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O guia de trabalho dos discentes."
+    },
+    {
+     "letra": "B",
+     "texto": "O plano diretor de cada município."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma normativa definida pelos vereadores."
+    },
+    {
+     "letra": "D",
+     "texto": "O plano orientador das ações da instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma resolução a ser aprovada pelos conselheiros municipais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 16,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4b4d6533cd26991630bba50fe0b0b503028de436db5ba1151a74df0a756c80c5",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Está nas Diretrizes Curriculares Nacionais para a Educação Infantil que as propostas pedagógicas de Educação Infantil devem respeitar os seguintes princípios:\n1. Cristãos\n2. Éticos\n3. Políticos\n4. Espirituais\n5. Estéticos Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 3 e 5."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 17,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "ea10ad53da11ea32d9382b294ed116da30016e367723f990fafbbd139861e3f9",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na observância das Diretrizes Curriculares Nacionais para a Educação Infantil, a proposta pedagógica das instituições de Educação Infantil deve garantir que elas cumpram plenamente sua função sociopolítica e pedagógica:\n1. Oferecendo condições e recursos para que as crianças usufruam seus direitos civis, humanos e sociais.\n2. Assumindo a responsabilidade de compartilhar e complementar a educação e cuidado das crianças com as famílias.\n3. Possibilitando tanto a convivência entre crianças e entre adultos e crianças quanto à ampliação de saberes e conhecimentos de diferentes naturezas.\n4. Promovendo a igualdade de oportunidades educacionais entre as crianças de diferentes classes sociais no que se refere ao acesso a bens culturais e às possibilidades de vivência da infância.\n5. Construindo novas formas de sociabilidade e de subjetividade comprometidas com a ludicidade, a democracia, a sustentabilidade do planeta e com o rompimento de relações de dominação etária, socioeconômica, étnico-racial, de gênero, regional, linguística e religiosa. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 3 e 5."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 2, 3 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 18,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "c20dd7150d73960b65e6b0230d2f708ac3ad9390075366e03a03c1f8ed602805",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A partir da Declaração de Salamanca (1994), produzida pela ONU, a sociedade avançou para o paradigma atual da inclusão. Com a elaboração da Convenção sobre os Direitos das Pessoas com Deficiência (2006), a deficiência passou a ser entendida numa perspectiva:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Social e de direitos humanos, como elemento da diversidade humana."
+    },
+    {
+     "letra": "B",
+     "texto": "De saúde pública, como dever do Estado."
+    },
+    {
+     "letra": "C",
+     "texto": "De cuidado e isolamento das pessoas para não comprometer ainda mais suas deficiências."
+    },
+    {
+     "letra": "D",
+     "texto": "De segregação como garantia de zelo e responsabilidade familiar."
+    },
+    {
+     "letra": "E",
+     "texto": "De cuidado e assistencialismo como dever do Estado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "dd534308b0591e35ae3adffa3f37d0377494136c5d9cf396a2643d2a11db2367",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As propostas pedagógicas das instituições de Educação Infantil, de acordo com as Diretrizes Curriculares Nacionais para a Educação Infantil, deverão prever condições para o trabalho coletivo e para a organização de materiais, espaços e tempos que assegurem:\n1. O reconhecimento, a valorização, o respeito e a interação das crianças com as histórias e as culturas africanas, afro-brasileiras, bem como o combate ao racismo e à discriminação.\n2. A dignidade da criança como pessoa humana e a proteção contra qualquer forma de violência – física ou simbólica – e negligência no interior da instituição ou praticadas pela família, prevendo os encaminhamentos de violações para instâncias competentes.\n3. Situações que promovam o bem-estar das crianças e propostas pedagógicas que favoreçam a conformação dos corpos. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 20,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "b022e22e55a59deb40d29561890d7a77809790c2911f8d5e312b9ae02badf73c",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A modalidade de Educação Especial está definida na Lei de Diretrizes e Bases da Educação (Lei nº 9.394/1996) e tem como público-alvo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pessoas portadoras de deficiências, inválidas e superdotadas."
+    },
+    {
+     "letra": "B",
+     "texto": "Cadeirantes e pessoas com problemas de ordem cognitiva."
+    },
+    {
+     "letra": "C",
+     "texto": "Educandos com problemas intelectuais, transtornos globais do desenvolvimento e altas habilidades ou superdotação."
+    },
+    {
+     "letra": "D",
+     "texto": "Educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação."
+    },
+    {
+     "letra": "E",
+     "texto": "Pessoas com alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, paralisia cerebral, nanismo, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "4cd2b5ccec3c2e92669a43f7a931e1511d17389406fc0d11d4e3b9749f773532",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No texto das Diretrizes Curriculares Nacionais para a Educação Infantil consta que as instituições de Educação Infantil devem criar procedimentos para acompanhamento do trabalho pedagógico e para avaliação do desenvolvimento das crianças, sem objetivo de seleção, promoção ou classificação, garantindo:\n1. A observação crítica e criativa das atividades, das brincadeiras e interações das crianças no cotidiano.\n2. Utilização de múltiplos registros realizados por adultos e crianças (relatórios, fotografias, desenhos, álbuns, etc).\n3. A continuidade dos processos de aprendizagens por meio da criação de estratégias adequadas aos diferentes momentos de transição vividos pela criança (transição casa/instituição de Educação Infantil, transições no interior da instituição, transição creche/pré-escola e transição pré-escola/Ensino Fundamental).\n4. Documentação específica que permita às famílias conhecer o trabalho da instituição junto às crianças e os processos de desenvolvimento e aprendizagem da criança na Educação Infantil.\n5. Registros que evidenciem o caráter meritocrático no processo de apropriação dos conhecimentos específicos da Educação Infantil. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 4 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "62eb20c3d43c5d246de3be03fd9d42df129b4b3035e451c9942ea9f1a470ca11",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o artigo 15 da Lei nº 8.069, de 13 de julho de 1990, Estatuto da Criança e do Adolescente (ECA), a criança e o adolescente têm direito à liberdade, ao respeito e à dignidade como pessoas humanas em processo de desenvolvimento e como sujeitos de direitos civis, humanos e sociais garantidos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na Constituição e nas leis."
+    },
+    {
+     "letra": "B",
+     "texto": "Na Declaração da Infância."
+    },
+    {
+     "letra": "C",
+     "texto": "No regimento interno das escolas."
+    },
+    {
+     "letra": "D",
+     "texto": "Na Convenção dos Direitos Humanos."
+    },
+    {
+     "letra": "E",
+     "texto": "Na Declaração da Conferência Mundial sobre Educação para Todos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "b04dc1727a89be84edf41214fb1ef660e290bb2a828d88dff347dd6d5251a51f",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o texto da Convenção sobre os Direitos das Pessoas com Deficiência (2006), as pessoas com deficiência são aquelas que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São incapazes de realizarem tarefas de ordem cognitiva sozinhas, o que as fazem totalmente dependentes de pessoas neurotípicas."
+    },
+    {
+     "letra": "B",
+     "texto": "Apresentam total desordem neuropsíquiátrica, o que pode obstruir sua participação plena e efetiva na sociedade em igualdades de condições com as demais pessoas."
+    },
+    {
+     "letra": "C",
+     "texto": "Apresentam funcionamento intelectual significativamente inferior à média, com manifestação antes dos dezoito anos."
+    },
+    {
+     "letra": "D",
+     "texto": "Demonstram incapacidade total de realizar uma atividade num padrão considerado normal para o ser humano, em decorrência de uma deficiência."
+    },
+    {
+     "letra": "E",
+     "texto": "Têm impedimentos de longo prazo de natureza física, mental, intelectual ou sensorial, os quais, em interação com diversas barreiras, podem obstruir sua participação plena e efetiva na sociedade em igualdades de condições com as demais pessoas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "17c2e5231fdebedc07e4e89b46261012392e6159a224a5f791da27d55a4a824e",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei Brasileira de Inclusão (Lei nº 13.146/2015) garante, em seu artigo 27, que a educação é direito da pessoa com deficiência, assegurado sistema educacional inclusivo em todos os níveis e aprendizado ao longo de toda a vida, de forma a alcançar o máximo desenvolvimento possível de seus talentos e habilidades físicas, sensoriais, intelectuais e sociais, segundo suas características, interesses e:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dons inatos."
+    },
+    {
+     "letra": "B",
+     "texto": "Limitações físicas."
+    },
+    {
+     "letra": "C",
+     "texto": "Capacidades motoras."
+    },
+    {
+     "letra": "D",
+     "texto": "Necessidades de aprendizagem."
+    },
+    {
+     "letra": "E",
+     "texto": "Suas aptidões de aprendizagem."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 25,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "fd52a19f75c5b78c525b8eab17d7cf32f6ff9d30bfe013ff05a61f51bfc21149",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Está expresso no Estatuto da Criança e do Adolescente (ECA) Lei nº 8.069, de 13 de julho de 1990, em seu artigo 2º, que considera-se criança, para os efeitos desta Lei, a pessoa até 12 anos de idade incompletos, e adolescente aquela entre 12 e 18 anos de idade. Nos casos expressos em lei, aplica-se excepcionalmente este Estatuto às pessoas entre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "18 e 20 anos de idade."
+    },
+    {
+     "letra": "B",
+     "texto": "18 e 21 anos de idade."
+    },
+    {
+     "letra": "C",
+     "texto": "18 e 22 anos de idade."
+    },
+    {
+     "letra": "D",
+     "texto": "19 e 21 anos de idade."
+    },
+    {
+     "letra": "E",
+     "texto": "19 e 22 anos de idade."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "dd42b3517708fade4aaf481ee0f2d88496d56bce39762c7b91f21df8cbd8e0fd",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Da teorias de aprendizagem, qual autor é considerado autor da Teoria Cognitivista?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Freud"
+    },
+    {
+     "letra": "B",
+     "texto": "Pavlov"
+    },
+    {
+     "letra": "C",
+     "texto": "Rogers"
+    },
+    {
+     "letra": "D",
+     "texto": "Piaget"
+    },
+    {
+     "letra": "E",
+     "texto": "Skinner"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "b4bb8d106d381d713962ef1b83d4e2566ff7bbadc419db353726981820174b31",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao estudar o desenvolvimento intelectual das crianças, qual autor apresenta o conceito de Zona de Desenvolvimento Proximal?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ausubel"
+    },
+    {
+     "letra": "B",
+     "texto": "Bruner"
+    },
+    {
+     "letra": "C",
+     "texto": "Gardne"
+    },
+    {
+     "letra": "D",
+     "texto": "Maslow"
+    },
+    {
+     "letra": "E",
+     "texto": "Vigotski"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "d0a1507ed83a20fec37b43e103902d07495b7a6111775b53d51b0c0e225f7f93",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual teórico defende o pressuposto de que o meio ambiente é determinante para a ocorrência de aprendizagem?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Luria"
+    },
+    {
+     "letra": "B",
+     "texto": "Watson"
+    },
+    {
+     "letra": "C",
+     "texto": "Davidov"
+    },
+    {
+     "letra": "D",
+     "texto": "Leontiev"
+    },
+    {
+     "letra": "E",
+     "texto": "Durkheim"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "370764f0679b5a4da32a650363dba3338e910ed22c3eb3b652bb2deb48578a48",
+   "cargos": [
+    "Agente Educativo (AE) (fepese-selpinhalzinho)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito das tendências e concepções pedagógicas da educação brasileira, qual dos autores foi o grande pioneiro da Escola Nova no Brasil?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Anísio Teixeira"
+    },
+    {
+     "letra": "B",
+     "texto": "Cipriano Carlos Luckesi"
+    },
+    {
+     "letra": "C",
+     "texto": "Demerval Saviani"
+    },
+    {
+     "letra": "D",
+     "texto": "José Carlos Libâneo"
+    },
+    {
+     "letra": "E",
+     "texto": "Paulo Freire"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selpinhalzinho.fepese.org.br/?go=download&path=2&inline=1&arquivo=AE.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Agente Educativo (AE)",
+     "certame": "fepese-selpinhalzinho"
+    }
+   ]
+  }
+ ]
+}

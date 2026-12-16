@@ -1,0 +1,1952 @@
+{
+ "lote": "lote-508",
+ "provas": {
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf": {
+   "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M2.pdf": {
+   "cargo": "[ Agente de Saneamento ] - Fiscal (1M2)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M3.pdf": {
+   "cargo": "[ Agente de Saneamento ] - Laboratório (1M3)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M4.pdf": {
+   "cargo": "[ Agente de Saneamento ] - Medição (1M4)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M5.pdf": {
+   "cargo": "[ Agente de Saneamento ] - Operação (1M5)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf": {
+   "cargo": "Operador(a) de Estação (1T1)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  },
+  "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=2M1.pdf": {
+   "cargo": "Desenhista (2M1)",
+   "ano": 2023,
+   "orgao": "Companhia Águas de Joinville"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "f09b05d8e3f788b209fa927698d06ea002c783bbccf85e2444e6f7d6ff5f916f",
+   "cargos": [
+    "Desenhista (2M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O caracter “@” (at ou arroba) possui qual atribuição quanto à definição dos tipos de coordenadas no AutoCAD?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Coordenadas relativas. Ao inserir o @ na barra de comandos, é possível encurtar o tamanho de linhas e objetos para a medida desejada, mesmo que se inicie o desenho de uma posição desconhecida na tela do ambiente Model."
+    },
+    {
+     "letra": "B",
+     "texto": "Coordenadas relativas. Ao inserir o @ na barra de comandos, é possível dimensionar linhas e objetos com a medida desejada, mesmo que se inicie o desenho de uma posição desconhecida na tela do ambiente Model."
+    },
+    {
+     "letra": "C",
+     "texto": "Coordenadas relativas. Ao inserir o @ na barra de comandos, é possível estender linhas e objetos com a medida desejada, ao iniciar o desenho de uma posição desconhecida na tela do ambiente Model."
+    },
+    {
+     "letra": "D",
+     "texto": "Coordenadas Cartesianas. Ao inserir o @ na barra de comandos, é possível achatar linhas e objetos com a medida desejada, ao iniciar o desenho de uma posição desconhecida na tela do ambiente Model."
+    },
+    {
+     "letra": "E",
+     "texto": "Coordenadas polares. Ao inserir o @ na barra de comandos, é possível estender linhas e objetos com a medida desejada, mesmo que se inicie o desenho de uma posição desconhecida na tela do ambiente Model."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=2M1.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Desenhista (2M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "c1448e0dcd1a2b73d6103c493fad33e4bff15d76d8dec36805e5c5809500cbef",
+   "cargos": [
+    "Desenhista (2M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um arquivo .dwg, após as unidades serem configuradas, constam, apenas, o desenho de uma superfície circular e uma polilinha quebrada, situados sobre o plano XY do sistema de coordenadas absolutas do AutoCAD. Dados estes elementos, criou-se uma figura tridimensional cilíndrica, utilizando o comando SWEEP (Varredura). Após esta etapa, desenhou-se um cubo, por meio do comando BOX (Caixa). Por fim, deseja-se posicionar a peça cilíndrica centralizada à face lateral direita do cubo. Para movimentar o objeto e realizar a alteração do sistema de coordenadas para coordenadas relativas, de acordo com o apresentado no texto, deve-se, portanto, realizar os seguintes procedimentos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aplicar o comando MOVE (mover). Em seguida, acionar o comando OSNAP e alterar o sistema de coordenadas absolutas UCS para WCS, opção Face."
+    },
+    {
+     "letra": "B",
+     "texto": "Aplicar o comando MOVE (mover). Acionar o comando OTRACK e alterar o sistema de coordenadas absolutas WCS para o UCS, opção Face."
+    },
+    {
+     "letra": "C",
+     "texto": "Aplicar o comando MOVE (mover). Acionar o comando OTRACK e alterar o sistema de coordenadas absolutas WCS para o UCS, opção World."
+    },
+    {
+     "letra": "D",
+     "texto": "Aplicar o comando MOVE (mover). Em seguida, acionar o comando OSNAP e alterar o sistema de coordenadas absolutas WCS para o UCS, opção Face."
+    },
+    {
+     "letra": "E",
+     "texto": "Aplicar o comando MOVE (mover). Em seguida, acionar o comando OSNAP e alterar o sistema de coordenadas absolutas UCS para WCS, opção World."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=2M1.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Desenhista (2M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "2b71797b03efb0c09d10b6af8f151bc803a85fe3cf8e25eaf2e584573e47fa34",
+   "cargos": [
+    "Desenhista (2M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise o conceito abaixo, de acordo com a NBR19650-1/2021. “Tabela que descreve a participação dos responsáveis pelas diversas funções na execução de tarefas e entregáveis.” Assinale a alternativa que se refere ao conceito de BIM apresentado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Modelagem"
+    },
+    {
+     "letra": "B",
+     "texto": "Compatibilização"
+    },
+    {
+     "letra": "C",
+     "texto": "Matriz de responsabilidades"
+    },
+    {
+     "letra": "D",
+     "texto": "Equipe de tarefa"
+    },
+    {
+     "letra": "E",
+     "texto": "Integração"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=2M1.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Desenhista (2M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "a74b29a5ba99826a63c6150945502a70297817cd8476ae0362e5abef5d0158a7",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Resolução CONAMA nº 430, de 13/05/2011, dispõe sobre as condições e padrões de lançamento de efluentes, no âmbito nacional. Sobre a resolução, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No controle das condições de lançamento, é possível, para fins de diluição antes do seu lançamento, a mistura de efluentes com águas de melhor qualidade, tais como as águas de abastecimento, do mar e de sistemas abertos de refrigeração sem recirculação."
+    },
+    {
+     "letra": "B",
+     "texto": "Nas águas de classe normal é possível o lançamento de efluentes ou disposição de resíduos domésticos, agropecuários, de aquicultura, industriais e de quaisquer outras fontes poluentes, mesmo que tratados."
+    },
+    {
+     "letra": "C",
+     "texto": "O órgão ambiental competente poderá definir padrões específicos para o parâmetro DBO no caso de lançamento de efluentes em corpos receptores com registro histórico de floração de cianobactérias, em trechos onde ocorra a captação para abastecimento público."
+    },
+    {
+     "letra": "D",
+     "texto": "O lançamento de esgotos sanitários por meio de emissários submarinos não necessita atender aos padrões da classe do corpo receptor, após o limite da zona de mistura, e ao padrão de balneabilidade, de acordo com as normas e legislação vigentes."
+    },
+    {
+     "letra": "E",
+     "texto": "É vedado, nos efluentes, o lançamento dos Poluentes Orgânicos Persistentes-POPs, observada a legislação em vigor."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "6bfac40196cd6defc3f5ae40b80aa379e2fde9309fbf2bbe9843f35277ca9aba",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Resolução CONSEMA nº 181, de 02/08/2021, estabelece as diretrizes para os padrões de lançamento de efluentes, no âmbito estadual. Sobre a resolução, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O órgão ambiental competente não poderá acrescentar outras condições e padrões para o lançamento de efluentes, ou torná-los mais restritivos, tendo em vista as condições do corpo receptor."
+    },
+    {
+     "letra": "B",
+     "texto": "Os responsáveis pela operação da ETE deverão coletar amostras do efluente tratado após a desinfecção, quando houver, para realizar testes de ecotoxicidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Não será permitida a prática de reuso do efluente tratado, dentro ou fora da ETE."
+    },
+    {
+     "letra": "D",
+     "texto": "O lançamento de efluentes em corpo receptor deverá ocorrer após o devido tratamento e desde que obedeça às condições, padrões e exigências dispostas nesta Resolução e em outras normas aplicáveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Esta resolução não se aplica à disposição de efluentes em solo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "c5da050baf9f08ce8579fe64617cb7b91b460dd3b1b0f442aa865bd4a8691caf",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A NBR 12209 - Projeto de estações de tratamento de esgoto sanitário - tem como objeto fixar as condições exigíveis para a elaboração de projeto hidráulico-sanitário de estações de tratamento de esgoto sanitário (ETE). Sobre a referida norma, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A vazão de dimensionamento do desarenador deve ser duas vezes maior que a vazão máxima afluente à ETE."
+    },
+    {
+     "letra": "B",
+     "texto": "ETE com vazão de dimensionamento superior a 250 L/s deve ter somente um decantador primário."
+    },
+    {
+     "letra": "C",
+     "texto": "A NBR 12.209 se aplica aos processos de tratamento por separação de sólidos por meios físicos, filtração biológica, lodos ativados e tratamento de lodo."
+    },
+    {
+     "letra": "D",
+     "texto": "A filtração biológica não deve ser precedida de remoção de sólidos grosseiros ou outra unidade de remoção de sólidos em suspensão."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando o digestor aeróbio recebe apenas lodo biológico, o tempo de detenção hidráulica deve ser menor que 5 dias."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "349477a847d5227148dd9cf4c5dc6a1b78fbd976c55fa7df2cc4f67bf50a4c50",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A geração de lodo em uma estação de tratamento de esgotos é parte fundamental do processo de tratamento biológico. Sobre os lodos em estações de tratamento, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O lodo secundário é gerado em todos os processos de tratamento biológico."
+    },
+    {
+     "letra": "B",
+     "texto": "O lodo primário só é gerado em estações que possuem uma etapa de gradeamento (setor primário)."
+    },
+    {
+     "letra": "C",
+     "texto": "O lodo químico é produzido em estações que aplicam uma fase anóxica para a desnitrificação."
+    },
+    {
+     "letra": "D",
+     "texto": "O tipo de lodo em uma estação varia, distinguindo-se entre lodos aeróbios (mineralizados) e lodos anaeróbios (desmineralizados)."
+    },
+    {
+     "letra": "E",
+     "texto": "Nos processos de tratamento, a retirada de lodos do sistema pode ser dispensada indefinidamente quando o sistema for do tipo aeróbio."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d656e498c9528a951541e975a029a3d1a7c1ff4f25f70f7fe1fec5c377789b8c",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma estação de tratamento, diferentes formas para a medição de vazão podem ser utilizadas. Uma delas ocorre por meio do vertedor triangular. Sobre ele é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São geralmente trabalhados em paredes de concreto o mais espessas possível."
+    },
+    {
+     "letra": "B",
+     "texto": "Os vertedores triangulares possibilitam maior precisão na medida de cargas correspondentes a vazões reduzidas."
+    },
+    {
+     "letra": "C",
+     "texto": "Na prática, somente são empregados os que têm forma de triângulo equilátero, sendo mais usuais os de 10°."
+    },
+    {
+     "letra": "D",
+     "texto": "A medição da vazão deve ser realizada na porção horizontal do escoamento líquido."
+    },
+    {
+     "letra": "E",
+     "texto": "São vertedores que possibilitam maior precisão para a medição de vazões elevadas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "75db670e5bc86ede664db423f21f87291ec4ff6fab8ec82b50dfd4997a17ab6d",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O medidor Parshall foi idealizado tendo como objetivo principal a irrigação, porém sua utilização em estações de tratamento de água e esgoto se tornou comum. Sobre o medidor, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Devido o seu alto custo de implantação, é utilizado somente em estações de grande porte."
+    },
+    {
+     "letra": "B",
+     "texto": "Para a medição de vazões é necessária a aquisição de um sistema de medição ultrassônica acoplado ao medidor Parshall."
+    },
+    {
+     "letra": "C",
+     "texto": "Possui pouca habilidade em suportar submergências elevadas, resultando em alteração de vazão."
+    },
+    {
+     "letra": "D",
+     "texto": "Não há perigo de formação de depósitos devido a matérias em suspensão, sendo por isso de grande utilidade no caso de esgotos ou de águas que carreiam sólidos em suspensão."
+    },
+    {
+     "letra": "E",
+     "texto": "Um dos aspectos negativos está na sobrelevação de fundo, causando turbulência na saída da garganta."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "210b23e25f50dddfea465150d7ea51078adc0c47b95fa3a2aca2f197838dab50",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A coleta de amostras de água na rede de abastecimento, embora seja considerada uma atividade simples, deve ser realizada observando-se critérios técnicos a fim de que sejam representativas do nível de qualidade que se pretende determinar. Sobre a coleta de amostras na rede de abastecimento de água, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Amostras para análises microbiológicas de água clorada devem ser transportadas em frasco esterilizado com água corrente contendo cloreto de sódio em concentração suficiente para neutralização do cloro residual."
+    },
+    {
+     "letra": "B",
+     "texto": "Amostras destinadas às análises microbiológicas não devem ser refrigeradas."
+    },
+    {
+     "letra": "C",
+     "texto": "A coleta de água tratada deve ser realizada em ponto estratégico do manancial de captação ou, quando não é possível, na chegada da água bruta na ETA."
+    },
+    {
+     "letra": "D",
+     "texto": "Os frascos de coleta de amostras podem ser reutilizados sem a necessidade de higienização."
+    },
+    {
+     "letra": "E",
+     "texto": "Amostras para análises microbiológicas devem ser transportadas em caixas térmicas, em temperatura em torno de 4°C a 10°C, e o período de transporte deve ser de 6 a 8 horas, sendo que o tempo para a realização das análises não deve exceder 24 horas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "9ab0d38d5116f93948ac8efb7c99949fbca5d13afb671b611950003b83850407",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sistema de lodos ativados é amplamente utilizado para o tratamento de despejos domésticos e industriais. Considerando uma estação de tratamento composta pela variante de lodos ativados convencional, assinale a alternativa que corresponda à sequência correta de etapas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Gradeamento  Desarenador  Decantador primário  reator  Decantador secundário  corpo receptor."
+    },
+    {
+     "letra": "B",
+     "texto": "Gradeamento  Desarenador  reator  corpo receptor."
+    },
+    {
+     "letra": "C",
+     "texto": "Gradeamento  Desarenador  reator em reação/ reator em decantação  corpo receptor."
+    },
+    {
+     "letra": "D",
+     "texto": "Gradeamento  Decantador primário  Desarenador  reator  Decantador secundário  corpo receptor."
+    },
+    {
+     "letra": "E",
+     "texto": "Gradeamento  reator  Decantador secundário  Desarenador  corpo receptor."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "ee931f29bbfca7de71065b8dda31c86883b9b01d9d686e1ab1123c060d27748e",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As estações de tratamento de água (ETA) apresentam diferentes configurações de acordo com as necessidades previstas. Assinale a alternativa que corresponda à sequência correta de etapas em uma ETA convencional de ciclo completo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Floculação  Mistura rápida  Sedimentação – Filtração  Desinfecção  Fluoretação e correção final do pH  Água tratada."
+    },
+    {
+     "letra": "B",
+     "texto": "Fluoretação  Mistura rápida  Floculação  Filtração  Sedimentação  Desinfecção e correção final do pH  Água tratada."
+    },
+    {
+     "letra": "C",
+     "texto": "Mistura rápida  Floculação  Sedimentação  Filtração  Desinfecção  Fluoretação e correção final do pH  Água tratada."
+    },
+    {
+     "letra": "D",
+     "texto": "Desinfecção  Mistura rápida  Filtração  Floculação  Sedimentação  Fluoretação e correção final do pH  Água tratada."
+    },
+    {
+     "letra": "E",
+     "texto": "Sedimentação  Filtração  Mistura rápida  Floculação  Desinfecção  Fluoretação e correção final do pH  Água tratada."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d4877dd33425e4dced420e0911e7527bebf4a879458e5a1983bd294024084b2a",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma estação de tratamento de esgotos, qual a função do tratamento preliminar?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Remoção da matéria nitrogenada."
+    },
+    {
+     "letra": "B",
+     "texto": "Remover sólidos grosseiros e areia."
+    },
+    {
+     "letra": "C",
+     "texto": "Remoção de sólidos em suspensão sedimentáveis."
+    },
+    {
+     "letra": "D",
+     "texto": "Remoção de sólidos totais."
+    },
+    {
+     "letra": "E",
+     "texto": "Remoção de matéria orgânica."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "1fa01b53f58ff55e3de5bb256d5c34491fc8c2d9e1a83cdff1d5e0398f70e827",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em estações de tratamento de esgoto, uma das principais operações envolvidas destina-se à retirada da matéria orgânica dissolvida (na forma de DBO solúvel ou filtrada) e ainda da matéria orgânica em suspensão (na forma de DBO suspensa ou particulada). Assinale a alternativa que corresponde corretamente a etapa de tratamento onde ambas as formas de matéria orgânica são retiradas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tratamento primário"
+    },
+    {
+     "letra": "B",
+     "texto": "Tratamento secundário"
+    },
+    {
+     "letra": "C",
+     "texto": "Tratamento por ultra-violeta"
+    },
+    {
+     "letra": "D",
+     "texto": "Tanque de desnitrificação"
+    },
+    {
+     "letra": "E",
+     "texto": "Polimento"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "433ff0875364d9cdc79bf33637a48f6eb87f4227f12bca2c5718e06bd137e559",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas de água, a tipologia das instalações de captação pode variar dependendo das condições do curso de água, variação de nível, topografia do local, entre outros fatores. Assinale a alternativa correta sobre as partes constituintes dos sistemas de captação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Barragem, vertedor ou enrocamento são obras executadas em cursos de água, ocupando toda a sua largura, para elevar o nível de água a uma cota pré-determinada, de modo a garantir o nível mínimo da água para o bom funcionamento da captação e das bombas."
+    },
+    {
+     "letra": "B",
+     "texto": "A tomada de água é o conjunto de dispositivos destinados a conduzir água do reservatório de abastecimento para as demais partes constituintes da captação."
+    },
+    {
+     "letra": "C",
+     "texto": "O gradeamento é formado de grades e telas que são dispositivos utilizados em captações subterrâneas de água destinados a impedir a passagem de materiais grosseiros, flutuantes ou em suspensão."
+    },
+    {
+     "letra": "D",
+     "texto": "O desarenador é um dispositivo por onde as águas passam em alta velocidade, havendo um processo de sedimentação com o objetivo da retenção de areia."
+    },
+    {
+     "letra": "E",
+     "texto": "O tanque de homogeneização tem o objetivo de realizar a prévia mistura de água de diferentes pontos de captação."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "f84b03dec9a3dfe797ede9cd9f7f4c36f629b1510a8baa1a6ed504bf3b1572c4",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tecnologia de tratamento de esgotos por lodos ativados convencional pode alcançar elevados níveis de tratamento. Sobre esta tecnologia, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A biomassa (bactérias) do tanque de aeração sedimenta em um decantador final (decantador primário)."
+    },
+    {
+     "letra": "B",
+     "texto": "O lodo que sedimenta no fundo do tanque anóxico é retornado por bombeamento ao tanque de aeração, aumentando a eficiência do sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "O fornecimento de oxigênio é feito através da respiração endógena das bactérias acumuladas no lodo de fundo do tanque de aeração."
+    },
+    {
+     "letra": "D",
+     "texto": "A matéria orgânica é estabilizada por bactérias que crescem aderidas em um meio suporte (biomedia)."
+    },
+    {
+     "letra": "E",
+     "texto": "A matéria orgânica é removida por bactérias que crescem dispersas em um tanque (tanque de aeração)."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 38,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "de4869b81810061270f007439fb89fd3cec98b6dc7094de9313c263057118ecb",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O tratamento dos lodos de uma estação de tratamento de água visa obter condições adequadas para sua disposição final, dentre elas a diminuição do volume. Sobre os métodos de tratamento de lodo, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Filtração é a operação onde a separação entre sólido e gasoso se dá através do fluxo da suspensão através de um meio ou de uma membrana porosa."
+    },
+    {
+     "letra": "B",
+     "texto": "A sedimentação ou flotação refere-se à separação da água, por efeito da gravidade, de sólidos mais densos do que a água."
+    },
+    {
+     "letra": "C",
+     "texto": "Na centrifugação, ocorre uma sedimentação acelerada, decorrente de uma grande força centrípeta, da ordem de 2.000 vezes a força da gravidade."
+    },
+    {
+     "letra": "D",
+     "texto": "O processo reverso da sedimentação é a flotação, onde as partículas boiam e se acumulam na superfície do líquido, em virtude de sua menor densidade em relação à do fluido."
+    },
+    {
+     "letra": "E",
+     "texto": "Os leitos de secagem utilizam um meio de geomembrana impermeabilizante para escoamento da água livre e a evaporação complementar por um curto tempo de exposição ao ambiente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c9bd3314d60d9aa11831616aa0654bece0e1676d50202e748a37ab2c3987141b",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os lodos produzidos em estações de tratamento de esgotos possuem características que exigem que o material seja gerenciado de forma adequada. Sobre o tratamento do lodo de esgotos, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O adensamento tem a função de aumentar a umidade do lodo ainda na fase líquida."
+    },
+    {
+     "letra": "B",
+     "texto": "O tratamento do lodo tem como objetivos a redução do volume e a redução do teor de matéria orgânica."
+    },
+    {
+     "letra": "C",
+     "texto": "A estabilização do lodo visa a redução da matéria inorgânica do lodo."
+    },
+    {
+     "letra": "D",
+     "texto": "A desidratação do lodo constitui-se na aplicação de umidade ao lodo sólido."
+    },
+    {
+     "letra": "E",
+     "texto": "O tratamento do lodo é dispensado quando a disposição final ocorre em aterros sanitários."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "873ed78a4cde5521fc6e9a1054aaf2f75a442870459e43dd3dc136f9969b1c6b",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma estação de tratamento de água que opera 24 h por dia, com vazão de projeto igual a 400 L/s e uma taxa de filtração igual a 360 m³/m²∙dia (desconsidere a perda de carga nos filtros), assinale a alternativa que corresponde corretamente à área de filtração necessária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4,00 m²"
+    },
+    {
+     "letra": "B",
+     "texto": "48,00 m²"
+    },
+    {
+     "letra": "C",
+     "texto": "96,00 m²"
+    },
+    {
+     "letra": "D",
+     "texto": "144,00 m²"
+    },
+    {
+     "letra": "E",
+     "texto": "600,00 m²"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "df0b4ce613493be490aeb65f8422016f2a43be65d392f0a31085985e12b57553",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma estação de tratamento de esgoto opera com vazão média de 30 L/s, durante 24 h por dia. Calcule o volume anual de efluentes tratados lançados no corpo receptor, considerando que 1 ano possui 365 dias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "648 m³/ano"
+    },
+    {
+     "letra": "B",
+     "texto": "38.880 m³/ano"
+    },
+    {
+     "letra": "C",
+     "texto": "2.332.800 m³/ano"
+    },
+    {
+     "letra": "D",
+     "texto": "933.120.000.000 m³/ano"
+    },
+    {
+     "letra": "E",
+     "texto": "946.080 m³/ano"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "789e58aff0510ba5a76c0a208c387e7f19066e38d73a3a579568126290c55054",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A característica dos esgotos é função dos usos aos quais a água foi submetida que variam com o clima, a situação social e econômica e os hábitos da população. Assinale a alternativa correta com relação às características das águas residuárias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Esgotos mais frescos ou mais concentrados possuem maior turbidez."
+    },
+    {
+     "letra": "B",
+     "texto": "A temperatura dos esgotos é sempre inferior à da água de abastecimento."
+    },
+    {
+     "letra": "C",
+     "texto": "A cor do esgoto séptico é cinza-bege claro."
+    },
+    {
+     "letra": "D",
+     "texto": "O esgoto séptico apresenta odor fétido (desagradável), devido ao gás butano e a outros produtos da decomposição."
+    },
+    {
+     "letra": "E",
+     "texto": "A turbidez nos esgotos é causada pela presença de fósforo em elevadas concentrações."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 43,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "f1b952e29d416d0451a5269c429f0be1081aa6791494ac48b1377d69f3efc3cb",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os sistemas de lagoas de estabilização são processos extensivos utilizados no tratamento dos esgotos sanitários. Assinale a alternativa correta sobre esses sistemas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As lagoas de estabilização não necessitam de nenhuma manobra operacional ou manutenção."
+    },
+    {
+     "letra": "B",
+     "texto": "As lagoas aeradas de mistura completa possuem o maior requisito de área entre todos os tipos de lagoas, em função de sua maior eficiência na remoção de matéria orgânica."
+    },
+    {
+     "letra": "C",
+     "texto": "A principal função das lagoas de maturação é a remoção de nitrogênio e fósforo."
+    },
+    {
+     "letra": "D",
+     "texto": "Lagoas de estabilização em série, incluindo lagoas de maturação, são capazes de atingir eficiências elevadas de remoção bacteriana."
+    },
+    {
+     "letra": "E",
+     "texto": "As lagoas de maturação possuem elevada profundidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ca9fc4e62cf4d6d0bbf4f8da0428df29b594123815dbe81dcd9a0a35770d3895",
+   "cargos": [
+    "Operador(a) de Estação (1T1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os processos de sedimentação gravitacional podem ser divididos em quatro tipos principais: Sedimentação discreta (Tipo I), Sedimentação floculenta (Tipo II), Sedimentação em zona (Tipo III) e Sedimentação por compressão (Tipo IV). Assinale a alternativa correta sobre a sedimentação gravitacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sedimentação gravitacional se refere a um processo químico no qual as partículas coloidais são removidas da fase líquida."
+    },
+    {
+     "letra": "B",
+     "texto": "Os processos de coagulação e floculação possibilitarão que as partículas coloidais consigam adquirir um diâmetro que permita uma velocidade de flotação elevada o suficiente para serem removidas por sedimentação."
+    },
+    {
+     "letra": "C",
+     "texto": "Os processos de sedimentação do Tipo I ou Tipo II, são os mais comuns em decantadores convencionais e em decantadores de alta taxa no tratamento convencional de águas de abastecimento."
+    },
+    {
+     "letra": "D",
+     "texto": "A sedimentação do Tipo I ocorre em caixas de reatores de lodo ativado, e sua característica principal é o fato de que a dimensão física das partículas a serem removidas não se altera com o tempo."
+    },
+    {
+     "letra": "E",
+     "texto": "A sedimentação do Tipo II é observada em filtros convencionais, quando o objetivo é a remoção de partículas coloidais formadas mediante o uso de sais de cloreto de sódio no processo de coagulação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1T1.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Operador(a) de Estação (1T1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "f907de495cc7ef9a7af9102162e53099d2bc92a380a2f3fc6f8657a31078f17d",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Fiscal (1M2) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Laboratório (1M3) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Medição (1M4) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Operação (1M5) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta quanto à classificação dos equipamentos de proteção individual.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O capacete é classificado como proteção dos membros superiores, de acordo com a NR-6."
+    },
+    {
+     "letra": "B",
+     "texto": "Capuz e balaclava são classificados como EPIs de proteção do tronco."
+    },
+    {
+     "letra": "C",
+     "texto": "A braçadeira é um tipo de EPI classificado como proteção de membros superiores."
+    },
+    {
+     "letra": "D",
+     "texto": "Calça e perneira são exemplos de EPIs para proteção de corpo inteiro."
+    },
+    {
+     "letra": "E",
+     "texto": "Cinto de segurança abdominal é um tipo de equipamento de proteção coletiva contra quedas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M2.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Fiscal (1M2)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M3.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Laboratório (1M3)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M4.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Medição (1M4)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M5.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Operação (1M5)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "76320b81b4c8d0ce70a1d1fbf71c29793edbebca8d8cc881612242898e8c3392",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Fiscal (1M2) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Laboratório (1M3) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Medição (1M4) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Operação (1M5) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre serviços realizados em instalações elétricas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Chama-se Extra-Baixa Tensão a tensão não superior a 500 volts em corrente alternada."
+    },
+    {
+     "letra": "B",
+     "texto": "A NR10 – Segurança em Instalações e Serviços em Eletricidade – determina que o treinamento básico tenha uma carga horária de 10 horas."
+    },
+    {
+     "letra": "C",
+     "texto": "Auxiliares de eletricista e profissionais da construção civil são profissionais que têm contato indireto com instalações elétricas e não necessitam de treinamento da NR10."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma falha nos treinamentos relacionados a serviços com eletricidade e a respectiva norma regulamentadora é que não consideram os riscos e danos associados como queda, umidade e condições atmosféricas."
+    },
+    {
+     "letra": "E",
+     "texto": "Tensão superior a 1000 volts em corrente alternada ou 1500 volts em corrente contínua, entre fases ou entre fase e terra, são designadas de Alta Tensão."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M2.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Fiscal (1M2)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M3.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Laboratório (1M3)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M4.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Medição (1M4)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M5.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Operação (1M5)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "178c7e677af64b21146ba7a0a90e4ff53952ab3b4daf6ee2520f2ad6b9af7bf5",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Fiscal (1M2) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Laboratório (1M3) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Medição (1M4) (fepese-aguasjoinville)",
+    "[ Agente de Saneamento ] - Operação (1M5) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O correto manuseio e armazenagem de materiais, ferramentas e produtos é de fundamental importância no dia a dia dos trabalhadores, para evitar possíveis acidentes de trabalho. Assinale a alternativa correta em relação ao assunto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A armazenagem de produtos químicos e inflamáveis deve ficar o mais isolado possível, em locais totalmente fechados."
+    },
+    {
+     "letra": "B",
+     "texto": "No manuseio e armazenamento de produtos químicos, deve-se observar a respectiva resistência ao choque e influência da luz."
+    },
+    {
+     "letra": "C",
+     "texto": "No almoxarifado, as ferramentas com uso mais frequente devem ficar em locais mais afastados da saída."
+    },
+    {
+     "letra": "D",
+     "texto": "Nos almoxarifados, o ideal é acondicionar os produtos e ferramentas mais pesados e de maior dimensão na parte superior das prateleiras de armazenamento."
+    },
+    {
+     "letra": "E",
+     "texto": "A armazenagem e o manuseio de resíduos com riscos biológicos não estão ligados diretamente à saúde e segurança do trabalho, sendo seu controle feito por profissionais de outras áreas técnicas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M2.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Fiscal (1M2)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M3.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Laboratório (1M3)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M4.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Medição (1M4)",
+     "certame": "fepese-aguasjoinville"
+    },
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M5.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Operação (1M5)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "a2a47287569652e0f4e212e143420672f0da559a63b1993576ed9a990108b9da",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um determinado ponto de uma instalação de esgotamento sanitário, surge a necessidade de encaminhar o esgoto da cozinha para um tipo específico de caixa. Assinale a alternativa que indica corretamente o nome dessa caixa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Caixa de Gordura"
+    },
+    {
+     "letra": "B",
+     "texto": "Curva de 90°"
+    },
+    {
+     "letra": "C",
+     "texto": "Caixa de Inspeção"
+    },
+    {
+     "letra": "D",
+     "texto": "Joelho de 90°"
+    },
+    {
+     "letra": "E",
+     "texto": "Caixa de Passagem"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "16000fa736df900e32a851a8cc46d2ed29f86fb3ac76feb5c698d187a05f3b48",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Como se chama o tubo que realiza a ligação entre duas caixas de inspeção na parte externa da edificação?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ventilação"
+    },
+    {
+     "letra": "B",
+     "texto": "Conexão"
+    },
+    {
+     "letra": "C",
+     "texto": "Esgoto"
+    },
+    {
+     "letra": "D",
+     "texto": "Descarga"
+    },
+    {
+     "letra": "E",
+     "texto": "Subcoletor"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "173f7299fe47e7e7aa4762f1fe49bea4ed3b87df889ad79bb808d85aca12a22d",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para a instalação predial de um vaso sanitário se faz necessário calcular um tubo específico que auxiliará a ventilação do esgoto até a atmosfera. Esse tubo chama-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ramal de Ventilação."
+    },
+    {
+     "letra": "B",
+     "texto": "Coluna de Ventilação."
+    },
+    {
+     "letra": "C",
+     "texto": "Tubo de Queda."
+    },
+    {
+     "letra": "D",
+     "texto": "Coletor Predial."
+    },
+    {
+     "letra": "E",
+     "texto": "Ramal de Esgoto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ba6a0ef5106057b4759d100cc58f97e45a411bf9d3408ef63e787b79f3076cf7",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na instalação de um reservatório são utilizadas diversas conexões e registros. O nome correto do dispositivo que libera ou impede totalmente a passagem da água para a edificação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Registro de Pressão."
+    },
+    {
+     "letra": "B",
+     "texto": "Válvula de Retenção."
+    },
+    {
+     "letra": "C",
+     "texto": "Válvula de Descarga."
+    },
+    {
+     "letra": "D",
+     "texto": "Registro de Gaveta."
+    },
+    {
+     "letra": "E",
+     "texto": "Vávula de Pé e Crivo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "5f7472c17d0984ba75d31d92005d170b1c3c709341d1f03e62b55919d888704f",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na instalação predial de água fria podemos utilizar diversos produtos na hora da soldagem. Um dos produtos mais utilizados é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a cola tenaz eva."
+    },
+    {
+     "letra": "B",
+     "texto": "a cola vinil e madeira."
+    },
+    {
+     "letra": "C",
+     "texto": "o adesivo plástico."
+    },
+    {
+     "letra": "D",
+     "texto": "o adesivo elástico."
+    },
+    {
+     "letra": "E",
+     "texto": "o adesivo funcional."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "a158ccb1e3bfa0f5b427599a1d329fc025c62033f27d879f4985e5986ebc50f1",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No momento em que ocorre um vazamento contínuo, a primeira atitude antes de avaliar a situação é sempre:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fechar o registro de gaveta."
+    },
+    {
+     "letra": "B",
+     "texto": "liberar o registro de pressão."
+    },
+    {
+     "letra": "C",
+     "texto": "ajustar a torneira de boia."
+    },
+    {
+     "letra": "D",
+     "texto": "verificar o armário de acesso."
+    },
+    {
+     "letra": "E",
+     "texto": "desligar o aquecedor, caso exista."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "a7d59427f3ea9b5434248a86d369a0c46ce8063b9323d40584d7bff964c4d577",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um encanador precisa ajustar uma parte da tubulação aparente na instalação hidraúlica de um banheiro. O encanador precisará, no mínimo, de 2 materiais. São eles:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "alicate e adesivo."
+    },
+    {
+     "letra": "B",
+     "texto": "martelo e lixa."
+    },
+    {
+     "letra": "C",
+     "texto": "arco de serra e alicate."
+    },
+    {
+     "letra": "D",
+     "texto": "arco de serra e lixa."
+    },
+    {
+     "letra": "E",
+     "texto": "martelo e adesivo."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "e685bb363d7e4a6833c3a1d85f9f0c4055591bdd3b9770bbfbc8a264f70998e8",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma das unidades mais conhecidas da variável vazão na instalação predial de água fria é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Litros por segundo."
+    },
+    {
+     "letra": "B",
+     "texto": "Litros por minuto."
+    },
+    {
+     "letra": "C",
+     "texto": "Litros por hora."
+    },
+    {
+     "letra": "D",
+     "texto": "Centímetros cúbicos por minuto."
+    },
+    {
+     "letra": "E",
+     "texto": "Metro cúbico por minuto."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "89b39a26f3f4dce19470e03205000cd4e0690fb58e6ad338079a729232fe49ae",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O teste de percolação ou infiltração exigido pela vigilância sanitária tem por finalidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "verificar o melhor local para implementação da fossa séptica."
+    },
+    {
+     "letra": "B",
+     "texto": "verificar a vazão final do tratamento individual de esgoto."
+    },
+    {
+     "letra": "C",
+     "texto": "fornecer o coeficiente de infiltração do solo e descobrir o melhor local para a instalação do sumidouro."
+    },
+    {
+     "letra": "D",
+     "texto": "fornecer o coeficiente de infiltração do solo para escolher o melhor material a ser utilizado no filtro anaeróbio."
+    },
+    {
+     "letra": "E",
+     "texto": "verificar o somatório das vazões para o tratamento individual de esgoto."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 37,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "204da7d1668d0e3e10e5c03c91d553f2ce1dfd49299a9ae151cc954845ec5526",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para o dimensionamento predial de água ou de esgoto sanitário, considera-se sempre no mínimo quantas pessoas por dormitório?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1"
+    },
+    {
+     "letra": "B",
+     "texto": "2"
+    },
+    {
+     "letra": "C",
+     "texto": "3"
+    },
+    {
+     "letra": "D",
+     "texto": "4"
+    },
+    {
+     "letra": "E",
+     "texto": "5"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "26426380d98260c742c45bb95751097381da275f71c24b92956131cdb77969f3",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dentre os diversos Equipamentos de Proteção Individual (EPI), os principais/básicos para a função de encanador são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "calça, camiseta, luvas, mangotes e botas."
+    },
+    {
+     "letra": "B",
+     "texto": "calça, botas, luvas, mangotes e capacete."
+    },
+    {
+     "letra": "C",
+     "texto": "calça, botas, luvas, capacete e protetor auricular."
+    },
+    {
+     "letra": "D",
+     "texto": "calça, camiseta, óculos, mangotes e capacete."
+    },
+    {
+     "letra": "E",
+     "texto": "calça, camiseta, óculos, luvas e botas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "0f0af6d97d08cc312a11f8c23b0dc67c6d17d623b9d9dd993c66f754e212eb7b",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando um EPI rasgou ou se rompeu por algum motivo, deve-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aguardar o próximo turno para trocá-lo."
+    },
+    {
+     "letra": "B",
+     "texto": "trocar por um novo após 8h de trabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "aguardar o dia seguinte para substituí-lo."
+    },
+    {
+     "letra": "D",
+     "texto": "trocar imediatamente por outro novo."
+    },
+    {
+     "letra": "E",
+     "texto": "trocar por um novo após 24h de trabalho."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "09e79130eea192e02dd73f6a429dd7abcdc2d0a70248d0ee6de8bc66b733400c",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na Caixa de Gordura, podem-se ligar tubos de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Caixa de Gordura, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "Caixa de Inspeção e Caixa de Gordura."
+    },
+    {
+     "letra": "C",
+     "texto": "Tubulação do banheiro, também."
+    },
+    {
+     "letra": "D",
+     "texto": "Caixa de Passagem e Caixa de Inspeção."
+    },
+    {
+     "letra": "E",
+     "texto": "Tubulação da área de serviço."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "ce2302bae6888eb7dff5d1f5b539cfec6cc27ac32fa11da605b9c767330c1398",
+   "cargos": [
+    "[ Agente de Saneamento ] - Encanador(a) (1M1) (fepese-aguasjoinville)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dois dos principais itens para a realização do Teste de Percolação são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "água e areia."
+    },
+    {
+     "letra": "B",
+     "texto": "água e madeira."
+    },
+    {
+     "letra": "C",
+     "texto": "água e brita."
+    },
+    {
+     "letra": "D",
+     "texto": "areia e madeira."
+    },
+    {
+     "letra": "E",
+     "texto": "brita e madeira."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://aguasjoinville.fepese.org.br/?go=download&path=2&inline=1&arquivo=1M1.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[ Agente de Saneamento ] - Encanador(a) (1M1)",
+     "certame": "fepese-aguasjoinville"
+    }
+   ]
+  }
+ ]
+}

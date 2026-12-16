@@ -1,0 +1,1777 @@
+{
+ "lote": "lote-381",
+ "provas": {
+  "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf": {
+   "cargo": "Técnico em Informática",
+   "ano": 2024,
+   "orgao": "Prefeitura Municipal de Mafra"
+  },
+  "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf": {
+   "cargo": "Técnico em Segurança do Trabalho",
+   "ano": 2024,
+   "orgao": "Prefeitura Municipal de Mafra"
+  },
+  "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf": {
+   "cargo": "Topógrafo",
+   "ano": 2024,
+   "orgao": "Prefeitura Municipal de Mafra"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "9640549c24e812477f193665390ced5e2ddc46ecff0af992f0f0622d87d5e6e0",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No ambiente Linux, o gerenciamento de permissões de arquivos e diretórios é essencial para garantir a segurança do sistema. Assinale a alternativa que descreve corretamente o funcionamento das permissões no Linux.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No Linux, as permissões são atribuídas apenas ao proprietário do arquivo e não podem ser modificadas para outros usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "O comando chmod é utilizado para alterar o proprietário de um arquivo ou diretório no Linux."
+    },
+    {
+     "letra": "C",
+     "texto": "No Linux, um arquivo com a permissão rwxr-xr-x significa que apenas o proprietário pode executar o arquivo, enquanto outros usuários podem lê-lo e escrevê-lo."
+    },
+    {
+     "letra": "D",
+     "texto": "O comando chown é utilizado para alterar as permissões de leitura, escrita e execução de um arquivo ou diretório no Linux."
+    },
+    {
+     "letra": "E",
+     "texto": "As permissões de leitura, escrita e execução em um arquivo podem ser atribuídas separadamente ao proprietário, ao grupo e a outros usuários."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a6f46b8a05bf7826986dad48d0fe07661780578d51c5446d3434ff93970be443",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere um banco de dados relacional que contém uma tabela denominada “Clientes”. Esta tabela possui as colunas ‘ID’, ‘Nome’, ‘Cidade’ e ‘Saldo’. Qual consulta SQL retornará todos os clientes que possuem saldo maior que 1000 e que estão localizados na cidade de ‘São Paulo’?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT * FROM Clientes WHERE Saldo > 1000 OR Cidade = ‘São Paulo’;"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT Nome, Cidade FROM Clientes WHERE Saldo < 1000 AND Cidade = ‘São Paulo’;"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT ID, Nome, Cidade, Saldo FROM Clientes WHERE Saldo >= 1000 AND Cidade = ‘São Paulo’;"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT * FROM Clientes WHERE Saldo > 1000 AND Cidade = ‘São Paulo’;"
+    },
+    {
+     "letra": "E",
+     "texto": "SELECT Nome, Cidade, Saldo FROM Clientes WHERE Cidade = ‘São Paulo’ AND Saldo <= 1000 ORDER BY Saldo DESC;"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "962cde86e6bf97b9f256b589a89340f924c76a37e1aeba7cd5be7b7a68b56d94",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na arquitetura de uma rede de computadores, diversas topologias e protocolos são empregados para assegurar uma comunicação eficaz entre os dispositivos. Levando em conta os princípios básicos das redes de computadores, assinale a alternativa que descreve corretamente uma característica de uma topologia ou protocolo de rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O protocolo DHCP é utilizado para atribuir dinamicamente endereços IP aos dispositivos em uma rede."
+    },
+    {
+     "letra": "B",
+     "texto": "Na topologia em anel, todos os dispositivos são conectados a um único cabo central, o que simplifica a detecção de falhas."
+    },
+    {
+     "letra": "C",
+     "texto": "O protocolo TCP/IP é responsável apenas pela comunicação dentro de redes locais, não sendo utilizado para comunicação entre redes diferentes."
+    },
+    {
+     "letra": "D",
+     "texto": "Na topologia estrela, o desempenho da rede não é afetado caso o dispositivo central (hub ou switch) apresente falhas."
+    },
+    {
+     "letra": "E",
+     "texto": "Na topologia de barramento, cada dispositivo na rede tem um caminho dedicado para se comunicar com qualquer outro dispositivo na rede."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "6b8b91d8e52dc299f31f9f1c3ed3f6fd2922fa38e969651db8b84d48c778bd42",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Windows, as pastas e atalhos são recursos fundamentais na organização e no acesso rápido a arquivos e programas. Assinale a alternativa correta em relação ao tema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um atalho é uma cópia exata de um arquivo, o que significa que, ao excluí-lo, o arquivo original também será excluído."
+    },
+    {
+     "letra": "B",
+     "texto": "Os Atalhos são pequenos arquivos que contêm informações que apontam para um arquivo ou pasta específico, facilitando o acesso a eles sem duplicar o conteúdo original."
+    },
+    {
+     "letra": "C",
+     "texto": "As Pastas podem conter apenas arquivos, sendo impossível armazenar outras pastas dentro de uma pasta."
+    },
+    {
+     "letra": "D",
+     "texto": "Excluir uma pasta automaticamente apaga todos os atalhos criados para os arquivos contidos nela."
+    },
+    {
+     "letra": "E",
+     "texto": "Um atalho para um programa permite que o programa seja executado sem que ele precise estar instalado no sistema."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 30,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "86248d9ab18745d73e10fb190eecf3eed6731cfabc5eb0c528c68dc1f114579c",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As ameaças cibernéticas constituem riscos substanciais para a integridade dos dados e a operação segura dos sistemas computacionais. Considerando os diversos tipos de ameaças que podem comprometer um computador, assinale a alternativa que descreve corretamente uma dessas ameaças.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ransomware: Um tipo de software malicioso que coleta dados pessoais do usuário e os vende em mercados da dark web sem qualquer interação do usuário."
+    },
+    {
+     "letra": "B",
+     "texto": "Trojan Horse (Cavalo de Troia): Um programa malicioso que se disfarça de software legítimo, mas, ao ser executado, dá ao atacante controle remoto sobre o sistema infectado."
+    },
+    {
+     "letra": "C",
+     "texto": "Phishing: Um ataque que infecta o computador por meio de um download automático de software malicioso enquanto o usuário navega em sites legítimos."
+    },
+    {
+     "letra": "D",
+     "texto": "Worm: Um tipo de malware que, ao infectar um computador, se esconde profundamente no sistema e impede que o usuário acesse seus arquivos pessoais."
+    },
+    {
+     "letra": "E",
+     "texto": "Spyware: Um software que encripta todos os arquivos do computador, exigindo pagamento para que o usuário recupere o acesso a eles."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "62bfa1e596a73f64cf4ebeded98a05f358ec90fddeabe9c71e681c0500463148",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Microsoft Word 365, as teclas de atalho são recursos eficazes para acelerar as tarefas de edição e formatação. Assinale a alternativa que relaciona corretamente o atalho a sua respectiva função.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ctrl + K é usado para aplicar itálico ao texto selecionado."
+    },
+    {
+     "letra": "B",
+     "texto": "Ctrl + N abre a caixa de diálogo para a criação de um novo estilo de parágrafo."
+    },
+    {
+     "letra": "C",
+     "texto": "Ctrl + Shift + S é usado para aplicar sublinhado ao texto selecionado."
+    },
+    {
+     "letra": "D",
+     "texto": "Ctrl + E é utilizado para inserir um hiperlink no documento."
+    },
+    {
+     "letra": "E",
+     "texto": "Ctrl + H abre a função “Localizar e Substituir” no Word."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 32,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "0b274ecf291f19cf0df857f57f34711022f6c317fb8473e848d93511017448ba",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da segurança da informação e continuidade dos negócios, a realização de backups regulares é essencial para proteger os dados contra perda acidental ou falhas do sistema. Assinale a alternativa correta quanto as práticas recomendadas para a realização de backup.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um backup incremental armazena apenas os arquivos que foram modificados desde o último backup completo, reduzindo significativamente o tempo e o espaço necessário para o backup."
+    },
+    {
+     "letra": "B",
+     "texto": "O backup diferencial é idêntico ao backup completo, pois ambos copiam todos os dados disponíveis, independentemente das alterações realizadas."
+    },
+    {
+     "letra": "C",
+     "texto": "Backups em nuvem são recomendados apenas para dados não sensíveis, pois a transferência de dados para servidores remotos sempre compromete a segurança dos arquivos."
+    },
+    {
+     "letra": "D",
+     "texto": "A estratégia de backup 3-2-1 sugere que três cópias dos dados sejam armazenadas em dois dispositivos físicos diferentes e uma cópia em um local geograficamente distante, mas sempre no mesmo tipo de dispositivo."
+    },
+    {
+     "letra": "E",
+     "texto": "Um backup completo deve ser realizado diariamente, pois é o único tipo de backup que garante a recuperação total dos dados em caso de falha."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "b9282de01225113b0acd9e8703b0bc3492f9d6f4cfbe286568d3771bd4df6a87",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A instalação e configuração de softwares de segurança, como antivírus e firewalls, são passos essenciais para proteger sistemas contra ameaças cibernéticas. Considerando as melhores práticas para instalação e configuração de softwares de segurança em um ambiente corporativo, é correto afirmar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ao instalar um antivírus, a verificação em tempo real deve ser desativada para não comprometer o desempenho do sistema, realizando apenas varreduras manuais periodicamente."
+    },
+    {
+     "letra": "B",
+     "texto": "A configuração de um firewall pessoal deve permitir todas as conexões de entrada e saída por padrão, para evitar interrupções na comunicação de rede."
+    },
+    {
+     "letra": "C",
+     "texto": "Um software de segurança deve ser instalado e configurado com privilégios de administrador para garantir que ele tenha o controle total do sistema e possa proteger todas as áreas críticas."
+    },
+    {
+     "letra": "D",
+     "texto": "Após a instalação de um software antivírus, não é necessário realizar atualizações regulares, pois a maioria dos antivírus já vem com as definições mais recentes integradas."
+    },
+    {
+     "letra": "E",
+     "texto": "Em uma rede corporativa, a instalação de soft Coluna em Branco. (rascunho) ware de segurança deve ser feita de forma descentralizada, permitindo que cada usuário configure as suas próprias políticas de segurança."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "8dd0c311b259e7847b4fe95dbc7848fb61cc43bbc36204f2d16d99743776a0f1",
+   "cargos": [
+    "Técnico em Informática (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No sistema operacional Windows, a identificação de cada tipo de arquivo é feita normalmente por uma extensão que segue o nome do arquivo. Essa extensão auxilia o sistema a vincular o arquivo ao programa correto para abri-lo. Assinale a alternativa que relaciona corretamente o tipo de arquivo e a sua respectiva extensão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Arquivos de texto (.jpg)"
+    },
+    {
+     "letra": "B",
+     "texto": "Arquivos de áudio (.docx)"
+    },
+    {
+     "letra": "C",
+     "texto": "Arquivos executáveis (.txt)"
+    },
+    {
+     "letra": "D",
+     "texto": "Planilhas do Excel (.xlsx)"
+    },
+    {
+     "letra": "E",
+     "texto": "Documentos do Word (.wor)"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M08.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Informática",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "653759741e2ce9bd8f05f9f44844ce953dcceafcb405117798656693e2b57078",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Agentes nocivos presentes nos ambientes de trabalho, os quais têm o potencial de provocar danos à saúde dos trabalhadores e/ou ao meio ambiente, podem ocasionar acidentes. Assinale a alternativa que apresenta corretamente um agente que pode causar um risco químico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Bactéria"
+    },
+    {
+     "letra": "B",
+     "texto": "Pressão"
+    },
+    {
+     "letra": "C",
+     "texto": "Ácido"
+    },
+    {
+     "letra": "D",
+     "texto": "Calor"
+    },
+    {
+     "letra": "E",
+     "texto": "Fungos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "69b9b22181969afcf65c887f333d9a2fb5941548b14995bf83861af84fc2e5af",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após a ocorrência de um acidente de trabalho, existe um prazo para o envio da Comunicação de Acidente de Trabalho (CAT). Assinale a alternativa que apresenta corretamente o prazo de envio para um caso que resultou na morte de um trabalhador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Até o primeiro dia útil seguinte ao da ocorrência."
+    },
+    {
+     "letra": "B",
+     "texto": "Imediato após a ocorrência."
+    },
+    {
+     "letra": "C",
+     "texto": "No outro dia após a ocorrência."
+    },
+    {
+     "letra": "D",
+     "texto": "Até o último dia útil do mês da ocorrência."
+    },
+    {
+     "letra": "E",
+     "texto": "Até o último dia da semana da ocorrência."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 22,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "455a1b764dce669986f3b36c8f4dcc3d709b26a3307d0b6ae766e0a78cd0b02b",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que corresponde corretamente à denominação dada ao acidente cuja caracterização depende de existir acidentado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pessoal"
+    },
+    {
+     "letra": "B",
+     "texto": "Parcial"
+    },
+    {
+     "letra": "C",
+     "texto": "Direcional"
+    },
+    {
+     "letra": "D",
+     "texto": "Individual"
+    },
+    {
+     "letra": "E",
+     "texto": "Inicial"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "fd7f2107c811a765b7b98701887b070cb1f69edde7fd6108ab8d79e87f35b719",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre as técnicas de ventilação artificial, sem auxílio de equipamentos, a respiração boca a boca é uma técnica eficaz na ressuscitação de vítimas de parada cardiorrespiratória. Considerando os procedimentos de primeiros socorros, a aplicação dessa técnica apresenta diferentes etapas que devem ser seguidas, sendo que 4 das etapas do procedimento de respiração boca a boca foram listados abaixo para você ordenar na sequência correta:\n( ) Colocar a boca com firmeza sobre a boca do acidentado.\n( ) Desobstruir as vias aéreas, removendo prótese dentária se existir.\n( ) Soprar vigorosamente para dentro da boca do acidentado, até notar que seu peito está levantando.\n( ) Deitar o acidentado de costas. Assinale a alternativa que apresenta a sequência correta das etapas listadas para realização do procedimento de respiração boca a boca.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2 • 3 • 4 • 1"
+    },
+    {
+     "letra": "B",
+     "texto": "2 • 4 • 1 • 3"
+    },
+    {
+     "letra": "C",
+     "texto": "3 • 2 • 1 • 4"
+    },
+    {
+     "letra": "D",
+     "texto": "3 • 2 • 4 • 1"
+    },
+    {
+     "letra": "E",
+     "texto": "3 • 4 • 2 • 1"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "7ca06d95964b96c7b3275eacb37384f4212bae70b06efc2b6f8f5e7f1c4b02ff",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os trabalhadores expostos a elevados níveis de ruído enfrentam uma série de riscos significativos para a saúde. Assinale a alternativa que apresenta corretamente a denominação dada ao ruído que apresenta picos de energia acústica de duração inferior a 1 segundo, a intervalos superiores a 1 segundo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ruído contínuo"
+    },
+    {
+     "letra": "B",
+     "texto": "Ruído intermitente"
+    },
+    {
+     "letra": "C",
+     "texto": "Ruído de pico"
+    },
+    {
+     "letra": "D",
+     "texto": "Ruído de ponta"
+    },
+    {
+     "letra": "E",
+     "texto": "Ruído de impacto"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "6adeded41e1f68c148236fd927183dfd8204ad6d916ab5818ed10cb143bf80f9",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa realiza atividades envolvendo agentes químicos consideradas com insalubridade máxima, em decorrência de inspeção realizada no local de trabalho. Assinale a alternativa que apresenta uma atividade da empresa que pode ser corretamente caracterizada com insalubridade máxima.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pintura a pistola com pigmentos de compostos de chumbo em recintos limitados."
+    },
+    {
+     "letra": "B",
+     "texto": "Pintura manual com pigmentos de compostos de chumbo ao ar livre."
+    },
+    {
+     "letra": "C",
+     "texto": "Limpeza de peças ou motores com óleo diesel aplicado sob pressão."
+    },
+    {
+     "letra": "D",
+     "texto": "Empalhamento de animais à base de compostos de arsênico."
+    },
+    {
+     "letra": "E",
+     "texto": "Cromagem eletrolítica dos metais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "73de9c22a55f073e6b22b0e171674a58042f10b8b135c23500aefb1c5ec30233",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um trabalhador exerce uma atividade envolvendo a operação de carregamento de explosivo. Conforme a inspeção realizada no local de trabalho, a atividade foi considerada perigosa, tendo direito a uma porcentagem adicional sobre o salário. Assinale a alternativa que apresenta corretamente o valor da porcentagem adicionada ao salário para a atividade avaliada. Desconsidere outros tipos de caracterização que também possam gerar adicionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10%"
+    },
+    {
+     "letra": "B",
+     "texto": "20%"
+    },
+    {
+     "letra": "C",
+     "texto": "30%"
+    },
+    {
+     "letra": "D",
+     "texto": "40%"
+    },
+    {
+     "letra": "E",
+     "texto": "50%"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "5c6653bb7a18a489ee6f9cb2062ae28dd7dbc3160d74eb43d561c41d4c0b10d8",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os trabalhadores que intervenham em instalações elétricas energizadas com alta tensão devem exercer suas atividades dentro dos limites estabelecidos como zonas controladas e de risco. Assinale a alternativa que apresenta corretamente a caracterização de uma rede de alta tensão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tensão superior a 500 volts em corrente contínua entre fase e terra"
+    },
+    {
+     "letra": "B",
+     "texto": "tensão superior a 500 volts em corrente alternada entre fase e terra"
+    },
+    {
+     "letra": "C",
+     "texto": "tensão inferior a 1000 volts em corrente alternada entre fases"
+    },
+    {
+     "letra": "D",
+     "texto": "tensão inferior a 1500 volts em corrente contínua entre fase e terra"
+    },
+    {
+     "letra": "E",
+     "texto": "tensão superior a 1500 volts em corrente contínua entre fases"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "f87dab2b7a4a41900b2d2ed969f6e57659b89f4034c9786f6a75ad21a25d72c6",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Programa de Controle Médico de Saúde Ocupacional (PCMSO) nas organizações tem o objetivo de proteger e preservar a saúde dos empregados em relação aos riscos ocupacionais, conforme avaliação de riscos do Programa de Gerenciamento de Risco (PGR) da organização. Analise as afirmativas abaixo sobre o PCMSO.\n1. É uma diretriz do PCMSO detectar possíveis exposições excessivas a agentes nocivos ocupacionais.\n2. O PCMSO deve incluir ações de vigilância passiva da saúde ocupacional, a partir de informações sobre a demanda espontânea de empregados que procurem serviços médicos.\n3. O PCMSO deve ter caráter de seleção de pessoal.\n4. O PCMSO deve incluir, de maneira opcional, a realização dos exames médicos admissional e demissional. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "146d612aaa711e84538caa1b12388d332a9146f78909e91ef70bcde761a4ffa0",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A organização deve promover treinamento para os membros da Comissão Interna de Prevenção de Acidentes (CIPA), garantindo o conhecimento necessário sobre as práticas de segurança, legislação trabalhista, e de procedimentos de emergência. No caso de primeiro mandato, o treinamento deve ser realizado dentro de período de tempo específico. Assinale a alternativa que apresenta corretamente o prazo máximo, contado a partir da data da posse, para realização do treinamento da CIPA, no caso de primeiro mandato.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10 dias"
+    },
+    {
+     "letra": "B",
+     "texto": "15 dias"
+    },
+    {
+     "letra": "C",
+     "texto": "30 dias"
+    },
+    {
+     "letra": "D",
+     "texto": "60 dias"
+    },
+    {
+     "letra": "E",
+     "texto": "90 dias"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "3059308c61aa38501d8e4a172d2b02bf6745fc901d6e046f2e2e7f80b258b27a",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os extintores de incêndio são equipamentos utilizados para o combate inicial a incêndios, sendo encontrados em diversos ambientes, como residências, empresas e indústrias. Analise as afirmativas abaixo sobre a localização dos extintores.\n1. Os extintores de incêndio devem estar localizados na circulação e em área comum.\n2. As edificações devem apresentar extintores de incêndio nas escadas e antecâmaras.\n3. Deve ser previsto um extintor localizado até 20 m da entrada principal da edificação.\n4. É proibido o depósito de materiais acima dos extintores. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 4."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "6edab3c6dfb9159bd5cd45273f353b406bcbc1309324125a2c0f94c57d2eef7a",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente a denominação dada ao evento, que incluído como atribuições da Comissão Interna de Prevenção de Acidentes (CIPA), apresenta atividades voltadas para prevenção de acidentes de trabalho e doenças ocupacionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Dia de Prevenção de Acidentes e Doenças Ocupacionais"
+    },
+    {
+     "letra": "B",
+     "texto": "Dia do Combate ao Acidente no Trabalho"
+    },
+    {
+     "letra": "C",
+     "texto": "Semana de Combate ao Acidente do Trabalho"
+    },
+    {
+     "letra": "D",
+     "texto": "Semana Interna de Prevenção de Acidentes do Trabalho"
+    },
+    {
+     "letra": "E",
+     "texto": "Semana de Prevenção as Doenças Ocupacionais e Acidentes de Trabalho"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "e7f6c29f613b056195a27edbbe8794ba60229d936dd1d0d1c45764ff71d2dcca",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A AIDS é a doença causada pela infecção de um vírus que ataca o sistema imunológico, que é o responsável por defender o organismo de doenças. Assinale a alternativa que apresenta corretamente a denominação do vírus responsável pela AIDS.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Papilomavírus Humano (HPV)"
+    },
+    {
+     "letra": "B",
+     "texto": "Epstein-Barr (EBV)"
+    },
+    {
+     "letra": "C",
+     "texto": "Flavivírus (FA)"
+    },
+    {
+     "letra": "D",
+     "texto": "Marburg (MARV)"
+    },
+    {
+     "letra": "E",
+     "texto": "Vírus da Imunodeficiência Humana (HIV)"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 33,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "b9a5678899f7456fc2dddd8192c84cea8aaaa6e3e478ab934301c90149db56c9",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente um Equipamento de Proteção Individual (EPI) para proteção dos membros superiores.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Máscara de solda"
+    },
+    {
+     "letra": "B",
+     "texto": "Balaclava"
+    },
+    {
+     "letra": "C",
+     "texto": "Óculos"
+    },
+    {
+     "letra": "D",
+     "texto": "Luvas"
+    },
+    {
+     "letra": "E",
+     "texto": "Dedeira"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "4b035dab9f1185324140a11f3c2af61c2dd2bcf2de745e0ebccd211d998cef8f",
+   "cargos": [
+    "Técnico em Segurança do Trabalho (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente um Equipamento de Proteção Coletiva (EPC).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Capacete"
+    },
+    {
+     "letra": "B",
+     "texto": "Guarda-corpo"
+    },
+    {
+     "letra": "C",
+     "texto": "Macacão"
+    },
+    {
+     "letra": "D",
+     "texto": "Perneira"
+    },
+    {
+     "letra": "E",
+     "texto": "Protetor auditivo Coluna em Branco. (rascunho)"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M09.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico em Segurança do Trabalho",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "eadcee8e4e3fd8fd4e516c385a9a4a20b278669fe6dbd8970a89f9f6e438b28b",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um profissional foi contratado para realizar o levantamento planialtimétrico de detalhes de uma área de 1 hectare em um sistema de coordenadas arbitrário. Qual o tipo de serviço a ser realizado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Levantamento topográfico"
+    },
+    {
+     "letra": "B",
+     "texto": "Levantamento cadastral territorial"
+    },
+    {
+     "letra": "C",
+     "texto": "Levantamento geodésico"
+    },
+    {
+     "letra": "D",
+     "texto": "Levantamento georreferenciado"
+    },
+    {
+     "letra": "E",
+     "texto": "Levantamento geomático"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "071e73af4b509614ca105c3eabd40348b0d7b8d26abfe20f37ccdeb050631b79",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um profissional recebeu uma lista de coordenadas cartesianas (x,y) de diversos pontos. Qual o tipo deste sistema de coordenadas?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Polar"
+    },
+    {
+     "letra": "B",
+     "texto": "Cilíndrico"
+    },
+    {
+     "letra": "C",
+     "texto": "Retangular"
+    },
+    {
+     "letra": "D",
+     "texto": "Esférico"
+    },
+    {
+     "letra": "E",
+     "texto": "Elipsoidal"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "ad75e4efd34aa286d18aa64764c3d761e518796f3bbbed3340df8dd4e9423c98",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um profissional recebeu um ângulo no valor de 48 grados. Qual o valor do ângulo em graus sexagesimais?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "43° 10’"
+    },
+    {
+     "letra": "B",
+     "texto": "43° 12’"
+    },
+    {
+     "letra": "C",
+     "texto": "43° 20’"
+    },
+    {
+     "letra": "D",
+     "texto": "43° 24’"
+    },
+    {
+     "letra": "E",
+     "texto": "43° 30’"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "3860e421fe8a315467fd0f7cc61ac6125ee5b17b71ca0f22b810f9114e87f123",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um terreno quadrangular tem área de 4 hectares. Portanto, o valor do lado do terreno, em metros, vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "100."
+    },
+    {
+     "letra": "B",
+     "texto": "150."
+    },
+    {
+     "letra": "C",
+     "texto": "200."
+    },
+    {
+     "letra": "D",
+     "texto": "250."
+    },
+    {
+     "letra": "E",
+     "texto": "300."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "10fd37cc0b33dec94b39f23694f53a356c6f64e29bbf65cd1268a0611db290f5",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se o valor do rumo magnético vale 20° 30’ e o valor da declinação magnética vale 15°, então o valor do azimute verdadeiro vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5° 30’."
+    },
+    {
+     "letra": "B",
+     "texto": "15° 30’."
+    },
+    {
+     "letra": "C",
+     "texto": "20° 15’."
+    },
+    {
+     "letra": "D",
+     "texto": "20° 45’."
+    },
+    {
+     "letra": "E",
+     "texto": "35° 30’."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "5a429d4d386e44bb0d695026898fe347f27bdcad9111659fdb1dafc727d1ece1",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um imóvel possui 3 vértices com os seguintes pares de coordenadas x,y (em metros): (0,0) ; (200,0) ; (0,150). Portanto, o valor da área desse imóvel vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5.000 m²."
+    },
+    {
+     "letra": "B",
+     "texto": "15.000 m²."
+    },
+    {
+     "letra": "C",
+     "texto": "20.000 m²."
+    },
+    {
+     "letra": "D",
+     "texto": "35.000 m²."
+    },
+    {
+     "letra": "E",
+     "texto": "30.000 m²."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "49a1cb8da3e6734d60e3393843f984895137fe87aefe014c768aaa11d160f920",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quais são as duas classes de poligonais planimétricas contidas na NBR13133/2021 da ABNT?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Poligonal aberta e poligonal fechada"
+    },
+    {
+     "letra": "B",
+     "texto": "Poligonal retilínea e poligonal enquadrada"
+    },
+    {
+     "letra": "C",
+     "texto": "Poligonal topográfica e poligonal geodésica"
+    },
+    {
+     "letra": "D",
+     "texto": "Poligonal principal e poligonal secundária"
+    },
+    {
+     "letra": "E",
+     "texto": "Poligonal superior e poligonal de apoio"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 27,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "927074b2bcbfe060f5d2114845be1eb40ca4aed22ef2f0f823046963400e03da",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo o manual técnico de Georreferenciamento de Imóveis Rurais do INCRA (segunda edição de 2022), o método de levantamento por irradiação pode ser aplicado em qual ou quais tipos de limites?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Inacessível"
+    },
+    {
+     "letra": "B",
+     "texto": "Artificial e inacessível"
+    },
+    {
+     "letra": "C",
+     "texto": "Natural e artificial"
+    },
+    {
+     "letra": "D",
+     "texto": "Natural, artificial e inacessível"
+    },
+    {
+     "letra": "E",
+     "texto": "Natural"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f59ced581c212328f121bf70bedf0b187d407401675bc5919ea2011672673cc3",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A sigla “RRCM” da NBR 14166/2022 da ABNT refere-se à:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rede de Referência Cadastral Municipal."
+    },
+    {
+     "letra": "B",
+     "texto": "Rede de Registro do Cadastro dos Municípios."
+    },
+    {
+     "letra": "C",
+     "texto": "Rede de Referência Centrada em Marcos."
+    },
+    {
+     "letra": "D",
+     "texto": "Rede de Realização do Cadastro Munícipe."
+    },
+    {
+     "letra": "E",
+     "texto": "Rede de Registro do Cadastro Multifinalitário."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "16a0f8fc90a508e3d2236ec285d04fe21eef477823b04c99e4420f5d3f230e65",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O valor de tolerância para o controle de qualidade relativo de uma distância de 25 metros, de acordo com o formulário da NBR 17047/2022 da ABNT, vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "2,5 cm."
+    },
+    {
+     "letra": "B",
+     "texto": "8 cm."
+    },
+    {
+     "letra": "C",
+     "texto": "24 cm."
+    },
+    {
+     "letra": "D",
+     "texto": "25 mm."
+    },
+    {
+     "letra": "E",
+     "texto": "30 mm."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "01ad435d14eb250586929c31920a332b8aedccd59ac0bc5cca5568cc76d70d21",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Se um canteiro quadrangular tem lados de 10 metros, então o valor da sua diagonal, arredondada ao valor do metro, vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12."
+    },
+    {
+     "letra": "B",
+     "texto": "14."
+    },
+    {
+     "letra": "C",
+     "texto": "15."
+    },
+    {
+     "letra": "D",
+     "texto": "17."
+    },
+    {
+     "letra": "E",
+     "texto": "20."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9ada8eeda74619640f95fce16f6f0c7a177f0e16203e200bc037e8395942adc3",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um perfil topográfico, uma distância horizontal de 200 metros é representada em um eixo de 20 cm; enquanto o desnível de 5 metros é representado em um eixo de 10 cm. Portanto, o valor do exagero vertical de representação deste perfil vale:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5."
+    },
+    {
+     "letra": "B",
+     "texto": "10."
+    },
+    {
+     "letra": "C",
+     "texto": "20."
+    },
+    {
+     "letra": "D",
+     "texto": "50."
+    },
+    {
+     "letra": "E",
+     "texto": "100."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "25f11e1088782a7e98aee4eca9ee29d4061443934338692b23ee461ccf1d5cf6",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O instrumento que rastreia o sinal de satélites artificiais para fins de posicionamento é usualmente denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Receptor GNSS."
+    },
+    {
+     "letra": "B",
+     "texto": "Teodolito eletrônico."
+    },
+    {
+     "letra": "C",
+     "texto": "Estação total."
+    },
+    {
+     "letra": "D",
+     "texto": "Nível digital."
+    },
+    {
+     "letra": "E",
+     "texto": "Sensor LIDAR."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "8705f62983e743e2c3773125cd9979e31ec8b42222d8b20913f2cd5aafcdb1ca",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual dos seguintes instrumentos é o mais adequado para levantamentos altimétricos de alta precisão?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Receptor GNSS"
+    },
+    {
+     "letra": "B",
+     "texto": "Estação total"
+    },
+    {
+     "letra": "C",
+     "texto": "Laser scanner"
+    },
+    {
+     "letra": "D",
+     "texto": "Radar InSAR"
+    },
+    {
+     "letra": "E",
+     "texto": "Nível digital"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 34,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "a46f76f910d077e7a5512a3291e33f1fb84564cbe9152f256e1b7625e40bea6d",
+   "cargos": [
+    "Topógrafo (fepese-2024mafra)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a NBR17058/2022 da ABNT, o método de locação por nivelamento trigonométrico que dispensa a medição de altura do instrumento e da altura do alvo (desde que mantido constante) é denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Poligonação."
+    },
+    {
+     "letra": "B",
+     "texto": "Irradiação."
+    },
+    {
+     "letra": "C",
+     "texto": "Triangulação."
+    },
+    {
+     "letra": "D",
+     "texto": "Estação-livre."
+    },
+    {
+     "letra": "E",
+     "texto": "Triangulateração. Coluna em Branco. (rascunho)"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2024mafra.fepese.org.br/?go=download&path=2&inline=1&arquivo=M10.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Topógrafo",
+     "certame": "fepese-2024mafra"
+    }
+   ]
+  }
+ ]
+}
