@@ -29,11 +29,36 @@ def abrir(caminho) -> pymupdf.Document:
     return doc
 
 
+def _linhas_justificadas(pagina) -> dict:
+    """{número do bloco: texto} quando o PDF justificado (FURB, AMEOSC) entrega cada palavra como uma linha:
+    junta as da mesma altura. Vazio nos PDFs comuns, que seguem com o texto do próprio PyMuPDF."""
+    blocos, juntas, total = {}, 0, 0
+    for b in pagina.get_text('dict')['blocks']:
+        linhas, y = [], None
+        for l in b.get('lines', []):
+            t = ''.join(s['text'] for s in l['spans']).strip()
+            if not t:
+                continue
+            total += 1
+            meio = (l['bbox'][1] + l['bbox'][3]) / 2
+            if linhas and abs(meio - y) <= 2:
+                linhas[-1] += ' ' + t
+                juntas += 1
+            else:
+                linhas.append(t)
+            y = meio
+        blocos[b['number']] = '\n'.join(linhas)
+    return blocos if juntas > total * 0.3 else {}
+
+
 def _ordem_de_leitura(pagina) -> str:
     """Blocos de texto em ordem: em página de duas colunas, a esquerda inteira antes da direita."""
     largura = pagina.rect.width
     meio = largura / 2
     blocos = [b for b in pagina.get_text('blocks') if b[6] == 0 and b[4].strip()]
+    justificadas = _linhas_justificadas(pagina)
+    if justificadas:
+        blocos = [(*b[:4], justificadas.get(b[5]) or b[4], *b[5:]) for b in blocos]
     esquerda = [b for b in blocos if b[2] <= meio + largura * 0.02]
     direita = [b for b in blocos if b[0] >= meio - largura * 0.02]
     duas_colunas = len(esquerda) >= 3 and len(direita) >= 3

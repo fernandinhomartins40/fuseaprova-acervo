@@ -979,6 +979,44 @@
       "captcha_ou_login": false,
       "bloqueada": false,
       "motivo_bloqueio": null
+    },
+    {
+      "slug": "ameosc",
+      "nome": "AMEOSC",
+      "site": "https://ameosc.selecao.net.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "prioridade": 1,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/ameosc.py (16/12/2026), plataforma selecao.net.br: 1 zip por cargo com tipos 1 a 4 (só entra o 1). Anexos antigos em anexos.cdn são recusados pelo robots.",
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true
+    },
+    {
+      "slug": "univali",
+      "nome": "Univali",
+      "site": "https://univali.selecao.net.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "prioridade": 1,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/univali.py (16/12/2026), plataforma selecao.net.br: 1 PDF por cargo na seção PROVAS. Anexos antigos em anexos.cdn são recusados pelo robots.",
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true
     }
   ]
 }

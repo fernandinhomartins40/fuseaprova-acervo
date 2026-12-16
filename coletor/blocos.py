@@ -66,9 +66,26 @@ def _itens_da_linha(linha: str, seguinte: str | None, legenda: dict):
     return None
 
 
+def _provas_em_linhas(texto: str) -> str:
+    """AMEOSC: "Questão 01 02 …" e, embaixo, uma linha por tipo ("PROVA 1  B  B …"). Vira uma linha por questão
+    ("01 B A C D"), que o leitor já conhece. Tabela com falha fica como está (e o item vai para revisão)."""
+    linhas, saida, i = texto.split('\n'), [], 0
+    while i < len(linhas):
+        nums, tipos = re.match(r'\s*Quest[ãa]o((?:\s+\d{2,3}){5,})\s*$', linhas[i]), []
+        while nums and (m := re.match(rf'\s*PROVA\s+{len(tipos) + 1}((?:\s+[A-EX]){{5,}})\s*$', linhas[i + 1 + len(tipos)] if i + 1 + len(tipos) < len(linhas) else '')):
+            tipos.append(m.group(1).split())
+        if len(tipos) >= 2 and all(len(t) == len(nums.group(1).split()) for t in tipos):
+            saida += [' '.join(q) for q in zip(nums.group(1).split(), *tipos)]
+            i += 1 + len(tipos)
+        else:
+            saida.append(linhas[i])
+            i += 1
+    return '\n'.join(saida)
+
+
 def ler_blocos(texto: str) -> list:
     """[{'linhas': [cabeçalho], 'tipos': [{n: resposta}], 'ruim': bool}]. `ruim`: dois blocos lado a lado."""
-    normal = normalizar_texto_pdf(texto)
+    normal = _provas_em_linhas(normalizar_texto_pdf(texto))
     legenda = ler_legenda(normal)
     linhas = [l for l in re.split(r'[\n\f]', normal) if l.strip()]
     blocos, atual, pendentes = [], None, []
@@ -201,9 +218,10 @@ def escolher(blocos: list, texto_caderno: str, cargo: str | None, total: int, ma
     candidatos = [(b['tipo'] if len(b['tipos']) == 1 else k, g) for b in bons for k, g in enumerate(b['tipos'], 1)]
     if all(_mesmas(g, candidatos[0][1]) for _, g in candidatos):
         return candidatos[0][1]
-    m = RE_TIPO.search(inteiro)
+    # AMEOSC: na capa, o número do tipo fica longe da palavra "TIPO" (três modelos de capa).
+    m = re.search(r'CADERNO DE PROVA TIPO [^\d]{0,200} ([1-4]) (?:EDITAL|CONCURSO|PROCESSO)|ORGANIZADORA ([1-4]) TIPO|^ ([1-4]) [A-Z]{4}', inteiro) or RE_TIPO.search(inteiro)
     if m:
-        do_tipo = [g for t, g in candidatos if t == int(m.group(1))]
+        do_tipo = [g for t, g in candidatos if t == int(next(filter(None, m.groups())))]
         if do_tipo and all(_mesmas(g, do_tipo[0]) for g in do_tipo):
             return do_tipo[0]
     raise ErroGabarito(f'{len(candidatos)} gabaritos diferentes servem a "{cargo or "sem cargo"}" (tipos de prova ou cargos parecidos).')

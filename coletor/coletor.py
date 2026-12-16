@@ -173,7 +173,8 @@ class Coleta:
                 _, sha_c = self.pdf_local(item['urlCaderno'], item.get('sha256Caderno'))
                 cam_g, sha_g = self.pdf_local(item['urlGabarito'], item.get('sha256Gabarito'))
                 gab = gabarito.parse_gabarito(pdf.texto(cam_g, layout=True)[0])
-                if gab['preliminar'] and not gab['definitivo']:
+                # Prova com a resposta dentro (FURB, NC-UFPR): o "preliminar" das instruções não fala do gabarito.
+                if gab['preliminar'] and not gab['definitivo'] and item['urlGabarito'] != item['urlCaderno']:
                     acervo.mudar_estado(item, 'descoberto', 'sem definitivo', urlGabarito='')
                     self.r['sem_definitivo'] += 1
                     continue
@@ -244,7 +245,8 @@ class Coleta:
             if len(marcas) < 0.9 * max(1, len(cad['questoes'])):
                 acervo.mudar_estado(item, 'revisao', f'gabarito marcado na prova: só {len(marcas)} marcas em {len(cad["questoes"])} questões')
                 return None
-            resp = {n: {'letra': l, 'anulada': False, 'alterada': False, 'bruto': l} for n, l in marcas.items()}
+            resp = {n: {'letra': None if l == extrair.ANULADA else l, 'anulada': l == extrair.ANULADA, 'alterada': False, 'bruto': l}
+                    for n, l in marcas.items()}
         else:
             gab = gabarito.parse_gabarito(texto_g)
             if gab['preliminar'] and not gab['definitivo']:

@@ -17,15 +17,27 @@ SECAO = '\x00SECAO'
 
 # ----------------------------------------------------------------- limpeza de páginas
 
-NUMERO_PAGINA = re.compile(r'^(p[áa]g(ina)?\.?\s*)?\d{1,3}(\s*(de|/)\s*\d{1,3})?$', re.I)
+NUMERO_PAGINA = re.compile(r'^(p[áa]g(ina)?\.?\s*)?\d{1,3}(\s*(de|/)\s*\d{1,3})?$|^(@ameoscoficial|www\.ameosc\.org\.br)$', re.I)
 PONTAS = 3
+
+
+RE_RODAPE_TIPO = re.compile(r'(?:^|(?<=\f))[ \t]*([A-ZÀ-Þ][A-ZÀ-Þ0-9ªº .,/()-]+ - [1-4])(?:\s+\d{1,2})?(?:\s+\1(?:\s+\d{1,2})?)*[ \t]*(?:\n|(?=\f)|\Z)', re.M)
+
+
+def sem_rodape_com_tipo(texto: str) -> str:
+    """AMEOSC: "AUXILIAR DE ENSINO - 1 / 2" (cargo - tipo / página) cai no meio do texto em duas colunas."""
+    vezes: dict[str, int] = {}
+    for r in RE_RODAPE_TIPO.findall(texto):
+        vezes[r] = vezes.get(r, 0) + 1
+    return RE_RODAPE_TIPO.sub(lambda m: '' if vezes[m.group(1)] >= 3 else m.group(0), texto)
 
 
 def linhas_limpas(texto: str, manter_numeros: bool = False) -> tuple[list, set]:
     """Linhas do documento sem números de página e sem cabeçalhos/rodapés repetidos.
     Devolve (linhas, fim_de_pagina) — índices das linhas vazias que fecham cada página."""
     from gabarito import normalizar_texto_pdf
-    paginas = [[l.rstrip() for l in p.split('\n')] for p in normalizar_texto_pdf(texto).split('\f')]
+    texto = sem_rodape_com_tipo(normalizar_texto_pdf(texto))
+    paginas = [[l.rstrip() for l in p.split('\n')] for p in texto.split('\f')]
 
     def pontas(ls):
         idx = [i for i, l in enumerate(ls) if l.strip()]
@@ -64,7 +76,7 @@ RE_SO_NUMERO = re.compile(r'^\d{1,3}$')
 RE_ALTERNATIVA = re.compile(r'^\(?([A-Ea-e])\)\s*(.*)$')
 RE_ITEM_LISTA = re.compile(r'^(\d{1,2}|[IVX]{1,4})\s*[.)–-]\s|^\(\s*[VFXvf]?\s*\)\s')
 RE_INICIO_APOIO = re.compile(
-    r'^(Leia|Texto\b|TEXTO\b|Observe|Considere o (texto|trecho|gr[áa]fico|quadro|tabela)|Analise o (texto|trecho)|Instru[çc][ãa]o)')
+    r'^(Leia|Texto\b|TEXTO\b|O texto (?:a seguir|seguinte|abaixo) servir[áa] de base|Observe|Considere o (texto|trecho|gr[áa]fico|quadro|tabela)|Analise o (texto|trecho)|Instru[çc][ãa]o)')
 RE_CITA_TEXTO = re.compile(
     r'\b(d?o|n?o|ao|pelo) texto\b|\b(d?o|n?o) (trecho|excerto|fragmento)\b|\bo autor\b|\ba autora\b|\bpar[áa]grafo\b', re.I)
 RE_IMAGEM = re.compile(
@@ -72,6 +84,11 @@ RE_IMAGEM = re.compile(
     r'observe a|conforme a figura)\b', re.I)
 LIGACAO = set('a ao aos as com contra da das de do dos e em entre na nas no nos o os ou para pela pelas pelo pelos '
               'por que se sem sob sobre um uma uns umas à às seu sua seus suas como mais menos não ser é foi são'.split())
+
+
+# Títulos de matéria em minúsculas que separam as partes da prova (AMEOSC, Univali): a linha inteira, sem mais nada.
+TITULOS_MATERIA = {'LINGUA PORTUGUESA', 'PORTUGUES', 'CONHECIMENTOS GERAIS', 'CONHECIMENTOS ESPECIFICOS', 'MATEMATICA',
+                   'RACIOCINIO LOGICO', 'INFORMATICA', 'NOCOES DE INFORMATICA', 'LEGISLACAO', 'ATUALIDADES', 'MATEMATICA BASICA', 'COMUNS EDUCACAO'}
 
 
 def eh_titulo_secao(linha: str) -> bool:
@@ -179,6 +196,9 @@ def formato_certo_errado(texto: str) -> bool:
 
 # ----------------------------------------------------------------- parser
 
+ANULADA = '*'  # marca da questão anulada em `marcas`
+
+
 def preparar(texto: str) -> tuple[str, dict]:
     """Uniformiza variações de forma, sem tocar no texto: "QUESTÃO" e o número em linhas separadas, e a
     alternativa com caixa de marcar ("a. (  ) texto"). Devolve também as letras que vieram marcadas com X
@@ -200,6 +220,12 @@ def preparar(texto: str) -> tuple[str, dict]:
             elif (m := re.match(r'^[^\S\n]*►[^\S\n]*([A-Ea-e])\)', linha)) and atual:
                 setas[atual] = None if atual in setas else m.group(1).upper()
         texto = re.sub(r'(?m)^([^\S\n]*)►[^\S\n]*([A-Ea-e]\))', r'\1\2', texto)
+
+    def correta(m):  # FURB: "Questão 01" e, na linha de baixo, "(Correta: D)" ou "(Questão anulada)"
+        setas[int(m.group(2))] = (m.group(3) or ANULADA).upper()
+        return m.group(1)
+
+    texto = re.sub(r'(?mi)^([^\S\n]*QUEST[ÃA]O[^\S\n]+(\d{1,3}))[^\S\n]*\n\s*\((?:Correta:\s*([A-E])|Quest[ãa]o anulada)\)[^\S\n]*$', correta, texto)
     n = 0
     for letra, marcada in seq:
         n += letra == 'A'
@@ -275,6 +301,10 @@ def _parse(texto: str, so_numero: bool = False) -> dict:
             secoes = [i + 1 for i, l in enumerate(ls) if l == SECAO]
             corte = max(inicios[-1:] + secoes[-1:], default=None)
             ls = ls[corte:] if corte is not None else []
+            fim_capa = max((i for i, l in enumerate(ls) if re.search(r'\bBOA PROVA\b', l, re.I)), default=None)
+            if fim_capa is not None:  # AMEOSC: as instruções da capa vão até "BOA PROVA!"; título de matéria não é apoio
+                ls = ls[fim_capa + 1:]
+                ls = ls if len(' '.join(ls)) > 60 else []
         ls = [l for l in ls if l != SECAO]
         txt = juntar_linhas(ls)
         st['apoio'] = {'linhas': [], 'capa': False}
@@ -340,7 +370,10 @@ def _parse(texto: str, so_numero: bool = False) -> dict:
                 (not re.search(r'[.!?;:)"”]\s*$', texto_e) and re.match(r'[a-zà-ÿ(]', linha))
                 or (nova_pagina and termina_no_meio(texto_e) and not RE_INICIO_APOIO.match(linha)))
             terminou = ultima['letra'] == 'E' and branco_antes and not continua_e
-            if ultima['letra'] == 'E' and eh_titulo_secao(linha) and not termina_no_meio(texto_e):
+            # Com 4 alternativas não há "E" para dizer que acabou: só o nome exato da matéria fecha a questão.
+            fecha = ultima['letra'] == 'E' or (ultima['letra'] == 'D' and chave(linha) in TITULOS_MATERIA)
+            if fecha and texto_e and (eh_titulo_secao(linha) or chave(linha) in TITULOS_MATERIA) \
+                    and not termina_no_meio(texto_e):
                 st['estado'] = 'apoio'
                 st['secao'] = True
             elif terminou or RE_INICIO_APOIO.match(linha):

@@ -12,9 +12,12 @@ import io
 import re
 import zipfile
 
+from bs4 import BeautifulSoup
+
 import acervo
 from bancas import generico, selecao_net
 from rede import ErroColeta, ErroRobots
+from texto import limpar_espacos
 
 HOST = 'concursos.furb.br'
 
@@ -38,14 +41,24 @@ def pdfs_do_zip(dados: bytes) -> list:
         return [i.filename for i in z.infolist() if i.filename.lower().endswith('.pdf') and not i.is_dir()]
 
 
+def zips_de_prova(html: str) -> dict:
+    """{url do .zip: traz o gabarito oficial dentro?}. Só os de prova: há zips de recursos e de trabalhos de candidatos."""
+    achados = {}
+    for a in BeautifulSoup(html, 'html.parser').find_all('a', href=True):
+        t = limpar_espacos(a.get_text(' '))
+        if a['href'].lower().endswith('.zip') and re.search(r'\bPROVAS?\b', t, re.I) and not re.search(
+                r'RECURSO|PARECER|DISCURSIVA|DID[ÁA]TICA|PR[ÁA]TIC|ARGUI|MEMORIAL|PLANO|T[ÍI]TULO', t, re.I):
+            achados[a['href']] = bool(re.search(r'COM GABARITO OFICIAL', t, re.I))
+    return achados
+
+
 def certame_da_pagina(cliente, html: str, url: str, ident: str, log=print) -> dict:
     c = selecao_net.certame_da_pagina(html, url, ident, generico.titulo_da_pagina(html))
     # Fora do zip, só vale o PDF do host liberado que seja mesmo a prova (há "Horário da prova", "Sorteio..."),
     c['documentos'] = [d for d in c['documentos'] if d['tipo'] != 'caderno' or (
         'anexos.cdn.' not in d['url'] and re.match(r'(PROVA|CADERNO)', d['titulo'], re.I)
         and not re.search(r'DID[ÁA]TICA|PR[ÁA]TIC|ARGUI', d['titulo'], re.I))]
-    zips = sorted(set(re.findall(r'https://anexos[^"\'\s]+\.zip', html)))
-    for z in zips:
+    for z, com_gabarito in zips_de_prova(html).items():
         try:
             membros = pdfs_do_zip(cliente.obter_binario(z).conteudo)
         except ErroRobots:
@@ -57,6 +70,9 @@ def certame_da_pagina(cliente, html: str, url: str, ident: str, log=print) -> di
             continue
         c['documentos'] += [{'tipo': 'caderno', 'titulo': f'PROVAS – {m}', 'url': f'{z}#{m}',
                              'cargo': cargo_do_arquivo(m)} for m in membros]
+        if com_gabarito:  # a resposta oficial vem escrita em cada questão da própria prova
+            c['documentos'] += [{'tipo': 'gabarito_definitivo', 'titulo': f'GABARITO OFICIAL – {m}', 'url': f'{z}#{m}',
+                                 'cargo': cargo_do_arquivo(m)} for m in membros]
     return c
 
 

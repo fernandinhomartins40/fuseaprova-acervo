@@ -66,3 +66,16 @@ def test_catalogo_so_usa_zip_permitido_e_coletor_abre_o_pdf_do_zip(raiz, relogio
     c = coletor.Coleta(raiz, 'furb', cliente=cli, cache=raiz / 'cache', log=logs.append)
     caminho, _ = c.pdf_local(fila[0]['urlCaderno'])
     assert caminho.read_bytes() == CADERNO
+
+
+def test_zip_com_gabarito_oficial_vale_como_definitivo_e_planos_ficam_fora():
+    pagina = f'''<a href="{R2}/a.zip">CONSULTA PÚBLICA: PROVA OBJETIVA COM GABARITO OFICIAL 07/12/2026</a>
+    <a href="{R2}/b.zip">PLANOS DE GESTÃO ESCOLAR - ESCOLAS 16/10/2026</a><a href="{R2}/c.zip">PROVAS 23/11/2026</a>'''
+    assert furb.zips_de_prova(pagina) == {f'{R2}/a.zip': True, f'{R2}/c.zip': False}
+
+
+def test_resposta_escrita_na_questao_sai_do_texto():
+    import extrair
+    texto, marcas = extrair.preparar('Questão 01\n(Correta: D)\nEnunciado\n(A) x\nQuestão 02\n(Questão anulada)\nOutro\n(A) y')
+    assert marcas == {1: 'D', 2: extrair.ANULADA}
+    assert 'Correta' not in texto and 'anulada' not in texto and 'Questão 02' in texto

@@ -52,7 +52,7 @@ def certame_da_pagina(html: str, url: str, id_certame: str, nome: str) -> dict:
     return c
 
 
-def catalogar_plataforma(cliente, banca: dict, hosts: list, prefixo: str, log=print, raiz=None) -> list:
+def catalogar_plataforma(cliente, banca: dict, hosts: list, prefixo: str, log=print, raiz=None, montar=None) -> list:
     config = banca.get('coleta') or {}
     maximo, ano_minimo = int(config.get('max_certames', 40)), int(config.get('ano_minimo', 2021))
     prontas = {c['id'] for c in (acervo.ler_catalogo(raiz, banca['slug']) if raiz else [])}
@@ -84,7 +84,7 @@ def catalogar_plataforma(cliente, banca: dict, hosts: list, prefixo: str, log=pr
                 raise
             log(f'{prefixo}: {ident} falhou ({e})')
             continue
-        c = certame_da_pagina(rp.texto, rp.url, ident, nome)
+        c = montar(cliente, rp.texto, rp.url, ident, nome, log) if montar else certame_da_pagina(rp.texto, rp.url, ident, nome)
         if any(d['tipo'] == 'caderno' for d in c['documentos']) and not (c['ano'] and c['ano'] < ano_minimo):
             certames.append(c)
     log(f'{prefixo}: {len(certames)} certames com caderno')

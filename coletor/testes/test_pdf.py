@@ -100,3 +100,13 @@ def test_ligadura_fi_fl_partida():
     assert pdf.ligaduras('o wi-fi está') == 'o wi-fi está'
     assert pdf.ligaduras('signi\ufb01 cativa') == 'significativa'
     assert pdf.ligaduras('comuni\xad \n cação em\n ciência') == 'comunicação em\n ciência'
+
+
+def test_texto_justificado_junta_as_palavras_da_mesma_linha(tmp_path):
+    import pymupdf
+    d = pymupdf.open(); p = d.new_page()
+    for y, palavras in ((80, 'O Serviço de Proteção Social'.split()), (95, 'integra o SUAS no município'.split())):
+        for i, w in enumerate(palavras):
+            p.insert_text((40 + i * 75, y), w)
+    d.save(tmp_path / 'a.pdf')
+    assert 'O Serviço de Proteção Social\nintegra o SUAS no município' in pdf.texto(tmp_path / 'a.pdf', permitir_ocr=False)[0]
