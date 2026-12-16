@@ -214,6 +214,25 @@ class Coleta:
         except (ErroColeta, pdf.ErroPdf):
             return None, cert
 
+    def _outro_gabarito(self, item, texto_c, cad) -> dict | None:
+        """Errata que só traz alguns cargos: procura o cargo nos outros gabaritos definitivos do certame."""
+        cert = next((c for c in acervo.ler_catalogo(self.raiz, self.slug) if c['id'] == item['certame']), None)
+        for d in (cert or {}).get('documentos', []):
+            if d['tipo'] != 'gabarito_definitivo' or d.get('cargo') or d['url'] == item['urlGabarito']:
+                continue
+            try:
+                cam, sha = self.pdf_local(d['url'])
+                texto = pdf.texto(cam, layout=True)[0]
+                gab = gabarito.parse_gabarito(texto)
+                if gab['preliminar'] and not gab['definitivo']:
+                    continue
+                resp = respostas(texto, gab, texto_c, cad, item.get('cargo'))
+            except (gabarito.ErroGabarito, pdf.ErroPdf, ErroColeta):
+                continue
+            item.update(urlGabarito=d['url'], sha256Gabarito=sha)
+            return resp
+        return None
+
     def _extrair_item(self, item) -> dict | None:
         cam_c, _ = self.pdf_local(item['urlCaderno'], item.get('sha256Caderno'))
         cam_g, _ = self.pdf_local(item['urlGabarito'], item.get('sha256Gabarito'))
@@ -256,8 +275,10 @@ class Coleta:
             try:
                 resp = respostas(texto_g, gab, texto_c, cad, item.get('cargo'))
             except gabarito.ErroGabarito as e:
-                acervo.mudar_estado(item, 'revisao', f'pareamento: {e}'[:300])
-                return None
+                resp = self._outro_gabarito(item, texto_c, cad)
+                if resp is None:
+                    acervo.mudar_estado(item, 'revisao', f'pareamento: {e}'[:300])
+                    return None
         boas, ruins, erro = extrair.aproveitar(cad['questoes'], resp)
         if erro:
             acervo.mudar_estado(item, 'revisao', f'extração: {erro}'[:300])

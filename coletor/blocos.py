@@ -86,6 +86,8 @@ def _provas_em_linhas(texto: str) -> str:
 def ler_blocos(texto: str) -> list:
     """[{'linhas': [cabeçalho], 'tipos': [{n: resposta}], 'ruim': bool}]. `ruim`: dois blocos lado a lado."""
     normal = _provas_em_linhas(normalizar_texto_pdf(texto))
+    # Univida: "Gabarito Definitivo do cargo código: BIO - BIOQUÍMICO" -> "BIOQUÍMICO".
+    normal = re.sub(r'(?im)^\s*gabarito definitivo do cargo c[óo]digo:\s*[A-Z0-9]{2,4}\s*[-–]\s*', '', normal)
     legenda = ler_legenda(normal)
     linhas = [l for l in re.split(r'[\n\f]', normal) if l.strip()]
     blocos, atual, pendentes = [], None, []

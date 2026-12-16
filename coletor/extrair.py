@@ -245,11 +245,19 @@ def _completas(cad: dict) -> int:
     return sum(4 <= len(q['alternativas']) <= 5 and bool(q['enunciado']) for q in cad['questoes'])
 
 
+def _alternativas_com_ponto(texto: str) -> str:
+    """EDUCA-PB escreve "A. texto"; vira "A) texto". Só quando a prova inteira usa ponto."""
+    if min(len(re.findall(rf'(?m)^\s*{l}\.\s', texto)) for l in 'ABCD') < 8 or len(re.findall(r'(?m)^\s*\(?A\)', texto)) >= 8:
+        return texto
+    return re.sub(r'(?m)^(\s*)([A-E])\.(?=\s)', r'\1\2)', texto)
+
+
 def parse_caderno(texto: str) -> dict:
     """{'cargo', 'questoes': [{numero, textoApoio, enunciado, alternativas, avisos}], 'avisos', 'marcas'}.
 
     Tenta o formato comum ("01." / "QUESTÃO 01"); se sobrar pouca questão completa, tenta o número sozinho
     na linha (FGV, IDECAN, Quadrix) e fica com a leitura que achou mais questões completas."""
+    texto = _alternativas_com_ponto(texto)
     texto, marcas = preparar(texto)
     cad = _parse(texto)
     if _completas(cad) < max(10, 0.9 * len(cad['questoes'])):
