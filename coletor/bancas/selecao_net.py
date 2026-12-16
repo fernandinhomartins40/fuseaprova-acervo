@@ -26,7 +26,7 @@ def certames_da_lista(html: str, url_base: str) -> list:
         el = a.select_one('.texto_cliente, strong') or a
         nome = limpar_espacos(el.get_text(' '))
         antigo = achados.get(m.group(1), (None, ''))[1]
-        if len(nome) > len(antigo) and not re.search(r'Informa', nome, re.I):
+        if len(nome) > len(antigo) and not re.search(r'Informa|Quantidade de Vagas', nome, re.I):
             achados[m.group(1)] = (urljoin(url_base, a['href']), nome)
         elif m.group(1) not in achados:
             achados[m.group(1)] = (urljoin(url_base, a['href']), '')
@@ -49,6 +49,28 @@ def certame_da_pagina(html: str, url: str, id_certame: str, nome: str) -> dict:
         datas = [m for d in c['documentos'] if (m := ano_do_texto(d['titulo']))]
         ano = datas[0] if datas else None
     c['ano'] = ano
+    return c
+
+
+def cargo_da_prova(titulo: str):
+    """Cargo de "PROVA OBJETIVA - MÉDICO - TIPO 1 - BRANCA 30/11/2026"; None se não é prova ou é tipo 2 em diante."""
+    m = re.match(r'PROVA(?:S)? OBJETIVA(?:S)?\s*(?:PARA O CARGO DE|[-–:])\s*(.+?)\s*(?:\d\d/\d\d/\d{4})?$', titulo, re.I)
+    if not m:
+        return None
+    cargo, _, tipo = re.sub(r'\s*[-–]\s*TIPO\s*(\d).*$', r'|\1', m.group(1), flags=re.I).partition('|')
+    return cargo if tipo in ('', '1') else None
+
+
+def montar_prova_objetiva(cliente, html: str, url: str, ident: str, nome: str, log=print) -> dict:
+    """Certame com 1 PDF por cargo, de título "PROVA OBJETIVA ..." (Access e GAMA)."""
+    c = certame_da_pagina(html, url, ident, nome)
+    docs = [d for d in c['documentos'] if d['tipo'] != 'caderno' and not re.search(r'RECURSO', d['titulo'], re.I)]
+    for a in BeautifulSoup(html, 'html.parser').find_all('a', href=True):
+        titulo, pdf = limpar_espacos(a.get_text(' ')), urljoin(url, a['href'])
+        cargo = cargo_da_prova(titulo)
+        if cargo and pdf.lower().endswith('.pdf') and 'anexos.cdn.' not in pdf:
+            docs.append({'tipo': 'caderno', 'titulo': titulo, 'url': pdf, 'cargo': cargo})
+    c['documentos'] = docs
     return c
 
 

@@ -179,3 +179,27 @@ No caderno https://anexos-r2.selecao.net.br/uploads/98/concursos/2510/anexos/c82
 
 ## 2026-12-16 — ameosc:ameosc-2510:agente-fiscal-de-tributos-e-obras:-fiscal-de-tributos-e-obras-1-matriz-pdf: definitivo contradiz o preliminar
 No caderno https://anexos-r2.selecao.net.br/uploads/98/concursos/2510/anexos/159c5254-03fd-411f-926a-19ca534eaadc.zip#Agente Fiscal de Tributos e Obras/29407-AGENTE-FISCAL-DE-TRIBUTOS-E-OBRAS-1-MATRIZ.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 28, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:contador:4c0c48dc-4331-40f2-b8d8-6cd4177d59ad-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/4c0c48dc-4331-40f2-b8d8-6cd4177d59ad.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:procurador-juridico:c99d64b7-589b-4611-8d80-1e4ec3d56db4-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/c99d64b7-589b-4611-8d80-1e4ec3d56db4.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:controlador-interno:4e204656-dfad-4787-9914-de210d69c302-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/4e204656-dfad-4787-9914-de210d69c302.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — access:concursos-180:professor-ii:a7346565-bb56-428e-aa74-72c52142a7ca-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/422/concursos/180/anexos/a7346565-bb56-428e-aa74-72c52142a7ca.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 2, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:contador:4c0c48dc-4331-40f2-b8d8-6cd4177d59ad-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/4c0c48dc-4331-40f2-b8d8-6cd4177d59ad.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:procurador-juridico:c99d64b7-589b-4611-8d80-1e4ec3d56db4-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/c99d64b7-589b-4611-8d80-1e4ec3d56db4.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — gama:gama-43:controlador-interno:4e204656-dfad-4787-9914-de210d69c302-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/4e204656-dfad-4787-9914-de210d69c302.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 5, 20, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-16 — access:concursos-180:professor-ii:a7346565-bb56-428e-aa74-72c52142a7ca-pdf: definitivo contradiz o preliminar
+No caderno https://anexos-r2.selecao.net.br/uploads/422/concursos/180/anexos/a7346565-bb56-428e-aa74-72c52142a7ca.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 2, sem marcar alteração e sem retificação publicada. O item ficou em revisao.

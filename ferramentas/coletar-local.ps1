@@ -26,6 +26,9 @@ try {
   & $py -m pip install -q -r coletor/requirements.txt *>> $log
   $env:COLETOR_CACHE_DIR = 'C:\FuseDev\acervo-cache-pdfs'
   $env:PYTHONUTF8 = '1'
+  # Leitor de prova escaneada (Tesseract) com o portugues em C:\FuseDev\tessdata.
+  $env:PATH += ';C:\Program Files\Tesseract-OCR'
+  $env:TESSDATA_PREFIX = 'C:\FuseDev\tessdata'
   $minutos = 40
 
   $tmp = Join-Path $env:TEMP ('coleta-local-' + (Get-Date -Format 'yyyyMMddHHmmss'))

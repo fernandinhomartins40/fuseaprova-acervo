@@ -1031,6 +1031,96 @@
         "ano_minimo": 2021
       },
       "observacoes": "Adaptador coletor/bancas/univali.py (16/12/2026), plataforma selecao.net.br: 1 PDF por cargo na seção PROVAS. Anexos antigos em anexos.cdn são recusados pelo robots."
+    },
+    {
+      "slug": "access",
+      "nome": "Instituto Access",
+      "site": "https://concursos.access.org.br",
+      "uf_atuacao": [],
+      "prioridade": 1,
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": true,
+      "so_local": true,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2022
+      },
+      "observacoes": "Adaptador coletor/bancas/access.py (16/12/2026), plataforma selecao.net.br. RESERVA: nenhum concurso da lista do dono em 16/12/2026."
+    },
+    {
+      "slug": "gama",
+      "nome": "GAMA Consultoria",
+      "site": "https://gama.selecao.net.br",
+      "uf_atuacao": [
+        "MG"
+      ],
+      "prioridade": 1,
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": true,
+      "so_local": true,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2022
+      },
+      "observacoes": "Adaptador coletor/bancas/gama.py (16/12/2026), plataforma selecao.net.br. RESERVA: nenhum concurso da lista do dono em 16/12/2026."
+    },
+    {
+      "slug": "univida",
+      "nome": "Instituto Univida",
+      "site": "https://www.institutounivida.org.br",
+      "uf_atuacao": [
+        "PR"
+      ],
+      "prioridade": 1,
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": false,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2022
+      },
+      "observacoes": "Adaptador coletor/bancas/univida.py (16/12/2026), site próprio, provas e gabarito definitivo abertos de 2023 em diante. Banca de Piraquara-PR.",
+      "so_local": true
+    },
+    {
+      "slug": "educa-pb",
+      "nome": "EDUCA-PB",
+      "site": "https://educapb.com.br",
+      "uf_atuacao": [
+        "PB"
+      ],
+      "prioridade": 1,
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "bloqueada": false,
+      "motivo_bloqueio": null,
+      "captcha_ou_login": false,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2022
+      },
+      "observacoes": "Adaptador coletor/bancas/educa_pb.py (16/12/2026), WordPress, provas e gabarito oficial abertos de 2022 em diante. Banca de Santa Luzia-PB.",
+      "so_local": true
     }
   ]
 }
