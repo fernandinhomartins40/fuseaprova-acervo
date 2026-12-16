@@ -644,21 +644,22 @@
     {
       "slug": "fafipa",
       "nome": "Fafipa",
-      "site": "https://www.fafipa.org",
+      "site": "https://www.fundacaofafipa.org.br",
       "uf_atuacao": [
         "PR"
       ],
       "url_encerrados": null,
-      "publica_caderno": null,
-      "publica_gabarito_definitivo": null,
-      "captcha_ou_login": null,
-      "robots_permite": null,
-      "verificado": false,
+      "publica_caderno": false,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": true,
+      "robots_permite": true,
+      "verificado": true,
       "prioridade": 2,
       "onda": 1,
       "observacoes": "Incluída pelo coletor Python (onda 1 do PLANO-EXPANSAO §3.1). Site de memória, a confirmar.",
       "bloqueada": true,
-      "motivo_bloqueio": "Sonda de 13/12 (PC do dono): ErroHttp: O servidor respondeu HTTP 403 para https://www.fafipa.org/."
+      "motivo_bloqueio": "Sonda de 16/12: o site certo é fundacaofafipa.org.br (732 certames no sitemap, robots libera), mas o caderno de questões só fica na Área do Candidato (login) por ~9 dias; a página pública traz só editais e gabaritos (anexos-r2). Sem fonte pública de caderno.",
+      "verificado_em": "2026-12-16"
     },
     {
       "slug": "iobv",
@@ -956,6 +957,28 @@
       "motivo_bloqueio": "Sonda de 13/12: o robots.txt de www.comvest.unicamp.br proíbe a coleta (Disallow). Além disso é vestibular, não concurso para cargo.",
       "verificado": true,
       "verificado_em": "2026-12-13"
+    },
+    {
+      "slug": "furb",
+      "nome": "FURB",
+      "site": "https://concursos.furb.br",
+      "uf_atuacao": [
+        "SC"
+      ],
+      "prioridade": 1,
+      "coleta": {
+        "max_certames": 80,
+        "ano_minimo": 2021
+      },
+      "observacoes": "Adaptador coletor/bancas/furb.py (16/12/2026): certames pelo sitemap.xml; cadernos num .zip por certame (1 PDF por cargo). Anexos em anexos.cdn.selecao.net.br são recusados pelo robots (Disallow: /); só os de anexos-r2 entram (2026 em diante). Pedido do dono: Itapema, IMA-SC, Balneário Camboriú, Porto Belo e Bombinhas.",
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true,
+      "captcha_ou_login": false,
+      "bloqueada": false,
+      "motivo_bloqueio": null
     }
   ]
 }

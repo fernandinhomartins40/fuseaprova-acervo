@@ -15,11 +15,13 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import io
 import os
 import pathlib
 import sys
 import time
 import traceback
+import zipfile
 
 AQUI = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
@@ -70,6 +72,7 @@ class Coleta:
         self.r = {'certames': 0, 'cadernos_novos': 0, 'baixados': 0, 'extraidos': 0, 'revisao': 0,
                   'sem_definitivo': 0, 'questoes_novas': 0, 'repetidas': 0, 'lotes': [], 'erros': []}
         self._pdfs: dict = {}
+        self._zips: dict = {}
 
     # ------------------------------------------------------------------ utilidades
 
@@ -104,10 +107,21 @@ class Coleta:
         if sha and (self.cache / f'{sha}.pdf').exists():
             self._pdfs[url] = (self.cache / f'{sha}.pdf', sha)
             return self._pdfs[url]
-        resp = self.cliente.obter_binario(url)
-        dados = resp.conteudo
+        url_zip, _, membro = url.partition('#')
+        if membro and url_zip.lower().endswith('.zip'):  # caderno dentro de um zip (bancas/furb.py)
+            if url_zip not in self._zips:
+                self._zips = {url_zip: self.cliente.obter_binario(url_zip).conteudo}  # guarda só o último zip
+            try:
+                with zipfile.ZipFile(io.BytesIO(self._zips[url_zip])) as z:
+                    dados = z.read(membro)
+            except (zipfile.BadZipFile, KeyError) as e:
+                raise pdf.ErroPdf(f'zip sem o arquivo {membro} ({e})')
+            resp = None
+        else:
+            resp = self.cliente.obter_binario(url)
+            dados = resp.conteudo
         if not dados.lstrip()[:5].startswith(b'%PDF'):
-            raise pdf.ErroPdf(f'o link não devolveu um PDF ({resp.tipo or "tipo desconhecido"})')
+            raise pdf.ErroPdf(f'o link não devolveu um PDF ({(resp.tipo if resp else "") or "tipo desconhecido"})')
         novo = hashlib.sha256(dados).hexdigest()
         self.cache.mkdir(parents=True, exist_ok=True)
         destino = self.cache / f'{novo}.pdf'
