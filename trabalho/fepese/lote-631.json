@@ -1,0 +1,1840 @@
+{
+ "lote": "lote-631",
+ "provas": {
+  "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf": {
+   "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+   "ano": 2022,
+   "orgao": "Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina"
+  },
+  "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf": {
+   "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+   "ano": 2022,
+   "orgao": "Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina"
+  },
+  "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S301.pdf": {
+   "cargo": "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS",
+   "ano": 2022,
+   "orgao": "Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "25020e9a6c2838039e2319b83a2cdc29dbcdd1aed30323835a3fb19349f40c12",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao diagnosticar um problema em uma aplicação executado na porta 80 de um servidor com endereço IP 192.168.64.4, um analista de rede encontrou o seguinte cenário. 10.255.6.156 192.168.64.3 10.255.6.148 192.168.64.4 Avaliando as possibilidades de testar a aplicação remotamente, a única alternativa viável é através do estabelecimento de um túnel SSH partindo da máquina 10.255.6.148 utilizando o servidor 10.255.6.156 como caminho para atingir o servidor de destino e o usuário suporte para autenticação. Após o estabelecimento do túnel, a aplicação deverá ser acessada na porta 9090 da máquina do analista. Com base no contexto apresentado, assinale a alternativa que representa o comando correto para tunelamento da aplicação hospedada no servidor 192.168.64.4.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ssh -L 80:192.168.64.4:9090 suporte@10.255.6.156"
+    },
+    {
+     "letra": "B",
+     "texto": "ssh -L 192.168.64.4:80 suporte@10.255.6.156 -p 9090"
+    },
+    {
+     "letra": "C",
+     "texto": "ssh -L 192.168.64.4:9090 suporte@10.255.6.156 -p 80"
+    },
+    {
+     "letra": "D",
+     "texto": "ssh -L 9090:192.168.64.4:80 suporte@10.255.6.156"
+    },
+    {
+     "letra": "E",
+     "texto": "ssh -L 9090:192.168.64.4:80 10.255.6.156 -u suporte"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "9d40620ade733f2c34d047c5246608a216ee5882f5fb92598978380cf6dbbddb",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de sistemas Linux Debian 11 necessita manipular um arquivo texto com o objetivo de modificar a palavra “teste” por “test”. O comando escolhido para realizar a alteração da palavra em todo o arquivo, de uma única vez, foi o sed. Assinale a alternativa que apresenta a sintaxe correta para execução do comando conforme as necessidades apresentadas e levando em consideração que cada linha do arquivo possui apenas uma entrada de texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sed -r /teste/test/ arquivo.txt"
+    },
+    {
+     "letra": "B",
+     "texto": "sed -s /teste/test/ arquivo.txt"
+    },
+    {
+     "letra": "C",
+     "texto": "sed s/teste/test/ < arquivo.txt"
+    },
+    {
+     "letra": "D",
+     "texto": "sed /test/teste/ < arquivo.txt -s"
+    },
+    {
+     "letra": "E",
+     "texto": "sed /teste/test/ arquivo.txt"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "aa96361a080cdfa5bf14a69403b3afa87b85bf7a8e30495f9d3432934cf28e74",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O artigo 6º da Lei Geral de Proteção de Dados apresenta os 10 princípios estruturais da LGDP. As atividades de tratamento de dados pessoais deverão observar a boa-fé e os princípios citados. Diante disso, assinale a alternativa que não corresponde aos princípios contidos na LGPD.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Finalidade, Necessidade, Adequação."
+    },
+    {
+     "letra": "B",
+     "texto": "Finalidade, Bloqueio, Prevenção."
+    },
+    {
+     "letra": "C",
+     "texto": "Transparência, Segurança e Prestação de Contas."
+    },
+    {
+     "letra": "D",
+     "texto": "Livre Acesso, Transparência, Prevenção."
+    },
+    {
+     "letra": "E",
+     "texto": "Livre Acesso, Qualidade e Dados, Prevenção."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "de666e4b9781e37e6623a807611fd32d0440594628251daf931e62ab15015a92",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (17)",
+   "enunciado": "RAID é um acrônimo que define a tecnologia de combinação de dois ou mais discos rígidos que formam unidades lógicas com o objetivo de fornecer redundância de dados ou expansão de espaço de armazenamento. Analise as afirmativas abaixo sobre os tipos de RAID.\n1. RAID 0 é a combinação de dois ou mais discos com o propósito de aumentar a capacidade de armazenamento, porém, não possui mecanismos de redundância em caso de falha.\n2. RAID 1 é a combinação de dois discos que fornece um espalhamento de dados entre eles, reduzindo a capacidade bruta de armazenamento pela metade para manter cópia dos dados de produção.\n3. RAID 10 é a combinação de dez ou mais discos para fornecer redundância de dados e aumento da capacidade útil de armazenamento. Este arranjo é utilizado em cenários que requerem performance de gravação em disco.\n4. RAID 5 é utilizado em servidores e storages com pelo menos três discos rígidos instalados. Ele cria uma camada de redundância, necessitando de parte da capacidade de armazenamento do sistema para gerar maior segurança aos dados. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 3 e 4."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 2 e 4."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2, 3 e 4."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "755782145886e23062b028266c6de8d8af525dd2c1f3d95908f89f84939ebc1c",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (17)",
+   "enunciado": "Analise o texto abaixo: Por padrão, a chave de um é usada para criar assinaturas digitais e para mensagens ou arquivos cifrados com a chave correspondente. Assinale a alternativa que completa corretamente as lacunas do texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "privada • PIN • cifrar • pública"
+    },
+    {
+     "letra": "B",
+     "texto": "privada • certificado digital • decifrar • pública"
+    },
+    {
+     "letra": "C",
+     "texto": "pública • token de segurança • decifrar • privada"
+    },
+    {
+     "letra": "D",
+     "texto": "pública • dado biométrico • decifrar • privada"
+    },
+    {
+     "letra": "E",
+     "texto": "pública • cartão inteligente • cifrar • privada"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "038e571cd5e4e953f5292cec280f9ddc8da923c5f8badfbbe6878ea3fb6630d4",
+   "cargos": [
+    "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (17)",
+   "enunciado": "Analise o código abaixo, escrito na linguagem Python3: a, b = 0, 1 while b < 10: print (b) a, b = b, a+b Assinale a alternativa que apresenta corretamente o resultado da sua execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0 0 1 2 3 4"
+    },
+    {
+     "letra": "B",
+     "texto": "0 1 2 3 4 5"
+    },
+    {
+     "letra": "C",
+     "texto": "1 1 2 3 5 8"
+    },
+    {
+     "letra": "D",
+     "texto": "0 1 1 2 3 5 8"
+    },
+    {
+     "letra": "E",
+     "texto": "0 1 2 3 4 5 8 cód. vaga: (17) Redação A Folha de Resposta será numerada com código alfanumérico, impedindo a identificação dos candidatos. Não poderá ser assinada e conter qualquer palavra, letra ou desenho que possa identificar o autor. O texto definitivo deverá ser transcrito para a Folha de Resposta com caneta de tinta indelével, de cores azul ou preta, e será corrigida unicamente pelo texto transcrito, não sendo válidas quaisquer anotações eventualmente feitas no caderno de questões e/ou rascunho. Não são permitidas consultas a qualquer publicação, texto ou apontamentos. Somente serão avaliados os textos transcritos de forma legível no espaço das 30 linhas delimitadas na Folha de Resposta. Texto escrito no verso ou nas margens da Folha de Resposta não será avaliado. Tema da Redação Considerando os textos 1 e 2 a seguir, e outras informações sobre as atividades agropecuárias, escreva uma dissertação de 30 linhas sobre os objetivos e a importância da extensão rural e da assistência técnica para o desenvolvimento de novos conhecimentos ou tecnologias e apoio às famílias e produtores rurais."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S202.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 17] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Rede",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "03e35503857c67c7b4e043eb6dc69b666944a8fcb6412b0ac41916f87db19f02",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o nome de um gerenciador de boot para o linux.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lilu"
+    },
+    {
+     "letra": "B",
+     "texto": "Grib"
+    },
+    {
+     "letra": "C",
+     "texto": "Ext-2"
+    },
+    {
+     "letra": "D",
+     "texto": "Ext-3"
+    },
+    {
+     "letra": "E",
+     "texto": "U-Boot cód. vaga: (18)"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 21,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "728afffd62abf388a5844747382d84bb0d9beaac82be51e001fa73cb734efa53",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Linux Standard Base estabelece 7 runlevels para o GNU/Linux. Assinale a alternativa que contém o runlevel que permite multiusuário com ambiente gráfico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "runlevel de nível 2."
+    },
+    {
+     "letra": "B",
+     "texto": "runlevel de nível 3."
+    },
+    {
+     "letra": "C",
+     "texto": "runlevel de nível 4."
+    },
+    {
+     "letra": "D",
+     "texto": "runlevel de nível 5."
+    },
+    {
+     "letra": "E",
+     "texto": "runlevel de nível 6."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 22,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "4424ead5210c29eb064b4d1da53664edd416aae13b731d763c5bae8772eee984",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistema operacional linux é possível adicionar mais de um endereço IP para a mesma placa de rede. Esta técnica é chamada de Alias de IP. Assinale a alternativa que indica o parâmetro correto do comando ifconfig que permitirá visualmente ver que uma placa eth0 está com um alias adicionado corretamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "eth0*0"
+    },
+    {
+     "letra": "B",
+     "texto": "eth0 0"
+    },
+    {
+     "letra": "C",
+     "texto": "eth0:0"
+    },
+    {
+     "letra": "D",
+     "texto": "eth0-0"
+    },
+    {
+     "letra": "E",
+     "texto": "eth0–0"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "dbfa3c858048a70d4bc5286b2422b63f829e4386f1c2bfd28534aab382ffb2f9",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O protocolo de segurança que autentica domínios, impedindo que os mesmos sejam falsificados, permitindo identificar se uma mensagem de e-mail foi enviada de forma legítima, é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SPF."
+    },
+    {
+     "letra": "B",
+     "texto": "DNS."
+    },
+    {
+     "letra": "C",
+     "texto": "SMTP."
+    },
+    {
+     "letra": "D",
+     "texto": "DMARC."
+    },
+    {
+     "letra": "E",
+     "texto": "S/MIME."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "2a22d6f24d90e12e04a655d6a7949256d9acae0f1a04cb9811a8b80fa7ee5585",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um envio de e-mail entre Jorge e Pedro, Jorge criptografa a mensagem do e-mail utilizando uma chave secreta. Ao abrir o email, Pedro utiliza a mesma chave secreta que foi utilizada por Jorge com o objetivo de ler a mensagem. O tipo de criptografia utilizado por Jorge foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rsa."
+    },
+    {
+     "letra": "B",
+     "texto": "Quântica."
+    },
+    {
+     "letra": "C",
+     "texto": "Homomórfica."
+    },
+    {
+     "letra": "D",
+     "texto": "Assimétrica."
+    },
+    {
+     "letra": "E",
+     "texto": "Simétrica."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "13ebf9944efedf0d54febbe262dc2f78fa9676f3b6de2142bcf1a1aaaea6ae18",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta somente exemplos de criptografia Simétrica.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aes • rc2 • rsa"
+    },
+    {
+     "letra": "B",
+     "texto": "aes • blowfish • rsa"
+    },
+    {
+     "letra": "C",
+     "texto": "aes • blowfish • cast"
+    },
+    {
+     "letra": "D",
+     "texto": "rsa • cast • blowfish"
+    },
+    {
+     "letra": "E",
+     "texto": "rsa • rc2 • cast"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "042119db8e85cd7387fec5025ba3f01b0292ef8b5c5d2625de4989b384669cf3",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Joana recebeu um e-mail com identidade visual semelhante à do seu Banco (financeiro). No e-mail continha a frase com um link para a página do banco. Este tipo de ataque é chamado de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Xss."
+    },
+    {
+     "letra": "B",
+     "texto": "DDos."
+    },
+    {
+     "letra": "C",
+     "texto": "Trojan."
+    },
+    {
+     "letra": "D",
+     "texto": "Drive-by."
+    },
+    {
+     "letra": "E",
+     "texto": "Phishing."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "6ea017b73ad564a1c2b3aec3505574862ff08161889195d179f766e58060a560",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Roberto instalou alguns softwares, que baixou de um site nada confiável. A princípio, após a instalação, nenhuma mudança negativa foi percebida, a não ser que o software instalado frequentemente faz atualizações constantes, a fim de implantar código malicioso. Com base neste cenário, Roberto pode estar sofrendo ataque de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "malware."
+    },
+    {
+     "letra": "B",
+     "texto": "MitM."
+    },
+    {
+     "letra": "C",
+     "texto": "xss."
+    },
+    {
+     "letra": "D",
+     "texto": "DDoS."
+    },
+    {
+     "letra": "E",
+     "texto": "ataque de aniversário."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "8e41a7b5f6a8f8b70bf91e1a0b895c65e31c26eb8c359a9ba419e22c2fe7c9a4",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Carlos sofreu um ataque cibernético, todos os seus dados foram criptografados e a única mensagem que consegue visualizar, quando vai utilizar o sistema, é: “efetue o depósito em bitcoins para poder resgatar seus dados e não ter suas informações espalhadas pela web”. Carlos foi infectado por um:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "adware."
+    },
+    {
+     "letra": "B",
+     "texto": "spyware."
+    },
+    {
+     "letra": "C",
+     "texto": "ransomware."
+    },
+    {
+     "letra": "D",
+     "texto": "bomba lógica."
+    },
+    {
+     "letra": "E",
+     "texto": "vírus invisível."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "80781ea8a703a1f3c6491f1a61441d355786b7b72e660ac2d40ee287b0706c91",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (18)",
+   "enunciado": "Um hacker está atacando uma rede utilizando de IP falsificado e usando “echo requests” para alvejar o endereço IP de broadcast, procurando congestionar a rede. Este ataque recebe o nome de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "smurf."
+    },
+    {
+     "letra": "B",
+     "texto": "MitM."
+    },
+    {
+     "letra": "C",
+     "texto": "replay."
+    },
+    {
+     "letra": "D",
+     "texto": "botnets."
+    },
+    {
+     "letra": "E",
+     "texto": "ping da morte."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "477c0b6b20b28cbbcad2d05ee86a6534094233a0fe9928887f4d41e4cf37e50c",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os pilares do protocolo de segurança Pretty Good Privace (PGP) são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "confidencialidade, legalidade, não repúdio."
+    },
+    {
+     "letra": "B",
+     "texto": "confidencialidade, legalidade, disponibilidade."
+    },
+    {
+     "letra": "C",
+     "texto": "confidencialidade, integridade, não repúdio."
+    },
+    {
+     "letra": "D",
+     "texto": "confidencialidade, integridade, disponibilidade."
+    },
+    {
+     "letra": "E",
+     "texto": "confidencialidade, disponibilidade, não repúdio."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 31,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "9e15eea0b0f0210b7d1fbc46c0ef4190a25f3e9d9339ad201d110e25a100bcb0",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao configurar um servidor apache, em um ambiente profissional, podemos definir virtual hosts. Ao definirmos um virtual host baseado em nomes, qual serviço no servidor deve ser configurado em paralelo, para que o acesso aos sites sejam feitos por nomes diferentes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DNS"
+    },
+    {
+     "letra": "B",
+     "texto": "FTP"
+    },
+    {
+     "letra": "C",
+     "texto": "SSH"
+    },
+    {
+     "letra": "D",
+     "texto": "ICMP"
+    },
+    {
+     "letra": "E",
+     "texto": "SMTP"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "e3d3daeed0abb417cfad26fba2727525673c66b3f1bdcc6987089855a4ca9b6a",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A empresa T44, através de seu site, coleta informações como: nome, e-mail. Em momento algum o usuário foi informado como estes dados seriam utilizados. Qual princípio da LGPD foi violado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Adequação"
+    },
+    {
+     "letra": "B",
+     "texto": "Segurança"
+    },
+    {
+     "letra": "C",
+     "texto": "Prevenção"
+    },
+    {
+     "letra": "D",
+     "texto": "Finalidade"
+    },
+    {
+     "letra": "E",
+     "texto": "Não discriminação"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "eed7b08c940b9f2643c6c0c5b3428d9a5e8cc7ae121cfe5e78064614eb2c00f2",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta sobre virtualização, máquinas virtuais e suas tecnologias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A virtualização total simplifica a migração e a portabilidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Só existe um tipo de virtualização, denominado virtualização completa ou total."
+    },
+    {
+     "letra": "C",
+     "texto": "Na virtualização completa, o sistema considera todos os recursos totalmente virtualizados."
+    },
+    {
+     "letra": "D",
+     "texto": "Na virtualização completa, as VMs não são executadas isoladamente."
+    },
+    {
+     "letra": "E",
+     "texto": "Na virtualização completa, o SO hospedeiro precisa ser modificado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "cef1102575cdcf5063d41111bdaa3d7006e1d3e82228640ecee52769cb4c565f",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual hipervisor abaixo é considerado um hipervisor hospedado?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "KVM"
+    },
+    {
+     "letra": "B",
+     "texto": "VMware ESXi"
+    },
+    {
+     "letra": "C",
+     "texto": "VMware vSphere"
+    },
+    {
+     "letra": "D",
+     "texto": "VMware workstation"
+    },
+    {
+     "letra": "E",
+     "texto": "Microsoft Hyper-V"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "5c0e8f0714442c2491a551a783441a605efe073f3c45299813f2d93148413f06",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No servidor Apache, a partir da versão 2.0, qual módulo listado precisa estar habilitado como parte das configurações necessárias para registrar LOG de conteúdo enviado via POST?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mod_filter"
+    },
+    {
+     "letra": "B",
+     "texto": "mod_dumpio"
+    },
+    {
+     "letra": "C",
+     "texto": "mod_vhost_alias"
+    },
+    {
+     "letra": "D",
+     "texto": "mod_vhost_dbi"
+    },
+    {
+     "letra": "E",
+     "texto": "mod_speling"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "61dacd51e663ff97b00423e63dce1862f7cabdc7f21973bb577e4ba6299680c7",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O protocolo sFlow permite monitorar o que está trafegando em uma rede. Este protocolo possui dois componentes que são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Data e Counter."
+    },
+    {
+     "letra": "B",
+     "texto": "Agent e Collector."
+    },
+    {
+     "letra": "C",
+     "texto": "Sampling e Counter."
+    },
+    {
+     "letra": "D",
+     "texto": "Security e Controller."
+    },
+    {
+     "letra": "E",
+     "texto": "Data e Flowing."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "c470ef92ea9100b566aa7c66b897a264c153c7fae99c0556b6443b95944793b8",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (18)",
+   "enunciado": "Na ITIL, o processo de gerenciamento de liberações está diretamente relacionado com a garantia de que apenas softwares e hardwares testados estão aprovados para serem utilizados. Um dos conceitos ligados a este processo é o de release. Na ITIL, os três tipos de entrega são denominados:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Alpha, betha, final."
+    },
+    {
+     "letra": "B",
+     "texto": "Domínio, feature, final."
+    },
+    {
+     "letra": "C",
+     "texto": "Delta, completa, pacote."
+    },
+    {
+     "letra": "D",
+     "texto": "Standard, feature, funcional."
+    },
+    {
+     "letra": "E",
+     "texto": "Standard, medium, premium."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "35bfcec8b8c986d676405f65af77b566d5880386c7f7563d066dd92df4299dbb",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Qual protocolo é utilizado para evitar que loops no encaminhamento de frames Ethernet ocorram em uma LAN?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rts protocol"
+    },
+    {
+     "letra": "B",
+     "texto": "sft protocol"
+    },
+    {
+     "letra": "C",
+     "texto": "ipS protocol"
+    },
+    {
+     "letra": "D",
+     "texto": "spanning tree"
+    },
+    {
+     "letra": "E",
+     "texto": "blocking protocol"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "b0f0cfd4d9b7aca8dfd62f9370278e24dd5515ccc54993c3848b18183b501509",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com o início da tecnologia Wi-Fi, com o objetivo de fornecer um padrão de segurança, alguns protocolos de segurança foram desenvolvidos. Assinale a alternativa que indica corretamente o protocolo em que se iniciou o uso da criptografia AES (Advanced Encryption Standard).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "TKIP"
+    },
+    {
+     "letra": "B",
+     "texto": "WAS"
+    },
+    {
+     "letra": "C",
+     "texto": "WEP"
+    },
+    {
+     "letra": "D",
+     "texto": "WPA"
+    },
+    {
+     "letra": "E",
+     "texto": "WPA2"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "8c58011207a5565446fca34a9105982d6ecfaf7e3869e71df47c3cb8dddae88c",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (18)",
+   "enunciado": "A criptografia AES usa o algoritmo de criptografia Rijndael, que envolve métodos de substituição e permutação para criar dados criptografados de uma mensagem, possuindo operações ou estágios para completar a criptografia. O AES utiliza o que se chama de número de rodadas de transformação que converte o texto simples em texto criptografado. Quantas rodadas são necessárias para finalizar uma criptografia de uma chave de 24 bytes?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10"
+    },
+    {
+     "letra": "B",
+     "texto": "12"
+    },
+    {
+     "letra": "C",
+     "texto": "14"
+    },
+    {
+     "letra": "D",
+     "texto": "16"
+    },
+    {
+     "letra": "E",
+     "texto": "18"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "c0e82ed5e65c821a68074403e19b9484e84e77e412998d86c05b7601684fa225",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (18)",
+   "enunciado": "Na criptografia AES são realizadas operações de transformação, com o objetivo de converter o texto simples em um texto criptografado. Para esta transformação utiliza-se de rodadas de transformações. Para uma chave de 32 bytes, em que rodada serão efetuadas somente as operações de SubBytes, ShiftRows e AddRoundKey?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1"
+    },
+    {
+     "letra": "B",
+     "texto": "10"
+    },
+    {
+     "letra": "C",
+     "texto": "14"
+    },
+    {
+     "letra": "D",
+     "texto": "16"
+    },
+    {
+     "letra": "E",
+     "texto": "28"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "1cc1e5f625babe26b517ddfa2971f2822901b83a85505fbb94d139020a48a2a7",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O OAuth 2.0 é um protocolo padrão de autorização. Este protocolo possui alguns papéis (roles) definidos. Em qual “role” são emitidos os “Access Token”?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Client"
+    },
+    {
+     "letra": "B",
+     "texto": "Client Owner"
+    },
+    {
+     "letra": "C",
+     "texto": "Resource Server"
+    },
+    {
+     "letra": "D",
+     "texto": "Resource Owner"
+    },
+    {
+     "letra": "E",
+     "texto": "Authorization Server"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 43,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "53d724f1f9d180abc90b852d4349ca563175fdac2952058464020597d1466011",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando falamos em segurança da informação, pensamos nas várias formas para deixar dados e informações seguros. Dentre as técnicas que podemos utilizar para procurar garantir esta segurança, temos a autenticação por biometria. Assinale a alternativa que indica corretamente uma característica comportamental da segurança por biometria.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dna"
+    },
+    {
+     "letra": "B",
+     "texto": "padrão de voz"
+    },
+    {
+     "letra": "C",
+     "texto": "impressões digitais"
+    },
+    {
+     "letra": "D",
+     "texto": "geometria das orelhas"
+    },
+    {
+     "letra": "E",
+     "texto": "geometria do rosto"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 44,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "dfb86874cab2e3beef1357b3f357a768b5c1c6203f33e89ba5ec2273d38e24c0",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Gerenciamento de resposta a incidentes é de suma importância para qualquer empresa ou instituição. Quando um administrador de redes usa o software SNORT, a qual etapa de um modelo de resposta a incidentes de segurança ele está se atendo?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mitigação"
+    },
+    {
+     "letra": "B",
+     "texto": "investigação"
+    },
+    {
+     "letra": "C",
+     "texto": "coordenação"
+    },
+    {
+     "letra": "D",
+     "texto": "identificação"
+    },
+    {
+     "letra": "E",
+     "texto": "educação cód. vaga: (18)"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "81955b0e77a4959b5bbd223bc2ecdad9389b09ab0e052397c0c338b5e0f67955",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O balanceamento de carga permite que requisições sejam encaminhadas para vários servidores dentro de um cluster. Desta forma, cada nó dentro do cluster não fica com sobrecarga, podendo utilizar os recursos computacionais de forma nivelada. Quando em um sistema de balanceamento de carga uma solicitação de entrada é roteada para cada servidor disponível de forma sequencial (usando DNS), estamos usando o método de balanceamento denominado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ip hash."
+    },
+    {
+     "letra": "B",
+     "texto": "round robin."
+    },
+    {
+     "letra": "C",
+     "texto": "generic hash."
+    },
+    {
+     "letra": "D",
+     "texto": "least-connected."
+    },
+    {
+     "letra": "E",
+     "texto": "least time."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 46,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "521161438b1fd0d6abbea7ccc375bcea0e648bb8920ab2cbbadf9993ba701ddd",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em dois segmentos de REDES diferentes, quando queremos permitir a livre passagem de pacotes entre os segmentos, habilitamos um tipo de roteamento denominado IP FORWARD. Para máquinas que executam sistemas linux, umas das configurações que precisam ser feitas é no arquivo:  /proc/sys/net/ipv4/ip_forward Qual opção para a propriedade net.ipv4.ip_forward, habilita o sistema para fazer IP FORWARD?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "echo 0 > /proc/sys/net/ipv4/ip_forward"
+    },
+    {
+     "letra": "B",
+     "texto": "echo 1 > /proc/sys/net/ipv4/ip_forward"
+    },
+    {
+     "letra": "C",
+     "texto": "echo 2 > /proc/sys/net/ipv4/ip_forward"
+    },
+    {
+     "letra": "D",
+     "texto": "echo 3 > /proc/sys/net/ipv4/ip_forward"
+    },
+    {
+     "letra": "E",
+     "texto": "echo 4 > /proc/sys/net/ipv4/ip_forward"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "0a050f4a1e5f3b9d7e1561281a28bc8e03634ae08cece95d106e67d3fde5db13",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para uma máquina com windows 10 ou Windows Server, com DNS configurado, usamos o comando nslookup para obter informações sobre um domínio ou sobre uma zona, como o endereço de e-mail do administrador, quando o domínio foi atualizado pela última vez e quanto tempo o servidor deve esperar entre as atualizações. Qual configuração para o parâmetro query (q) devemos utilizar com o objetivo de obter estas informações?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "set = A"
+    },
+    {
+     "letra": "B",
+     "texto": "set = MX"
+    },
+    {
+     "letra": "C",
+     "texto": "set = ANY"
+    },
+    {
+     "letra": "D",
+     "texto": "set = SOA"
+    },
+    {
+     "letra": "E",
+     "texto": "set = HINFO"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 48,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "849fbe4670b26b2ab142b7c932c1e2b8be4ad78c66b20ac85e62e40ae8e035ce",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando criamos políticas de segurança da informação, temos que nos ater aos fundamentos da segurança da informação. Como parte destes fundamentos temos o Hexagrama Parkeriano. Se um usuário criptografa as informações em um disco rígido e após criptografar tem o azar de perder a chave de criptografia, qual elemento da segurança da informação foi infringido?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autenticidade"
+    },
+    {
+     "letra": "B",
+     "texto": "confidencialidade"
+    },
+    {
+     "letra": "C",
+     "texto": "disponibilidade"
+    },
+    {
+     "letra": "D",
+     "texto": "integridade"
+    },
+    {
+     "letra": "E",
+     "texto": "utilidade"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 49,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "021e7e93675b2d8958357134cad6c325d81f1699b314aacb516b013b5efae2f5",
+   "cargos": [
+    "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Quando gravamos ou recuperamos arquivos no Google Drive, estamos utilizando o tipo de serviço em nuvem representado pela sigla:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IaaS."
+    },
+    {
+     "letra": "B",
+     "texto": "PaaS."
+    },
+    {
+     "letra": "C",
+     "texto": "SaaS."
+    },
+    {
+     "letra": "D",
+     "texto": "DaaS."
+    },
+    {
+     "letra": "E",
+     "texto": "CaaS."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S203.pdf",
+     "numero": 50,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 18] - [Agente de Tecnologia da Informação e Comunicação] - Analista de Suporte",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "4e7565e8319ae00eb2e9e8d9f43886e3d5a9d1dea8030b96dad18cfb2bfd6c18",
+   "cargos": [
+    "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS (fepese-2022epagri)"
+   ],
+   "textoApoio": "cód. vaga: (19-24)",
+   "enunciado": "Assinale a alternativa correta com relação ao desenvolvimento local/territorial e à sua formação de identidade sociocultural.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um território trata-se de um espaço apropriado, delimitado, com relações de poder resultantes de sua formação que independem da sua origem."
+    },
+    {
+     "letra": "B",
+     "texto": "Território é um seguimento geográfico definido somente por relações de poder e apropriação, sendo que essas relações são definidas em político-institucionais, econômicas e socioeconômicas e culturais."
+    },
+    {
+     "letra": "C",
+     "texto": "A construção social do território nem sempre resultará do encontro e da mobilização dos atores sociais que integram um dado espaço geográfico e buscam a resolução de problemas comuns."
+    },
+    {
+     "letra": "D",
+     "texto": "A construção social do território sempre resultará do encontro e da mobilização dos atores sociais que integram um dado espaço geográfico e buscam a resolução de problemas comuns."
+    },
+    {
+     "letra": "E",
+     "texto": "Território é um recorte geográfico definido somente por relações de poder e apropriação, sendo que essas relações são definidas em político-institucionais, econômicas e socioeconômicas e culturais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S301.pdf",
+     "numero": 21,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "4bccd262ce9acee821f4636f459af73e574a5287a6ab0c01e823a98b90084ded",
+   "cargos": [
+    "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Discutir as questões inerentes aos relacionamentos interpessoais e sua dimensão emocional é imprescindível para o desenvolvimento das relações humanas, pois são esses processos que também interferem na dinâmica das relações organizacionais. Sobre essa temática, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O ser humano não sente a necessidade de se relacionar, pois não é gregário e sim um ser que preza pela individualidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Empatia não está relacionada aos relacionamentos interpessoais."
+    },
+    {
+     "letra": "C",
+     "texto": "A inteligência intrapessoal é a capacidade de se relacionar com os outros."
+    },
+    {
+     "letra": "D",
+     "texto": "As relações interpessoais são dependentes das interações grupais e não produto das vivências individuais."
+    },
+    {
+     "letra": "E",
+     "texto": "Deteriorações nas relações interpessoais resultam em deterioração das relações sociais e, como consequência, também nas relações inter e intraorganizacionais."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S301.pdf",
+     "numero": 22,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "f183ea3e874a271ada0388ef86eeac0722311477e2a5c07d17d010745b3d375d",
+   "cargos": [
+    "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Planejamento estratégico deve procurar maximizar os resultados e minimizar as deficiências. Assinale a alternativa correta em relação às características do planejamento estratégico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O planejamento estratégico relaciona-se com objetivos de longo prazo e com estratégias e ações para alcançá-los que afetam a organização como um todo."
+    },
+    {
+     "letra": "B",
+     "texto": "O planejamento estratégico relaciona-se a objetivos de mais curto prazo e com estratégias e ações que, geralmente, afetam somente parte da organização."
+    },
+    {
+     "letra": "C",
+     "texto": "O planejamento estratégico é, normalmente, de responsabilidade dos níveis mais baixos da organização e diz respeito tanto à formulação de objetivos quanto à seleção dos cursos de ação a serem seguidos para a sua consecução."
+    },
+    {
+     "letra": "D",
+     "texto": "O planejamento estratégico não considera as condições externas à organização e sua evolução esperada, pois tem foco nas consecuções internas."
+    },
+    {
+     "letra": "E",
+     "texto": "O planejamento estratégico relaciona-se a objetivos de médio prazo e com estratégias e ações que, geralmente, afetam somente parte da organização."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S301.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "5fcc1c9e97e1d8c6b75fdc1c2627a552de2603d8221ee25e66871343b8ffff44",
+   "cargos": [
+    "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS (fepese-2022epagri)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as características edafoclimáticas da região sul do país, assinale a alternativa incorreta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A região tem uma economia influente no país, distribuída em vários setores, tais como agropecuária, indústria, extrativismo e turismo."
+    },
+    {
+     "letra": "B",
+     "texto": "A região sul é a menor do Brasil em extensão territorial e a segunda mais povoada do país. Formada pelos estados de Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul."
+    },
+    {
+     "letra": "C",
+     "texto": "O clima predominante na região sul é o subtropical, caracteriza-se por ter as estações do ano bem diferenciadas, com grandes variações de temperatura."
+    },
+    {
+     "letra": "D",
+     "texto": "A população da região tem forte influência europeia por causa da chegada de imigrantes no século XIX e início do XX, principalmente alemães, italianos e açorianos."
+    },
+    {
+     "letra": "E",
+     "texto": "O relevo da região sul é caracterizado, em sua maior parte, pelo planalto (Planalto Atlântico e Planalto Meridional), que se localiza mais ao norte da região."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022epagri.fepese.org.br/?go=download&path=2&inline=1&arquivo=S301.pdf",
+     "numero": 24,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "[Vaga 19-24] - [Agente de Extensão Social] - Extensionista Social NS",
+     "certame": "fepese-2022epagri"
+    }
+   ]
+  }
+ ]
+}

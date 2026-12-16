@@ -1,0 +1,1823 @@
+{
+ "lote": "lote-672",
+ "provas": {
+  "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf": {
+   "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+   "ano": 2022,
+   "orgao": "Universidade do Estado de Santa Catarina"
+  },
+  "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T02.pdf": {
+   "cargo": "Técnico Universitário de Desenvolvimento - Analista de Suporte (T02 )",
+   "ano": 2022,
+   "orgao": "Universidade do Estado de Santa Catarina"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "201ec81f73b34abdad0b47ac7d58c91006b948241ff05b4e8b2f4f4e5c6529e4",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Avalie o código Delphi, em sua versão “Embarcadero Delphi 11”, apresentado abaixo: var min, max : SmallInt; begin // Set the minimum and maximum values of this data type min := Low(SmallInt); max := High(SmallInt); ShowMessage(‘Min smallint value = ‘+IntToStr(min)); ShowMessage(‘Max smallint value = ‘+IntToStr(max)); end; Assinale a alternativa que apresenta corretamente o resultado impresso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Min smallint value = –128 Max smallint value = 127"
+    },
+    {
+     "letra": "B",
+     "texto": "Min smallint value = 0 Max smallint value = 255"
+    },
+    {
+     "letra": "C",
+     "texto": "Min smallint value = 0 Max smallint value = 65535"
+    },
+    {
+     "letra": "D",
+     "texto": "Min smallint value = –255 Max smallint value = 255"
+    },
+    {
+     "letra": "E",
+     "texto": "Min smallint value = –32767 Max smallint value = 32768"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "933ac708037d819f5729b4f614a3cc3883f4ec67af165b4322bd45cf7b62e96b",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao seguinte código em linguagem Delphi, em sua versão “Embarcadero Delphi 11”: type TDigits = set of ‘1’..’9’; var digitos : TDigits; // Set variable myChar : char; begin digitos := [‘2’, ‘4’..’7’]; for myChar := ‘7’ to ‘8’ do if myChar In digitos then ShowMessageFmt(‘’’%s’’ ‘,[myChar]) end. Assinale a alterntativa que apresenta corretamente o resultado impresso:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "‘8’"
+    },
+    {
+     "letra": "B",
+     "texto": "‘7’, ‘8’"
+    },
+    {
+     "letra": "C",
+     "texto": "‘7’ to ‘8’"
+    },
+    {
+     "letra": "D",
+     "texto": "‘7’%s"
+    },
+    {
+     "letra": "E",
+     "texto": "‘7’"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 28,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "4a4ee9085b7a0f2e7c09216dc94f3d5cba96eb969959a4c5179d42f1f4ec99d5",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação aos níveis da arquitetura de bancos de dados relacionais denominada de três esquemas (Three-Schema Architecture).\n1. O nível Interno possui um esquema (schema) interno, que descreve a estrutura de armazenamento física do banco de dados.\n2. O nível intermediário, também denominado de nível de aplicação, abstrae os detalhes do armazenamento físico e concentra-se na descrição das entidades, tipos de dados, relacionamentos e restrições.\n3. O nível externo ou nível de visualização inclui esquemas (schemas) externos ou visões / views de usuário. Cada esquema externo descreve a parte do banco de dados que um dado grupo de usuários necessita. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "ccaa4cafb600a82521eda9b04e7436b6c565843991f878133aeb6f9427c95997",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte fragmento de código em linguagem Delphi, em sua versão “Embarcadero Delphi 11”: var Form1: TForm1; k,l,m,n: integer; implementation {$R *.dfm} begin k:= 25; l := k mod 2; m := k mod 3; n := l+m; ShowMessage(inttostr(l) + ‘,’ + inttostr(m) + ‘,’ + inttostr(n)); end. Assinale a alternativa que apresenta corretamente a saída gerada pelo programa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12,8,20"
+    },
+    {
+     "letra": "B",
+     "texto": "2,3,5"
+    },
+    {
+     "letra": "C",
+     "texto": "l,m,n"
+    },
+    {
+     "letra": "D",
+     "texto": "1,1,2"
+    },
+    {
+     "letra": "E",
+     "texto": "2,2,4"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "b747bc81fc5316c8f6582af1008a6640748fc27036c85445b48681756a461203",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente o produto de virtualização de hardware da Microsoft que permite que você crie e execute uma versão de software de um computador, chamada de máquina virtual. Cada máquina virtual age como um computador completo, executando um sistema operacional e programas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "MS Virtual Machine"
+    },
+    {
+     "letra": "B",
+     "texto": "Hyper-V"
+    },
+    {
+     "letra": "C",
+     "texto": "Baremetal"
+    },
+    {
+     "letra": "D",
+     "texto": "MS Clustering"
+    },
+    {
+     "letra": "E",
+     "texto": "Host Virtual"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "dc0f222cb19aee131d784dc9937c94ff096fc38e24cd762b8e9b190a71b8a783",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A normalização é o processo pelo qual os dados são organizados no banco de tal modo que se possa protegê-los estabelecendo relacionamentos sólidos, eliminando redundâncias e valores inconsistentes. Uma tabela está na Segunda Forma Normal 2FN se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ela estiver na 1FN e todos os atributos não chaves forem totalmente dependentes da chave primária (dependente de toda a chave e não apenas de parte dela)."
+    },
+    {
+     "letra": "B",
+     "texto": "todos os atributos não chaves apresentarem dependência funcional parcial com os atributos chaves."
+    },
+    {
+     "letra": "C",
+     "texto": "ela estiver na 1FN e apresentar campos multivalorados."
+    },
+    {
+     "letra": "D",
+     "texto": "ela estiver na 1FN e apresentar tabelas aninhadas."
+    },
+    {
+     "letra": "E",
+     "texto": "todos os atributos não chaves apresentarem dependência funcional parcial e transitiva com os atributos chaves."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2464211ea11262ca6ef43f9f8d9eba4f976cf91238f3f775a94f1e2136176ace",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação à programação orientada a objetos em Delphi.\n1. Em Delphi, a diretiva virtual permite que seu método seja sobrescrito com o mesmo nome, ou seja, em uma subclasse você pode reescrever um método de acordo com suas necessidades.\n2. Em Delphi, a diretiva override significa que o método está sobrescrevendo o método original, então o método sobrescrito deve conter a diretiva override, e o método original, a diretiva virtual.\n3. Em Delphi, a diretiva polimorf permite que seu método seja sobrescrito com o mesmo nome, ou seja, em uma subclasse você pode reescrever um método de acordo com suas necessidades. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "4c0c0ab9e61856739964e6d880477178effcbf6b659d12511205ac6099d3a581",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta com relação à programação orientada a objetos em Java.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os métodos públicos são os métodos em Java que podem ser chamados sem criar um objeto de classe. Eles são referenciados pelo próprio nome da classe ou referência ao objeto dessa classe."
+    },
+    {
+     "letra": "B",
+     "texto": "Os métodos virtuais são os métodos em Java que podem ser chamados sem criar um objeto de classe. Eles são referenciados pelo próprio nome da classe ou referência ao objeto dessa classe."
+    },
+    {
+     "letra": "C",
+     "texto": "Os métodos protegidos são os métodos em Java que podem ser chamados sem criar um objeto de classe. Eles são referenciados pelo próprio nome da classe ou referência ao objeto dessa classe."
+    },
+    {
+     "letra": "D",
+     "texto": "Os métodos estáticos são os métodos em Java que podem ser chamados sem criar um objeto de classe. Eles são referenciados pelo próprio nome da classe ou referência ao objeto dessa classe."
+    },
+    {
+     "letra": "E",
+     "texto": "Os métodos virtuais são os métodos em Java que devem ser chamados após a criação de um objeto de classe."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "31a3d04244e34e620631ec3e2873c7aa5f779db32c2780b02ddb4ed807715c0b",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta com relação a uma classe abstrata em Java.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma classe abstrata pode ser instanciada diretamente. Pode-se construir uma classe abstrata a partir de uma subclasse, nas quais os métodos declarados são implementados."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma classe abstrata não pode ser instanciada diretamente. Podem-se construir subclasses da classe abstrata, nas quais os métodos declarados, mas ainda não implementados, devem receber uma implementação."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma classe abstrata deve ser instanciada diretamente. Podem-se construir subclasses da classe abstrata, nas quais os métodos declarados, mas ainda não implementados, devem receber uma implementação."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma classe abstrata pode ser instanciada diretamente através do mecanismo de polimorfismo."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma classe abstrata deve ser declarada tal usando-se a palavra chave protected e neste caso pode ser instanciada diretamente."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "0714138a474a8eafe53d3bcce1032a8cce743a7832a900c20b7b282791603a03",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de arquivo do tipo “journaling” é um sistema de arquivo que mantém informações sobre as mudanças ainda não realizadas no sistema de arquivos. Estas intenções de mudança são armazenadas em uma estrutura de dados denominada “journal”. No caso de alguma falha no sistema, esses sistemas de arquivos podem ser recuperados mais rapidamente. Assinale a alternativa que apresenta corretamente exemplos desse tipo de sistema de arquivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fat64, ext2"
+    },
+    {
+     "letra": "B",
+     "texto": "Extj, fat64"
+    },
+    {
+     "letra": "C",
+     "texto": "NTFS, ext4"
+    },
+    {
+     "letra": "D",
+     "texto": "Extjf, ext2"
+    },
+    {
+     "letra": "E",
+     "texto": "Ext2, ext3 e ext4"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "b9375d35ea534e1180be0617007f56a18db2f1ce3eacb8e04fb7bbe87164dc53",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dado o seguinte código em Java: import java.util.Arrays; public class operacao { public static void main(String a[]) { int array[] = { 12, 9, 4, 99, 120, 1, 3, 10 }; System.out.println(Arrays.toString(array)); opera(array); System.out.println(Arrays.toString(array)); } public static void opera(int a[]) { int i, j, t = 0; for (i = 0; i < a.length -1; i++) { for (j = 1; j < (a.length - i); j++) { if (a[j - 1] > a[j]) { t = a[j - 1]; a[j - 1] = a[j]; a[j] = t; } } } } } Assinale a alternativa que descreve corretamente a operação realizada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma busca binária"
+    },
+    {
+     "letra": "B",
+     "texto": "Uma busca sequencial"
+    },
+    {
+     "letra": "C",
+     "texto": "Ordenação utilizando o método Heapsort"
+    },
+    {
+     "letra": "D",
+     "texto": "Ordenação utilizando o método Quicksort"
+    },
+    {
+     "letra": "E",
+     "texto": "Ordenação utilizando o método BubbleSort"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 37,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "f5f86f791ca9171fed6ec9f8a2460a5e2059db766d4baaa5a84a56241958133b",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Dado o seguinte código em Java: public class operacoes { public static void main(String[] args) { operacoes bin = new operacoes(); int[] numeros = {1, 3, 4, 7, 9, 10, 13, 18, 20, 21, 22}; bin.operacao(20, numeros); bin.operacao(5, numeros); } public void operacao(int x, int[] numeros) { int pi = 0; int pc = 0; int pf = numeros.length - 1; while(pi <= pf) { pc = (pf + pi) / 2; if(numeros[pc] == x) { System.out.println(“Sim”); break; } if(numeros[pc] < x) { pi = pc + 1; } else { pf = pc - 1; } } if(pi > pf) { System.out.println(“Não”); } } } Assinale a alternativa que descreve corretamente a operação realizada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Busca sequencial, tendo como resultado Sim, Sim."
+    },
+    {
+     "letra": "B",
+     "texto": "Busca binária, tendo como resultado Sim, Não."
+    },
+    {
+     "letra": "C",
+     "texto": "Busca binária, tendo como resultado Sim, Sim."
+    },
+    {
+     "letra": "D",
+     "texto": "Ordenação utilizando o método de força bruta; tendo como resultado Sim, Não."
+    },
+    {
+     "letra": "E",
+     "texto": "Busca ordenada, tendo como resultado Não, Sim."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "73b1c6d8a3f9e816074fd1a10d9c6ec9cc7af3e79bfad8228fb1f338217398e5",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na configuração de um servidor Windows Server, em algumas situações o administrador deve identificar o endereço físico da máquina. Assinale a alternativa que indica corretamente o comando que permite a obtenção do endereço físico do computador com nome DESKTOP.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "getmac /s DESKTOP"
+    },
+    {
+     "letra": "B",
+     "texto": "mac /s DESKTOP"
+    },
+    {
+     "letra": "C",
+     "texto": "ipconfig /mac"
+    },
+    {
+     "letra": "D",
+     "texto": "ipconfig /getmac"
+    },
+    {
+     "letra": "E",
+     "texto": "winipcfg /mac"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "7ae83ac9814f38b48d7e3744b798f50a467cbbb5f323d3c03b1fcaac7b2decee",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe o seguinte código em Java: public class operacao { public static void main(String[] args) { int valor,valor1, valor2; valor1 = 17; valor= 25; valor1=valor1+ (valor%2); valor2 = ++valor1; valor2 = valor1++; valor2 = valor1--; System.out.println(“Após as operações, valor é “ + valor + “ valor1 é “ + valor1); System.out.println(“ e valor2 é “ + valor2); } } Assinale a alternativa que apresenta corretamente os valores das variáveis valor1 e valor2 ao final da execução do código:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "valor1 = 17 e valor2 = 19"
+    },
+    {
+     "letra": "B",
+     "texto": "valor1 = 17 e valor2 = 18"
+    },
+    {
+     "letra": "C",
+     "texto": "valor1 = 20 e valor2 = 20"
+    },
+    {
+     "letra": "D",
+     "texto": "valor1 = 19 e valor2 = 20"
+    },
+    {
+     "letra": "E",
+     "texto": "valor1 = 19 e valor2 = 18"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "3346803399eac2af4c7a4539207ce356a22a276566facf42e9bba7c83a4118c2",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um processo de software é um conjunto de atividades e resultados associados que produzem um produto de software. Portanto, um processo de software se dá pela estruturação de um conjunto de atividades que resultam num produto software. Um processo deve contribuir para a redução de custos, aumento de qualidade e de produção. Analise as afirmativas abaixo em relação ao assunto.\n1. Um modelo de processo prescritivo concentra-se em estruturar e ordenar o desenvolvimento de software. As atividades e tarefas ocorrem sequencialmente, com diretrizes de progresso definidas. Cascata e incremental são exemplos deste tipo de modelo.\n2. Alguns projetos de software definem requisitos iniciais de software razoavelmente bem definidos. Pode ser necessário o rápido fornecimento de um determinado conjunto funcional aos usuários, para que após esse fornecimento, possamos melhorar e expandir suas funcionalidades em versões de software posteriores. Nesses casos, podemos optar por um modelo de processo que desenvolve software de uma forma incremental.\n3. O modelo evolucionário, algumas vezes chamado ciclo de vida clássico, sugere uma abordagem sequencial e sistemática para o desenvolvimento de software, começando com a especificação dos requisitos do cliente, avançando pelas fases de planejamento, modelagem, construção e disponibilização, e culminando no suporte contínuo do software concluído. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "291f761c113293b06a94bc05984d6a15d3b11a1431d19efad24ff1dac798c803",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que indica corretamente o tipo de requisito que apresenta restrições sobre os serviços ou funções oferecida pelo sistema. Estes requisitos incluem restrições de tempo, restrições sobre o processo de desenvolvimento e restrições impostas por padrões. Tais requisitos se aplicam, frequentemente, ao sistema como um todo, em vez de às características individuais ou aos serviços.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Requisitos Funcionais"
+    },
+    {
+     "letra": "B",
+     "texto": "Requisitos Primários"
+    },
+    {
+     "letra": "C",
+     "texto": "Requisitos Secundários"
+    },
+    {
+     "letra": "D",
+     "texto": "Requisitos Operacionais"
+    },
+    {
+     "letra": "E",
+     "texto": "Requisitos Não Funcionais"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 42,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "dd4eac748c1a5c79e8d7bb044315b3ac891d2feb493d6dc7b578afd9fded2177",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma estratégia de teste de software deve ser flexível o bastante para promover uma estratégia de teste personalizada. Ao mesmo tempo, deve ser rígida o bastante para estimular um planejamento razoável e o acompanhamento à medida que o projeto progride. Com relação a esse assunto, assinale a alternativa que indica corretamente a abordagem para o teste de programas que se baseiam no conhecimento da estrutura do programa e seus componentes. O acesso ao código-fonte é essencial para esse tipo de teste.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Teste caixa-preta"
+    },
+    {
+     "letra": "B",
+     "texto": "Teste caixa-branca"
+    },
+    {
+     "letra": "C",
+     "texto": "Teste de aceitação"
+    },
+    {
+     "letra": "D",
+     "texto": "Teste de avaliação"
+    },
+    {
+     "letra": "E",
+     "texto": "Teste caixa-cinzenta"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "d322e452d2265238e8202ecdf9b0755c1c3cbfdcbade9aa395e6b2d10c96499f",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma transação em um banco de dados relacional deve possuir as seguintes propriedades:\n1. Persistência\n2. Atomicidade\n3. Durabilidade\n4. Isolamento\n5. Preservação da Consistência Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2, 4 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 44,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "141776f7c381c64f8b0f0f1012d3ab687037be8b53bb67fbb67e9891e2e903a6",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": "Caso 1 Considere as seguintes tabelas em um banco de dados para responder às questões 45 e 46. Id_categoria Nome_categoria 1 Infantil 2 Informática 3 Educacional Id Nome Preco Editora Id_categoria 1 Livro A 45.50 Editora X 1 2 Livro B 40.50 Editora Y 2 3 Livro C 35.50 Editora X 3",
+   "enunciado": "Considerando as tabelas do Caso 1, analise o comando SQL abaixo: SELECT Produto.ID, Produto.Nome, Categoria. Nome_Categoria FROM Produto RIGHT JOIN Categoria ON Produto.ID = Categoria.ID ORDER BY Produto.Nome; Assinale a alternativa que apresenta corretamente o resultado da execução desse comando SQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 | Livro A | Infantil 2 | Livro B | Informática"
+    },
+    {
+     "letra": "B",
+     "texto": "1 | Livro A | Infantil 2 | Livro B | Informática | Informática"
+    },
+    {
+     "letra": "C",
+     "texto": "|| Informática 1 | Livro A | Infantil 2 | Livro B | Informática"
+    },
+    {
+     "letra": "D",
+     "texto": "|| Informática"
+    },
+    {
+     "letra": "E",
+     "texto": "Livro A | Infantil Livro B | Informática"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 45,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "507df54762080fce5c7cae33b68ca9e5b42da91a5fe84ef8bbd7d8b93285aea0",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": "Caso 1 Considere as seguintes tabelas em um banco de dados para responder às questões 45 e 46. Id_categoria Nome_categoria 1 Infantil 2 Informática 3 Educacional Id Nome Preco Editora Id_categoria 1 Livro A 45.50 Editora X 1 2 Livro B 40.50 Editora Y 2 3 Livro C 35.50 Editora X 3",
+   "enunciado": "Considerando as tabelas do Caso 1, analise o comando SQL abaixo: SELECT Produto.Nome, Produto.Preco, Categoria.Nome_Categoria FROM Produto INNER JOIN Categoria ON Produto.ID_ Categoria = Categoria.ID WHERE Categoria. ID=1; Assinale a alternativa que apresenta corretamente o resultado da execução desse comando SQL.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Livro A | 45.5 | Infantil"
+    },
+    {
+     "letra": "B",
+     "texto": "Livro A | 45.5 | 1"
+    },
+    {
+     "letra": "C",
+     "texto": "Livro B | 1"
+    },
+    {
+     "letra": "D",
+     "texto": "Livro A | 45.5 | 1 Livro B | 40.5 |2"
+    },
+    {
+     "letra": "E",
+     "texto": "Livro A | Infantil Livro B | Informatica"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 46,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "ca51609fc54aaf3683b237bcddf2d0ade95457a7665b427655fcbfcab8dae850",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação ao processo de normalização.\n1. Uma dependência parcial existe quando há uma dependência funcional na qual o determinante é somente parte da chave primária.\n2. Uma dependência transitiva existe quando há dependências funcionais tais que xY, YZ, e X é a chave primária. Neste caso, a dependência YZ é uma dependência transitiva.\n3. Uma relação está na 3FN se, e somente se, cada atributo não chave for dependente da chave primária inteira, isto é, cada atributo não chave poderá ser dependente de apenas parte da chave. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "dead9b85991d2ce8f9b67776733e56926c701b47546849fb81d5bf77c6b71d81",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe a tabela abaixo, na qual Cliente e Agência compõem a chave primária: Cliente Agência Gerente Maria Insular Marcos José Insular Carla Beto Insular Marcos Mario Insular Carla Celso Estreito Beth Jonas Insular José Analise as afirmativas abaixo com relação a esta tabela.\n1. Ela está na 3FN uma vez que: i) todos os atributos são atômicos (1FN); ii) todos os atributos não chave dependem totalmente da chave primária (2FN); iii) existe transitividade em relação à chave primária (3FN).\n2. A tabela está na Forma Normal de Boyce e Codd.\n3. Existe anomalia de atualização, pois a agência está sendo repetida para o mesmo gerente. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 48,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "8bdbd6f6d6fa269e3469b82e703cf6a211c55335a5872b182ee92ff1fa1197f6",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta com relação ao composer.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É um framework PHP low code que acelera a criação de aplicações."
+    },
+    {
+     "letra": "B",
+     "texto": "É um gerenciador de containers Java."
+    },
+    {
+     "letra": "C",
+     "texto": "É um orquestrador Java para implementações distribuídas."
+    },
+    {
+     "letra": "D",
+     "texto": "É um gerenciador de dependências PHP."
+    },
+    {
+     "letra": "E",
+     "texto": "É um criador de consultas SQL low code."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "b10c80067f225a3120492a69e81717daae6c5ef0865ee9bc6938feaf5478e97a",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação ao assunto Árvore-B.\n1. Uma Árvore-B de ordem m é uma árvore m-direcional tal que todas as folhas estão no mesmo nível.\n2. Uma Árvore-B de ordem m é uma árvore m-direcional tal que todos os nós internos, com exceção da raiz, estão restritos a terem no máximo 2 filhos não vazios.\n3. Uma Árvore-B de ordem m é uma árvore m-direcional tal que a raiz deve ter pelo menos m filhos não vazios. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "60f515b2db356b50a62713471821da8288a46924ba850b4d58a9b555d53d8247",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta com relação à estrutura de arquivos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma árvore é considerada balanceada se, e somente se, para qualquer nó, a altura de suas duas sub-árvores difere de no máximo uma unidade. Exemplos de árvores balanceadas são as árvores AVL."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma árvore é considerada desbalanceada se, e somente se, para qualquer nó, a altura de suas duas sub-árvores difere de, no máximo, uma unidade. Exemplos de árvores balanceadas são as árvores AVL."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma árvore é considerada degenerarda se, e somente se, para qualquer nó, a altura de suas duas sub-árvores difere de, no máximo, uma unidade. Exemplos de árvores balanceadas são as árvores AVL."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma árvore AVL é uma árvore na qual as alturas das sub-árvores esquerda e direita de cada nó diferem no mínimo por uma unidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Na inserção em uma árvore AVL utiliza-se um processo de balanceamento que pode ser de 2 tipos gerais: Rotação simples ou Rotação complexa."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "d6ef70bad069fdaa56b7730e0bcfa68c360751c712cb992aeeaa4d636332a0a3",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma thread em Java em qualquer ponto do tempo existe em um determinado estado. Assinale a alternativa que contém o estado no qual a thread pode atualmente estar em execução ou pode estar pronta para execução em qualquer instante do tempo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Running"
+    },
+    {
+     "letra": "B",
+     "texto": "Blocked"
+    },
+    {
+     "letra": "C",
+     "texto": "Runnable"
+    },
+    {
+     "letra": "D",
+     "texto": "Terminated"
+    },
+    {
+     "letra": "E",
+     "texto": "Idle"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 52,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "51cd9ace292074956cde76519044cddf8d7405d5518683e90b160e0c390f8494",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação ao assunto BPM.\n1. Gerenciamento de Processos de Negócio (BPM – Business Process Management) é uma disciplina gerencial que integra estratégias e objetivos de uma organização com expectativas e necessidades de clientes, por meio do foco em processos ponta a ponta.\n2. A tecnologia desempenha papel essencial e de liderança na implementação de BPM.\n3. BPM envolve definição deliberada, colaborativa e suportada por tecnologia, melhoria, inovação e gerenciamento de processos de negócio ponta a ponta para criar valor e habilitar a organização a alcançar seus objetivos com maior agilidade. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 53,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "a853bf520d4ef0b555aa29b7e19f06b9315fa8ce9cd895e3af5991a55708bfab",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O PHP suporta o emprego de expressões regulares. Qual o metacaractere no contexto de expressões regulares em PHP que sinaliza que se devem encontrar ocorrências de um dado padrão a ser buscado no começo de uma string?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "~"
+    },
+    {
+     "letra": "B",
+     "texto": "^"
+    },
+    {
+     "letra": "C",
+     "texto": "$"
+    },
+    {
+     "letra": "D",
+     "texto": "."
+    },
+    {
+     "letra": "E",
+     "texto": "-"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 54,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "e6b8f1dc9c6f07077b4a2a144790ad76e798c80569e6e6f6a7752227a232a931",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente um recurso de segurança nativo do Windows que criptografa tudo na unidade em que o sistema está instalado. Pode-se criptografar PCs ou unidades, e a criptografia de volume total garante que apenas aqueles com a chave de criptografia correta serão capazes de decifrar e acessar os arquivos e informações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Microsoft Cipher"
+    },
+    {
+     "letra": "B",
+     "texto": "Microsoft AES"
+    },
+    {
+     "letra": "C",
+     "texto": "Microsoft PKI"
+    },
+    {
+     "letra": "D",
+     "texto": "Microsoft SEC"
+    },
+    {
+     "letra": "E",
+     "texto": "Microsoft Bitlocker"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 55,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "639ce8ca0c43b3c00728625a58f3298ddb83f8ec2b6bff181ac49f92de86f4fe",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa que apresenta corretamente a linguagem proposta para o modelo de objetos ODMG. A sintaxe desta linguagem é semelhante à sintaxe da SQL, com características adicionais para conceitos ODMG, como identidade de objeto, objetos complexos, relacionamentos, operações, herança e polimorfismo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Object Query Language (OQL)"
+    },
+    {
+     "letra": "B",
+     "texto": "Object Definition Query (ODQ)"
+    },
+    {
+     "letra": "C",
+     "texto": "Object Dfinition Language (ODL)"
+    },
+    {
+     "letra": "D",
+     "texto": "Object SQL (OSQL)"
+    },
+    {
+     "letra": "E",
+     "texto": "Object Load Language (OLL)"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 56,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "1daf25ef84ab27ab8fee890fb4de0d0c66884d907554228f0fb44b9cd2cb6908",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Assinale a alternativa correta com relação aos Bancos de Dados Orientados a Objetos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Um objeto tem cinco aspectos: nome, atomicidade, tempo de vida, estrutura e criação."
+    },
+    {
+     "letra": "B",
+     "texto": "A atomicidade de um objeto especifica como ele é moldado usando os construtores de tipo. A atomicidade especifica se um objeto é atômico ou não."
+    },
+    {
+     "letra": "C",
+     "texto": "A estrutura do objeto refere-se à maneira como ele pode ser criado. Isso normalmente é realizado por meio de uma operação new para uma interface especial Object_Factory."
+    },
+    {
+     "letra": "D",
+     "texto": "O tempo de vida de um objeto especifica se ele é um objeto persistente (ou seja, um objeto do banco de dados) ou um objeto transiente (ou seja, um objeto em um programa em execução, que desaparece após o término do programa)."
+    },
+    {
+     "letra": "E",
+     "texto": "A criação de um objeto especifica se ele é um objeto persistente (ou seja, um objeto do banco de dados) ou um objeto transiente (ou seja, um objeto em um programa em execução, que desaparece após o término do programa)."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 57,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "802dd5206f709b976533144985cec7c271496f295d76172ea89c78d828c533c6",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação à linguagem PHP.\n1. Os métodos GET e POST podem ser utilizados para enviar dados para um servidor PHP para processamento.\n2. Quando utilizamos o método POST para enviar dados para o servidor PHP, o dado é adicionado ao URL.\n3. Há um limite para a quantidade de dados que pode ser transmitida utilizando o método GET. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 58,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "3099c05789baf96404a2e54e95a5f64e88dc129618a0ec06a8a00f726dea80cd",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação à linguagem Visual Basic.\n1. Todos os controles na linguagem Visual Basic são capazes de detectar vários eventos. Por exemplo, o controle Button pode detectar quando foi clicado e um controle TextBox pode detectar quando seu conteúdo foi alterado.\n2. A linguagem Visual Basic proporciona ferramentas para gerar números aleatórios e inicializar a sequência de números aleatórios com um valor de semente aleatória.\n3. O código intNum = rand.Next(100) deve atribuir à variável intNum um valor aleatório entre 1 e 100. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 3."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 59,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "ca8e4c54686092b990f83925e5bbb61b9fd99216bd814f5f3840bc0bca86abfc",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe o fragmento de código na linguagem Visual Basic apresentado abaixo: Dim dtmSample As Date = “#23/8/2019#” Dim strResult As String = dtmSample. ToString(“D”) TextBox1.Text = strResult Assinale a alternativa que apresenta o valor de strResult que seria mostrado no controle Text na linguagem Visual Basic.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sexta-feira, 23 de agosto de 2019"
+    },
+    {
+     "letra": "B",
+     "texto": "23 de agosto de 2019"
+    },
+    {
+     "letra": "C",
+     "texto": "23/08/2019"
+    },
+    {
+     "letra": "D",
+     "texto": "sexta-feira, 23 de agosto de 2019 00:00:00"
+    },
+    {
+     "letra": "E",
+     "texto": "23 de agosto de 2019 00:00:00"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 60,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "a0e4137550723cc33f0a8cc262b228c5b5af3ad2ceb60cb6fb0b3fd24b0c7647",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo com relação ao assunto banco de dados.\n1. Data Definition Language – DDL apresenta um grupo de comandos dentro da linguagem SQL que é utilizada para criação, alteração e exclusão de objetos em um banco de dados. Seus principais comandos são: CREATE, ALTER, DROP e TRUNCATE.\n2. Data Manipulation Language – DML apresenta um grupo de comandos dentro da linguagem SQL que é utilizada para inclusão, remoção e modificar o conteúdo das tabelas em um banco de dados. Seus principais comandos são: INSERT, UPDATE e DELETE.\n3. A DQL (Data Query Language) apresenta um subconjunto de operações responsáveis por comandos de consulta e alteração dos dados armazenados. Os principais comandos são: SELECT e UPDATE Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "É correta apenas a afirmativa 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 61,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "14b871c29b763b34f5576b59352902cfc9253893f05035c4a82df0472d9aae59",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Observe a figura abaixo que apresenta uma árvore. 25 root 15 50 22 10 70 35 18 12 4 24 90 66 44 31 Assinale a alternativa que apresenta sequência decorrente do percurso pré-ordem (pre-order) dessa árvore binária.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "90,70,66,50,35,44,31,25,24,22,1815,12,4,10"
+    },
+    {
+     "letra": "B",
+     "texto": "4,10,12,15,18,22,24,25,31,35,44,50,66,70,90"
+    },
+    {
+     "letra": "C",
+     "texto": "4,12,10,18,22,24,15,31,44,35,66,90,70,50,25"
+    },
+    {
+     "letra": "D",
+     "texto": "4,12,18,24,31,44,66,90,10,22,35,70,15,50,25"
+    },
+    {
+     "letra": "E",
+     "texto": "25,15,10,4,12,22,18,24,50,35,31,44,70,66,90"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 62,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "3852c28e9d1dd12fbcbbb9d037bda429994e6073bd781e2c8b10351851200a8e",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas abaixo no contexto de transações em sistemas gerenciadores de bancos de dados relacionais.\n1. Transações em banco de dados incluem uma ou mais operações de acesso ao banco de dados, compreendendo inserções, deleções, modificações e até operações de recuperação de dados, ou seja, de consulta.\n2. Se as operações contidas em uma transação incluem somente consultas, então a transação é denominada de transação somente leitura (read-only transaction); caso contrário, a transação é denominada de transação de leitura -escrita (read-write transaction).\n3. Uma transação deve implementar ao menos cinco propriedades, conhecidas pelo acrônimo APCID: Disponibilidade; Persistência; Consistência; Isolamento; Durabilidade. Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É correta apenas a afirmativa 1."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1 e 2."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1 e 3."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 2 e 3."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas as afirmativas 1, 2 e 3."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "970defa51f4f9b0b357616f09b5ab09f2f3d3c56dc7f1f56e9b70e295fc153df",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No Bash do Linux, há 2 tipos de variáveis de ambiente (environment variables): locais que são visíveis apenas dentro da shell, na qual foram criadas, e globais, que são visíveis a todos os processos em execução numa shell. Assinale a alternativa que apresenta corretamente o comando utilizado para visualizar variáveis de ambiente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "showenv"
+    },
+    {
+     "letra": "B",
+     "texto": "printenv"
+    },
+    {
+     "letra": "C",
+     "texto": "env -p"
+    },
+    {
+     "letra": "D",
+     "texto": "senv -p"
+    },
+    {
+     "letra": "E",
+     "texto": "env -s"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "e8b10a5a89c437088cc33b13cfb71c791dbdfb9ffec7ed9671c1f0790a81e37a",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Sistemas (fepese-2022udesc)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de um sistema Linux deseja verificar se alguma interface de rede está no modo promíscuo. Assinale a alternativa que apresenta corretamente o comando para atingir esse objetivo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ifconfig eth0 I grep state"
+    },
+    {
+     "letra": "B",
+     "texto": "ifconfig eth0 display"
+    },
+    {
+     "letra": "C",
+     "texto": "display eth0 state"
+    },
+    {
+     "letra": "D",
+     "texto": "ifconfig eth0 | grep promiscuous"
+    },
+    {
+     "letra": "E",
+     "texto": "ifconfig | grep -i PROMISC"
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T01.pdf",
+     "numero": 65,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Sistemas",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b02278caaae40d4a849bcc6f923473145d608d2c8a740579bfd9d1140b500bfb",
+   "cargos": [
+    "Técnico Universitário de Desenvolvimento - Analista de Suporte (T02 ) (fepese-2022udesc)"
+   ],
+   "textoApoio": "(40 questões)",
+   "enunciado": "São todos elementos que caracterizam uma jail no FreeBSD:\n1. Um conjunto de arquivos\n2. Uma subárvore de diretórios\n3. Um nome de host\n4. Um endereço IP\n5. Um comando Assinale a alternativa que indica todas as afirmativas corretas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 4."
+    },
+    {
+     "letra": "B",
+     "texto": "São corretas apenas as afirmativas 1, 2, 3 e 5."
+    },
+    {
+     "letra": "C",
+     "texto": "São corretas apenas as afirmativas 1, 2, 4 e 5."
+    },
+    {
+     "letra": "D",
+     "texto": "São corretas apenas as afirmativas 1, 3, 4 e 5."
+    },
+    {
+     "letra": "E",
+     "texto": "São corretas apenas as afirmativas 2, 3, 4 e 5."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://2022udesc.fepese.org.br/?go=download&path=2&inline=1&arquivo=T02.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "Técnico Universitário de Desenvolvimento - Analista de Suporte (T02 )",
+     "certame": "fepese-2022udesc"
+    }
+   ]
+  }
+ ]
+}
