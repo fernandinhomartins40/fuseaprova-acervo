@@ -1121,6 +1121,26 @@
         "ano_minimo": 2022
       },
       "observacoes": "Adaptador coletor/bancas/educa_pb.py (16/12/2026), WordPress, provas e gabarito oficial abertos de 2022 em diante. Banca de Santa Luzia-PB."
+    },
+    {
+      "slug": "jrconcursos",
+      "nome": "JR Concursos (agregador)",
+      "site": "https://jrconcursos.com.br",
+      "uf_atuacao": [
+        "BR"
+      ],
+      "prioridade": 2,
+      "coleta": {
+        "max_certames": 300,
+        "ano_minimo": 2015,
+        "aceitar_gabarito_oficial": true
+      },
+      "observacoes": "Agregador aberto (robots libera tudo), achado em 16/12/2026. Cerca de 270 páginas de provas com caderno e gabarito em /wp-content/uploads/, muitas de prefeituras de SC (FURB, FEPESE, Access, IBAM...). O site não rotula o gabarito. Banca real em bancaNome. Pula FAU. Adaptador coletor/bancas/jrconcursos.py.",
+      "verificado": true,
+      "verificado_em": "2026-12-16",
+      "robots_permite": true,
+      "publica_caderno": true,
+      "publica_gabarito_definitivo": true
     }
   ]
 }
