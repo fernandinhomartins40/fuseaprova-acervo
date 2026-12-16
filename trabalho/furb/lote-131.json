@@ -1,0 +1,1822 @@
+{
+ "lote": "lote-131",
+ "provas": {
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+   "ano": 2026,
+   "orgao": "Secretaria de Estado da Educação"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR INFRAESTRUTURA",
+   "ano": 2026,
+   "orgao": "Secretaria de Estado da Educação"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+   "ano": 2026,
+   "orgao": "Secretaria de Estado da Educação"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "58923adedffff552b3ec6cab98d1f4d897d56e8a23f315d7ce6c306962cee170",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em sistemas baseados em programação orientada a objetos, o polimorfismo de inclusão (subtipagem) permite que uma referência tipada por uma superclasse ou interface seja associada, em tempo de execução, a instâncias de diferentes tipos concretos pertencentes à mesma hierarquia. Considere um cenário em que: *Há uma hierarquia de tipos com sobrescrita de métodos (overriding); *As chamadas de métodos são realizadas por meio de referências da superclasse; *O mecanismo de despacho de métodos seleciona a implementação com base no tipo dinâmico do objeto; *Não há uso de métodos estáticos, nem ocultação de métodos (method hiding); *O comportamento de vinculação tardia (late binding) está corretamente implementado. A esse respeito, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O mecanismo descrito caracteriza despacho dinâmico (dynamic dispatch), no qual a implementação invocada é determinada em tempo de execução com base no tipo concreto do objeto, assegurando o polimorfismo por subtipagem."
+    },
+    {
+     "letra": "B",
+     "texto": "A seleção do método a ser executado ocorre em tempo de compilação com base no tipo estático da referência, caracterizando static binding e garantindo polimorfismo de inclusão."
+    },
+    {
+     "letra": "C",
+     "texto": "O comportamento descrito depende da utilização de polimorfismo paramétrico (parametric polymorphism), no qual tipos genéricos são definidos em tempo de compilação, sendo necessário que o compilador determine previamente as instâncias de tipos concretos para permitir a seleção dinâmica de métodos."
+    },
+    {
+     "letra": "D",
+     "texto": "A resolução do método depende da presença de sobrecarga de métodos (overloading), em que múltiplas versões de um mesmo método são definidas com assinaturas diferentes, sendo a escolha realizada em tempo de compilação com base nos tipos dos argumentos fornecidos."
+    },
+    {
+     "letra": "E",
+     "texto": "A ausência de métodos estáticos impede a ocorrência de polimorfismo, pois a vinculação dinâmica exige que os métodos sejam resolvidos antecipadamente pelo compilador para que possam ser corretamente associados às chamadas em tempo de execução."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "4a48f32f6efb06b8af90d2590dacbc9e316fb4c9c585f046b4879798372b4bf2",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A programação estruturada enfatiza a organização do código em módulos, o uso de estruturas de controle bem definidas e o controle rigoroso do escopo das variáveis, visando melhorar a legibilidade, a manutenção e a confiabilidade do software. Considerando esse contexto, assinale a alternativa que descreve corretamente um dos principais problemas do uso excessivo de variáveis globais:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O uso de variáveis globais reduz significativamente o espaço disponível na memória de pilha (stack)."
+    },
+    {
+     "letra": "B",
+     "texto": "O uso de variáveis globais aumenta diretamente o tempo de compilação do código-fonte."
+    },
+    {
+     "letra": "C",
+     "texto": "O uso de variáveis globais exige que o programa seja executado em múltiplas threads."
+    },
+    {
+     "letra": "D",
+     "texto": "O uso de variáveis globais impede a utilização de recursão nas funções do programa."
+    },
+    {
+     "letra": "E",
+     "texto": "O uso excessivo de variáveis globais dificulta o rastreamento de efeitos colaterais, compromete o princípio da localidade e torna o princípio da localidade e torna o código mais difícil de entender, depurar e manter."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 26,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "67b0f077a60a8ca4693ebace80946e9db77e4af2afdbbff02295cd2441d1db07",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em programação orientada a objetos com tipagem estática, considere uma hierarquia de tipos em que: 1.Métodos podem ser sobrescritos (overriding) em subclasses; 2.Métodos podem ser sobrecarregados (overloading) dentro de uma mesma classe ou escopo; 3.O sistema de tipos suporta covariância de retorno (o tipo de retorno pode ser mais específico na sobrescrita); 4.Não há suporte à contravariância em parâmetros de métodos sobrescritos (ou seja, a assinatura deve manter compatibilidade estrita nos parâmetros); 5.A resolução de sobrecarga ocorre em tempo de compilação, enquanto a sobrescrita utiliza despacho dinâmico (dynamic dispatch). Analise as sentenças a seguir e assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A sobrecarga permite múltiplos métodos com o mesmo nome diferenciados por assinatura, sendo resolvida em tempo de compilação, enquanto a sobrescrita mantém a mesma assinatura (com possível covariância no retorno) e é resolvida em tempo de execução."
+    },
+    {
+     "letra": "B",
+     "texto": "A sobrecarga e a sobrescrita são ambas resolvidas em tempo de execução, uma vez que o sistema de tipos precisa inspecionar o tipo dinâmico dos objetos envolvidos para selecionar a implementação mais adequada, sendo diferenciadas apenas pelo fato de a sobrescrita ocorrer em hierarquias de herança."
+    },
+    {
+     "letra": "C",
+     "texto": "Na sobrescrita, a escolha do método é feita em tempo de compilação com base no tipo estático da referência, enquanto na sobrecarga a decisão depende do tipo dinâmico dos argumentos fornecidos em tempo de execução, especialmente em cenários com herança e múltiplas implementações possíveis."
+    },
+    {
+     "letra": "D",
+     "texto": "A sobrecarga exige que os métodos possuam tipos de retorno covariantes para permitir distinção entre assinaturas semelhantes, enquanto a sobrescrita admite variação nos parâmetros desde que haja compatibilidade estrutural e semântica entre os métodos envolvidos."
+    },
+    {
+     "letra": "E",
+     "texto": "Na sobrescrita, é permitido alterar os tipos dos parâmetros de forma contravariante, desde que o sistema de tipos consiga garantir substituibilidade em tempo de execução, mantendo o tipo de retorno idêntico ao da superclasse para preservar a consistência da chamada."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4c387606fdeed13010f9a4770c894bc7e26ee318e304168c30cde557b7fd756c",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na programação orientada a objetos, os pilares fundamentais definem como estruturar sistemas de forma modular, segura e de fácil manutenção. Assinale a alternativa que identifica corretamente o princípio responsável por ocultar os detalhes internos de implementação de uma classe e expor apenas uma interface controlada para uso externo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Polimorfismo, que permite que diferentes objetos respondam de formas distintas ao mesmo método."
+    },
+    {
+     "letra": "B",
+     "texto": "Instanciação, que consiste na criação de objetos a partir de uma classe."
+    },
+    {
+     "letra": "C",
+     "texto": "Encapsulamento, que restringe o acesso direto aos atributos e dados internos de uma classe, controlando a interação com o objeto exclusivamente por meio de métodos públicos (getters, setters e outros métodos de interface)."
+    },
+    {
+     "letra": "D",
+     "texto": "Abstração, que consiste em permitir que subclasses acessem diretamente os atributos privados da classe base para facilitar a reutilização de código."
+    },
+    {
+     "letra": "E",
+     "texto": "Herança, que permite que uma classe derive atributos e comportamentos de outra classe."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "c0d88c45a5c2e7730c6d5659094899eb03aca0a60f9bc46ee46c0a1cbf68f564",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um administrador de rede precisa segmentar a rede IPv4 172.16.0.0/16 em múltiplas sub-redes. Cada sub-rede deve suportar no mínimo 500 hosts utilizáveis, considerando que devem ser reservados os endereços de rede e de broadcast. Assinale a máscara de sub-rede que causa o menor desperdício de endereços IP e que atende ao requisito mínimo de hosts:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "/24"
+    },
+    {
+     "letra": "B",
+     "texto": "/21"
+    },
+    {
+     "letra": "C",
+     "texto": "/23"
+    },
+    {
+     "letra": "D",
+     "texto": "/22"
+    },
+    {
+     "letra": "E",
+     "texto": "/25"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "b2cdaf6af188f9a6fecd0e2226661fa8761d0f91b7bb4c90aed504e91e5d4285",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto do protocolo TCP, os algoritmos de controle de congestionamento incluem mecanismos como Slow Start, Congestion Avoidance, Fast Retransmit e Fast Recovery, cujo objetivo é melhorar o desempenho da transmissão e reduzir o impacto de perdas de pacotes na rede. Assinale a alternativa que descreve corretamente a condição que ativa o mecanismo de Fast Recovery:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Quando a conexão TCP é finalizada por meio do envio da flag FIN."
+    },
+    {
+     "letra": "B",
+     "texto": "Quando a janela de recepção anunciada pelo receptor chega a zero, interrompendo temporariamente o envio de dados."
+    },
+    {
+     "letra": "C",
+     "texto": "Quando ocorre erro de checksum no cabeçalho de um segmento TCP recebido."
+    },
+    {
+     "letra": "D",
+     "texto": "Quando expira o temporizador de retransmissão (RTO — Retransmission Timeout), indicando possível perda de pacote."
+    },
+    {
+     "letra": "E",
+     "texto": "Quando o emissor recebe três ACKs duplicados consecutivos, indicando a perda de um segmento sem a necessidade de aguardar o timeout do transmissor."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 31,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "8194728bcb30e74c172439cb85b60af641797c4c52ac4327f317052e93cde768",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No padrão IEEE 802.11ax (Wi-Fi 6), foram introduzidas importantes melhorias para aumentar a eficiência espectral e permitir o acesso simultâneo de múltiplos dispositivos ao meio sem fio. Uma das principais inovações foi a capacidade de dividir o canal em subunidades menores para compartilhamento entre vários usuários. Assinale a alternativa que identifica corretamente a técnica que divide o canal em subportadoras organizadas em unidades de recurso (Resource Units − RUs), possibilitando que múltiplos usuários transmitam dados simultaneamente no mesmo canal:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "OFDM (Orthogonal Frequency Division Multiplexing), que divide o canal em subportadoras, mas transmite dados para apenas um usuário por intervalo de tempo."
+    },
+    {
+     "letra": "B",
+     "texto": "OFDMA (Orthogonal Frequency Division Multiple Access), que divide o canal em múltiplas subportadoras organizadas em unidades de recurso (RUs), permitindo a alocação dinâmica para diferentes usuários no mesmo intervalo de tempo."
+    },
+    {
+     "letra": "C",
+     "texto": "QAM-256 (Quadrature Amplitude Modulation), que aumenta a densidade de bits por símbolo transmitido."
+    },
+    {
+     "letra": "D",
+     "texto": "DSSS (Direct Sequence Spread Spectrum), técnica de espalhamento espectral utilizada em padrões Wi-Fi mais antigos."
+    },
+    {
+     "letra": "E",
+     "texto": "MU-MIMO (Multi-User Multiple Input Multiple Output), que utiliza múltiplas antenas para transmitir fluxos de dados paralelos para diferentes usuários."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d237a4be97e8f45f6641eda7b1cb84e77884c6d643885a4989286e89b818a11f",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma organização está sendo auditada quanto ao cumprimento da Lei Geral de Proteção de Dados Pessoais (LGPD) e precisa demonstrar, por meio de evidências documentais e práticas adotadas, que adota medidas eficazes para garantir a conformidade com a legislação. Nesse contexto, assinale a alternativa que identifica corretamente o princípio da LGPD que impõe ao agente de tratamento o dever de comprovar a adoção de medidas eficazes para demonstrar a conformidade\n\ncom a lei:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Transparência, que garante ao titular o acesso facilitado às informações sobre o tratamento de seus dados pessoais."
+    },
+    {
+     "letra": "B",
+     "texto": "Adequação, que determina que o tratamento de dados seja compatível com as finalidades informadas ao titular."
+    },
+    {
+     "letra": "C",
+     "texto": "Prevenção, que estabelece a adoção de medidas para evitar a ocorrência de danos em decorrência do tratamento de dados pessoais."
+    },
+    {
+     "letra": "D",
+     "texto": "Responsabilização e prestação de contas (accountability), que exige que o agente de tratamento demonstre, por meio de evidências, a adoção de medidas eficazes e capazes de comprovar o cumprimento da LGPD."
+    },
+    {
+     "letra": "E",
+     "texto": "Não discriminação, que proíbe o uso de dados pessoais para fins discriminatórios ilícitos ou abusivos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "978b75989899348d1cbf54911dba94316ff8f45f24b8b3df4bd3c4580e0300ec",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da Segurança da Informação, diversas técnicas são utilizadas para proteger dados. Algumas garantem a confidencialidade, enquanto outras asseguram a integridade, autenticidade ou não repúdio da informação. Assinale a alternativa que identifica corretamente a técnica que utiliza uma função matemática irreversível para gerar um valor de tamanho fixo a partir de qualquer quantidade de dados, permitindo verificar se o conteúdo foi alterado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "VPN (Virtual Private Network), que cria túneis seguros para transmissão de dados pela rede."
+    },
+    {
+     "letra": "B",
+     "texto": "Tokenização, que substitui dados sensíveis por tokens ou identificadores não sensíveis."
+    },
+    {
+     "letra": "C",
+     "texto": "Cifragem em bloco, que transforma dados utilizando uma chave secreta para garantir confidencialidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Esteganografia, que oculta informações dentro de outros arquivos ou mídias."
+    },
+    {
+     "letra": "E",
+     "texto": "Hashing, que utiliza uma função de hash criptográfica para gerar um resumo (digest) de tamanho fixo e único, sensível a qualquer alteração no conteúdo original."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 34,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "0dda8da119e7fdefacea7b8503315e166e625a8ea45b50eadeb9d02382d0176b",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O armazenamento seguro de senhas é fundamental para proteger as contas dos usuários contra ataques, como brute force, dictionary attacks e rainbow tables. Para isso, são utilizadas técnicas que aumentam a dificuldade de quebra das senhas mesmo quando o banco de dados é comprometido. Assinale a alternativa que apresenta corretamente o conceito de salting:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Adicionar um valor aleatório (salt), exclusivo por credencial, à senha antes de aplicar uma função de hash, tornando cada hash resultante diferente, mesmo quando dois usuários utilizam a mesma senha."
+    },
+    {
+     "letra": "B",
+     "texto": "Dividir uma chave criptográfica em múltiplas partes independentes, armazenando-as em diferentes locais ou sistemas, de modo que seja necessário recombinar essas partes para recuperar a chave original."
+    },
+    {
+     "letra": "C",
+     "texto": "Ocultar informações sensíveis, como chaves públicas ou dados de autenticação, dentro de arquivos multimídia por meio de técnicas de esteganografia, dificultando sua identificação por terceiros não autorizados."
+    },
+    {
+     "letra": "D",
+     "texto": "Converter dados binários em uma representação textual, como Base64, para facilitar o armazenamento e a transmissão em sistemas que suportam apenas caracteres imprimíveis."
+    },
+    {
+     "letra": "E",
+     "texto": "Alterar periodicamente o algoritmo de hash utilizado pelo sistema (por exemplo, migrando de SHA-256 para outro algoritmo mais recente), com o objetivo de aumentar a resistência contra ataques criptográficos ao longo do tempo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 35,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "a1ce31bfab63fdc172d0f56689f836776756bf0e3dd7ba684539c4ef7f135bc8",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma empresa deseja implementar uma solução de armazenamento que ofereça bom desempenho de leitura, uso eficiente de espaço em disco e tolerância à falha de um disco, sem a necessidade de discos dedicados exclusivamente para redundância. Considerando as características dos diferentes níveis de RAID, assinale a alternativa que descreve corretamente o funcionamento do RAID 5:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Utiliza paridade distribuída entre todos os discos do array, permitindo que os dados sejam reconstruídos caso ocorra a falha de espaço em disco."
+    },
+    {
+     "letra": "B",
+     "texto": "Distribui os dados entre os discos sem qualquer mecanismo de redundância, priorizando apenas o desempenho."
+    },
+    {
+     "letra": "C",
+     "texto": "Replica integralmente os dados em todos os discos do array, garantindo redundância total, porém, com alto consumo de espaço em disco."
+    },
+    {
+     "letra": "D",
+     "texto": "Combina espelhamento e distribuição de dados, criando pares de discos espelhados com alto desempenho e tolerância a falhas simultâneas."
+    },
+    {
+     "letra": "E",
+     "texto": "Distribui tanto os dados quanto as informações de paridade entre todos os discos do array, permitindo a reconstrução dos dados em caso de falha de um único disco."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 36,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "c5cc564c591a3e5ffad2ce48f6a339964f870c6ca2e20a731660efecb1941cf9",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em cenários modernos de sistemas distribuídos, aplicações, como: IoT industrial, cidades inteligentes, veículos autônomos e manufatura avançada, demandam\n\nbaixa latência, alta disponibilidade e processamento em tempo real. Nesse contexto, arquiteturas tradicionais baseadas exclusivamente em nuvem centralizada podem não atender plenamente a esses requisitos. Diante dessa necessidade, surgiu o paradigma de Edge Computing, que altera a forma como os dados são processados e distribuídos na infraestrutura computacional. Com base nesse contexto, assinale a alternativa correta sobre o Edge Computing:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Realiza o processamento de dados o mais próximo possível da fonte geradora, reduzindo significativamente a latência e o consumo de largura de banda na rede."
+    },
+    {
+     "letra": "B",
+     "texto": "Não é adequada para aplicações críticas em tempo real, como veículos autônomos, devido ao atraso inerente causado pela comunicação de borda."
+    },
+    {
+     "letra": "C",
+     "texto": "Simplifica a segurança da solução por reduzir drasticamente a quantidade de dispositivos conectados à rede externa."
+    },
+    {
+     "letra": "D",
+     "texto": "Exige que os dispositivos de borda possuam capacidade computacional superior à dos servidores de nuvem para funcionar corretamente."
+    },
+    {
+     "letra": "E",
+     "texto": "Elimina completamente a necessidade de infraestrutura em nuvem, substituindo integralmente os data centers centralizados por processamento local."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "efd8633f13a12259f9d357201f86db75558f4346d30dca5802352672bcedf4c8",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com a evolução das redes de telecomunicações e a busca por maior flexibilidade, escalabilidade e redução de custos operacionais, as operadoras têm adotado abordagens baseadas em virtualização de infraestrutura. Nesse contexto, a Virtualização de Funções de Rede (NFV − Network Functions Virtualization) desempenha um papel central na transformação digital das redes, trabalhando frequentemente em conjunto com a Definição de Rede por Software (SDN − Software-Defined Networking). Assinale a alternativa correta sobre o conceito de NFV:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A adoção de NFV implica um aumento significativo da latência, tornando-a inviável para ambientes de produção de alta performance."
+    },
+    {
+     "letra": "B",
+     "texto": "O NFV é uma tecnologia projetada exclusivamente para dispositivos de usuário final, como smartphones e tablets."
+    },
+    {
+     "letra": "C",
+     "texto": "NFV e SDN representam a mesma tecnologia, ambas baseadas em infraestrutura física de cabeamento."
+    },
+    {
+     "letra": "D",
+     "texto": "O NFV permite desacoplar as funções de rede do hardware dedicado, executando-as como software em servidores de propósito geral (COTS − Commercial Off-The-Shelf)."
+    },
+    {
+     "letra": "E",
+     "texto": "O NFV baseia-se na utilização de equipamentos proprietários dedicados e especializados para cada função de rede, como firewalls, roteadores e balanceadores de carga."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "bf9e0b74b5718b8b0463911a61039ace6e7a615bd34145fb88b339e0a395bcb7",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a arquitetura organizacional da Supervisão de Regularidade no Sistema Estadual de Educação de Santa Catarina, preencha as lacunas com os termos que correspondem ao modelo de gestão adotado: \"A Supervisão de Regularidade é __________ pela DIPE/Gerência de Políticas Educacionais no órgão central da SED, podendo sua __________ ser descentralizada às Coordenadorias Regionais de Educação, configurando um arranjo de __________ central com __________ regional.\" Assinale a alternativa que preenche correta e respectivamente as lacunas no excerto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Fiscalizada e auditada − execução − coordenação − homogeneidade."
+    },
+    {
+     "letra": "B",
+     "texto": "Coordenada e implementada − normatização − fiscalização − uniformidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Coordenada e implementada − execução − coordenação − capilaridade."
+    },
+    {
+     "letra": "D",
+     "texto": "Supervisionada e controlada − execução − autonomia − subordinação."
+    },
+    {
+     "letra": "E",
+     "texto": "Fiscalizada e auditada − normatização − descentralização − autonomia."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "cbcea344efa8dc19b35c0243d5adf93035cd9de20e7a7e732038679de1f60829",
+   "cargos": [
+    "PROFESSOR INFORMACAO E COMUNICACAO (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em ação de matrícula, uma escola publica apenas o nome do curso e o endereço da unidade, omitindo CNPJ da mantenedora, número e data dos pareceres, decreto homologatório e dados de publicação oficial. A direção considera essas informações excessivamente técnicas para o público. A esse respeito, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A omissão descumpre a norma estadual, que exige divulgação estruturada dessas informações para assegurar o amplo conhecimento público dos atos legais da instituição e dos cursos por ela ofertados."
+    },
+    {
+     "letra": "B",
+     "texto": "A omissão é aceitável quando as informações técnicas podem ser acessadas mediante requerimento formal ao órgão regional competente."
+    },
+    {
+     "letra": "C",
+     "texto": "A omissão é admitida nas escolas públicas, cujos atos autorizativos são presumidos válidos pela vinculação direta ao poder público, não exigindo publicidade ativa dos dados de credenciamento."
+    },
+    {
+     "letra": "D",
+     "texto": "A omissão só seria grave se implicasse inexistência material dos atos autorizativos, pois a publicidade tem finalidade declaratória e não constitutiva."
+    },
+    {
+     "letra": "E",
+     "texto": "A omissão é irrelevante porque o público em geral não necessita de dados de homologação para exercer seus direitos em relação à escola ou aos cursos matriculados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5998-PROFESSOR-INFORMACAO-E-COMUNICACAO-1-MATRIZ.pdf",
+     "numero": 40,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFORMACAO E COMUNICACAO",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "c9ed2b4d99917167ab2c4406eb2a725685a12cf78c5dd9a1c314e65b3097f0d4",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre os métodos de investigação geotécnica do subsolo, analise as afirmativas apresentadas a seguir: I.No ensaio SPT (Ensaio de Penetração Padrão), o índice de resistência à penetração N corresponde ao número de golpes necessário à cravação de 30 cm do amostrador-padrão, após a cravação inicial de 15 cm. II.No ensaio CPTM (ensaio de penetração de cone mecânico), são parâmetros calculados a resistência à penetração do cone medida, o atrito lateral medido e a razão de atrito. III.Na sondagem a trado, a execução deve ser iniciada com o trado tipo helicoidal e, quando o avanço deste se tornar difícil, deve ser utilizado o trado tipo cavadeira. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 21,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "e82c282c8f172cb77c7737cab90b49950b94a34f7fac4fa1b86c9be531ec932e",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere as definições relacionadas à execução de fundações profundas apresentadas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)Nega corresponde à parcela elástica da penetração máxima de uma estaca, decorrente da aplicação de um golpe do martelo ou pilão. (__)Repique corresponde à medida da penetração permanente de uma estaca, causada pela aplicação de um golpe de martelo ou pilão, geralmente avaliada para uma série de golpes. (__)Cota de arrasamento corresponde ao nível em que deve ser deixado o topo da estaca ou tubulão, de modo a possibilitar a integração estrutural entre o elemento de fundação e o bloco de coroamento. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V − F − V."
+    },
+    {
+     "letra": "B",
+     "texto": "V − F − F."
+    },
+    {
+     "letra": "C",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "D",
+     "texto": "V − V − F."
+    },
+    {
+     "letra": "E",
+     "texto": "F − V − F."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "07f93e24c9dc6122a8ad4828c3b0dc726b407c92e0af19f51b866de987a6c5ce",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No projeto geométrico de vias urbanas, a seção transversal tipo é utilizada na definição da configuração da plataforma viária em trechos homogêneos. A esse respeito, analise as afirmativas a seguir: I.A seção transversal tipo expressa a disposição transversal dos elementos que compõem a plataforma viária em trechos homogêneos, constituindo referência para a organização física e funcional da via. II.A seção transversal tipo corresponde exclusivamente à largura da pista de rolamento, não abrangendo os demais elementos que integram a plataforma viária. III.A seção transversal tipo integra a definição geométrica da via e não se confunde com o perfil longitudinal, que representa a variação altimétrica ao longo do traçado. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "fae673a0d54c0c7298e1939271436a8d1c661c450612084a1c97e9fd386077fe",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a execução de dispositivos de drenagem pluvial urbana, devem ser adotadas medidas de manejo ambiental compatíveis com a preservação das condições naturais da área de intervenção. É correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nos pontos de deságue, a execução de obras de proteção pode ser dispensada quando não houver evidência imediata de erosão no terreno."
+    },
+    {
+     "letra": "B",
+     "texto": "As medidas preventivas de controle ambiental podem ser adotadas após a conclusão dos serviços, desde que não haja comprometimento da funcionalidade hidráulica do sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "O tráfego de equipamentos sobre terrenos naturais é admitido sempre que necessário à execução da obra, ainda que existam alternativas operacionais que evitem sua desfiguração."
+    },
+    {
+     "letra": "D",
+     "texto": "A prevenção de assoreamento constitui providência acessória na execução dos dispositivos de drenagem, podendo ser tratada apenas se houver risco concreto de comprometimento do escoamento."
+    },
+    {
+     "letra": "E",
+     "texto": "O material excedente de escavação deve ser removido das proximidades dos dispositivos e transportado para local previamente definido em conjunto com a fiscalização, de modo a evitar seu carreamento para cursos d'água."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "d9ae484029415b09572285c80e38f16bdb05d1e804c25b89fd437c1a2090c61a",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na avaliação de solos para subleito de pavimentos urbanos, o Índice de Suporte Califórnia (ISC/CBR) é empregado como parâmetro de apoio à análise do comportamento mecânico do material. Na apresentação dos resultados desse ensaio, devem ser observados critérios específicos quanto à curva de compactação, à massa específica aparente seca máxima, à umidade ótima e ao registro das condições do ensaio. Assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "No documento de apresentação dos resultados, a indicação do processo de preparação da amostra e da energia de compactação é facultativa, desde que a curva de compactação esteja apresentada."
+    },
+    {
+     "letra": "B",
+     "texto": "A umidade ótima é o teor de umidade correspondente, na curva de compactação, ao ponto de massa específica aparente seca máxima."
+    },
+    {
+     "letra": "C",
+     "texto": "O valor do ISC do ensaio deve ser adotado a partir do maior resultado obtido entre os corpos de prova moldados, independentemente dos critérios de projeto."
+    },
+    {
+     "letra": "D",
+     "texto": "A massa específica aparente seca máxima corresponde à ordenada máxima da curva de compactação, devendo ser expressa com aproximação de 0,1%."
+    },
+    {
+     "letra": "E",
+     "texto": "Na curva de compactação, os teores de umidade devem ser lançados em ordenadas, e as massas específicas aparentes secas correspondentes, em abscissas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "04cde584a8be89ad88b84d54fc643d118615295c96f187c485c5a6454da4f417",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na implantação de redes coletoras de esgoto sanitário, a definição dos dispositivos de inspeção, passagem e limpeza deve considerar as condições geométricas da rede e os requisitos de operação e manutenção. A esse respeito, analise as afirmativas apresentadas a seguir: I.Os poços de visita são utilizados em pontos singulares da rede coletora, como no início de coletores, nas mudanças de direção, de declividade, de diâmetro e de material, na reunião de coletores e nos locais com degraus. II.As caixas de passagem podem ser utilizadas em substituição aos poços de visita nas mudanças de direção, de declividade, de material e de diâmetro, desde que sejam garantidas as condições de acesso do equipamento para limpeza do trecho a jusante e seja possível a supressão de degrau. III.Os terminais de limpeza podem ser utilizados no início de coletores em substituição a poços de visita, devendo as posições das caixas de passagem e das conexões empregadas ser cadastradas. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "6b2639934a4aa7c5a754f65ab340ac04bde1df683cfebe8c8dbbabd88e60ce08",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante o planejamento de uma obra pública, foi elaborado um orçamento no valor de R$ 5.000.000,00 e um cronograma físico-financeiro de 10 meses. No 5º mês de execução, verificou-se o seguinte cenário: *Percentual de execução física previsto: 60% *Percentual de execução física executado: 45% *Valor efetivamente gasto: R$ 3.200.000,00 Além disso, a contratada solicitou um aditivo contratual alegando aumento de custos de insumos e necessidade de alteração de quantitativos. Com base nas informações apresentadas e nas boas práticas de planejamento e controle de obras, julgue as afirmativas a seguir: I.Verifica-se defasagem na evolução física do empreendimento em relação ao progresso previamente estabelecido no cronograma de referência. II.A avaliação integrada dos indicadores físico-financeiros sugere a ocorrência de possível desequilíbrio entre custo e avanço físico. III.O termo de aditivo contratual pode ser fundamentado exclusivamente na elevação dos custos dos insumos, prescindindo de amparo legal e de justificativa técnico-administrativa adequada. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "D",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "c8c7bfcad6af1819c0d1d6366014c2aaa970df33712d20c753c5265f32ff7d97",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a execução de uma obra pública de médio porte, a equipe de fiscalização identificou falhas no gerenciamento dos resíduos gerados, tais como a ausência de segregação adequada, descarte irregular de entulhos e inexistência de documentação comprobatória da destinação final. Considerando as diretrizes da Lei n.º 12.305/2010 e as boas práticas de gestão de resíduos na construção civil, analise as afirmativas apresentadas a seguir: I.A responsabilidade pela destinação final ambientalmente adequada dos resíduos é exclusiva do poder público, independentemente da origem dos resíduos. II.A ausência de documentação que comprove a destinação final dos resíduos pode configurar não conformidade nos mecanismos de controle ambiental, passível de responsabilização administrativa, nos termos da legislação vigente. III.A segregação dos resíduos no ponto de geração é uma etapa essencial para viabilizar a reutilização, reciclagem e demais formas de destinação final ambientalmente adequada, em consonância com a hierarquia de gestão de resíduos. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "33683e3886dd0bbeee4657fda730a8ae98e442319f62be660efa999420ad0da3",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O sucesso de um sistema de gestão ambiental depende do comprometimento de todos os níveis e funções da organização, começando pela Alta Direção. As organizações podem alavancar as oportunidades de prevenção ou mitigação dos impactos ambientais\n\nadversos e intensificar os impactos ambientais benéficos, particularmente aqueles com implicações estratégicas e competitivas. A Alta Direção pode efetivamente abordar seus riscos e oportunidades, integrando a gestão ambiental aos processos dos negócios da organização, o direcionamento estratégico e à tomada de decisão, alinhando-os com outras prioridades de negócios e incorporando a governança ambiental em seu sistema de gestão global (ABNT NBR ISO 14001:2015). Leia o excerto a seguir e complete a lacuna: \"__________ é uma abordagem fundamental para a estruturação de sistemas de gestão ambiental, caracterizada por um processo iterativo que possibilita às organizações a busca pela melhoria contínua. Essa abordagem envolve o estabelecimento de objetivos ambientais e dos processos necessários para alcançar resultados em conformidade com a política ambiental, a implementação das ações planejadas, o monitoramento e a medição do desempenho, bem como a adoção de ações corretivas visando ao aperfeiçoamento contínuo.\" Assinale a alternativa que corretamente preenche a lacuna no excerto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "PDCA (Plan-Do-Check-Act)."
+    },
+    {
+     "letra": "B",
+     "texto": "ISO (International Organization for Standardization)."
+    },
+    {
+     "letra": "C",
+     "texto": "MASP (Método de Análise e Solução de Problemas)."
+    },
+    {
+     "letra": "D",
+     "texto": "PDSA (Plan−Do−Study−Act)."
+    },
+    {
+     "letra": "E",
+     "texto": "DMAIC (Definir-Medir-Analisar-Improvar-Controlar )."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 29,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "ef61c67d46e3d56b17ff2ae41047409b7196d05ca676c44b9661c5acd3c2503d",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da eficiência energética aplicada à infraestrutura urbana e sistemas prediais, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A eficiência energética, no contexto dos sistemas de infraestrutura, tende a concentrar-se prioritariamente na redução do consumo de energia elétrica, sendo a consideração de outras formas de energia, como a térmica ou proveniente de combustíveis, de caráter secundário ou marginal."
+    },
+    {
+     "letra": "B",
+     "texto": "A promoção da eficiência energética em sistemas de infraestrutura está majoritariamente associada à modernização tecnológica dos ativos, sendo as práticas de gestão, monitoramento e controle do consumo energético frequentemente tratadas como complementares, ainda que não determinantes para os resultados obtidos."
+    },
+    {
+     "letra": "C",
+     "texto": "A implementação de medidas de eficiência energética pode, em determinadas circunstâncias, ensejar compromissos entre economia de energia e nível de serviço, sobretudo quando não há adequada compatibilização entre desempenho energético e requisitos operacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "As intervenções voltadas à eficiência energética em edificações concentram-se predominantemente na adoção de equipamentos de maior rendimento energético, sendo as estratégias passivas de projeto, como ventilação natural e condicionamento térmico da envoltória, de aplicabilidade limitada em contextos urbanos consolidados."
+    },
+    {
+     "letra": "E",
+     "texto": "A substituição de sistemas de iluminação convencionais por tecnologias de maior eficácia luminosa, como luminárias baseadas em diodos emissores de luz (LED), pode implicar redução do consumo energético e dos custos de manutenção, embora tais benefícios dependam de condições adequadas de projeto, especificação e operação do sistema."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 30,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "eada7dc7aba02ef01490b678104bdaaa8208ea5cb624359b8455a1eca94d34b2",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com os critérios estabelecidos na ABNT NBR 9575, Impermeabilização − seleção e projetos, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os sistemas de impermeabilização devem ser definidos apenas na fase de execução, uma vez que dependem das condições reais observadas em obra, não sendo necessária sua previsão em projeto."
+    },
+    {
+     "letra": "B",
+     "texto": "Constituem exemplos típicos de sistemas de impermeabilização flexível as argamassas poliméricas e os cimentos modificados com polímeros, em razão de sua elevada capacidade de deformação e adaptação a movimentações estruturais."
+    },
+    {
+     "letra": "C",
+     "texto": "Sistemas rígidos e flexíveis apresentam desempenho equivalente frente a movimentações estruturais, desde que corretamente aplicados."
+    },
+    {
+     "letra": "D",
+     "texto": "A seleção do sistema de impermeabilização deve priorizar exclusivamente a resistência mecânica do material, sendo secundárias as condições de exposição e as características do substrato."
+    },
+    {
+     "letra": "E",
+     "texto": "O sistema de impermeabilização a ser adotado em elementos construtivos deve ser definido em função das solicitações impostas pelos fluidos atuantes, considerando as condições de exposição e a necessidade de garantir a estanqueidade das partes da edificação."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 31,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "d47145745d71a63fd62d4af101d0fb809229035c3a3765697a16ad2144caf150",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No âmbito dos Materiais de Construção Civil, o conhecimento das propriedades e dos ensaios tecnológicos dos materiais é fundamental para garantir desempenho, durabilidade e segurança das estruturas. Considerando os aglomerantes, argamassas e concreto, analise as afirmativas apresentadas a seguir: I.O cimento Portland constitui um aglomerante hidráulico que, ao reagir quimicamente com a água por meio de processos de hidratação, desenvolve resistência mecânica mesmo em condições de imersão, garantindo\n\nestabilidade e coesão da matriz cimentícia em meios saturados. II.As argamassas podem ser classificadas conforme sua finalidade construtiva, abrangendo aplicações como assentamento, revestimento e acabamento, podendo incorporar adições minerais e aditivos químicos que modificam suas propriedades reológicas, mecânicas e de durabilidade, em função das exigências de desempenho. III.A resistência à compressão do concreto endurecido é determinada preponderantemente pela natureza dos agregados empregados, sendo a influência da relação água/cimento secundária no desenvolvimento das propriedades mecânicas do material. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "2b97f7a73477748654dd99a8b3cc305edc0cce9be8b819e13edfffb9dc1196b9",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma planta arquitetônica foi originalmente desenhada na escala 1:50. Nessa versão, um ambiente retangular apresenta dimensões 4 cm × 5 cm no papel. Posteriormente, essa mesma planta foi reimpressa sem alteração das cotas numéricas, passando a ser apresentada na escala 1:100. Com base exclusivamente nessas informações, analise as afirmações a seguir:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As dimensões reais do ambiente passaram de 2 m × 2,5 m para 4 m × 5 m em função da nova escala adotada."
+    },
+    {
+     "letra": "B",
+     "texto": "As dimensões reais do ambiente foram reduzidas pela metade após a reimpressão."
+    },
+    {
+     "letra": "C",
+     "texto": "A área real do ambiente permaneceu inalterada, enquanto a área representada no papel foi reduzida a 1/4 da original."
+    },
+    {
+     "letra": "D",
+     "texto": "As dimensões lineares representadas no papel foram reduzidas pela metade, enquanto a área representada foi reduzida a 1/2."
+    },
+    {
+     "letra": "E",
+     "texto": "A mudança de escala de 1:50 para 1:100 caracteriza uma ampliação do desenho, mantendo constante a proporção entre área real e área gráfica."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "6360f7e6908f2901b05ac1f10b06d74948af0a825979c071b1ddf0363e0eb680",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a elaboração e revisão de um conjunto de desenhos técnicos destinados à execução de uma edificação, um profissional analisa diferentes aspectos relacionados à clareza, padronização e confiabilidade das informações dimensionais e gráficas. Considerando boas práticas consolidadas de desenho técnico e normas brasileiras aplicáveis à representação e cotagem, avalie as afirmativas a seguir: I.Sempre que possível, as cotas devem ser posicionadas no interior do desenho, ainda que isso comprometa a legibilidade da representação. II.A cotagem em cadeia pode levar ao acúmulo progressivo de erros dimensionais, sendo, em determinadas situações, menos adequada que a cotagem em paralelo. III.A repetição de uma mesma cota em diferentes partes do desenho é recomendada como estratégia para facilitar a leitura e reduzir ambiguidades na execução. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 34,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "12c5eae0f431f90f29623cfb062c56340b45c565f127c5196f40adeb5e4bc29d",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um projeto de drenagem pluvial predial, o dimensionamento dos condutores deve considerar variáveis hidráulicas e condições de projeto estabelecidas em norma. Analise as sentenças e registre V, para verdadeiras, e F, para falsas: (__)A vazão de projeto em sistemas pluviais pode ser considerada constante ao longo do condutor horizontal, desde que a área contribuinte seja uniforme. (__)Condutores verticais (tubos de queda) e horizontais (coletores) estão sujeitos a critérios distintos de dimensionamento hidráulico. (__)Sistemas de águas pluviais podem, em situações específicas, ser interligados ao sistema de esgoto sanitário, desde que haja previsão de tratamento. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F − V − V."
+    },
+    {
+     "letra": "B",
+     "texto": "V − F − V."
+    },
+    {
+     "letra": "C",
+     "texto": "F − V − F."
+    },
+    {
+     "letra": "D",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "E",
+     "texto": "V − V − F."
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 35,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "be8118a6eb555a074f2f8e441ca2353c11af0a89395940888b2d98054cf1de82",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No dimensionamento de condutores elétricos em instalações prediais, diversos fatores devem ser considerados para garantir segurança e desempenho adequado. Analise as afirmativas: I.A capacidade de condução de corrente depende de diversos fatores, dentre os quais se destacam o método de instalação, a temperatura ambiente e o agrupamento dos circuitos. II.A utilização de condutores com seção superior à\n\nnecessária elimina a necessidade de verificação de queda de tensão. III.A verificação da queda de tensão é obrigatória, podendo limitar o comprimento máximo dos circuitos. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "III, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c49a2f8f36e919d75b3cc71a56ff1083b81d5415f4e27cdf9837ef3a22e9c883",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Analise as afirmativas a seguir sobre classificação de incêndios e utilização de agentes extintores e registre V, para verdadeiras, e F, para falsas: (__)Incêndios classe C envolvem equipamentos elétricos energizados, sendo recomendado o uso de agentes não condutores de eletricidade. (__)Incêndios classe K estão relacionados a óleos e gorduras, sendo inadequado o uso de agentes que provoquem espalhamento do combustível. (__)Extintores de dióxido de carbono (CO2) são indicados para incêndios classe A, pois promovem resfriamento eficaz do material combustível. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V − V − F."
+    },
+    {
+     "letra": "B",
+     "texto": "V − F − F."
+    },
+    {
+     "letra": "C",
+     "texto": "F − V − F."
+    },
+    {
+     "letra": "D",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "E",
+     "texto": "F − V − V."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "46203ffb578d1bd4eed2f84342fe9394fbefcee2d310c53dce3b7e68a722bd37",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a análise técnica de um projeto de prevenção e combate a incêndio de uma edificação comercial, um profissional avaliou diferentes aspectos relacionados ao atendimento às boas práticas e aos requisitos normativos dos sistemas de proteção. Considerando que o objetivo da análise é identificar situações de conformidade técnica, assinale as afirmativas: I.O sistema de hidrantes foi dimensionado considerando simultaneamente as condições de vazão e pressão, inclusive nos pontos hidraulicamente mais desfavoráveis da rede. II.Os sistemas de proteção foram concebidos de forma independente, desde que cada um atenda isoladamente aos requisitos normativos aplicáveis, não sendo necessária análise integrada em situação de sinistro. III.A adoção de múltiplos sistemas de proteção permite flexibilizar critérios específicos de dimensionamento de um deles, desde que o nível global de segurança da edificação seja mantido. Está em conformidade técnica o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "C",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "II, apenas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "9f58de2c7a300a5ded576cd297cbb7bf2d94f3096d438994323db16d96845de2",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma unidade escolar autorizada para funcionar em determinado endereço transferiu suas atividades para outro local sem atualização do processo autorizativo, mantendo a documentação original como prova de regularidade pretérita. A direção alegou que a equivalência funcional entre os prédios tornaria desnecessária nova regularização. A esse respeito, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A equivalência funcional do novo espaço não substitui a regularidade do ato autorizativo porque a publicidade obrigatória deve indicar o endereço completo para o qual a instituição foi expressamente autorizada."
+    },
+    {
+     "letra": "B",
+     "texto": "A equivalência funcional é critério suficiente para manter a regularidade da oferta, pois o ato autorizativo não está vinculado a um endereço específico, mas à instituição e aos cursos nela ofertados."
+    },
+    {
+     "letra": "C",
+     "texto": "A mudança de endereço pode ser regularizada verbalmente perante a Coordenadoria Regional de Educação (CRE), desde que comunicada em até 30 dias da transferência efetiva das atividades escolares."
+    },
+    {
+     "letra": "D",
+     "texto": "A autorização está vinculada ao curso e à instituição mantenedora, e não ao local de oferta, razão pela qual a mudança de prédio não exige atualização do processo autorizativo."
+    },
+    {
+     "letra": "E",
+     "texto": "A alteração de endereço só produz efeitos no processo autorizativo quando envolver mudança de município, situação em que novo credenciamento é exigido pelo sistema estadual."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "fe9a6d75dd3ba0843a2f5cfef5727ac0b67c578ee17b09eac36c91bc2f949ef1",
+   "cargos": [
+    "PROFESSOR INFRAESTRUTURA (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No regime atual de financiamento da educação básica, ficou estabelecido que, a partir de 2026, estados, municípios e o Distrito Federal devem aplicar, anualmente, no mínimo 4% dos recursos recebidos à conta do Fundeb, incluídas as complementações, na criação de matrículas em tempo integral, até o atingimento das metas de educação em tempo integral previstas no Plano Nacional de Educação. Também ficou definido que cabe a cada ente organizar o planejamento da expansão e definir a origem desses recursos no\n\nâmbito do próprio Fundo, sem afastar a obrigação mínima de aplicação. Analise as afirmativas a seguir: I.A aplicação anual mínima de parcela do Fundeb à criação de matrículas em tempo integral possui natureza vinculante e subsiste até o alcance das metas de educação em tempo integral previstas no Plano Nacional de Educação. II.Como o ente federado pode definir a origem dos recursos dentro do próprio Fundeb, a destinação mínima para criação de matrículas em tempo integral assume caráter facultativo, dependendo de decisão discricionária local. III.A base de cálculo da aplicação mínima considera o total dos recursos recebidos no Fundeb, incluídas as complementações, e a obrigação alcança estados, municípios e o Distrito Federal. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#5999-PROFESSOR-INFRAESTRUTURA-1-MATRIZ.pdf",
+     "numero": 40,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR INFRAESTRUTURA",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "0a51635cec16193f19a4816c0f86d96df3208d920221ad93cf66c9f6a8797c10",
+   "cargos": [
+    "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "El enfoque por tareas surge en torno a 1990 como una evolución de los __________. Una de sus bases es la distinción entre contenidos y __________ de comunicación. En la fase de programación, se parte de __________ que las y los alumnos deberán realizar comunicándose en la lengua. Las tareas se caracterizan por aunar los procesos de uso con los de __________. Se distingue entre la tarea final y las tareas __________, que son los pasos previos necesarios para desarrollar las capacidades requeridas. Adaptado de: CVC (Centro Virtual Cervantes) 2026. Enfoque por tareas. En: Diccionario de términos clave de ELE. Disponible en: https://cvc.cervantes.es/ensenanza/biblioteca_ele/diccio_ele/diccionario /enfoquetareas.htm. Acceso: 8 abril 2026. Seleccione la alternativa que presenta la secuencia correcta para completar las lagunas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Enfoques comunicativos − procesos − actividades − aprendizaje − posibilitadoras."
+    },
+    {
+     "letra": "B",
+     "texto": "Métodos audiolinguales − estructuras − ejercicios − enseñanza − finales."
+    },
+    {
+     "letra": "C",
+     "texto": "Programas nociofuncionales − funciones − diálogos − repetición − iniciales."
+    },
+    {
+     "letra": "D",
+     "texto": "Enfoques estructurales − signos − traducciones − memorización − gramaticales."
+    },
+    {
+     "letra": "E",
+     "texto": "Métodos tradicionales − reglas − lecturas − corrección − comunicativas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "5ac9d7670243fb56f782494e5c862c5e3046692eb49c53f131d6d8e67bb97d91",
+   "cargos": [
+    "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acuerdo con la Base Nacional Común Curricular (BNCC) para la Enseñanza Media brasileña vigente, el área de Lenguajes y sus Tecnologías organiza las competencias específicas para el componente Lengua Española. De las alternativas a continuación, seleccione la que está alineada con la BNCC:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "El estudio del español debe promover el diálogo intercultural, el respeto a las variedades lingüísticas y la participación social crítica."
+    },
+    {
+     "letra": "B",
+     "texto": "La enseñanza del español debe restringirse a la gramática normativa de España, por ser esta la que representa la única forma culta aceptable en el ámbito académico."
+    },
+    {
+     "letra": "C",
+     "texto": "La enseñanza del español debe enfocarse primordialmente en desarrollar la habilidad escrita, por ser la competencia más relevante, y exclusiva, para el éxito en el ámbito profesional."
+    },
+    {
+     "letra": "D",
+     "texto": "El aprendizaje de la Lengua Española debe centrarse en el dominio técnico de las estructuras gramaticales y la traducción de textos, con el fin de preparar al/a la estudiante para los exámenes internacionales de suficiencia."
+    },
+    {
+     "letra": "E",
+     "texto": "La enseñanza debe estar pautada únicamente por experiencias comunicativas cotidianas, evitando el uso de textos literarios por considerarlos ajenos a la realidad del/de la estudiante."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "aaa0dc5b6db72af11308eb9719eaecbc3a38234b5ec35c81af759150f8a9a8d1",
+   "cargos": [
+    "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acuerdo con el Marco de Referencia Europeo (MRE), la mediación lingüística constituye una de las actividades comunicativas básicas, junto a la recepción (oral o lectora), la producción (oral o escrita) y la interacción. La mediación lingüística, en el contexto de la enseñanza de lenguas extranjeras, implica: I.Que el/la estudiante, independiente del grado de dominio de la lengua, sea un puente entre interlocutores/as que no comparten el mismo código o la misma variedad lingüística. II.Que el/la estudiante desarrolle la habilidad de traducir literalmente cada palabra del texto original. III.Que se deje de lado el contexto cultural para evitar aumentar la complejidad en la incorporación del español y las confusiones entre los/as estudiantes. IV.Que el/la mediador/a precise captar el significado y la intención del/de la emisor/a, para adaptarlos al/a la interlocutor/a. Está correcto lo que se afirma en:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II y IV, solamente."
+    },
+    {
+     "letra": "B",
+     "texto": "II y III, solamente."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II, III y IV."
+    },
+    {
+     "letra": "D",
+     "texto": "I y IV, solamente."
+    },
+    {
+     "letra": "E",
+     "texto": "I y III, solamente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "fe570d1e0efd4dd0994b01e0223c64a844efe1ee295bb9b5bffd069a647c94a8",
+   "cargos": [
+    "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En la planificación de una secuencia didáctica para la enseñanza del español con el tema \"La diversidad musical latinoamericana\", en la que se pretende desarrollar las competencias de compresión y producción oral y escrita, un/a profesor/a podría realizar: I.Lectura y análisis de un blog sobre ritmos musicales centroamericanos. II.Audición de un podcast de Bad Bunny, en el que se hable de las influencias de los ritmos tradicionales antillanos en su música. III.Elaboración de ejercicios escritos de concordancia verbal, con ejemplos de instrumentos africanos. IV.Realización de un debate sobre la influencia indígena, blanca y negra en los ritmos musicales latinoamericanos. V.Preparación de un resumen escrito acerca de lo aprendido, como actividad final de cada estudiante. Es actividad apropiada para los objetivos planteados lo que se presenta en:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II, III, IV y V."
+    },
+    {
+     "letra": "B",
+     "texto": "I y IV, solamente."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II, IV y V solamente."
+    },
+    {
+     "letra": "D",
+     "texto": "III, solamente."
+    },
+    {
+     "letra": "E",
+     "texto": "II, III y V, solamente."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf",
+     "numero": 24,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+     "certame": "furb-519"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "6e480d711365ac7885a54e89304906a1a5253f56a8693a08750fca92a681ba5b",
+   "cargos": [
+    "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL (furb-519)"
+   ],
+   "textoApoio": null,
+   "enunciado": "La prosodia es un componente fonológico de la lengua hablada que tiene valor expresivo y está fuertemente ligada al sentido de las frases. Sin embargo, este es un componente generalmente negligenciado en las aulas de español en Brasil. ¿Cuál es la importancia de trabajar la prosodia en las clases de español como lengua extranjera?",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "La prosodia es un componente secundario y prescindible en la enseñanza de español, ya que la comunicación exitosa depende exclusivamente del conocimiento del vocabulario y de las reglas morfosintácticas de la lengua."
+    },
+    {
+     "letra": "B",
+     "texto": "La prosodia, al hacerse cargo de las variaciones de entonación, es relevante para desarrollar actividades de expresión de emociones y sentimientos, como la dramatización y teatro, establecidas en la BNCC."
+    },
+    {
+     "letra": "C",
+     "texto": "El estudio de la prosodia es lo único que garantizará el dominio de la lengua española, ya que la entonación y el ritmo nativo son requisitos fundamentales para lograrlo."
+    },
+    {
+     "letra": "D",
+     "texto": "Trabajar la prosodia es esencial para garantizar un acento nativo del español, una de las competencias establecidas como fundamentales en la BNCC vigente en Brasil."
+    },
+    {
+     "letra": "E",
+     "texto": "Trabajar la prosodia permite mejorar las habilidades comunicativas y la comprensión del español, y puede ser determinante para tener una comunicación exitosa en ambientes de habla nativa del español."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/519/anexos/652577db-8e61-4803-9624-c5f7002b5ce4.zip#6001-PROFESSOR-LINGUA-ESTRANGEIRA-ESPANHOL-1-MATRIZ.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR LINGUA ESTRANGEIRA ESPANHOL",
+     "certame": "furb-519"
+    }
+   ]
+  }
+ ]
+}

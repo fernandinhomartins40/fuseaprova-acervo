@@ -1,0 +1,1855 @@
+{
+ "lote": "lote-090",
+ "provas": {
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/548/anexos/6b413dd9-f32c-4229-9ad0-08c0763bd694.zip#6708-TERAPEUTA-OCUPACIONAL-1-MATRIZ.pdf": {
+   "cargo": "TERAPEUTA OCUPACIONAL",
+   "ano": 2026,
+   "orgao": "FURB"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf": {
+   "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+   "ano": 2026,
+   "orgao": "FURB"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf": {
+   "cargo": "ENFERMEIRO",
+   "ano": 2026,
+   "orgao": "FURB"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf": {
+   "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+   "ano": 2026,
+   "orgao": "FURB"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "c58f68c63b6fb6b6151e83d580cf7e6d2150fd52393210b17ff5f5e28882583c",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico em eletrotécnica precisa analisar a forma da onda da tensão nos terminais de um motor trifásico ligado em delta (Δ). Para isso, ele utiliza um osciloscópio convencional, não isolado, alimentado por uma rede elétrica padrão, executada com o esquema de aterramento TN-S e utilizando um cabo de alimentação trifilar (2P+T) para carga monofásica. Considerando as características do osciloscópio, do motor e do esquema de aterramento, assinale a alternativa correta sobre a viabilidade e execução dessa medição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A medição pode ser realizada diretamente, conectando a garra de aterramento (garra jacaré) da ponta de prova (ponteira) convencional e não isolada em um dos terminais do motor e a ponta de sinal em outro dos terminais, visto que o motor em delta possui um neutro virtual flutuante que impede a circulação de correntes de curto-circuito pelo chassis do osciloscópio."
+    },
+    {
+     "letra": "B",
+     "texto": "A medição deve ser feita utilizando apenas a ponta de sinal da ponta de prova (ponteira) conectada numa das fases do motor com a garra de aterramento (garra jacaré) flutuando (desconectada), utilizando dessa forma a blindagem do osciloscópio (referência comum dos canais) para referenciar ao condutor neutro da rede TN-S, obtendo-se assim a leitura direta da tensão de linha (fase-fase) do motor trifásico ligado em delta."
+    },
+    {
+     "letra": "C",
+     "texto": "A medição direta de tensão de linha (fase-fase) com uma única ponta de prova (ponteira) convencional e não isolada é inviável, pois conectará uma das fases de alimentação do motor diretamente ao condutor de proteção (PE), através da referência comum do osciloscópio, resultando em um curto-circuito fase-terra franco e possível dano irreparável ao osciloscópio."
+    },
+    {
+     "letra": "D",
+     "texto": "É possível realizar a medição conectando a garra de aterramento (garra jacaré) da ponta de prova (ponteira) convencional e não isolada a um dos terminais do motor, ligado a uma das fases, desde que o motor esteja protegido por um disjuntor-motor do tipo termomagnético, pois o tempo de atuação do dispositivo de segurança impedirá que a corrente de surto danifique a malha blindada do cabo coaxial da ponta de prova (ponteira) do osciloscópio."
+    },
+    {
+     "letra": "E",
+     "texto": "Para viabilizar a medição de forma segura, utilizando apenas uma ponta de prova (ponteira) convencional e não isolada, o técnico deve remover temporariamente o condutor de proteção (PE) do cabo de alimentação do osciloscópio, eliminando o risco de choque elétrico e mantendo o chassis do aparelho em potencial zero."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "a54c2adb1f76a548000d74b44e58a04eaf370515208d30380409f48d45ba0ba9",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre o intertravamento de contatos de circuitos de comandos elétricos, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É uma prática somente pode adotada se a alimentação do circuito de comando for com tensão contínua."
+    },
+    {
+     "letra": "B",
+     "texto": "Pode ser realizada com um varistor."
+    },
+    {
+     "letra": "C",
+     "texto": "É uma prática desnecessária em todos os casos."
+    },
+    {
+     "letra": "D",
+     "texto": "É uma prática obrigatória em todos os casos."
+    },
+    {
+     "letra": "E",
+     "texto": "É uma medida que visa evitar a simultaneidade indesejada de atuação de dispositivos."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 8,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "461295106151fc553ee353087972019d0f5993a2ae4e690d120a9dcdcf7debea",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Determinados serviços em instalações elétricas exigem que o circuito seja considerado efetivamente desenergizado e liberado para o trabalho somente mediante procedimentos apropriados, obedecida uma sequência prevista no projeto, conforme estabelecido pela legislação federal vigente. Assinale a alternativa que indica corretamente a Norma Regulamentadora (NR) do Ministério do Trabalho e Emprego que regulamenta esse procedimento, seguida da sequência exata dessas etapas (do início ao fim do processo), conforme a mais recente atualização:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "NR−10. Seccionamento; Impedimento de reenergização; Instalação de aterramento temporário; Proteção dos elementos energizados existentes na zona controlada; Instalação da sinalização de impedimento de reenergização; Delimitação e sinalização da área de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "NR−35. Seccionamento; Impedimento de reenergização; Instalação de aterramento temporário; Constatação da ausência de tensão; Proteção dos elementos energizados existentes na zona controlada; Instalação da sinalização de impedimento de reenergização."
+    },
+    {
+     "letra": "C",
+     "texto": "NR−12. Desligamento; Constatação da ausência de tensão; Impedimento de reenergização; Instalação de aterramento temporário; Proteção dos elementos energizados existentes na zona controlada e dos trabalhadores quanto ao arco elétrico; Instalação da sinalização de impedimento de reenergização; Delimitação e sinalização da área de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "NR−10. Desligamento; Constatação da ausência de tensão; Impedimento de reenergização; Constatação de ausência de tensão para instalação de aterramento temporário; Proteção dos elementos energizados existentes na zona controlada e dos trabalhadores quanto ao arco elétrico; Instalação da sinalização de impedimento de reenergização; Delimitação e sinalização da área de trabalho."
+    },
+    {
+     "letra": "E",
+     "texto": "NR−5410. Seccionamento; Impedimento de reenergização; Constatação da ausência de tensão; Instalação de aterramento temporário; Instalação da sinalização de impedimento de reenergização; Proteção dos elementos energizados existentes na zona controlada."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 9,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "e73899a2a04dd3994856a12082d3617eedd78b0cd07f59dc611c26262ee6fecb",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito da retificação da tensão senoidal da rede de baixa tensão, considerando a retificação de onda completa em ponte e a retificação de meia onda, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Para retificar onda completa, apenas 01 (um) diodo é minimamente necessário e, para meia onda, 04 (quatro) diodos."
+    },
+    {
+     "letra": "B",
+     "texto": "O uso de diodos não permite a obtenção de pontes retificadoras, seja para meia-onda, seja para onda-completa."
+    },
+    {
+     "letra": "C",
+     "texto": "A tensão da rede de baixa tensão, provida pela concessionária de energia elétrica, já é retificada."
+    },
+    {
+     "letra": "D",
+     "texto": "Tanto para retificar onda completa, quanto a meia onda, apenas 02 (dois) diodos são minimamente necessários."
+    },
+    {
+     "letra": "E",
+     "texto": "Para retificar onda completa, 04 (quatro) diodos idênticos são minimamente necessários e, para meia onda, apenas 01 (um) diodo."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 10,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "823408185fb5ba4767f33aa438520da740dff17faccbcabe2f7ddb1ed6cdf8ec",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre a frenagem regenerativa, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A frenagem regenerativa não tem utilidade para automóveis elétricos, mesmo que sejam híbridos."
+    },
+    {
+     "letra": "B",
+     "texto": "Todo conversor de frequência permite a frenagem regenerativa."
+    },
+    {
+     "letra": "C",
+     "texto": "A frenagem regenerativa somente ocorre na partida direta com reversão de motores de indução, usando contator."
+    },
+    {
+     "letra": "D",
+     "texto": "Todo inversor permite a frenagem regenerativa."
+    },
+    {
+     "letra": "E",
+     "texto": "Somente alguns modelos de conversores de frequência e de inversores permitem a frenagem regenerativa."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 12,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "e5cd7613160870b0f368d7895928666c90ea2e836f9bea9c7a48f56964180535",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um equipamento elétrico monofásico deverá ser alimentado por um transformador para adequar o valor de sua tensão ao valor da tensão da rede onde será ligado, pois o valor de tensão da rede é superior ao valor da tensão do equipamento. Para esse caso, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Deve-se optar pelo autotransformador, ou seja, usar um transformador de menor volume que o transformador-isolador, portanto, de menor custo, mas não evitando choque elétrico com o operador ou usuário do equipamento elétrico."
+    },
+    {
+     "letra": "B",
+     "texto": "Deve-se optar pelo autotransformador, ou seja, usar um transformador de maior volume que um transformador-isolador, portanto, de menor custo, evitando-se choque elétrico com o operador do equipamento elétrico."
+    },
+    {
+     "letra": "C",
+     "texto": "Deve-se optar pelo transformador-isolador, pois ele apresenta menor volume e menor custo que o autotransformador, além de proporcionar isolamento elétrico entre a rede e o equipamento."
+    },
+    {
+     "letra": "D",
+     "texto": "Deve-se optar pelo autotransformador, ou seja, usar um transformador de menor volume que um transformador-isolador, portanto, de menor custo, evitando-se choque elétrico com o operador do equipamento elétrico."
+    },
+    {
+     "letra": "E",
+     "texto": "Deve-se optar pelo transformador-isolador, ou seja, usar um transformador de menor volume do que um autotransformador, portanto, de menor custo, mas não evitando choque elétrico com o operador do equipamento elétrico."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 13,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "ef8a3425558196927034ae6f960122c205c0b72ee56a02e57162faf93e9bc3b3",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um resistor ôhmico, com valor de resistência elétrica igual a 10 Ω é ligado diretamente a uma fonte de corrente contínua (DC) constante e, então, dissipa potência elétrica com valor de 250 W. Em seguida, esse mesmo resistor é desconectado da fonte DC e colocado em série com um diodo ideal, sendo essa associação série de diodo e resistor alimentada por uma fonte de tensão alternada senoidal (AC), com frequência de 120 Hz. Deseja-se que, nessa condição, o resistor dissipe um valor médio de potência de 250 W. Para que essa condição seja atendida, os valores de tensão eficaz (Vef) e de tensão de pico (Vp), dessa mesma fonte, devem ser, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "50√2 e 100 V."
+    },
+    {
+     "letra": "B",
+     "texto": "70,7 V e 70,7√2."
+    },
+    {
+     "letra": "C",
+     "texto": "50 V e 50√2."
+    },
+    {
+     "letra": "D",
+     "texto": "100 V e 100√2."
+    },
+    {
+     "letra": "E",
+     "texto": "100 V e 200 V."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 14,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "fbd92df9a56e01cf9d6b57f649ac7843725dcc39cabd65cfd91e1d2b51700f50",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os tipos de resistores que têm valor de resistência identificável por código de cores são:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Resistores de torradeiras elétricas."
+    },
+    {
+     "letra": "B",
+     "texto": "Potenciômetros."
+    },
+    {
+     "letra": "C",
+     "texto": "Resistores para chuveiros."
+    },
+    {
+     "letra": "D",
+     "texto": "Resistores de filme metálico ou de filme carbono."
+    },
+    {
+     "letra": "E",
+     "texto": "Resistores de fio."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 15,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "6f1e7358adfb5624c49816bced45ea25e59d4f96f9aef143a221cbf5f90731e5",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um equipamento elétrico complexo, sofisticado e caro\n\npara de funcionar subitamente e sem um motivo aparente, de forma que nenhum de seus leds, lâmpadas ou displays funciona. Em seguida, se verifica que a tomada em que se conecta seu plugue está devidamente energizada e, ainda, que a garantia do equipamento está vencida. Nessa situação é prudente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Desmontar completamente o equipamento para identificar internamente a origem da falha, considerando que o vencimento da garantia permite a realização desse procedimento pelo próprio usuário."
+    },
+    {
+     "letra": "B",
+     "texto": "Verificar a continuidade elétrica do cabo de energia que une o plugue e o interior do equipamento e, no interior, verificar se há algum fusível rompido. Não identificado o problema, acionar a assistência técnica."
+    },
+    {
+     "letra": "C",
+     "texto": "Solicitar imediatamente a compra de um novo equipamento similar, considerando que o término da garantia inviabiliza procedimentos de manutenção ou reparo."
+    },
+    {
+     "letra": "D",
+     "texto": "Acionar o Procon e solicitar diretamente ao fabricante a reparação do equipamento, mesmo que o período de garantia já tenha expirado."
+    },
+    {
+     "letra": "E",
+     "texto": "Deixar o equipamento desligado por algumas horas e, após esse período, ligá-lo novamente para verificar se o funcionamento é restabelecido."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 16,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "ee6d42b518b3b6b285548ff0e24a55b1d7ddd41415e70d9477934f89d0ff8d17",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere uma instalação elétrica de baixa tensão, perfeitamente funcional, longamente operacional de forma satisfatória e segura e na qual se adota o esquema de aterramento elétrico TN-S, de acordo com a NBR 5410. Ao usar uma caneta de teste de energia, um eletricista nota que a lâmpada dessa caneta acende quando inserida num dos três polos de uma tomada monofásica, instalada numa parede. A partir disso, é possível concluir que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O eletricista inseriu a caneta de teste de energia no polo correspondente ao terra da instalação monofásica."
+    },
+    {
+     "letra": "B",
+     "texto": "A caneta de teste de energia está com defeito."
+    },
+    {
+     "letra": "C",
+     "texto": "O eletricista não usou a caneta de teste de energia corretamente."
+    },
+    {
+     "letra": "D",
+     "texto": "O eletricista inseriu a caneta de teste de energia no polo correspondente ao neutro da instalação monofásica."
+    },
+    {
+     "letra": "E",
+     "texto": "O eletricista inseriu a caneta de teste de energia no polo correspondente à fase da instalação monofásica."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 17,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "a428845d80a2aa40409434a053867f3d3c05718614cfd1b6283535b7fe44c375",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Sobre Dip Switch, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "É um componente eletrônico que contém vários mini-interruptores e permite configurar outros dispositivos de forma rápida, sem a necessidade de programação por software."
+    },
+    {
+     "letra": "B",
+     "texto": "É um reed magnético, ou seja, um interruptor magnético."
+    },
+    {
+     "letra": "C",
+     "texto": "É um tipo de dimmer utilizado na gradação da luminosidade de uma luminária."
+    },
+    {
+     "letra": "D",
+     "texto": "É um tipo de circuito integrado, usado para regular tensão."
+    },
+    {
+     "letra": "E",
+     "texto": "É um tipo de capacitor."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "e21c4753e5a05f5eeffff7d6e35d2249a7f6daac2d7cc7165db3575b405e9ee8",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma unidade pública, a implantação de um novo fluxo de trabalho aumentou o retrabalho. Servidores mais experientes passaram a compartilhar orientações apenas em um grupo informal de mensagens. Uma servidora recém-chegada recebe correções irônicas no chat da equipe e outro colega refaz seus documentos sem explicar os erros, para evitar atrasos. A chefia atribuía o problema apenas à falta de domínio técnico da servidora, mas, diante do aumento dos erros e das reclamações, decide rever a condução do caso com a equipe. Considerando as relações humanas no serviço público, a medida mais adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Manter o grupo experiente como referência, concentrar nele as dúvidas da equipe, transferir a servidora recém-chegada para tarefas mais simples e avaliar o clima depois da redução do retrabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "Padronizar o novo fluxo em manual escrito, distribuí-lo a todos, condicionar as dúvidas a registro formal no sistema e avaliar o resultado pela queda dos índices de retrabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "Expor na reunião de equipe os autores das ironias, exigir retratação pública, proibir os grupos informais de mensagens e vincular novas ocorrências à avaliação individual de desempenho."
+    },
+    {
+     "letra": "D",
+     "texto": "Mapear com a equipe as falhas do fluxo, definir orientação comum e apoio entre pares, dar retorno reservado sobre os comportamentos desrespeitosos e acompanhar qualidade e colaboração."
+    },
+    {
+     "letra": "E",
+     "texto": "Separar os servidores envolvidos, determinar que a comunicação ocorra apenas por escrito, manter o colega como revisor permanente e tratar a interação somente diante de reclamação formal."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 19,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "21d31f00266dab773135637ed1174591f727930deab3718403fc67aa4e1650f2",
+   "cargos": [
+    "TECNICO DE LABORATORIO ELETROELETRONICA (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O manual de uma unidade pública estabelece que um atendimento somente pode ser registrado como concluído depois da emissão da resposta e da ciência do usuário. No fechamento mensal, parte dos processos possui parecer pronto, mas os usuários ainda não foram comunicados. Para elevar o indicador de desempenho, a chefia determina que esses processos sejam registrados como concluídos, afirmando que a comunicação ocorrerá\n\nno dia seguinte. Assinale a alternativa que indica a conduta correta a ser adotada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Reclassificar os processos como concluídos, pois a etapa técnica terminou, corrigindo os registros somente se a comunicação aos usuários não ocorrer no dia seguinte."
+    },
+    {
+     "letra": "B",
+     "texto": "Manter os processos como pendentes, fundamentar o critério, registrar formalmente a divergência e encaminhar a situação aos canais competentes, preservando a exatidão do relatório."
+    },
+    {
+     "letra": "C",
+     "texto": "Excluir temporariamente os processos do cálculo do indicador, mantendo-os no sistema, e reinseri-los no mês seguinte depois da ciência dos usuários."
+    },
+    {
+     "letra": "D",
+     "texto": "Registrar os processos como concluídos e anotar no campo de observações do sistema que a comunicação aos usuários permanecia pendente na data do fechamento mensal."
+    },
+    {
+     "letra": "E",
+     "texto": "Cumprir a ordem no sistema oficial, conservar uma relação paralela dos casos e comunicar a situação à Comissão de Ética após o fechamento mensal."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6758-TECNICO-DE-LABORATORIO-ELETROELETRONICA-1-MATRIZ.pdf",
+     "numero": 20,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "TECNICO DE LABORATORIO ELETROELETRONICA",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a9a64723a53ede19209e22ee5e965bd4e92bae271bed42ea18ee4d78ba512de9",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 2. As escolas de samba cariocas já definiram os seus enredos para o Carnaval 2027 e a literatura vai, mais uma vez, cruzar a Sapucaí. Personagens, histórias e ideias que só existem em livros serão transformados em samba no pé, fantasias e alegorias pelas comunidades. Na Unidos da Tijuca, o enredo será a história mirabolante de A cabeça do santo, da escritora cearense Socorro Acioli. A Unidos de Vila Isabel também vai partir de um romance, Torto arado, fenômeno editorial de Itamar Vieira Jr., baiano radicado no Rio de Janeiro. Já a Beija-Flor de Nilópolis voltará quase três décadas depois ao universo da escritora e pajé marajoara Zeneida Lima, aos 92 anos, enquanto a União de Maricá, estreante no Grupo Especial, escolheu o legado do antropólogo, educador e escritor Darcy Ribeiro (1922-1997) para brigar pelo título de campeã. (Disponível em: https://www.publishnews.com.br/materias/2026/08/18/literatura-brasileir a-inspira-enredos-do-carnaval-2027. Acesso em 20 ago. 2026. Adaptado.) .",
+   "enunciado": "No trecho \"A Unidos de Vila Isabel também vai partir de um romance, Torto arado, fenômeno editorial de Itamar Vieira Jr., baiano radicado no Rio de Janeiro\", a palavra \"radicado\" tem o sentido de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Deslocado."
+    },
+    {
+     "letra": "B",
+     "texto": "Errante."
+    },
+    {
+     "letra": "C",
+     "texto": "Radical."
+    },
+    {
+     "letra": "D",
+     "texto": "Residente."
+    },
+    {
+     "letra": "E",
+     "texto": "Nômade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "2bce691a19c44feca01f5295830cc5892738df407d4d196bbd7212ae0856d9d2",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 2. As escolas de samba cariocas já definiram os seus enredos para o Carnaval 2027 e a literatura vai, mais uma vez, cruzar a Sapucaí. Personagens, histórias e ideias que só existem em livros serão transformados em samba no pé, fantasias e alegorias pelas comunidades. Na Unidos da Tijuca, o enredo será a história mirabolante de A cabeça do santo, da escritora cearense Socorro Acioli. A Unidos de Vila Isabel também vai partir de um romance, Torto arado, fenômeno editorial de Itamar Vieira Jr., baiano radicado no Rio de Janeiro. Já a Beija-Flor de Nilópolis voltará quase três décadas depois ao universo da escritora e pajé marajoara Zeneida Lima, aos 92 anos, enquanto a União de Maricá, estreante no Grupo Especial, escolheu o legado do antropólogo, educador e escritor Darcy Ribeiro (1922-1997) para brigar pelo título de campeã. (Disponível em: https://www.publishnews.com.br/materias/2026/08/18/literatura-brasileir a-inspira-enredos-do-carnaval-2027. Acesso em 20 ago. 2026. Adaptado.) .",
+   "enunciado": "No texto, a expressão \"mais uma vez\" tem importante função: modificar o verbo \"cruzar\", ou seja, ela é um:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Adjunto adnominal."
+    },
+    {
+     "letra": "B",
+     "texto": "Adjunto adverbial."
+    },
+    {
+     "letra": "C",
+     "texto": "Sujeito."
+    },
+    {
+     "letra": "D",
+     "texto": "Complemento verbal."
+    },
+    {
+     "letra": "E",
+     "texto": "Aposto."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 2,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ],
+   "figuras": [
+    "figuras/furb/furb-furb-549-auxiliar-em-assuntos-de-radio-audio-e-video-ntos-de-radio-audio-e-video-1-ma-q02.png",
+    "figuras/furb/furb-furb-549-auxiliar-em-assuntos-de-radio-audio-e-video-ntos-de-radio-audio-e-video-1-ma-q02-2.png"
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "958af47cb30b3083f22f7c8ea4b39b6feecee567ec7d8599faab3b7746aaa1ab",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 3 a 4. Socorro Acioli na Tijuca e Itamar Vieira na Vila Isabel Após homenagear Carolina Maria de Jesus (1914-1977) no Carnaval 2026, a Unidos da Tijuca continua de olho na estante. Desta vez, porém, criará as suas fantasias inspirada no romance A cabeça do santo (Companhia das Letras), publicado em 2014 e um dos romances brasileiros de maior circulação dos últimos anos. No livro de Socorro Acioli, Samuel chega à pequena cidade cearense de Candeia depois de uma longa viagem para cumprir uma promessa feita à mãe. Sem ter onde ficar, encontra abrigo dentro da cabeça oca e abandonada de uma enorme estátua de Santo Antônio. É ali que descobre uma capacidade insólita: consegue ouvir as preces que mulheres apaixonadas dirigem ao santo casamenteiro. A história nasceu a partir de uma imagem real, a cabeça de uma gigantesca estátua de Santo Antônio que até hoje permanece separada do corpo em Caridade, no sertão do Ceará. A própria Socorro visitou recentemente o barracão da escola na Cidade do Samba para conhecer alegorias, figurinos e protótipos do desfile, traduzido pelo carnavalesco Lucas Milato. E se a Tijuca vai ao Ceará, a Unidos de Vila Isabel seguirá rumo à Chapada Diamantina, na Bahia. A escola escolheu para o próximo Carnaval o enredo Torto arado − Sobre a terra há de viver sempre o mais forte, baseado no best-seller de Itamar Vieira Jr., publicado pela Todavia em 2019. O livro acompanha as irmãs Bibiana e Belonísia, filhas de trabalhadores de uma fazenda no sertão baiano, a partir de um acidente ocorrido ainda na infância. Ao contar a trajetória das duas e da comunidade de Água Negra, Itamar constrói uma narrativa inebriante sobre terra, ancestralidade, trabalho e desigualdade, na qual se destaca a presença do Jarê, religião de matriz africana tradicional da região. É justamente essa dimensão que ganhará protagonismo no Carnaval, desenvolvido pelos carnavalescos Gabriel Haddad e Leonardo Bora, com pesquisa de Vinicius Natal, o enredo vai abordar a luta quilombola sob a perspectiva encantada do Jarê, ainda inédito como tema central de um desfile na Marquês de Sapucaí. Vencedor dos prêmios LeYa, Jabuti e Oceanos, Torto arado tornou-se um fenômeno raro na ficção brasileira contemporânea e ultrapassou a marca de 1 milhão de exemplares vendidos. O romance abriu a chamada Trilogia da Terra, completada por Salvar o fogo (2023) e Coração sem medo (2025). (Disponível em: https://www.publishnews.com.br/materias/2026/08/18/literatura-brasileir a-inspira-enredos-do-carnaval-2027. Acesso em 20 ago. 2026. Adaptado.) .",
+   "enunciado": "A respeito do segundo parágrafo do texto, seu objetivo principal é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Resumir o enredo do romance A cabeça do santo, o qual será a inspiração da Unidos da Tijuca, no Carnaval do próximo ano."
+    },
+    {
+     "letra": "B",
+     "texto": "Narrar detalhadamente a história vivida por Samuel no romance, desde sua chegada em Caridade, no Ceará."
+    },
+    {
+     "letra": "C",
+     "texto": "Explicar o samba-enredo da escola de samba Unidos da Tijuca."
+    },
+    {
+     "letra": "D",
+     "texto": "Descrever o personagem Samuel, dando ao leitor elementos para compreender como ele é."
+    },
+    {
+     "letra": "E",
+     "texto": "Argumentar em defesa da decisão da Unidos da Tijuca em se inspirar no romance A cabeça do santo."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 4,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "2ddf59917bdb02d57ad1eeb122ec8e368d89d22b434cb7be2ad14ff55f790c7d",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao operar uma mesa de som, o técnico precisa reconhecer a função de cada controle na entrada do canal, já que um ajuste incorreto pode comprometer a captação do sinal. Valiante Filho (2004, p. 9) descreve o Ganho (gain), o botão PAD e o Phantom Power como controles presentes na entrada de cada canal da mesa. (Valiante Filho, Filippo. Apostila básica de áudio. 6. ed. Taboão da Serra, 2004.) A esse respeito, associe a segunda coluna à primeira, relacionando os controles a suas respectivas funções: Primeira coluna: controle 1.Ganho (gain) 2.Botão PAD 3.Phantom Power Segunda coluna: função (__)Fornece tensão contínua para alimentar microfones a condensador. (__)Atenua o sinal de entrada quando este é um sinal de linha, evitando a saturação do canal. (__)Atua na entrada do canal, atenuando ou reforçando o sinal antes do processamento. Assinale a alternativa que apresenta a associação correta entre as colunas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 − 2 − 1."
+    },
+    {
+     "letra": "B",
+     "texto": "1 − 3 − 2."
+    },
+    {
+     "letra": "C",
+     "texto": "2 − 1 − 3."
+    },
+    {
+     "letra": "D",
+     "texto": "2 − 3 − 1."
+    },
+    {
+     "letra": "E",
+     "texto": "1 − 2 − 3."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 6,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "1db99421cbcf9c7ecaf08ad40fbf29d74d723f45373be5570ebcf82c04ed9c11",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao realizar a equalização de um sistema de som, o técnico deve compreender as características das ondas sonoras para identificar e ajustar adequadamente as\n\ndiferentes faixas de frequência. Valiante Filho (2004, p.\n6) afirma que \"a altura do som é ligada a sua frequência\". (Valiante Filho, Filippo. Apostila básica de áudio. 6. ed. Taboão da Serra, 2004.) A respeito da frequência sonora e de sua relação com a altura do som, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sons graves e agudos diferenciam-se apenas pela intensidade sonora, independentemente da frequência."
+    },
+    {
+     "letra": "B",
+     "texto": "Sons de alta frequência são percebidos como sons graves, sendo a frequência medida em decibel (dB)."
+    },
+    {
+     "letra": "C",
+     "texto": "A frequência sonora é medida em watt (W), unidade utilizada para determinar a altura do som."
+    },
+    {
+     "letra": "D",
+     "texto": "Sons de alta frequência são percebidos como sons agudos, sendo a frequência medida em hertz (Hz)."
+    },
+    {
+     "letra": "E",
+     "texto": "Sons graves apresentam frequência superior à dos sons agudos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "63e71c5e085cb0b2203714371eb37cc27242186014be1a6ef6ef317b454e015c",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A produção audiovisual envolve decisões técnicas e expressivas que interferem na construção da imagem e na organização da narrativa. Cruz (2007), ao discutir os elementos da linguagem audiovisual, destaca que a linguagem cinematográfica é constituída por códigos e procedimentos específicos, entre eles recursos relacionados à câmera e à montagem. (Cruz, Dulce Márcia. A produção audiovisual na virtualização do ensino superior: subsídios para a formação docente. ETD − Educação Temática Digital, v. 8, n. 2, p. 23-44, jun. 2007.) A respeito dos elementos da linguagem audiovisual apresentados pela autora, analise as afirmativas a seguir:\nI. Os enquadramentos, os tipos de planos, os ângulos de filmagem e os movimentos de câmera estão entre os fatores que condicionam a expressividade da imagem.\nII. A decupagem envolve a escolha dos fragmentos da realidade que serão criados pela câmera, podendo eliminar tempos considerados fracos ou inúteis para a ação.\nIII. A montagem consiste exclusivamente em estabelecer a continuidade cronológica das imagens, não interferindo na organização e na compreensão da narrativa. Está correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 8,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "c09c33d70826ac235f6c8ac94074bae81c5db14b29d20d4fff4daf7db15432ff",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a gravação de uma entrevista institucional, o técnico percebe que o volume da voz do entrevistado apresenta variações quando ele movimenta a cabeça. A captação está sendo realizada com um microfone de lapela preso à roupa. De acordo com Carvalhaes (2020), o posicionamento do microfone é um dos aspectos que devem ser considerados para obter uma captação adequada. (Carvalhaes, Thiago. Pequeno manual audiovisual para professores. São Paulo: Cozinha de Filmes, 2020.). Considerando a situação apresentada, assinale a alternativa que indica o procedimento técnico mais adequado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Posicionar o microfone distante da boca e preferencialmente em uma das laterais da roupa, evitando que a proximidade da fonte sonora interfira no volume captado."
+    },
+    {
+     "letra": "B",
+     "texto": "Posicionar o microfone próximo à boca e preferencialmente centralizado na roupa, reduzindo variações de volume provocadas pelos movimentos da cabeça."
+    },
+    {
+     "letra": "C",
+     "texto": "Posicionar o microfone próximo à boca e preferencialmente em uma das laterais da roupa, direcionando sua captação para os movimentos da cabeça."
+    },
+    {
+     "letra": "D",
+     "texto": "Posicionar o microfone próximo à boca, independentemente de sua posição na roupa, pois a movimentação da cabeça não interfere nas variações de volume da captação."
+    },
+    {
+     "letra": "E",
+     "texto": "Posicionar o microfone distante da boca e preferencialmente centralizado na roupa, ampliando a captação do ambiente e equilibrando as variações da voz."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 9,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "7910d2db4cc3273796e441e2e131ec18c4884efcbd3e5c3c8a7987f230b8aa85",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao realizar uma gravação, o operador de câmera deve observar as condições de iluminação do ambiente e realizar os ajustes necessários para que as cores sejam registradas adequadamente. Carvalhaes (2020) recomenda, quando o equipamento permitir, a realização de uma regulagem manual de acordo com o tipo de luz utilizado. (Carvalhaes, Thiago. Pequeno manual audiovisual para professores. São Paulo: Cozinha de Filmes, 2020.) A respeito da temperatura de cor das fontes de iluminação e de sua regulagem na câmera, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A luz incandescente apresenta temperatura de cor em torno de 3.200 K, enquanto a luz fluorescente situa-se em torno de 4.200 K e a luz do dia em torno de 5.200 K."
+    },
+    {
+     "letra": "B",
+     "texto": "A luz incandescente apresenta temperatura de cor em torno de 5.200 K, enquanto a luz fluorescente situa-se em torno de 3.200 K e a luz do dia em torno de 4.200 K."
+    },
+    {
+     "letra": "C",
+     "texto": "A luz incandescente apresenta temperatura de cor em torno de 5.200 K, enquanto a luz fluorescente situa-se em torno de 4.200 K e a luz do dia em torno de 3.200 K."
+    },
+    {
+     "letra": "D",
+     "texto": "A luz incandescente apresenta temperatura de cor em torno de 4.200 K, enquanto a luz fluorescente situa-se em torno de 3.200 K e a luz do dia em torno de 5.200 K."
+    },
+    {
+     "letra": "E",
+     "texto": "A luz incandescente apresenta temperatura de cor em torno de 4.200 K, enquanto a luz fluorescente situa-se em torno de 5.200 K e a luz do dia em torno de 3.200 K."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "b8f5ca7e65c4f0dd6380abcbd40ec89e6978eefafb654e49b1c8b8692761596e",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na produção audiovisual, a duração de um vídeo deve ser planejada de acordo com os objetivos da comunicação e as características do público. No contexto da produção de materiais audiovisuais educacionais, por exemplo, a literatura apresenta recomendações sobre o tempo de duração que favorece a atenção e o processo de aprendizagem. Segundo Lopes, Pereira e Marques (2019, p. 3), \"videoaulas curtas e contextualizadas são atrativas na medida em que podem chamar a atenção do aluno pelos sons e imagens. Ambos, sem dúvida, auxiliam o processo de ensino-aprendizagem tanto de 'trabalhadores que estudam' quanto de 'estudantes que trabalham'\". (Lopes; Pereira e Marques. Gestão da Produção de Recursos Educacionais em Áudio e Vídeo: A Experiência do Laboratório de Educomunicação da Universidade Franciscana/RS. EaD em Foco, v. 9, n. 1, 2019.) Ao relatarem a experiência do Laboratório de Educomunicação da Universidade Franciscana, os autores informam que se recomenda aos docentes que as videoaulas não ultrapassem cinco minutos de duração. Essa orientação é corroborada por Bahia e Silva (2017, p. 4), segundo os quais a \"atenção do aluno perdura de modo satisfatório para a aprendizagem no tempo médio de 3 a 5 minutos, podendo, conforme a didática, estender-se até 8 minutos\". Para conteúdos em áudio, como debates e entrevistas, admite-se uma duração maior, não sendo recomendado ultrapassar vinte minutos. (Bahia e Silva. Modelo de produção de vídeo didático para EaD. Revista Novas Tecnologias na Educação, v. 15, n. 1, p. 1-10, 2017.) Considere as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)Recomenda-se que as videoaulas não ultrapassem cinco minutos de duração, podendo esse tempo estender-se até oito minutos, conforme a didática empregada. (__)Conteúdos em áudio, como debates e entrevistas, admitem duração maior do que a recomendada para videoaulas, mas não devem exceder vinte minutos. (__)A atenção do aluno, em materiais audiovisuais educacionais, perdura de modo satisfatório, em média, entre três e cinco minutos. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V − F − V."
+    },
+    {
+     "letra": "B",
+     "texto": "V − V − F."
+    },
+    {
+     "letra": "C",
+     "texto": "V − V − V."
+    },
+    {
+     "letra": "D",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "E",
+     "texto": "F − V − V."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 11,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "96311f197186d9fa84b9f3db9d599a9e43c3c75e49bd267b07f47cbebdb61643",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na produção audiovisual, o roteiro é uma das principais ferramentas de planejamento, pois organiza a estrutura da narrativa e orienta as etapas que envolvem a realização de um produto audiovisual, desde a pré-produção até a gravação. Trata-se da forma escrita de qualquer projeto audiovisual. Considerando essa definição, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O roteiro limita-se ao registro dos diálogos, dispensando a descrição de ações, ambientes e demais orientações para a produção."
+    },
+    {
+     "letra": "B",
+     "texto": "O roteiro é elaborado apenas após a conclusão das gravações, com a finalidade de registrar o material produzido."
+    },
+    {
+     "letra": "C",
+     "texto": "O roteiro é utilizado exclusivamente em produções cinematográficas de ficção, sendo dispensável para produções institucionais e plataformas digitais."
+    },
+    {
+     "letra": "D",
+     "texto": "O roteiro substitui todas as decisões da equipe técnica durante a produção, tornando desnecessários ajustes ao longo das gravações."
+    },
+    {
+     "letra": "E",
+     "texto": "O roteiro é o documento que organiza e orienta o desenvolvimento de uma produção audiovisual, servindo de base para sua realização."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 12,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "11d4b80b614bff2771a0daac4e851ada42a7322ae64de7127428daebc4ca5495",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O som está presente em praticamente todas as atividades humanas, e conhecer suas características é essencial para quem opera equipamentos de áudio no dia a dia. Uma dessas características, a altura, costuma gerar confusão com outros conceitos como intensidade e timbre. A respeito disso, Valiante Filho (2004, p. 6) esclarece que \"a altura do som é ligada à sua frequência\". (Valiante Filho, Filippo. Apostila básica de áudio. 6. ed. Taboão da Serra, 2004.) A respeito das características do som, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A altura do som está relacionada à frequência, sendo os sons graves e agudos diferenciados pela intensidade com que as vibrações são produzidas."
+    },
+    {
+     "letra": "B",
+     "texto": "A altura do som está diretamente relacionada à frequência, sendo os sons graves aqueles de frequência mais alta e os agudos os de frequência mais baixa."
+    },
+    {
+     "letra": "C",
+     "texto": "A altura do som está relacionada à frequência, sendo os sons de frequências próximas percebidos com a mesma altura, independentemente da diferença existente entre elas."
+    },
+    {
+     "letra": "D",
+     "texto": "A altura do som está diretamente relacionada à frequência, sendo os sons graves aqueles de frequência mais baixa e os agudos os de frequência mais alta."
+    },
+    {
+     "letra": "E",
+     "texto": "A altura do som está relacionada à frequência, sendo os sons de menor frequência percebidos como mais agudos e os de maior frequência como mais graves."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 13,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "815ad9defb2c27dbe129ecf9db5124da8c224ec30f7702465b68ca8fa4acc882",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um professor grava uma aula utilizando um software que captura, ao mesmo tempo, a tela do computador e o áudio de sua narração, sem contar com equipe técnica ou equipamentos profissionais de produção audiovisual. Essa técnica de produção é denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Videoconferência gravada."
+    },
+    {
+     "letra": "B",
+     "texto": "Vídeo com captação externa (on location)."
+    },
+    {
+     "letra": "C",
+     "texto": "Screencast."
+    },
+    {
+     "letra": "D",
+     "texto": "Produção em estúdio."
+    },
+    {
+     "letra": "E",
+     "texto": "Videocast com edição multicâmera."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 14,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "0dca79d9abd6633430e7a0f76515cdc73b1550e083bc122db1bd1a4f05c52364",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A instalação de um sistema de sonorização exige cuidados que vão além da simples conexão dos equipamentos. A escolha dos cabos e a forma como os sinais são transmitidos influenciam diretamente a qualidade do áudio, reduzindo ruídos e interferências durante a operação. Segundo a Discabos (2026), \"sinais de áudio balanceados devem ser balanceados de ponta a ponta. Por exemplo, um microfone com saída balanceada deve ser ligado a entradas balanceadas do mixer ou mixer amp. Uma fonte balanceada deve ser conectada a um destino com entrada balanceada, através de cabos balanceados. Qualquer outro tipo de ligação significa que o sinal de áudio não está balanceado\". (Discabos. Troubleshooting amplificadores. Disponível em: https://suporte.discabos.com.br/pt-br/faq/troubleshooting-amplificadores . Acesso em: 2 ago. 2026.) Considere as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)Para que um sistema de áudio permaneça balanceado, a conexão deve utilizar equipamentos e cabos balanceados de ponta a ponta. (__)Cabos de áudio balanceados apresentam maior imunidade a interferências eletromagnéticas do que cabos desbalanceados. (__)Conectar um equipamento com saída balanceada a uma entrada desbalanceada mantém o sinal balanceado durante todo o percurso. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "B",
+     "texto": "V − V − F."
+    },
+    {
+     "letra": "C",
+     "texto": "F − V − V."
+    },
+    {
+     "letra": "D",
+     "texto": "V − F − V."
+    },
+    {
+     "letra": "E",
+     "texto": "V − F − F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 15,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "514fb306041dc3d9afbc269bae02c157e1a457cda69280e5db6775b03d647cd1",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "\"O YouTube é uma das plataformas de podcasts mais populares, com um público global que descobre milhares de milhões de vídeos por dia. O YouTube ajuda os criadores de podcasts a expandir o seu alcance, desenvolver a sua comunidade e explorar novas oportunidades de rentabilização\" (YouTube, 2026). Uma instituição pretende produzir uma série de entrevistas com especialistas para divulgação em diferentes plataformas digitais. O objetivo é disponibilizar o conteúdo tanto em formato de vídeo para o YouTube quanto em formato de áudio para serviços de podcast, permitindo que o público escolha a forma de consumo mais adequada. De acordo com as orientações do YouTube para podcasts, esse tipo de conteúdo pode ser disponibilizado em formato de vídeo ou adaptado para distribuição em áudio, ampliando o alcance da produção. Considerando esse contexto, assinale a alternativa que apresenta a decisão mais adequada para a produção do conteúdo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Produzir apenas o áudio, pois entrevistas não podem ser disponibilizadas em formato de vídeo."
+    },
+    {
+     "letra": "B",
+     "texto": "Produzir o conteúdo exclusivamente para transmissão ao vivo, impossibilitando sua publicação posterior em outras plataformas."
+    },
+    {
+     "letra": "C",
+     "texto": "Produzir apenas o vídeo, pois plataformas de podcast aceitam exclusivamente arquivos audiovisuais."
+    },
+    {
+     "letra": "D",
+     "texto": "Produzir versões diferentes da entrevista para cada plataforma, pois o mesmo conteúdo não pode ser distribuído em formatos distintos."
+    },
+    {
+     "letra": "E",
+     "texto": "Produzir a entrevista com captação simultânea de áudio e vídeo, possibilitando a distribuição do mesmo conteúdo em diferentes formatos e plataformas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 16,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "682282fd370aefe318c7282f67e72423f5fa32ec945945112a37edd7842703f5",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao concluir a edição de um vídeo, o profissional responsável pela pós-produção deve definir corretamente o codec e os parâmetros de exportação do arquivo, considerando a plataforma de publicação e a\n\nvelocidade da conexão disponível para o envio do material. Sobre esse processo, leia o trecho a seguir: Segundo Carvalhaes (2020, p. 44-45), a \"maioria dos programas de edição hoje em dia oferecem automaticamente opções de configurações para empacotar o vídeo que já são perfeitas para subir para o Youtube, ou para outros usos (Twitter, Vimeo etc). De maneira geral, são opções listadas dentro de codecs (codificador, ou o formato em que o vídeo será empacotado) chamados H264, MP4 ou Quicktime. Os programas costumam também indicar qual vai ser o tamanho aproximado do vídeo final. Caso você precise de um vídeo de tamanho menor, se a sua internet for muito lenta por exemplo, recomendamos reduzir até cerca de 5mbps (ou 5000kbps, o que é a mesma coisa), que é a taxa de informação em que o vídeo vai ser empacotado (o padrão é cerca de 16mbps). Você pode reduzir ainda mais, até um limite de uns 3mpbs\". (Carvalhes,Thiago. Jogo rápido; Dicas iniciais; Som; Iluminação; Posicionamento de câmera e enquadramento; Edição; Referências. In: Pequeno manual audiovisual para professores. São Paulo: CozinhaLab, 2020.) Considerando as orientações apresentadas pelo autor e sua aplicação no processo de exportação de vídeos, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A escolha de uma configuração automática de exportação dispensa a avaliação do tamanho final do arquivo, pois os parâmetros definidos pelo programa permanecem adequados independentemente das condições de envio."
+    },
+    {
+     "letra": "B",
+     "texto": "As configurações automáticas destinadas a diferentes plataformas devem ser utilizadas sem alterações, pois modificações na taxa de informação tornam o arquivo incompatível com o serviço para o qual foi exportado."
+    },
+    {
+     "letra": "C",
+     "texto": "A velocidade da conexão utilizada para o envio determina o formato de exportação do vídeo, razão pela qual conexões mais lentas exigem a substituição do codec originalmente selecionado."
+    },
+    {
+     "letra": "D",
+     "texto": "A redução da taxa de informação pode ser utilizada para diminuir o tamanho do arquivo quando houver limitações de conexão, devendo o profissional considerar a relação entre o bitrate adotado e a qualidade necessária para o material."
+    },
+    {
+     "letra": "E",
+     "texto": "A redução do tamanho do arquivo deve ser realizada prioritariamente pela alteração da plataforma de destino, uma vez que o bitrate é definido pelo codec e não pode ser ajustado durante a exportação."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "446aa876005d6c54989ea6af421d44ee8c561c3c5f560db712fef6a240fef1d6",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na montagem e operação de um sistema de sonorização, a escolha dos microfones deve considerar as características técnicas dos equipamentos e sua adequação às diferentes situações de captação. Valiante Filho (2004, p. 9) destaca que os microfones estão entre os componentes que mais influenciam o resultado final de um sistema de áudio e, por isso, devem ser apropriados para cada aplicação. (Valiante Filho, Filippo. Apostila básica de áudio. 6. ed. Taboão da Serra, 2004.) A respeito das características dos microfones dinâmicos e dos microfones condensadores, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os microfones dinâmicos dispensam alimentação elétrica e apresentam maior resposta às frequências altas, enquanto os microfones a condensador necessitam de alimentação."
+    },
+    {
+     "letra": "B",
+     "texto": "Os microfones a condensador geralmente necessitam de alimentação elétrica, mas apresentam resposta mais limitada às frequências altas quando comparados aos microfones dinâmicos."
+    },
+    {
+     "letra": "C",
+     "texto": "Os microfones dinâmicos dispensam alimentação elétrica, enquanto os microfones a condensador geralmente necessitam de alimentação e respondem a frequências mais altas."
+    },
+    {
+     "letra": "D",
+     "texto": "Os microfones dinâmicos necessitam de alimentação elétrica e apresentam maior resposta às frequências altas, enquanto os microfones a condensador dispensam alimentação."
+    },
+    {
+     "letra": "E",
+     "texto": "Os microfones dinâmicos e os microfones a condensador apresentam as mesmas características quanto à alimentação elétrica e à resposta em frequência, diferenciando-se pela aplicação."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 18,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "985c86d974c0c6bad2b9cff31d26a02372478a9be835a6bf5d357aeef42900ad",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O manual de uma unidade pública estabelece que um atendimento somente pode ser registrado como concluído depois da emissão da resposta e da ciência do usuário. No fechamento mensal, parte dos processos possui parecer pronto, mas os usuários ainda não foram comunicados. Para elevar o indicador de desempenho, a chefia determina que esses processos sejam registrados como concluídos, afirmando que a comunicação ocorrerá no dia seguinte. Assinale a alternativa que indica a conduta correta a ser adotada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Excluir temporariamente os processos do cálculo do indicador, mantendo-os no sistema, e reinseri-los no mês seguinte depois da ciência dos usuários."
+    },
+    {
+     "letra": "B",
+     "texto": "Reclassificar os processos como concluídos, pois a etapa técnica terminou, corrigindo os registros somente se a comunicação aos usuários não ocorrer no dia seguinte."
+    },
+    {
+     "letra": "C",
+     "texto": "Manter os processos como pendentes, fundamentar o critério, registrar formalmente a divergência e encaminhar a situação aos canais competentes, preservando a exatidão do relatório."
+    },
+    {
+     "letra": "D",
+     "texto": "Registrar os processos como concluídos e anotar no campo de observações do sistema que a comunicação aos usuários permanecia pendente na data do fechamento mensal."
+    },
+    {
+     "letra": "E",
+     "texto": "Cumprir a ordem no sistema oficial, conservar uma relação paralela dos casos e comunicar a situação à Comissão de Ética após o fechamento mensal."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 19,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "742fef200e66b1e215c0fa1f6e7defcd109aadb6621dc29e3125022200595810",
+   "cargos": [
+    "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em uma unidade pública, a implantação de um novo fluxo de trabalho aumentou o retrabalho. Servidores mais experientes passaram a compartilhar orientações apenas em um grupo informal de mensagens. Uma servidora recém-chegada recebe correções irônicas no chat da equipe e outro colega refaz seus documentos sem explicar os erros, para evitar atrasos. A chefia atribuía o problema apenas à falta de domínio técnico da servidora, mas, diante do aumento dos erros e das reclamações, decide rever a condução do caso com a equipe. Considerando as relações humanas no serviço público, a medida mais adequada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mapear com a equipe as falhas do fluxo, definir orientação comum e apoio entre pares, dar retorno reservado sobre os comportamentos desrespeitosos e acompanhar qualidade e colaboração."
+    },
+    {
+     "letra": "B",
+     "texto": "Padronizar o novo fluxo em manual escrito, distribuí-lo a todos, condicionar as dúvidas a registro formal no sistema e avaliar o resultado pela queda dos índices de retrabalho."
+    },
+    {
+     "letra": "C",
+     "texto": "Manter o grupo experiente como referência, concentrar nele as dúvidas da equipe, transferir a servidora recém-chegada para tarefas mais simples e avaliar o clima depois da redução do retrabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "Expor na reunião de equipe os autores das ironias, exigir retratação pública, proibir os grupos informais de mensagens e vincular novas ocorrências à avaliação individual de desempenho."
+    },
+    {
+     "letra": "E",
+     "texto": "Separar os servidores envolvidos, determinar que a comunicação ocorra apenas por escrito, manter o colega como revisor permanente e tratar a interação somente diante de reclamação formal."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6754-AUXILIAR-EM-ASSUNTOS-DE-RADIO-AUDIO-E-VIDEO-1-MATRIZ.pdf",
+     "numero": 20,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "AUXILIAR EM ASSUNTOS DE RADIO AUDIO E VIDEO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "c989a4dd85e3480be45b7f89a2b0644eb7cc487acb225ea478deba8bbdbea6c9",
+   "cargos": [
+    "ENFERMEIRO (furb-549)",
+    "TERAPEUTA OCUPACIONAL (furb-548)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 5. Em novembro de 2020, Ailton Krenak concedeu entrevista ao Jornal da Universidade, da Universidade Federal do Rio Grande do Sul. As questões a seguir têm como referência trechos dessa entrevista, os quais dialogam entre si. [...] A trajetória de Ailton Krenak foi sempre ecoante e fundamental na luta histórica dos povos indígenas e pela preservação da Terra. Fez barulho quando, em 1987, discursou na Assembleia Nacional Constituinte durante a elaboração da Constituição Brasileira de 1988. Durante o discurso, posicionou-se na tribuna, em frente àqueles que ameaçavam os direitos aos territórios geográficos e culturais das tradições indígenas. Pintou o rosto com a tinta preta do jenipapo como um gesto de protesto contra os retrocessos e ataques aos seus diretos e de seus parentes. Passados tantos anos, sua voz segue sendo urgente e ecoante. [...] Ailton Krenak nasceu na região do Vale do Rio Doce, onde fica localizada a Terra Indígena Krenak e onde, há exatos cinco anos, rompeu-se uma barragem de rejeitos de mineração denominada Fundão, controlada pela Samarco Mineração. O crime deixou o rio Doce \"anulado\", segundo Ailton. O rio que, para ele, é um avô, morreu. Foi morto por mais uma ação humana e corporativa de destruição. Hoje Ailton Krenak continua a viver na Terra próxima de onde a barragem foi rompida. [...] (https://www.ufrgs.br/jornal/ailton-krenak-a-terra-pode-nos-deixar-para-t ras-e-seguir-o-seu-caminho/. Acesso em: 20 ago. 2026. Adaptado.) .",
+   "enunciado": "Também na entrevista ao Jornal da Universidade, Ailton Krenak afirmou: A Terra seguir seu caminho é uma possibilidade de desafiar a centralidade que o ser humano se pretende. Faz com que essa centralidade seja posta em questão. [...] Então, se o pensamento dos seres humanos acerca da vida aqui no planeta ficou tão atomizado ao ponto de nós ameaçarmos as outras existências, a Terra pode nos deixar para trás e seguir o seu caminho. A palavra \"atomizado\", no excerto, tem origem na palavra \"átomo\", sendo particípio do verbo \"atomizar\". Tendo isso em consideração e mobilizando seus conhecimentos prévios, analise as sentenças a seguir: I.No pensamento de Krenak, o ser humano fragmentou tanto sua concepção de vida no planeta que se esqueceu ou destruiu a ideia de todo. II.Nesse contexto, é possível substituir \"atomizado\" por \"aperfeiçoado\", mantendo a coesão e o sentido construído por Krenak, afinal, o pensamento dos seres humanos acerca da vida no planeta tem sido aperfeiçoado, ainda que seja em um aspecto negativo para a existência dessa vida. III.Ao \"atomizar\" o pensamento que os seres humanos têm a respeito da vida no planeta, nós reduzimos algo complexo e diverso a uma dimensão mínima, o que faz com que desconsideremos outras formas de existência e nos vejamos como o centro dessa vida. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "II e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/548/anexos/6b413dd9-f32c-4229-9ad0-08c0763bd694.zip#6708-TERAPEUTA-OCUPACIONAL-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "TERAPEUTA OCUPACIONAL",
+     "certame": "furb-548"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "9d280ee7c2a2891894f18b26e7657656386bb0a988060a92702da53279300cbf",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 5. Em novembro de 2020, Ailton Krenak concedeu entrevista ao Jornal da Universidade, da Universidade Federal do Rio Grande do Sul. As questões a seguir têm como referência trechos dessa entrevista, os quais dialogam entre si. [...] A trajetória de Ailton Krenak foi sempre ecoante e fundamental na luta histórica dos povos indígenas e pela preservação da Terra. Fez barulho quando, em 1987, discursou na Assembleia Nacional Constituinte durante a elaboração da Constituição Brasileira de 1988. Durante o discurso, posicionou-se na tribuna, em frente àqueles que ameaçavam os direitos aos territórios geográficos e culturais das tradições indígenas. Pintou o rosto com a tinta preta do jenipapo como um gesto de protesto contra os retrocessos e ataques aos seus diretos e de seus parentes. Passados tantos anos, sua voz segue sendo urgente e ecoante. [...] Ailton Krenak nasceu na região do Vale do Rio Doce, onde fica localizada a Terra Indígena Krenak e onde, há exatos cinco anos, rompeu-se uma barragem de rejeitos de mineração denominada Fundão, controlada pela Samarco Mineração. O crime deixou o rio Doce \"anulado\", segundo Ailton. O rio que, para ele, é um avô, morreu. Foi morto por mais uma ação humana e corporativa de destruição. Hoje Ailton Krenak continua a viver na Terra próxima de onde a barragem foi rompida. [...] (https://www.ufrgs.br/jornal/ailton-krenak-a-terra-pode-nos-deixar-para-t ras-e-seguir-o-seu-caminho/. Acesso em: 20 ago. 2026. Adaptado.) .",
+   "enunciado": "Leia a resposta de Ailton Krenak à pergunta a seguir, feita durante entrevista ao Jornal da Universidade: Todas essas atividades predatórias me lembram a imagem que falas sobre o progresso. O progresso como uma flecha. Poderia falar sobre isso? Krenak: Esse grande ecossistema da nossa Mãe Terra não tem externalidade. Por isso eu citei o caso da mineração. Claro, têm muitas atividades que são consideradas importantes. A agricultura, por exemplo. Esta que começou nosso divórcio com a Terra, quando os humanos achavam que poderiam dominar tudo. Mas depois tem um outro período que chamamos de modernidade, que ajustou os termos desse divórcio, estabelecendo uma lógica, uma racionalidade que sugere que o tempo é uma prospecção, é uma flecha. E nós, os humanos, vamos tomar essa flecha como uma medida de sucesso, de realização, de empreendimento, onde a vida passa a ser calculada e pode ser capturada pelo enunciado de que \"tempo é dinheiro\". [...] Um contingente muito numeroso disso que chamamos de população do planeta, 7 bilhões e tanto de pessoas, vive rotinas alienadas ou alienantes, em que de manhã elas sequer olham onde estão. Não olham se o céu está nublado, se vai chover. Muitas, inclusive, nem olham o céu, porque vivem em condições urbanas e de condicionamento. Entram e saem de caixas. [...] A respeito da concordância verbal, analise as sentenças e registre V, para verdadeiras, e F, para falsas: (__)O verbo \"ter\", em \"têm muitas atividades que são consideradas importantes\", foi usado no mesmo sentido do verbo \"haver\". Nesse caso, ele é impessoal e deveria estar no singular: \"tem muitas atividades que são consideradas importantes\".\n\n(__)O verbo \"viver\", em \"vive rotinas alienadas ou alienantes\", está no singular equivocadamente porque deveria concordar com seu sujeito, \"7 bilhões e tanto de pessoas\". (__)No trecho \"em que de manhã elas sequer olham onde estão. Não olham se o céu está nublado, se vai chover\", o sujeito é \"elas\", que se refere a \"7 bilhões e tanto de pessoas\". Nesse contexto, a concordância de todos os verbos que têm esse sujeito está correta. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V − F − F."
+    },
+    {
+     "letra": "B",
+     "texto": "V − V − V."
+    },
+    {
+     "letra": "C",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "D",
+     "texto": "F − V − F."
+    },
+    {
+     "letra": "E",
+     "texto": "V − F − V."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "2df8a087751cd6358d7d4965542c4536a68e6ae1342baa1f5ec7788a13aab089",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 5. Em novembro de 2020, Ailton Krenak concedeu entrevista ao Jornal da Universidade, da Universidade Federal do Rio Grande do Sul. As questões a seguir têm como referência trechos dessa entrevista, os quais dialogam entre si. [...] A trajetória de Ailton Krenak foi sempre ecoante e fundamental na luta histórica dos povos indígenas e pela preservação da Terra. Fez barulho quando, em 1987, discursou na Assembleia Nacional Constituinte durante a elaboração da Constituição Brasileira de 1988. Durante o discurso, posicionou-se na tribuna, em frente àqueles que ameaçavam os direitos aos territórios geográficos e culturais das tradições indígenas. Pintou o rosto com a tinta preta do jenipapo como um gesto de protesto contra os retrocessos e ataques aos seus diretos e de seus parentes. Passados tantos anos, sua voz segue sendo urgente e ecoante. [...] Ailton Krenak nasceu na região do Vale do Rio Doce, onde fica localizada a Terra Indígena Krenak e onde, há exatos cinco anos, rompeu-se uma barragem de rejeitos de mineração denominada Fundão, controlada pela Samarco Mineração. O crime deixou o rio Doce \"anulado\", segundo Ailton. O rio que, para ele, é um avô, morreu. Foi morto por mais uma ação humana e corporativa de destruição. Hoje Ailton Krenak continua a viver na Terra próxima de onde a barragem foi rompida. [...] (https://www.ufrgs.br/jornal/ailton-krenak-a-terra-pode-nos-deixar-para-t ras-e-seguir-o-seu-caminho/. Acesso em: 20 ago. 2026. Adaptado.) .",
+   "enunciado": "Leia outro excerto da entrevista de Ailton Krenak concedida ao Jornal da Universidade: Que humanidade somos hoje? Somos uma humanidade complexa e diversa. Ela tem aquelas qualidades que nós gostaríamos às vezes que fossem presentes ao nosso redor: a complexidade e a pluralidade. Mas essa humanidade, exatamente por ter uma condição plural, não constitui uma comunidade. Poderia dizer que hoje estamos perplexos porque nós não conseguimos ter uma unidade de propósito e estamos passando por crises sucessivas. Crise ambiental, climática, econômica. É também uma crise de paradigma. Após a leitura atenta do excerto e mobilizando seus conhecimentos prévios, analise as sentenças a seguir e registre V, para verdadeiras, e F, para falsas: (__)Para Krenak, a pluralidade que constitui a humanidade não é condição para que haja uma comunidade/uma unidade entre os elementos que a constituem. (__)Um dos requisitos básicos para que a humanidade seja um todo diverso e coeso é termos o mesmo propósito. Isso nos permite inferir que não termos um propósito comum não apenas nos dispersa, como também desencadeia diversas crises. (__)Ao afirmar que as crises ambiental, climática, econômica são também uma crise de paradigma, Krenak critica os modelos que parte da humanidade decidiu seguir; por exemplo, o modelo econômico. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F − F − V."
+    },
+    {
+     "letra": "B",
+     "texto": "V − V − F."
+    },
+    {
+     "letra": "C",
+     "texto": "F − V − F."
+    },
+    {
+     "letra": "D",
+     "texto": "V − F − F."
+    },
+    {
+     "letra": "E",
+     "texto": "V − V − V."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 3,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "668f02b2ca6f29288e02bb7eb4749eba96978f6d9953272166bc4d62965c34b8",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 5. Em novembro de 2020, Ailton Krenak concedeu entrevista ao Jornal da Universidade, da Universidade Federal do Rio Grande do Sul. As questões a seguir têm como referência trechos dessa entrevista, os quais dialogam entre si. [...] A trajetória de Ailton Krenak foi sempre ecoante e fundamental na luta histórica dos povos indígenas e pela preservação da Terra. Fez barulho quando, em 1987, discursou na Assembleia Nacional Constituinte durante a elaboração da Constituição Brasileira de 1988. Durante o discurso, posicionou-se na tribuna, em frente àqueles que ameaçavam os direitos aos territórios geográficos e culturais das tradições indígenas. Pintou o rosto com a tinta preta do jenipapo como um gesto de protesto contra os retrocessos e ataques aos seus diretos e de seus parentes. Passados tantos anos, sua voz segue sendo urgente e ecoante. [...] Ailton Krenak nasceu na região do Vale do Rio Doce, onde fica localizada a Terra Indígena Krenak e onde, há exatos cinco anos, rompeu-se uma barragem de rejeitos de mineração denominada Fundão, controlada pela Samarco Mineração. O crime deixou o rio Doce \"anulado\", segundo Ailton. O rio que, para ele, é um avô, morreu. Foi morto por mais uma ação humana e corporativa de destruição. Hoje Ailton Krenak continua a viver na Terra próxima de onde a barragem foi rompida. [...] (https://www.ufrgs.br/jornal/ailton-krenak-a-terra-pode-nos-deixar-para-t ras-e-seguir-o-seu-caminho/. Acesso em: 20 ago. 2026. Adaptado.) .",
+   "enunciado": "A vida é um organismo. A Terra é uma materialidade dessa vida. Nosso corpo, assim como o de uma formiga ou de uma borboleta, é a materialidade da vida. No excerto, o trecho sublinhado corresponde a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Predicativo do sujeito."
+    },
+    {
+     "letra": "B",
+     "texto": "Vocativo."
+    },
+    {
+     "letra": "C",
+     "texto": "Sujeito."
+    },
+    {
+     "letra": "D",
+     "texto": "Aposto."
+    },
+    {
+     "letra": "E",
+     "texto": "Adjunto adverbial."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 4,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "b421fa52ddefe4aa29812ad2321190bfb898c998d72a4bb7731fc25f2df30a20",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 5. Em novembro de 2020, Ailton Krenak concedeu entrevista ao Jornal da Universidade, da Universidade Federal do Rio Grande do Sul. As questões a seguir têm como referência trechos dessa entrevista, os quais dialogam entre si. [...] A trajetória de Ailton Krenak foi sempre ecoante e fundamental na luta histórica dos povos indígenas e pela preservação da Terra. Fez barulho quando, em 1987, discursou na Assembleia Nacional Constituinte durante a elaboração da Constituição Brasileira de 1988. Durante o discurso, posicionou-se na tribuna, em frente àqueles que ameaçavam os direitos aos territórios geográficos e culturais das tradições indígenas. Pintou o rosto com a tinta preta do jenipapo como um gesto de protesto contra os retrocessos e ataques aos seus diretos e de seus parentes. Passados tantos anos, sua voz segue sendo urgente e ecoante. [...] Ailton Krenak nasceu na região do Vale do Rio Doce, onde fica localizada a Terra Indígena Krenak e onde, há exatos cinco anos, rompeu-se uma barragem de rejeitos de mineração denominada Fundão, controlada pela Samarco Mineração. O crime deixou o rio Doce \"anulado\", segundo Ailton. O rio que, para ele, é um avô, morreu. Foi morto por mais uma ação humana e corporativa de destruição. Hoje Ailton Krenak continua a viver na Terra próxima de onde a barragem foi rompida. [...] (https://www.ufrgs.br/jornal/ailton-krenak-a-terra-pode-nos-deixar-para-t ras-e-seguir-o-seu-caminho/. Acesso em: 20 ago. 2026. Adaptado.) .",
+   "enunciado": "Leia o excerto: Alguns pensadores têm sugerido que o Homo Sapiens, essa variante que veio dar nessa humanidade que nós constituímos agora, eliminou os outros possíveis Homos, os outros parentes dele. Quer dizer, ele é um exterminador [risos]. Ele é. E bem-sucedido. Aquela ideia horrorosa do cinema de produzir um Exterminador do Futuro é uma metáfora sobre o homem. O ser humano é o exterminador do futuro em certo sentido. No excerto, a palavra \"bem-sucedido\" foi escrita corretamente. Analise as sentenças a seguir: I.A humanidade tem agido como uma sem-noção, não respeitando a pluralidade de existências que vivem na Terra. II.Há muita má-fé quando uma pequena parcela da humanidade decide enriquecer às custas da destruição do planeta. III.Quando olhamos para a humanidade, nota-se muito mal-grado em pensar a existência coletivamente, cuidando de toda a diversidade que compõe a Terra. Uma parcela luta, enquanto outra destrói sob o argumento do progresso. Está correta a grafia da palavra destacada em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 5,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "95490ba43829d6239c65d9b7c912421a4e903076b636ad6eafdf001369406c60",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante a admissão hospitalar, um paciente apresenta pulso radial irregular. Para determinar a frequência cardíaca com maior precisão, o enfermeiro realiza a ausculta do pulso apical durante um minuto. O local anatômico correto para posicionar o estetoscópio é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Processo xifoide."
+    },
+    {
+     "letra": "B",
+     "texto": "Terço médio do esterno."
+    },
+    {
+     "letra": "C",
+     "texto": "Quinto espaço intercostal esquerdo, na linha hemiclavicular."
+    },
+    {
+     "letra": "D",
+     "texto": "Quarto espaço intercostal esquerdo, na linha axilar anterior."
+    },
+    {
+     "letra": "E",
+     "texto": "Segundo espaço intercostal direito, na borda esternal."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "879cfe7cac7983ad1c600b659e93b01a50bb760c74ded3f6d3e7ba14632ee609",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com os princípios relacionados ao tratamento de feridas, analise as afirmações a seguir sobre os métodos de desbridamento autolítico e enzimático: I.O desbridamento autolítico tem como fatores terapêuticos a hidratação do leito da ferida, a fibrinólise e a consequente ação de enzimas endógenas sobre o esfacelo e o tecido desvitalizado. II.Hidrogel, alginato de cálcio e hidrocoloide são coberturas que podem auxiliar no processo de desbridamento autolítico. III.O desbridamento enzimático atua por meio da ação de enzimas que quebram as fibras de colágeno que unem o tecido necrosado ou esfacelado ao leito da ferida. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ],
+   "figuras": [
+    "figuras/furb/furb-furb-549-enfermeiro-555b17b-zip-6755-enfermeiro-1-matriz-pdf-q07.png",
+    "figuras/furb/furb-furb-549-enfermeiro-555b17b-zip-6755-enfermeiro-1-matriz-pdf-q07-2.png",
+    "figuras/furb/furb-furb-549-enfermeiro-555b17b-zip-6755-enfermeiro-1-matriz-pdf-q07-3.png"
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "7c56ca1ca4c2d4f3f3d4f43d0729ce270bbb1c83500789c79047fb63e54d6dcd",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um ambulatório de referência em especialidades médicas pretende avaliar a percepção dos pacientes quanto à qualidade do atendimento prestado durante as consultas realizadas com a participação de estudantes de Medicina. Para isso, será aplicado um questionário estruturado aos pacientes atendidos durante um período determinado. Quanto ao delineamento metodológico, esse estudo caracteriza-se como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Pesquisa-ação de abordagem qualitativa."
+    },
+    {
+     "letra": "B",
+     "texto": "Pesquisa caso-controle."
+    },
+    {
+     "letra": "C",
+     "texto": "Pesquisa descritiva, observacional e transversal."
+    },
+    {
+     "letra": "D",
+     "texto": "Pesquisa longitudinal de coorte."
+    },
+    {
+     "letra": "E",
+     "texto": "Pesquisa experimental."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 10,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "551a27e64db98de6293ecd7df24c84b05c993e6465de53016a18782078b1996e",
+   "cargos": [
+    "ENFERMEIRO (furb-549)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma paciente de 23 anos, com histórico de diabetes mellitus tipo 1, procura o serviço de emergência apresentando poliúria, polidipsia, náuseas, vômitos, dor abdominal, fraqueza intensa e alteração do nível de consciência. Ao exame físico, observa-se desidratação, taquipneia, hálito com odor adocicado e glicemia capilar de 420 mg/dL. Considerando os achados da avaliação clínica realizada pelo enfermeiro, assinale a alternativa que corresponde à principal hipótese diagnóstica e orienta a assistência imediata:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cetoacidose diabética."
+    },
+    {
+     "letra": "B",
+     "texto": "Estado hiperosmolar hiperglicêmico."
+    },
+    {
+     "letra": "C",
+     "texto": "Acidose láctica."
+    },
+    {
+     "letra": "D",
+     "texto": "Estado hiposmolar hiperglicêmico."
+    },
+    {
+     "letra": "E",
+     "texto": "Intoxicação por salicilatos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/549/anexos/d4844359-c8cb-48b9-9b56-31c8f555b17b.zip#6755-ENFERMEIRO-1-MATRIZ.pdf",
+     "numero": 11,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ENFERMEIRO",
+     "certame": "furb-549"
+    }
+   ]
+  }
+ ]
+}

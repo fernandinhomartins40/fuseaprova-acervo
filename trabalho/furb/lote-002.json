@@ -1,0 +1,1895 @@
+{
+ "lote": "lote-002",
+ "provas": {
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31958-COORDENADOR-PEDAGOGICO-1-MATRIZ.pdf": {
+   "cargo": "COORDENADOR PEDAGOGICO",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31959-FONOAUDIOLOGO-1-MATRIZ.pdf": {
+   "cargo": "FONOAUDIOLOGO",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31964-MEDICO-NEUROLOGISTA-1-MATRIZ.pdf": {
+   "cargo": "MEDICO NEUROLOGISTA",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31969-PROFESSOR-6-9-GEOGRAFIA-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR 6 9 GEOGRAFIA",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31971-PROFESSOR-6-9-PORTUGUES-LP-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR 6 9 PORTUGUES LP",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR ESPANHOL 6 9",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf": {
+   "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Itapema"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "bca35fcf72bb963b30b718096a4154de892ee81a43bfd28ff3c96cc87def1876",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de autenticação utiliza códigos formados por seis algarismos distintos escolhidos entre 0, 1, 2, 3, 4, 5, 6 e 7. Por requisitos de segurança, cada código deve conter exatamente três algarismos ímpares, terminar em algarismo par e não pode iniciar por zero. Considerando que códigos com ordens diferentes dos mesmos algarismos são distintos, assinale a alternativa que apresenta a quantidade correta de códigos que atendem simultaneamente às três condições.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5.184 códigos."
+    },
+    {
+     "letra": "B",
+     "texto": "5.472 códigos."
+    },
+    {
+     "letra": "C",
+     "texto": "4.752 códigos."
+    },
+    {
+     "letra": "D",
+     "texto": "4.896 códigos."
+    },
+    {
+     "letra": "E",
+     "texto": "5.040 códigos."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 13,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "7f234a2a170b00a4e66d567ca70f25ceec930c4d9d0955d3b107c72e98d88d61",
+   "cargos": [
+    "PROFESSOR 6 9 PORTUGUES LP (furb-577)",
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de controle adota a regra: \"Se o servidor está autenticado e a solicitação possui assinatura válida, então o acesso é liberado ou o pedido é encaminhado para revisão\". Representando por P a proposição \"o servidor está autenticado\", por Q \"a solicitação possui assinatura válida\", por R \"o acesso é liberado\" e por S \"o pedido é encaminhado para revisão\", a regra pode ser formalizada por (P ^ Q) →(R v S). Em uma auditoria, pretende-se registrar precisamente a negação lógica dessa regra. Assinale a alternativa que apresenta a expressão equivalente à sua negação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(¬P v ¬Q) ^ (R v S)."
+    },
+    {
+     "letra": "B",
+     "texto": "(P v Q) ^ ¬R ^ ¬S."
+    },
+    {
+     "letra": "C",
+     "texto": "(P ^ Q) ^ (R v S)."
+    },
+    {
+     "letra": "D",
+     "texto": "(¬P v ¬Q) v (¬R ^ ¬S)."
+    },
+    {
+     "letra": "E",
+     "texto": "P ^ Q ^ ¬R ^ ¬S."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 14,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31971-PROFESSOR-6-9-PORTUGUES-LP-1-MATRIZ.pdf",
+     "numero": 14,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR 6 9 PORTUGUES LP",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "fafcd60543c7a35c0c8e87608a2177c80d21fea245b728a00b9f300f7a11ab7b",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um reservatório cilíndrico vertical possui raio interno de 2 m e contém líquido até 3 m de altura. No interior do reservatório será totalmente submersa uma peça maciça formada por um cilindro circular reto de raio 0,8 m e altura 1,5 m, unido pela base a um cone circular reto de mesmo raio e altura 1,2 m. O reservatório possui seção transversal constante e não ocorre transbordamento. Adote π = 3,14. Assinale a alternativa que apresenta a altura final do nível do líquido após a submersão completa da peça.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3,608 m."
+    },
+    {
+     "letra": "B",
+     "texto": "3,304 m."
+    },
+    {
+     "letra": "C",
+     "texto": "3,432 m."
+    },
+    {
+     "letra": "D",
+     "texto": "3,064 m."
+    },
+    {
+     "letra": "E",
+     "texto": "3,240 m."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 15,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "2a9825d085f371e63eaa7526f496a186a376b8dc78f86beb1ed6b83e1743c70a",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Câmara Municipal de Itapema é formada por vereadores eleitos pela população. De acordo com a Lei Orgânica do Município, uma das principais funções da Câmara Municipal é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Organizar os atendimentos médicos e administrar os postos de saúde do município."
+    },
+    {
+     "letra": "B",
+     "texto": "Administrar as escolas municipais e organizar as atividades dos professores da rede pública."
+    },
+    {
+     "letra": "C",
+     "texto": "Coordenar as secretarias municipais e definir diretamente suas atividades diárias."
+    },
+    {
+     "letra": "D",
+     "texto": "Executar as obras públicas e realizar a manutenção das ruas do município."
+    },
+    {
+     "letra": "E",
+     "texto": "Elaborar leis municipais e fiscalizar as ações realizadas pela Prefeitura."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 16,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "33620b82cbee36ddd0fe898697718f9b0223695c311a2a3eeab7105d8e2f7681",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Câmara Municipal de Itapema prepara uma galeria de fotos dos primeiros ocupantes de cargos nos Poderes Executivo e Legislativo do município, recém-emancipado em 21 de abril de 1962. A data marca também a constituição da Câmara Municipal. Um servidor do setor de comunicação recebeu legendas preparadas por diferentes pessoas, com base em registros orais e documentos esparsos. Antes de imprimir, ele precisa conferir quem governou Itapema antes da primeira eleição municipal e quem foi o primeiro prefeito eleito. Com base no caso apresentado, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nelson Santos foi o primeiro prefeito eleito, e a Câmara Municipal foi constituída somente depois de sua posse."
+    },
+    {
+     "letra": "B",
+     "texto": "Gregório da Silva Aragão foi o primeiro prefeito eleito e depois presidiu a Câmara Municipal entre 1963 e 1966."
+    },
+    {
+     "letra": "C",
+     "texto": "José Higino Furtado foi o primeiro prefeito eleito de Itapema e também presidiu a primeira legislatura da Câmara Municipal."
+    },
+    {
+     "letra": "D",
+     "texto": "Olegário Bernardes foi o primeiro prefeito eleito, e a primeira legislatura da Câmara Municipal teve início em 1963."
+    },
+    {
+     "letra": "E",
+     "texto": "Armelindo Brancelhe foi o primeiro prefeito eleito, após administrar provisoriamente o município durante o ano de 1962."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "61d0473d7032728244bb91492a9957ff9142c7d10768ec13dbea3f3442cd828b",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No século XVIII, o litoral catarinense ganhou importância estratégica para a Coroa portuguesa. A partir de 1739, Santa Catarina passou a ser o posto português mais avançado da América do Sul. Essa posição despertou o interesse espanhol e levou a disputas entre as duas Coroas ibéricas. A ocupação do território, iniciada com os bandeirantes em 1637, ganhou então um sentido claramente militar e de defesa das fronteiras coloniais. Sobre a ocupação e a defesa do território catarinense no século XVIII, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 ficou sob domínio espanhol até a independência do Brasil, em 1822."
+    },
+    {
+     "letra": "B",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal por força do Tratado de Madri, assinado no mesmo ano."
+    },
+    {
+     "letra": "C",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal por força do Tratado de Santo Ildefonso, assinado no mesmo ano."
+    },
+    {
+     "letra": "D",
+     "texto": "A Capitania foi criada em 1738 para estimular a imigração alemã, e seu primeiro governador foi Hermann Blumenau."
+    },
+    {
+     "letra": "E",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal em 1801, por força do Tratado de Badajoz."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 18,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "5abe884167ddccab66158f1b69ec35a94a880055de077daa06f0d8d9447d0c5b",
+   "cargos": [
+    "COORDENADOR PEDAGOGICO (furb-577)",
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Moradores do bairro Canto da Praia, em Itapema, querem que a Câmara Municipal analise um projeto de lei que institui o Dia Municipal do Pescador Artesanal, em homenagem às famílias que mantêm a tradição da pesca no bairro. A associação de moradores já redigiu o texto e pretende iniciar uma coleta de assinaturas. Antes disso, procura a Câmara para saber se os próprios cidadãos podem apresentar o projeto e qual é o apoio mínimo exigido. De acordo com a Lei Orgânica do Município de Itapema, a resposta correta à associação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os moradores não podem apresentar projetos de lei diretamente à Câmara, pois essa função é exclusiva dos vereadores."
+    },
+    {
+     "letra": "B",
+     "texto": "Os moradores podem apresentar o projeto de lei, mas precisam receber autorização do prefeito antes de iniciar a coleta de assinaturas."
+    },
+    {
+     "letra": "C",
+     "texto": "A associação pode apresentar o projeto de lei sem coletar assinaturas, desde que a proposta seja importante para a comunidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Os moradores podem apresentar o projeto de lei apenas com assinaturas de pessoas do bairro Canto da Praia, sem quantidade mínima exigida."
+    },
+    {
+     "letra": "E",
+     "texto": "Os cidadãos podem apresentar o projeto de lei com assinaturas de pelo menos 5% dos eleitores, distribuídos por, no mínimo, dois bairros."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 19,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31958-COORDENADOR-PEDAGOGICO-1-MATRIZ.pdf",
+     "numero": 16,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "COORDENADOR PEDAGOGICO",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d523e8369e5d1454ad82dbb3c88d8ee4a269f32b58dc38f50d84be6f9cf61d68",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma moradora de Itapema vai a uma farmácia do bairro comprar uma caneta à base de semaglutida, remédio indicado para diabetes tipo 2 e conhecido popularmente como \"caneta emagrecedora\". Ela leva uma receita emitida há cinco meses, em uma via, que sempre apresentava no balcão e recebia de volta depois da compra. A imprensa noticiou que a Agência Nacional de Vigilância Sanitária (Anvisa) mudou as regras de venda desses medicamentos, depois do aumento do uso sem acompanhamento médico. Com base no caso apresentado, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A venda depende de autorização prévia da Vigilância Sanitária do município, que substitui a apresentação da receita."
+    },
+    {
+     "letra": "B",
+     "texto": "A venda pode ser feita com a receita antiga, que o farmacêutico confere e devolve à moradora depois do registro da compra no sistema."
+    },
+    {
+     "letra": "C",
+     "texto": "A venda depende de nova receita, em uma via e com validade de trinta dias, e essa via fica retida na farmácia."
+    },
+    {
+     "letra": "D",
+     "texto": "A venda depende de nova receita, em duas vias e com validade de cento e oitenta dias, que são carimbadas e devolvidas."
+    },
+    {
+     "letra": "E",
+     "texto": "A venda depende de nova receita, em duas vias e dentro da validade de noventa dias, e uma das vias fica retida na farmácia."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 20,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "cfb1179353048639c31af55eb51c3e50fed790b1594e5ef0a7d1dd4309f96624",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma escola desenvolve um projeto sobre as transformações de uma lagoa situada no município. Professores de diferentes componentes curriculares articulam conceitos e métodos para investigar conjuntamente o problema, preservando as contribuições específicas de cada área. No planejamento, a equipe\n\ntambém incorpora conhecimentos e experiências de moradores e pescadores, considerando que essas perspectivas podem ampliar a compreensão das mudanças observadas. Sobre interdisciplinaridade e transdisciplinaridade, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A presença de diferentes componentes curriculares caracteriza interdisciplinaridade independentemente da articulação entre seus conhecimentos, enquanto a transdisciplinaridade corresponde à criação de uma disciplina responsável por integrar as demais."
+    },
+    {
+     "letra": "B",
+     "texto": "A transferência de conceitos ou métodos entre diferentes componentes compromete a interdisciplinaridade, pois a preservação das especificidades disciplinares exige que cada área mantenha seus procedimentos sem interferência das demais."
+    },
+    {
+     "letra": "C",
+     "texto": "A articulação entre os componentes curriculares caracteriza interdisciplinaridade quando ocorre intercâmbio entre conhecimentos e métodos, enquanto a incorporação de saberes e experiências que ultrapassam os limites disciplinares pode aproximar o projeto de uma perspectiva transdisciplinar."
+    },
+    {
+     "letra": "D",
+     "texto": "A interdisciplinaridade exige a substituição dos métodos específicos de cada componente por um procedimento comum, enquanto a transdisciplinaridade preserva os campos disciplinares sem promover relações com conhecimentos externos à escola."
+    },
+    {
+     "letra": "E",
+     "texto": "A participação de moradores e pescadores impede a caracterização interdisciplinar do projeto, pois conhecimentos produzidos fora das disciplinas escolares devem permanecer separados das análises desenvolvidas pelos professores."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "21cb4c618414e8ba1a0faabbba83c7ca237abe6c6a45643aa8e8b98ad53aef8e",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En la primera semana de noviembre, la profesora de Español de séptimo año planea trabajar el Día de Muertos, celebración mexicana que coincide con el período del feriado de Finados en Brasil. Pretende partir de fotografías de altares, de una invitación a la fiesta en una escuela de Oaxaca y de testimonios de estudiantes mexicanos, articulando lectura, conversación y producción de textos a lo largo de la secuencia. Desde la perspectiva de un enfoque intercultural, señale la alternativa que describe una acción coherente con esa planificación.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Proponer que los alumnos comparen la fiesta con prácticas de su comunidad, discutiendo sus sentidos y estereotipos."
+    },
+    {
+     "letra": "B",
+     "texto": "Presentar al hablante nativo mexicano como modelo de conducta que los alumnos deben imitar en las interacciones."
+    },
+    {
+     "letra": "C",
+     "texto": "Tratar la fiesta como conjunto de fechas y costumbres para memorizar, aparte de las actividades con la lengua."
+    },
+    {
+     "letra": "D",
+     "texto": "Tomar las tradiciones de España como patrón de la lengua, situando la fiesta mexicana como variante regional."
+    },
+    {
+     "letra": "E",
+     "texto": "Evitar comparaciones con prácticas brasileñas, para que la cultura de origen no interfiera en la lectura de la fiesta."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "6c8b84496b7d82cc48915fa0bc628963aa1bb9f372a7bdd1f02ac2813562cfba",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En una escuela municipal, la profesora de Español de sexto año organizó las clases de la siguiente forma: los alumnos escuchan un diálogo grabado sobre compras en un mercado, repiten a coro cada intervención hasta reproducirla sin vacilar y, a continuación, hacen ejercicios de sustitución, cambiando, por ejemplo, «manzanas» por «naranjas» en la misma frase. Las reglas gramaticales no se explicitan, la escritura aparece después de la práctica oral y cada desvío se corrige de inmediato, para que la forma equivocada no se fije. Considerando ese conjunto de procedimientos, señale la alternativa que identifica el enfoque que orienta esa planificación y la concepción que lo sustenta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Directo, que concibe la lengua como conjunto de hábitos formados por la traducción sistemática de frases modelo."
+    },
+    {
+     "letra": "B",
+     "texto": "Natural, que concibe la adquisición como proceso innato, activado por la exposición a lengua comprensible."
+    },
+    {
+     "letra": "C",
+     "texto": "Audiolingual, que concibe la lengua como conjunto de hábitos formados mediante estímulo, respuesta y refuerzo."
+    },
+    {
+     "letra": "D",
+     "texto": "Comunicativo, que concibe el aprendizaje como hábito formado por la repetición controlada de estructuras."
+    },
+    {
+     "letra": "E",
+     "texto": "Gramática y traducción, que concibe la lengua como sistema de reglas memorizadas antes de la práctica oral."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 23,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "b5d00292b4d381677114712d70763fe2191c2bb859c5c02f342a611052c90128",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En un grupo de noveno año, la profesora de Español eligió un reportaje sobre el fomento de la lectura para trabajar estrategias de comprensión lectora y pidió a los alumnos que localizaran las informaciones explícitas y, a partir de ellas, reconstruyeran la secuencia de los hechos narrados. Lea el texto a continuación. En Villa del Río, la biblioteca municipal decidió salir a la calle. Cada sábado, una camioneta recorre los barrios más alejados con cajas de libros, cojines y una lona que sirve de sombra. Al principio, pocos vecinos se acercaban: muchos pensaban que había que pagar o que los libros eran solo para estudiantes. La bibliotecaria, Marta Ruiz, cambió de estrategia: en lugar de esperar a los lectores, empezó a leer cuentos breves\n\nen voz alta a quien pasara por la plaza. En pocas semanas, los niños comenzaron a pedir que volviera y, detrás de ellos, llegaron sus padres. Hoy el préstamo no exige carné, basta con un nombre y una dirección anotados en un cuaderno. «No se trata de repartir libros, sino de crear la costumbre de encontrarse con ellos», resume Ruiz. (Texto elaborado con fines de evaluación.) Según el texto, el cambio de estrategia adoptado por la bibliotecaria:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Condicionó el préstamo al carné de lector, requisito creado para registrar a los nuevos usuarios del servicio."
+    },
+    {
+     "letra": "B",
+     "texto": "Eliminó la tasa de préstamo que, al inicio del proyecto, alejaba a los vecinos de la camioneta de la biblioteca."
+    },
+    {
+     "letra": "C",
+     "texto": "Sustituyó las cajas de libros por la lectura en la plaza, ya que la camioneta dejó de ir a los barrios alejados."
+    },
+    {
+     "letra": "D",
+     "texto": "Convirtió la lectura en voz alta en un medio para acercar a vecinos que antes se mantenían lejos del servicio."
+    },
+    {
+     "letra": "E",
+     "texto": "Priorizó a los estudiantes de la zona, público que más buscaba los libros en las primeras semanas del proyecto."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "1b56fad0857f11a2fbdc80193cede575336fd58189694f5ce5d921a2b6663e54",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En un proyecto de lectura literaria con noveno año, el profesor presentó, sin revelar el título, el resumen de una narración española: un niño de origen humilde cuenta en primera persona cómo pasó a servir a un ciego astuto que, a la salida de Salamanca, le golpeó la cabeza contra un toro de piedra; después sirvió a un clérigo avariento de Maqueda, que lo hacía pasar hambre, y a un escudero empobrecido que mantenía las apariencias de hidalguía, hasta alcanzar, ya adulto, el oficio de pregonero en Toledo. Con base en ese resumen, señale la alternativa que identifica la obra presentada por el profesor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Lazarillo de Tormes, publicado sin autoría declarada en 1554 y visto como el inicio de la novela picaresca."
+    },
+    {
+     "letra": "B",
+     "texto": "Historia de la vida del Buscón, de Francisco de Quevedo, publicada en 1626 como sátira de matriz picaresca."
+    },
+    {
+     "letra": "C",
+     "texto": "Rinconete y Cortadillo, de Miguel de Cervantes, publicada en 1613 entre las Novelas ejemplares del autor."
+    },
+    {
+     "letra": "D",
+     "texto": "La Celestina, de Fernando de Rojas, publicada en 1499 como tragicomedia dialogada sobre amores prohibidos."
+    },
+    {
+     "letra": "E",
+     "texto": "Guzmán de Alfarache, publicado por Mateo Alemán en 1599 y considerado la obra que consolidó la novela picaresca."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 25,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "cd8ab267f2d1a41240a24428b90f9c106e4dcf050817acc221a3122627c2a541",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Durante un taller de revisión textual en séptimo año, la profesora reunió frases escritas por los alumnos en un relato de viaje y llamó la atención sobre puntos en que el español y el portugués no coinciden: la forma del artículo ante ciertos sustantivos femeninos, la unión de la preposición con el artículo y la concordancia de las palabras que acompañan a esos nombres. Luego, pidió que el grupo identificara qué frases podían quedar como estaban. Señale la alternativa que presenta la frase redactada conforme a la norma del español.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Aquella agua del arroyo estaba tan frío que nadie se bañó."
+    },
+    {
+     "letra": "B",
+     "texto": "Volvimos del Salvador con fotos de la catedral y del lago de Coatepeque."
+    },
+    {
+     "letra": "C",
+     "texto": "Los alumnos ocuparon este aula antes de la clase de las diez y media."
+    },
+    {
+     "letra": "D",
+     "texto": "El águila herida bebió del agua fría que quedaba en la fuente."
+    },
+    {
+     "letra": "E",
+     "texto": "Unos niños dibujaron la águila que anidaba cerca del puente."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "9ea9ee254484ca7d148abdcea67a206adaf80e6ab9629b08357fc4ae4b3b0adf",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para trabajar la expresividad del Español con noveno año, la profesora llevó un breve relato en el que aparecen frases hechas de uso corriente y pidió que los alumnos interpretaran cada expresión de acuerdo con el sentido que tiene en el uso habitual del Español, apoyándose también en el contexto del relato. Lea el relato a continuación. Durante la excursión al museo, Lucía estaba en las nubes y no oyó las instrucciones de la guía. Al salir, su hermano le aseguró que el autobús se había marchado sin ellos; ella se asustó, hasta que él soltó una carcajada: solo le estaba tomando el pelo. Ya en casa, Lucía metió la pata al comentar delante de la abuela la fiesta sorpresa que le preparaban, y su hermano, para compensar el disgusto, le echó una mano con los regalos, que les habían costado un ojo de la cara. (Texto elaborado con fines de evaluación.) En el contexto del relato, señale la alternativa que interpreta correctamente la expresión indicada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "«Estaba en las nubes» indica que Lucía se mostraba eufórica, encantada con la visita al museo."
+    },
+    {
+     "letra": "B",
+     "texto": "«Costado un ojo de la cara» indica que los regalos dieron mucho trabajo para ser elegidos."
+    },
+    {
+     "letra": "C",
+     "texto": "«Le estaba tomando el pelo» indica que el hermano se burlaba de Lucía, haciéndole creer algo falso."
+    },
+    {
+     "letra": "D",
+     "texto": "«Le echó una mano» indica que el hermano asumió ante la abuela la culpa por revelar la sorpresa."
+    },
+    {
+     "letra": "E",
+     "texto": "«Metió la pata» indica que Lucía se entrometió en los preparativos de la fiesta, asunto ajeno a ella."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 27,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "3cd104462af6bf2c46b4535c957c88171461f1d4356e4bf0b63abb8d7ef505eb",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": "(E) Policía, nivel y límite son heterotónicos, pues la sílaba tónica difiere de la que tiene el vocablo portugués.",
+   "enunciado": "Al revisar los mensajes que alumnos de octavo año intercambiaron en un proyecto de correspondencia con una escuela de Salamanca, la profesora encontró la frase «Cuando llegarás a Madrid, mándame una foto de la Puerta del Sol». Decidió usar el caso en clase para discutir el empleo de los tiempos y los modos verbales en las oraciones temporales que se refieren a hechos aún no realizados. Considerando la norma del español actual para ese tipo de oración, señale la alternativa que presenta la reescritura de la oración temporal acompañada de la justificación correcta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "«Cuando llegarás», que se mantiene, pues el futuro de indicativo se admite si el verbo principal va en imperativo."
+    },
+    {
+     "letra": "B",
+     "texto": "«Cuando llegares», pues el verbo de la oración temporal referida a un hecho futuro va en futuro de subjuntivo."
+    },
+    {
+     "letra": "C",
+     "texto": "«Cuando llegaras», pues el imperfecto de subjuntivo marca la posterioridad ante una orden dada en presente."
+    },
+    {
+     "letra": "D",
+     "texto": "«Cuando llegues», pues el verbo de la oración temporal referida a un hecho futuro va en presente de subjuntivo."
+    },
+    {
+     "letra": "E",
+     "texto": "«Cuando llegas», pues el presente de indicativo expresa el hecho futuro en las oraciones introducidas por cuando."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "texto de apoio sem indicação das questões; confira"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 29,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "b3af661c4fab9a153eee3ba21deb85017ec4c1eedf0435f497c8cdd05b428501",
+   "cargos": [
+    "PROFESSOR ESPANHOL 6 9 (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "En una escuela, dos profesoras de Español evaluaron por separado las mismas presentaciones orales grabadas de alumnos de noveno año, en las que cada estudiante describía su propio barrio. Al comparar los resultados, la coordinación percibió diferencias marcadas: el mismo desempeño recibió una nota alta de una evaluadora y una nota baja de la otra, ya que cada una puntuó según la impresión general que se formó, sin criterios previamente acordados entre ellas. Ante ese cuadro, señale la alternativa que identifica la cualidad de la evaluación afectada por esa situación y una medida pertinente para atenuar el problema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Validez de contenido, que se fortalece con preguntas de lectura que amplíen la muestra evaluada."
+    },
+    {
+     "letra": "B",
+     "texto": "Viabilidad, que se fortalece con el cambio de la presentación oral por ítems de gramática corregidos con plantilla."
+    },
+    {
+     "letra": "C",
+     "texto": "Consistencia entre las evaluadoras, que se fortalece con un mayor peso de la impresión global de cada una en la nota."
+    },
+    {
+     "letra": "D",
+     "texto": "Fiabilidad, que se fortalece con criterios descritos por niveles y con la calibración previa de las evaluadoras."
+    },
+    {
+     "letra": "E",
+     "texto": "Efecto retroactivo, que se fortalece con la divulgación de las notas a los alumnos justo después de cada presentación."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31972-PROFESSOR-ESPANHOL-6-9-1-MATRIZ.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR ESPANHOL 6 9",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "4e8f9ee5c74035db612b1cc257147b4be7e41e5698d1882e927529f049a66e6b",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. Considerando as relações de regência e complementação presentes no período, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O verbo \"facilita\" apresenta sentido completo no período, enquanto \"a consolidação de um estilo de vida ativo e sustentável\" funciona como elemento circunstancial e a oração introduzida por \"que\" caracteriza o conteúdo expresso pelo sujeito."
+    },
+    {
+     "letra": "B",
+     "texto": "O nome \"consolidação\" estabelece com o segmento iniciado por \"de\" uma relação de posse, enquanto os verbos \"ressaltam\" e \"facilita\" apresentam complementos introduzidos por preposições exigidas por suas respectivas regências."
+    },
+    {
+     "letra": "C",
+     "texto": "A oração iniciada por \"que\" exerce função de sujeito de \"ressaltam\", enquanto \"a consolidação\" constitui complemento indireto de \"facilita\"."
+    },
+    {
+     "letra": "D",
+     "texto": "O verbo \"ressaltam\" exige preposição antes da oração que o complementa, enquanto \"facilita\" estabelece regência indireta com \"a consolidação\" e mantém a mesma relação sintática observada entre \"consolidação\" e o segmento iniciado por \"de\"."
+    },
+    {
+     "letra": "E",
+     "texto": "\"Ressaltam\" recebe como objeto direto a oração iniciada por \"que\", \"facilita\" tem como objeto direto \"a consolidação\" e o segmento \"de um estilo de vida ativo e sustentável\" completa o sentido do nome \"consolidação\"."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "cbd10fef13710ec1f5fbdc2ef079cb50f421aa1fec818e22c6d65b6bd3af67a9",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao\n\nexercício. Considerando o emprego das vírgulas e as relações sintáticas estabelecidas no período, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A primeira vírgula delimita uma expressão de valor adverbial anteposta à oração, e a segunda inicia um segmento explicativo relacionado ao conceito de exercício incidental."
+    },
+    {
+     "letra": "B",
+     "texto": "A primeira vírgula separa do sujeito uma expressão que completa o sentido da forma verbal \"ganha\", e a segunda introduz uma informação que restringe o conceito de exercício incidental."
+    },
+    {
+     "letra": "C",
+     "texto": "A primeira vírgula isola um segmento que exerce função de sujeito de \"ganha\", e a segunda assinala a coordenação entre duas caracterizações dadas ao exercício incidental."
+    },
+    {
+     "letra": "D",
+     "texto": "A primeira vírgula indica o deslocamento de um complemento nominal ligado ao substantivo \"dificuldade\", e a segunda separa do período uma informação que modifica o sentido da forma verbal \"ganha\"."
+    },
+    {
+     "letra": "E",
+     "texto": "A primeira vírgula delimita uma oração subordinada que expressa a causa da relevância adquirida pelo exercício incidental, e a segunda separa um termo necessário à identificação desse conceito no período."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 2,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "0c62cc9c5b67023fe05804d6c0d3fc42f45f65f51de275fb0b6881a7a64652ab",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "O texto aborda diferentes formas de incorporar movimentações às atividades realizadas ao longo do dia e apresenta dados e exemplos relacionados aos efeitos dessas práticas. Considerando a construção global das informações apresentadas no texto, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A eficácia da movimentação incidental decorre da concentração das atividades em períodos específicos do dia, nos quais tarefas domésticas e deslocamentos são organizados para produzir um volume contínuo de exercício físico."
+    },
+    {
+     "letra": "B",
+     "texto": "A incorporação de atividades incidentais à rotina tem como finalidade substituir a prática deliberada de exercícios físicos nos casos em que a falta de tempo impede a participação regular em treinos estruturados."
+    },
+    {
+     "letra": "C",
+     "texto": "A movimentação incidental constitui uma modalidade de exercício estruturado que adapta tarefas cotidianas aos princípios dos treinos formais, preservando a necessidade de horários definidos para produzir benefícios à saúde."
+    },
+    {
+     "letra": "D",
+     "texto": "A movimentação incidental é apresentada como estratégia para reduzir períodos de inatividade por meio de ações incorporadas à rotina, cujos efeitos acumulados contribuem para a manutenção de um estilo de vida mais ativo."
+    },
+    {
+     "letra": "E",
+     "texto": "Os benefícios associados à movimentação incidental dependem da realização de tarefas que elevem de forma intensa o gasto energético, razão pela qual movimentos de pequena amplitude apresentam contribuição reduzida para combater a inatividade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 3,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "a2b6fe7269cdbc0196a9371ea1c658604a2b01ad69cc8fc658e0c3a8b9270dd3",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "A organização das informações em um texto envolve escolhas relacionadas à apresentação e ao desenvolvimento do tema. A análise dessas escolhas contribui para a compreensão dos sentidos construídos ao longo da exposição. Considerando a articulação entre os resultados de pesquisas, os exemplos de movimentação incidental e as recomendações apresentadas ao longo do texto-base, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As recomendações apresentadas ao final do texto corrigem as conclusões iniciais das pesquisas, pois deslocam a atenção dos movimentos realizados na posição sentada para atividades que exigem deslocamentos e mudanças de ambiente."
+    },
+    {
+     "letra": "B",
+     "texto": "Os resultados das pesquisas fundamentam a relevância das movimentações incidentais, os exemplos demonstram sua presença em atividades cotidianas e as recomendações indicam formas de ampliar sua incorporação à rotina."
+    },
+    {
+     "letra": "C",
+     "texto": "A organização das informações estabelece uma progressão na qual os exemplos cotidianos são apresentados como evidências superiores aos resultados científicos, atribuindo às experiências individuais maior valor para comprovar os benefícios das movimentações."
+    },
+    {
+     "letra": "D",
+     "texto": "Os resultados das pesquisas estabelecem a necessidade de substituir os exercícios estruturados, os exemplos apresentam atividades destinadas a essa substituição e as recomendações organizam sua execução em períodos específicos do dia."
+    },
+    {
+     "letra": "E",
+     "texto": "Os exemplos de movimentação incidental apresentam práticas cuja eficácia depende de esforço físico intenso, os resultados das pesquisas confirmam essa exigência e as recomendações priorizam atividades de maior duração."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 4,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "cefb4475f294d16552990aa71dccf726dba3b054f8a85b6caa0ced6f3bbd2736",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. Considerando os valores sintáticos dos elementos presentes no período, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O adjetivo \"consciente\" exerce função de adjunto adnominal de \"incorporação\", e o segmento \"dessas movimentações\" funciona como complemento nominal desse substantivo."
+    },
+    {
+     "letra": "B",
+     "texto": "O adjetivo \"eficaz\" exerce função de predicativo do sujeito porque atribui uma característica à expressão \"uma ferramenta\" por intermédio da locução verbal \"tem se mostrado\"."
+    },
+    {
+     "letra": "C",
+     "texto": "O segmento \"para proteger a saúde\" exerce função de objeto indireto da forma verbal \"tem se mostrado\", pois a preposição \"para\" introduz o complemento exigido por essa locução verbal."
+    },
+    {
+     "letra": "D",
+     "texto": "A expressão \"ao longo do dia\" exerce função de complemento nominal de \"movimentações\", pois completa o sentido desse substantivo e delimita o período em que elas ocorrem."
+    },
+    {
+     "letra": "E",
+     "texto": "O segmento \"dessas movimentações\" exerce função de adjunto adnominal de \"incorporação\", pois identifica o agente responsável pelo processo expresso por esse substantivo no contexto apresentado."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "d24f2e41a20259e298328c83fd994060fedd0f47f86840df7f9d53c96fc26f98",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 6. Como se exercitar mais sem nem mesmo tentar Manter-se sentado ao longo de todo o dia tornou-se uma rotina comum, estendendo-se do ambiente de trabalho ao transporte e ao momento de descanso no domicílio. Pesquisas de âmbito global indicam que a manutenção de um estilo de vida sedentário eleva os riscos de desenvolvimento de problemas graves de saúde, tornando fundamental qualquer iniciativa voltada a diminuir o tempo de inatividade. Diante da dificuldade de dispor de tempo para a prática formal de atividades físicas, ganha relevância o conceito de exercício incidental, também identificado como termogênese por atividade física não associada ao exercício. A modalidade refere-se ao gasto energético decorrente de ações cotidianas que não envolvem o sono, a alimentação ou a prática deliberada de exercícios. Conforme explica Anantha Narayanan, pesquisador da Universidade de Tecnologia de Auckland, na Nova Zelândia, a movimentação incidental abrange desde gestos simples, como balançar a perna enquanto se permanece sentado ou lavar a louça, até pequenas alterações de postura, giros de ombros e flexões dos pés. A incorporação consciente dessas movimentações ao longo do dia tem se mostrado uma ferramenta eficaz para proteger a saúde, auxiliando no aumento do gasto calórico e na redução dos riscos de doenças cardiovasculares e de mortalidade precoce. A realização de pequenos movimentos com as pernas, frequentemente desestimulada na infância por ser associada à falta de atenção, atua de forma positiva ao estimular a musculatura passiva, auxiliando no fluxo sanguíneo e no controle dos níveis de açúcar no sangue. Estudos indicam que o ato de balançar as pernas pode elevar o gasto energético em cerca de dezesseis por cento em comparação à posição sentada estática. Diferentemente dos treinos estruturados, a movimentação incidental não exige custos com academias nem horários fixos. Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Pesquisadores identificaram que breves períodos de atividade física ocasional, somando cerca de quatro minutos diários em episódios com duração inferior a um minuto, são suficientes para atenuar os impactos negativos de permanecer sentado por mais de onze horas diárias. Nicholas Koemel, pesquisador sênior da Universidade Monash, na Austrália, sugere estratégias para aumentar a intensidade e o volume desses movimentos cotidianos, como subir escadas, transportar sacolas de compras pesadas, caminhar em ritmo acelerado ou optar pelo uso de cestas em vez de carrinhos no supermercado Outra abordagem recomendada por Amanda Daley, professora de medicina comportamental da Universidade de Loughborough, no Reino Unido, consiste na associação de movimentações a hábitos já consolidados. As opções incluem realizar elevações de panturrilha durante a escovação dos dentes, movimentar as pernas sob a mesa de trabalho ou realizar caminhadas durante chamadas telefônicas. A adoção de mesas que permitem o trabalho em pé e a opção por retirar encomendas em pontos de coleta distantes também figuram como alternativas para integrar a movimentação à rotina. Os especialistas ressaltam que o acúmulo gradual dessas ações casuais facilita a consolidação de um estilo de vida ativo e sustentável. HOGENBOOM, Melissa. Como se exercitar mais sem nem mesmo tentar. BBC News Brasil, 28 out. 2026. Disponível em: https://www.bbc.com/portuguese/articles/cv5ynwe4lnk8o. Acesso em: 11 nov. 2026. (Adaptado).",
+   "enunciado": "Tarefas domésticas como cozinhar, cuidar do jardim e passar aspirador de pó cumprem esse papel de reduzir a inatividade. Considerando a estrutura e a formação dos vocábulos \"cozinhar\", \"aspirador\" e \"inatividade\", assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "\"Inatividade\" exemplifica derivação regressiva, enquanto \"cozinhar\" e \"aspirador\" decorrem da junção de bases que conservam autonomia lexical no interior dos novos vocábulos."
+    },
+    {
+     "letra": "B",
+     "texto": "\"Cozinhar\" resulta da redução do substantivo \"cozinha\", enquanto \"aspirador\" e \"inatividade\" compartilham um processo no qual os elementos acrescentados às bases atuam como prefixos."
+    },
+    {
+     "letra": "C",
+     "texto": "\"Cozinhar\" e \"aspirador\" apresentam derivação sufixal a partir de bases de classes distintas, enquanto \"inatividade\" apresenta derivação prefixal e sufixal."
+    },
+    {
+     "letra": "D",
+     "texto": "\"Cozinhar\", \"aspirador\" e \"inatividade\" exemplificam composição e apresentam diferenças quanto ao número e à posição dos elementos reunidos às respectivas bases."
+    },
+    {
+     "letra": "E",
+     "texto": "\"Aspirador\" combina duas bases lexicais autônomas, ao passo que \"cozinhar\" apresenta prefixação e \"inatividade\" depende do acréscimo simultâneo de seus elementos derivacionais."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 6,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "376ce59d0547714354626cd814f721ea99049250740052fa141d6d026be4f486",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A língua apresenta diferentes formas de realização relacionadas a fatores históricos, geográficos, sociais e situacionais. Essas formas integram o repertório linguístico das comunidades de fala e constituem manifestações do funcionamento da língua. BAGNO, Marcos. Preconceito linguístico: o que é, como se faz. 49. ed. São Paulo: Loyola, 2007. Adaptado. Considerando os princípios relacionados à variação linguística e à adequação da linguagem, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A variação situacional decorre da substituição de formas linguísticas menos precisas por estruturas de maior estabilidade quando a comunicação exige aumento do grau de formalidade."
+    },
+    {
+     "letra": "B",
+     "texto": "A adequação linguística estabelece como referência a variedade de maior prestígio social, cuja adoção indica maior domínio das estruturas da língua em diferentes contextos de uso."
+    },
+    {
+     "letra": "C",
+     "texto": "O grau de monitoramento da linguagem define a correção das variedades utilizadas, atribuindo maior legitimidade aos usos associados a situações formais de comunicação."
+    },
+    {
+     "letra": "D",
+     "texto": "A adequação linguística relaciona as escolhas do falante às condições de comunicação, considerando interlocutores, finalidade, contexto e grau de monitoramento da linguagem."
+    },
+    {
+     "letra": "E",
+     "texto": "As variedades linguísticas distinguem-se por níveis de eficiência comunicativa, sendo as formas associadas à norma-padrão mais adequadas à transmissão de conteúdos de maior complexidade."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ],
+   "figuras": [
+    "figuras/furb/furb-furb-577-professor-hab-l-p-educacao-infantil-r-hab-l-p-educacao-infantil-1-matriz-pdf-q07.png",
+    "figuras/furb/furb-furb-577-professor-hab-l-p-educacao-infantil-r-hab-l-p-educacao-infantil-1-matriz-pdf-q07-2.png"
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "ad529f9da91b903f9d9a0925c78071d000ea7b033656f7f0e3c78e2661f381ee",
+   "cargos": [
+    "MEDICO NEUROLOGISTA (furb-577)",
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os recursos responsáveis pela articulação de partes do discurso participam da organização textual e assumem funções diversas na construção das relações entre os conteúdos apresentados. KOCH, Ingedore Grunfeld Villaça. Argumentação e linguagem. 13. ed. São Paulo: Cortez, 2011. Adaptado. Considerando as relações de sentido estabelecidas por conectivos e operadores argumentativos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Conectivos explicativos apresentam um acontecimento posterior como resultado necessário do conteúdo expresso no segmento precedente, estabelecendo uma relação conclusiva entre os segmentos envolvidos."
+    },
+    {
+     "letra": "B",
+     "texto": "Operadores de restrição ampliam o alcance de uma afirmação ao incorporarem novos conteúdos que estendem a validade da conclusão apresentada no discurso."
+    },
+    {
+     "letra": "C",
+     "texto": "Operadores conclusivos estabelecem equivalência entre os argumentos articulados e atribuem aos segmentos a mesma função na progressão do discurso."
+    },
+    {
+     "letra": "D",
+     "texto": "Operadores concessivos admitem um argumento favorável a determinada conclusão e mantêm como predominante uma orientação que conduz o discurso a uma conclusão situada em direção distinta."
+    },
+    {
+     "letra": "E",
+     "texto": "Conectivos adversativos introduzem a causa responsável pelo conteúdo expresso no segmento anterior e estabelecem uma relação de dependência causal entre as proposições articuladas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 8,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31964-MEDICO-NEUROLOGISTA-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "MEDICO NEUROLOGISTA",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "8b8b6739fc72d29f6ebb9371528488885dff51f9f3caa543d1388783fb505cc3",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A produção de sentidos em um enunciado não se limita ao conteúdo apresentado de forma explícita. A interpretação envolve diferentes planos de significação, cuja análise permite compreender informações que participam da construção discursiva. FIORIN, José Luiz. Elementos de análise do discurso. São Paulo: Contexto, 2011. Adaptado. Considerando as relações entre pressupostos, subentendidos e construção de sentidos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O subentendido decorre de uma marca linguística específica do enunciado, responsável por determinar a mesma inferência em diferentes situações de comunicação e por preservar esse conteúdo na interpretação do interlocutor."
+    },
+    {
+     "letra": "B",
+     "texto": "O pressuposto e o subentendido correspondem a conteúdos recuperados por mecanismos equivalentes, diferenciando-se pelo grau de explicitação que cada informação apresenta no enunciado."
+    },
+    {
+     "letra": "C",
+     "texto": "O subentendido constitui um conteúdo fixado pela estrutura linguística do enunciado e conserva sua interpretação quando a afirmação principal é submetida à negação."
+    },
+    {
+     "letra": "D",
+     "texto": "O pressuposto corresponde a uma informação expressa de forma direta no enunciado, cuja identificação depende da posição sintática ocupada pelo segmento que apresenta esse conteúdo."
+    },
+    {
+     "letra": "E",
+     "texto": "O pressuposto vincula-se a elementos linguísticos do enunciado que permitem recuperar uma informação não formulada como afirmação principal e que tende a permanecer assumida sob negação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 9,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "64548e3ece68d7005c87ddaa05fa3db792fae2181ee719c1cea47c504c7d8700",
+   "cargos": [
+    "PROFESSOR 6 9 GEOGRAFIA (furb-577)",
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A construção dos sentidos envolve propriedades das unidades linguísticas e relações estabelecidas entre os elementos que constituem os enunciados. A análise semântica considera esses diferentes níveis para explicar as possibilidades de interpretação produzidas pela língua. CANÇADO, Márcia. Manual de semântica: noções básicas e exercícios. 2. ed. rev. Belo Horizonte: Editora UFMG, 2008. Adaptado. Considerando os conceitos de polissemia e ambiguidade e seus efeitos na construção dos sentidos, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A polissemia decorre da alteração da função sintática de uma unidade lexical, enquanto a ambiguidade se estabelece pela existência de significados independentes associados à mesma forma linguística."
+    },
+    {
+     "letra": "B",
+     "texto": "A polissemia corresponde à presença de significados independentes em uma unidade lexical, enquanto a ambiguidade resulta da variação de sentido provocada pela mudança da classe gramatical das palavras e das funções sintáticas que elas exercem no enunciado."
+    },
+    {
+     "letra": "C",
+     "texto": "A polissemia reúne sentidos relacionados associados a uma unidade lexical, enquanto a ambiguidade admite interpretações distintas decorrentes também das relações estabelecidas na estrutura do enunciado."
+    },
+    {
+     "letra": "D",
+     "texto": "A ambiguidade caracteriza a multiplicidade de sentidos de uma unidade lexical, enquanto a polissemia decorre das diferentes possibilidades de organização sintática dos constituintes de um enunciado."
+    },
+    {
+     "letra": "E",
+     "texto": "A polissemia e a ambiguidade designam o mesmo fenômeno semântico, distinguindo-se pela quantidade de interpretações atribuídas às unidades linguísticas presentes no enunciado."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 10,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31969-PROFESSOR-6-9-GEOGRAFIA-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR 6 9 GEOGRAFIA",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "15341da3b74d3b8dc65623dfd242f47370dbcf0ca1df6dafad3b2d7d823e8456",
+   "cargos": [
+    "FONOAUDIOLOGO (furb-577)",
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de controle adota a regra: \"Se o servidor está autenticado e a solicitação possui assinatura válida, então o acesso é liberado ou o pedido é encaminhado para revisão\". Representando por P a proposição \"o servidor está autenticado\", por Q \"a solicitação possui assinatura válida\", por R \"o acesso é liberado\" e por S \"o pedido é encaminhado para revisão\", a regra pode ser formalizada por (P ^ Q) →(R v S). Em uma auditoria, pretende-se registrar precisamente a negação lógica dessa regra. Assinale a alternativa que apresenta a expressão equivalente à sua negação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "(¬P v ¬Q) ^ (R v S)."
+    },
+    {
+     "letra": "B",
+     "texto": "P ^ Q ^ ¬R ^ ¬S."
+    },
+    {
+     "letra": "C",
+     "texto": "(¬P v ¬Q) v (¬R ^ ¬S)."
+    },
+    {
+     "letra": "D",
+     "texto": "(P ^ Q) ^ (R v S)."
+    },
+    {
+     "letra": "E",
+     "texto": "(P v Q) ^ ¬R ^ ¬S."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 11,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    },
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31959-FONOAUDIOLOGO-1-MATRIZ.pdf",
+     "numero": 15,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "FONOAUDIOLOGO",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "bb9334f46ee24f6dac403176e42efaf46e410dcee87e6ccda6b3dab6f5537582",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um reservatório cilíndrico vertical possui raio interno de 2 m e contém líquido até 3 m de altura. No interior do reservatório será totalmente submersa uma peça maciça formada por um cilindro circular reto de raio 0,8 m e altura 1,5 m, unido pela base a um cone circular reto de mesmo raio e altura 1,2 m. O reservatório possui seção\n\ntransversal constante e não ocorre transbordamento. Adote π = 3,14. Assinale a alternativa que apresenta a altura final do nível do líquido após a submersão completa da peça.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3,240 m."
+    },
+    {
+     "letra": "B",
+     "texto": "3,064 m."
+    },
+    {
+     "letra": "C",
+     "texto": "3,304 m."
+    },
+    {
+     "letra": "D",
+     "texto": "3,608 m."
+    },
+    {
+     "letra": "E",
+     "texto": "3,432 m."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 12,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "2ef438fe6f822b4719a570ee3be291f5ec1f2a17db0a161f31ad1482dc9ac945",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um protocolo institucional, a liberação de determinado procedimento é analisada com base em três premissas lógicas. Considere as proposições P: \"o relatório foi validado\", Q: \"a auditoria foi concluída\" e R: \"a autorização foi emitida\". Sabe-se que são verdadeiras as premissas P →Q, Q →R e ¬R. Assinale a alternativa que apresenta uma conclusão necessariamente verdadeira a partir dessas premissas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O relatório foi validado e a auditoria não foi concluída."
+    },
+    {
+     "letra": "B",
+     "texto": "O relatório não foi validado e a auditoria foi concluída."
+    },
+    {
+     "letra": "C",
+     "texto": "O relatório não foi validado e a auditoria não foi concluída."
+    },
+    {
+     "letra": "D",
+     "texto": "O relatório foi validado e a autorização não foi emitida."
+    },
+    {
+     "letra": "E",
+     "texto": "A auditoria foi concluída e a autorização não foi emitida."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 13,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "0f7bb1df4f67439f2109c03bae2ec9f828a82a4b453825aceb811bf619bf0501",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma instituição mantém três bases de habilitação profissional, representadas pelos conjuntos A, B e C. Entre 240 profissionais cadastrados, 138 pertencem a A, 126 pertencem a B e 102 pertencem a C. Sabe-se que 64 pertencem simultaneamente a A e B, 52 a A e C, 48 a B e C e 30 aos três conjuntos. Considerando que um profissional pode pertencer a mais de uma base, assinale a alternativa que apresenta a quantidade de cadastrados que não pertencem a nenhum dos três conjuntos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "12 profissionais."
+    },
+    {
+     "letra": "B",
+     "texto": "8 profissionais."
+    },
+    {
+     "letra": "C",
+     "texto": "22 profissionais."
+    },
+    {
+     "letra": "D",
+     "texto": "18 profissionais."
+    },
+    {
+     "letra": "E",
+     "texto": "30 profissionais."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 14,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "e5c3fb315f7ded26981c353a358d895237940e532b1a1dd2e8cc80ed2499e8ca",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um sistema de autenticação utiliza códigos formados por seis algarismos distintos escolhidos entre 0, 1, 2, 3, 4, 5, 6 e 7. Por requisitos de segurança, cada código deve conter exatamente três algarismos ímpares, terminar em algarismo par e não pode iniciar por zero. Considerando que códigos com ordens diferentes dos mesmos algarismos são distintos, assinale a alternativa que apresenta a quantidade correta de códigos que atendem simultaneamente às três condições.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "4.752 códigos."
+    },
+    {
+     "letra": "B",
+     "texto": "4.896 códigos."
+    },
+    {
+     "letra": "C",
+     "texto": "5.472 códigos."
+    },
+    {
+     "letra": "D",
+     "texto": "5.184 códigos."
+    },
+    {
+     "letra": "E",
+     "texto": "5.040 códigos."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 15,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "cc219862b8e7e8cde8683f0a16c79b1446a70192146e7f13e173afb4461eed2e",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Câmara Municipal de Itapema é formada por vereadores eleitos pela população. De acordo com a Lei Orgânica do Município, uma das principais funções da Câmara Municipal é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Organizar os atendimentos médicos e administrar os postos de saúde do município."
+    },
+    {
+     "letra": "B",
+     "texto": "Executar as obras públicas e realizar a manutenção das ruas do município."
+    },
+    {
+     "letra": "C",
+     "texto": "Coordenar as secretarias municipais e definir diretamente suas atividades diárias."
+    },
+    {
+     "letra": "D",
+     "texto": "Elaborar leis municipais e fiscalizar as ações realizadas pela Prefeitura."
+    },
+    {
+     "letra": "E",
+     "texto": "Administrar as escolas municipais e organizar as atividades dos professores da rede pública."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 16,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "ce5f2766d7dd137ac44477b0d9557ab15298a17415b7225691c9b969685edbcc",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma moradora de Itapema vai a uma farmácia do bairro comprar uma caneta à base de semaglutida, remédio indicado para diabetes tipo 2 e conhecido popularmente como \"caneta emagrecedora\". Ela leva uma receita emitida há cinco meses, em uma via, que sempre apresentava no balcão e recebia de volta depois da compra. A imprensa noticiou que a Agência Nacional de Vigilância Sanitária (Anvisa) mudou as regras de venda desses medicamentos, depois do aumento do uso sem acompanhamento médico. Com base no caso apresentado, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A venda depende de autorização prévia da Vigilância Sanitária do município, que substitui a apresentação da receita."
+    },
+    {
+     "letra": "B",
+     "texto": "A venda depende de nova receita, em uma via e com validade de trinta dias, e essa via fica retida na farmácia."
+    },
+    {
+     "letra": "C",
+     "texto": "A venda depende de nova receita, em duas vias e dentro da validade de noventa dias, e uma das vias fica retida na farmácia."
+    },
+    {
+     "letra": "D",
+     "texto": "A venda depende de nova receita, em duas vias e com validade de cento e oitenta dias, que são carimbadas e devolvidas."
+    },
+    {
+     "letra": "E",
+     "texto": "A venda pode ser feita com a receita antiga, que o farmacêutico confere e devolve à moradora depois do registro da compra no sistema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 17,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "b577a52c52ce7c36e54a5b44ec2e4b8c0febb8b99ca504dab916829c36f02154",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Câmara Municipal de Itapema prepara uma galeria de fotos dos primeiros ocupantes de cargos nos Poderes Executivo e Legislativo do município, recém-emancipado em 21 de abril de 1962. A data marca também a constituição da Câmara Municipal. Um servidor do setor de comunicação recebeu legendas preparadas por diferentes pessoas, com base em registros orais e documentos esparsos. Antes de imprimir, ele precisa conferir quem governou Itapema antes da primeira eleição municipal e quem foi o primeiro prefeito eleito. Com base no caso apresentado, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Nelson Santos foi o primeiro prefeito eleito, e a Câmara Municipal foi constituída somente depois de sua posse."
+    },
+    {
+     "letra": "B",
+     "texto": "Olegário Bernardes foi o primeiro prefeito eleito, e a primeira legislatura da Câmara Municipal teve início em 1963."
+    },
+    {
+     "letra": "C",
+     "texto": "Armelindo Brancelhe foi o primeiro prefeito eleito, após administrar provisoriamente o município durante o ano de 1962."
+    },
+    {
+     "letra": "D",
+     "texto": "Gregório da Silva Aragão foi o primeiro prefeito eleito e depois presidiu a Câmara Municipal entre 1963 e 1966."
+    },
+    {
+     "letra": "E",
+     "texto": "José Higino Furtado foi o primeiro prefeito eleito de Itapema e também presidiu a primeira legislatura da Câmara Municipal."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 18,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "cdc6a3fdfd42eb518e2548f741dad50e6ecf03f2434b920b94c476e9e1b6717c",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Moradores do bairro Canto da Praia, em Itapema, querem que a Câmara Municipal analise um projeto de lei que institui o Dia Municipal do Pescador Artesanal, em homenagem às famílias que mantêm a tradição da pesca no bairro. A associação de moradores já redigiu o texto e pretende iniciar uma coleta de assinaturas. Antes disso, procura a Câmara para saber se os próprios cidadãos podem apresentar o projeto e qual é o apoio mínimo exigido. De acordo com a Lei Orgânica do Município de Itapema, a resposta correta à associação é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os cidadãos podem apresentar o projeto de lei com assinaturas de pelo menos 5% dos eleitores, distribuídos por, no mínimo, dois bairros."
+    },
+    {
+     "letra": "B",
+     "texto": "Os moradores podem apresentar o projeto de lei apenas com assinaturas de pessoas do bairro Canto da Praia, sem quantidade mínima exigida."
+    },
+    {
+     "letra": "C",
+     "texto": "A associação pode apresentar o projeto de lei sem coletar assinaturas, desde que a proposta seja importante para a comunidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Os moradores não podem apresentar projetos de lei diretamente à Câmara, pois essa função é exclusiva dos vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "Os moradores podem apresentar o projeto de lei, mas precisam receber autorização do prefeito antes de iniciar a coleta de assinaturas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "cfc23304c85c95bda0e99e881160c508724f31f81e998216cadf629268a38d0e",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No século XVIII, o litoral catarinense ganhou importância estratégica para a Coroa portuguesa. A partir de 1739, Santa Catarina passou a ser o posto português mais avançado da América do Sul. Essa posição despertou o interesse espanhol e levou a disputas entre as duas Coroas ibéricas. A ocupação do território, iniciada com os bandeirantes em 1637, ganhou então um sentido claramente militar e de defesa das fronteiras coloniais. Sobre a ocupação e a defesa do território catarinense no século XVIII, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal por força do Tratado de Madri, assinado no mesmo ano."
+    },
+    {
+     "letra": "B",
+     "texto": "A Capitania foi criada em 1738 para estimular a imigração alemã, e seu primeiro governador foi Hermann Blumenau."
+    },
+    {
+     "letra": "C",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 ficou sob domínio espanhol até a independência do Brasil, em 1822."
+    },
+    {
+     "letra": "D",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal por força do Tratado de Santo Ildefonso, assinado no mesmo ano."
+    },
+    {
+     "letra": "E",
+     "texto": "A ilha ocupada pelos espanhóis em 1777 foi devolvida a Portugal em 1801, por força do Tratado de Badajoz."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 20,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "f605d926e60904dd45e0569cb0329f4d988063c5de06854c083f4e24f59d8ac8",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma escola desenvolve um projeto sobre as transformações de uma lagoa situada no município. Professores de diferentes componentes curriculares articulam conceitos e métodos para investigar conjuntamente o problema, preservando as contribuições específicas de cada área. No planejamento, a equipe também incorpora conhecimentos e experiências de moradores e pescadores, considerando que essas\n\nperspectivas podem ampliar a compreensão das mudanças observadas. Sobre interdisciplinaridade e transdisciplinaridade, assinale a alternativa correta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A articulação entre os componentes curriculares caracteriza interdisciplinaridade quando ocorre intercâmbio entre conhecimentos e métodos, enquanto a incorporação de saberes e experiências que ultrapassam os limites disciplinares pode aproximar o projeto de uma perspectiva transdisciplinar."
+    },
+    {
+     "letra": "B",
+     "texto": "A transferência de conceitos ou métodos entre diferentes componentes compromete a interdisciplinaridade, pois a preservação das especificidades disciplinares exige que cada área mantenha seus procedimentos sem interferência das demais."
+    },
+    {
+     "letra": "C",
+     "texto": "A presença de diferentes componentes curriculares caracteriza interdisciplinaridade independentemente da articulação entre seus conhecimentos, enquanto a transdisciplinaridade corresponde à criação de uma disciplina responsável por integrar as demais."
+    },
+    {
+     "letra": "D",
+     "texto": "A interdisciplinaridade exige a substituição dos métodos específicos de cada componente por um procedimento comum, enquanto a transdisciplinaridade preserva os campos disciplinares sem promover relações com conhecimentos externos à escola."
+    },
+    {
+     "letra": "E",
+     "texto": "A participação de moradores e pescadores impede a caracterização interdisciplinar do projeto, pois conhecimentos produzidos fora das disciplinas escolares devem permanecer separados das análises desenvolvidas pelos professores."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 21,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "e716a49b50bb7c24f6d06add687c4c3259978ced2e5d8375a7691619fac19f02",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Leia o estudo de caso a seguir. No segundo semestre, a escola de Ensino Fundamental que receberia as crianças de uma pré-escola municipal pediu que lhe fosse enviada, até novembro, uma ficha de cada criança com o resultado de uma sondagem de escrita, para compor as turmas de 1º ano por nível. Parte das famílias solicitou que as crianças passassem a usar cadernos de caligrafia, e uma professora sugeriu reorganizar a sala da pré-escola com carteiras enfileiradas no último bimestre, \"para que as crianças se acostumem\". Outra professora defendeu que nada fosse enviado à escola receptora, para evitar rótulos. A coordenação reuniu professores das duas etapas para decidir o encaminhamento com base na Base Nacional Comum Curricular (BNCC) e nas Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI). Com base no caso apresentado e nesses documentos, assinale a alternativa que apresenta o encaminhamento coerente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Encaminhar à escola receptora relatórios e portfólios como registro da trajetória de cada criança, promover visitas e trocas entre professores das duas etapas e preservar, no último bimestre, a organização da sala."
+    },
+    {
+     "letra": "B",
+     "texto": "Aplicar ao fim do ano a sondagem de escrita para a composição das turmas por nível e enviá-la com os portfólios, promover visitas e trocas entre os professores das duas etapas e preservar a organização da sala."
+    },
+    {
+     "letra": "C",
+     "texto": "Organizar visitas e trocas entre os professores das duas etapas e recomendar à escola receptora que adote, no 1º ano, a organização curricular por campos de experiências, para que a transição não represente ruptura."
+    },
+    {
+     "letra": "D",
+     "texto": "Preservar, no último bimestre, a organização da sala da pré-escola e não enviar registros à escola receptora, para evitar rótulos, promovendo, em seu lugar, visitas das crianças à nova escola nas últimas semanas."
+    },
+    {
+     "letra": "E",
+     "texto": "Antecipar, no último bimestre, o uso de cadernos de caligrafia e a organização da sala em carteiras enfileiradas, de modo gradual, e encaminhar à escola receptora relatórios e portfólios como registro da trajetória."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "f2b2ff103d1e2a085cb1fc9da84018375a84ced751919625066c2d9ad61171c0",
+   "cargos": [
+    "PROFESSOR HAB L P EDUCACAO INFANTIL (furb-577)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma secretaria municipal propôs às pré-escolas da rede um novo modelo de avaliação: ao fim de cada semestre, as professoras preencheriam uma ficha com os itens \"atingiu\" e \"não atingiu\" para cada campo de experiências, aplicada em uma semana reservada a atividades avaliativas; a ficha seria entregue às famílias e enviada à escola de Ensino Fundamental; e as crianças com frequência inferior a sessenta por cento do total de horas permaneceriam na pré-escola no ano seguinte. Um grupo de professoras redigiu uma contraproposta fundamentada na Lei n.º 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional, LDB) e nas Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEI). Segundo esses documentos, a contraproposta coerente consiste em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Substituir a ficha por relatórios e portfólios com registros cotidianos de adultos e crianças, partilhados com as famílias, e manter o controle da frequência pela instituição, sem vinculá-lo à retenção."
+    },
+    {
+     "letra": "B",
+     "texto": "Restringir os relatórios descritivos à equipe pedagógica, por conterem dados sobre o desenvolvimento das crianças, e manter o controle da frequência pela instituição, sem vinculá-lo à retenção."
+    },
+    {
+     "letra": "C",
+     "texto": "Manter a ficha com os itens \"atingiu\" e \"não atingiu\", desde que ela não condicione o acesso ao Ensino Fundamental, e compartilhá-la com as famílias e a escola receptora como registro do percurso."
+    },
+    {
+     "letra": "D",
+     "texto": "Concentrar a observação na semana de atividades avaliativas de cada semestre, registrando em relatórios descritivos o desempenho de cada criança nessas atividades, e enviá-los à escola de Ensino Fundamental."
+    },
+    {
+     "letra": "E",
+     "texto": "Converter os itens da ficha em relatórios descritivos compartilhados com as famílias e manter na pré-escola, no ano seguinte, as crianças com frequência inferior a sessenta por cento do total de horas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/577/anexos/159a5bd6-7e71-49c2-8015-6b16ff9ff701.zip#31973-PROFESSOR-HAB-L-P-EDUCACAO-INFANTIL-1-MATRIZ.pdf",
+     "numero": 23,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "PROFESSOR HAB L P EDUCACAO INFANTIL",
+     "certame": "furb-577"
+    }
+   ]
+  }
+ ]
+}

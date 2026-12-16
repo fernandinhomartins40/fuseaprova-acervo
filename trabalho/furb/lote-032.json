@@ -1,0 +1,1835 @@
+{
+ "lote": "lote-032",
+ "provas": {
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6897-ANALISTA-DE-SISTEMAS-1-MATRIZ.pdf": {
+   "cargo": "ANALISTA DE SISTEMAS",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Maravilha"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf": {
+   "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Maravilha"
+  },
+  "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6899-ATENDENTE-DE-FARMACIA-1-MATRIZ.pdf": {
+   "cargo": "ATENDENTE DE FARMACIA",
+   "ano": 2026,
+   "orgao": "Prefeitura Municipal de Maravilha"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "eab7b1047e7b32845cc47fee6b5e90407342e77f809e98d6d3c1c1472f96d1d5",
+   "cargos": [
+    "ANALISTA DE SISTEMAS (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere que, em um servidor, determinado processo tente acessar uma página pertencente ao seu espaço de endereçamento virtual. A página é válida e está associada ao processo, porém não se encontra residente na memória física naquele momento. Para atender ao acesso, o sistema operacional precisa recuperar seu conteúdo do armazenamento secundário antes de disponibilizá-la novamente ao processo. Considerando os mecanismos de gerenciamento de memória empregados pelos sistemas operacionais, assinale a alternativa que corresponde ao evento descrito:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Uma falha de página maior (major ou hard page fault), pois o acesso exige uma operação de entrada e saída para carregar na memória física uma página que não está residente."
+    },
+    {
+     "letra": "B",
+     "texto": "Uma falha de página menor (minor ou soft page fault), pois o sistema apenas restabelece o mapeamento da página utilizando um quadro que já contém os dados na memória física."
+    },
+    {
+     "letra": "C",
+     "texto": "Uma troca de contexto, pois o processo tem seu estado substituído pelo de outro processo enquanto sua região de memória virtual é transferida integralmente para a RAM."
+    },
+    {
+     "letra": "D",
+     "texto": "Uma falta na TLB, pois o processador precisa recuperar do armazenamento secundário a página correspondente antes de atualizar a tradução de endereços."
+    },
+    {
+     "letra": "E",
+     "texto": "Uma operação de copy-on-write, pois o sistema cria uma cópia privada da página no armazenamento secundário antes de permitir que o processo realize o acesso."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6897-ANALISTA-DE-SISTEMAS-1-MATRIZ.pdf",
+     "numero": 38,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ANALISTA DE SISTEMAS",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "5324a80dc1852d188818303a061906179829d237847c97eaea0fbdb7a0748343",
+   "cargos": [
+    "ANALISTA DE SISTEMAS (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O comportamento ético no setor público é regido por primados fundamentais que orientam a conduta do agente para além dos limites da repartição. Sobre as regras deontológicas que disciplinam o agir do servidor público civil, analise as afirmativas a seguir: I.A dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados maiores que devem nortear o servidor público, seja no exercício do cargo ou\n\nfunção, ou fora dele. II.A função pública deve ser tida como exercício profissional e, portanto, se integra na vida particular de cada servidor público, de modo que atos verificados na conduta do dia a dia em sua vida privada poderão acrescer ou diminuir o seu bom conceito na vida funcional. III.Toda ausência injustificada do servidor de seu local de trabalho é fator de desmoralização do serviço público, o que quase sempre conduz à desordem nas relações humanas. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6897-ANALISTA-DE-SISTEMAS-1-MATRIZ.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ANALISTA DE SISTEMAS",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "985139cbb4cf75ec9a434abd9b10c9ff83d7b953f631bc950178302b5c313c34",
+   "cargos": [
+    "ANALISTA DE SISTEMAS (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Estatuto dos Servidores Públicos Municipais de Maravilha/SC, instituído pela Lei Complementar n.º 03/2002, o exercício das funções públicas envolve deveres relacionados ao respeito em relações interpessoais e à colaboração no ambiente de trabalho. Considerando o disposto no art. 123 da referida lei, é dever do servidor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A cooperação e a solidariedade entre colegas constituem deveres funcionais que podem ser relativizados quando o servidor considera que a colaboração comprometerá sua autonomia profissional."
+    },
+    {
+     "letra": "B",
+     "texto": "O dever de urbanidade está relacionado principalmente ao atendimento aos usuários dos serviços públicos, enquanto a cooperação entre colegas depende das atribuições específicas de cada cargo."
+    },
+    {
+     "letra": "C",
+     "texto": "A preservação da harmonia nas relações de trabalho justifica priorizar a discrição diante de irregularidades, desde que a comunicação à autoridade superior possa gerar conflitos na equipe."
+    },
+    {
+     "letra": "D",
+     "texto": "Tratar as pessoas com urbanidade e manter espírito de cooperação e solidariedade com os colegas de trabalho são deveres que contribuem para relações profissionais respeitosas e para o adequado funcionamento do serviço público."
+    },
+    {
+     "letra": "E",
+     "texto": "O cumprimento das atribuições individuais é suficiente para atender aos deveres éticos do cargo, ainda que a conduta do servidor comprometa a cooperação e o respeito nas relações profissionais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6897-ANALISTA-DE-SISTEMAS-1-MATRIZ.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ANALISTA DE SISTEMAS",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "d625b31c79e952b96df2721769824e3ca064ab5ba68b7379fd73346a7828da5d",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. O mundo Um homem da aldeia de Neguá, no litoral da Colômbia, conseguiu subir aos céus. Quando voltou, contou. Disse que tinha contemplado, lá do alto, a vida humana. E disse que somos um mar de fogueirinhas. — O mundo é isso — revelou —. Um montão de gente, um mar de fogueirinhas. Cada pessoa brilha com luz própria entre todas as outras. Não existem duas fogueiras iguais. Existem fogueiras grandes e fogueiras pequenas e fogueiras de todas as cores. Existe gente de fogo sereno, que nem percebe o vento, e gente de fogo louco, que enche o ar de chispas. Alguns fogos, fogos bobos, não alumiam nem queimam; mas outros incendeiam a vida com tamanha vontade que é impossível olhar para eles sem pestanejar, e quem chegar perto pega fogo. GALEANO, Eduardo. O livro dos abraços. Porto Alegre: L&PM, 1991, p.13.",
+   "enunciado": "No texto de Eduardo Galeano, a articulação entre orações e segmentos textuais contribui para a progressão das ideias e para a construção dos sentidos da narrativa. Nesse processo, elementos linguísticos formalmente semelhantes podem desempenhar funções distintas, enquanto determinadas construções estabelecem relações semânticas que ultrapassam a simples conexão entre enunciados. Considerando o emprego dos conectivos, suas funções sintático-semânticas e os efeitos de sentido produzidos no contexto, analise as afirmativas a seguir e registre V, para verdadeiras, e F, para falsas: (__)Em \"Quando voltou, contou\", o conectivo \"quando\" introduz uma relação de temporalidade, situando o ato de contar como posterior à subida aos céus anteriormente narrada. (__)Em \"Disse que tinha contemplado, lá do alto, a vida humana\", o conectivo \"que\" apresenta valor relativo, retomando um referente anteriormente mencionado e introduzindo uma caracterização desse elemento. (__)Em \"gente de fogo louco, que enche o ar de chispas\", o pronome relativo \"que\" retoma a expressão antecedente e introduz uma oração que lhe atribui uma característica, contribuindo para a descrição das diferentes manifestações do fogo. (__)Em \"com tamanha vontade que é impossível olhar para eles sem pestanejar\", a articulação entre \"tamanha\" e \"que\" estabelece uma relação consecutiva, apresentando a impossibilidade descrita como efeito da intensidade anteriormente expressa. (__)Em \"Alguns fogos, fogos bobos, não alumiam nem queimam; mas outros incendeiam a vida\", o pronome \"outros\" designa os mesmos fogos anteriormente caracterizados como bobos, enquanto a conjunção \"mas\" estabelece uma oposição entre comportamentos atribuídos a esses indivíduos. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V −V −V −F −F."
+    },
+    {
+     "letra": "B",
+     "texto": "V −F −V −V −F."
+    },
+    {
+     "letra": "C",
+     "texto": "F – F – V – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "V −F −F −F −V."
+    },
+    {
+     "letra": "E",
+     "texto": "F −V −F −V −F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8edb6f4197032b6b90b7966aad2d19999a7ea2ac1a2240da74418dc6858bbfdb",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. O mundo Um homem da aldeia de Neguá, no litoral da Colômbia, conseguiu subir aos céus. Quando voltou, contou. Disse que tinha contemplado, lá do alto, a vida humana. E disse que somos um mar de fogueirinhas. — O mundo é isso — revelou —. Um montão de gente, um mar de fogueirinhas. Cada pessoa brilha com luz própria entre todas as outras. Não existem duas fogueiras iguais. Existem fogueiras grandes e fogueiras pequenas e fogueiras de todas as cores. Existe gente de fogo sereno, que nem percebe o vento, e gente de fogo louco, que enche o ar de chispas. Alguns fogos, fogos bobos, não alumiam nem queimam; mas outros incendeiam a vida com tamanha vontade que é impossível olhar para eles sem pestanejar, e quem chegar perto pega fogo. GALEANO, Eduardo. O livro dos abraços. Porto Alegre: L&PM, 1991, p.13.",
+   "enunciado": "No texto em análise, a existência humana é representada por meio da imagem das fogueiras. Considerando a construção dessa imagem e o sentido da expressão final \"quem chegar perto pega fogo\", assinale a alternativa que interpreta corretamente o efeito de sentido produzido no texto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A associação entre vida e fogo evidencia a antítese da singularidade humana, enquanto a expressão final sugere que a convivência entre os indivíduos tende a intensificar suas características, repercutindo nas diferentes formas de existência humana."
+    },
+    {
+     "letra": "B",
+     "texto": "A imagem das fogueiras representa a metáfora da singularidade humana como resultado das relações interpessoais, enquanto a expressão final sugere que a proximidade entre os indivíduos provoca a assimilação das características e da identidade daqueles com quem convivem."
+    },
+    {
+     "letra": "C",
+     "texto": "A representação dos indivíduos por diferentes manifestações do fogo evidencia o paradoxo da diversidade humana, enquanto a expressão final sugere que a capacidade de influenciar outras pessoas é uma particularidade daqueles caracterizados como indivíduos de \"fogo louco\"."
+    },
+    {
+     "letra": "D",
+     "texto": "A metáfora das fogueiras representa a diversidade humana por meio de diferentes intensidades, sugerindo que a influência de cada indivíduo sobre os demais depende da capacidade de preservar sua identidade diante das relações sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "A imagem das fogueiras constitui uma metáfora da singularidade humana, enquanto a expressão final sugere que determinadas formas de viver, marcadas pela intensidade de suas manifestações, podem repercutir na existência de outras pessoas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "a165312e6b7d26a497e5f1a513fbdece21b78c073bb44a9976ec2ef303166097",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. O mundo Um homem da aldeia de Neguá, no litoral da Colômbia, conseguiu subir aos céus. Quando voltou, contou. Disse que tinha contemplado, lá do alto, a vida humana. E disse que somos um mar de fogueirinhas. — O mundo é isso — revelou —. Um montão de gente, um mar de fogueirinhas. Cada pessoa brilha com luz própria entre todas as outras. Não existem duas fogueiras iguais. Existem fogueiras grandes e fogueiras pequenas e fogueiras de todas as cores. Existe gente de fogo sereno, que nem percebe o vento, e gente de fogo louco, que enche o ar de chispas. Alguns fogos, fogos bobos, não alumiam nem queimam; mas outros incendeiam a vida com tamanha vontade que é impossível olhar para eles sem pestanejar, e quem chegar perto pega fogo. GALEANO, Eduardo. O livro dos abraços. Porto Alegre: L&PM, 1991, p.13.",
+   "enunciado": "No texto \"O mundo\", a representação da humanidade é construída a partir de uma perspectiva que articula a\n\ndimensão coletiva da existência às particularidades dos indivíduos. Ao recorrer à imagem das fogueiras, o narrador estabelece relações entre características aparentemente observáveis e sentidos que ultrapassam a descrição literal, permitindo diferentes reflexões sobre a singularidade humana e as relações interpessoais. Considerando a organização da narrativa, as relações simbólicas estabelecidas e os sentidos que podem ser inferidos do texto, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A representação das fogueiras associa as particularidades humanas às diferentes intensidades de manifestação dos indivíduos, indicando que a singularidade se constitui principalmente pela capacidade de interferir na existência dos outros."
+    },
+    {
+     "letra": "B",
+     "texto": "A diversidade das fogueiras evidencia a singularidade humana, e a distinção entre suas intensidades comprova que o valor dos indivíduos é determinado pela amplitude dos efeitos que produzem sobre os demais, estabelecendo uma hierarquia entre suas diferentes formas de manifestação."
+    },
+    {
+     "letra": "C",
+     "texto": "A imagem das fogueiras articula a diversidade das existências humanas às diferentes formas de manifestação e interação entre os indivíduos, evidenciando particularidades que impedem a representação da humanidade por meio de um padrão único de comportamento."
+    },
+    {
+     "letra": "D",
+     "texto": "A caracterização das fogueiras estabelece uma correspondência entre a intensidade de suas manifestações e as condições em que se encontram, sugerindo que as diferenças humanas resultam predominantemente de circunstâncias externas."
+    },
+    {
+     "letra": "E",
+     "texto": "A perspectiva abrangente do observador permite reconhecer as particularidades dos indivíduos, e a proximidade entre as fogueiras indica que as diferenças individuais tendem a se dissolver em características compartilhadas, à medida que a convivência favorece a aproximação entre seus modos de existência."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 3,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "25738122eb8e2f066eeae843c4148badefc8b746d1f03b8fec2ab00ec64a6751",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. O mundo Um homem da aldeia de Neguá, no litoral da Colômbia, conseguiu subir aos céus. Quando voltou, contou. Disse que tinha contemplado, lá do alto, a vida humana. E disse que somos um mar de fogueirinhas. — O mundo é isso — revelou —. Um montão de gente, um mar de fogueirinhas. Cada pessoa brilha com luz própria entre todas as outras. Não existem duas fogueiras iguais. Existem fogueiras grandes e fogueiras pequenas e fogueiras de todas as cores. Existe gente de fogo sereno, que nem percebe o vento, e gente de fogo louco, que enche o ar de chispas. Alguns fogos, fogos bobos, não alumiam nem queimam; mas outros incendeiam a vida com tamanha vontade que é impossível olhar para eles sem pestanejar, e quem chegar perto pega fogo. GALEANO, Eduardo. O livro dos abraços. Porto Alegre: L&PM, 1991, p.13.",
+   "enunciado": "No texto de Eduardo Galeano, a afirmação \"Não existem duas fogueiras iguais\" contribui para a representação das particularidades de cada indivíduo. Do ponto de vista linguístico, a interpretação desse enunciado envolve a relação entre a estrutura sintática, a concordância verbal e o alcance da negação. Considerando esses aspectos, assinale a alternativa que analisa corretamente uma possibilidade de reescrita que preserve o sentido original do enunciado:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A reescrita \"Não existem fogueiras igualmente luminosas\" preserva integralmente o sentido original, pois o advérbio \"igualmente\" mantém a mesma relação de identidade expressa pelo adjetivo \"iguais\", sem restringir o sentido da comparação estabelecida no enunciado original."
+    },
+    {
+     "letra": "B",
+     "texto": "A reescrita \"Nenhuma fogueira é igual a outra\" preserva a ideia de inexistência de duas fogueiras idênticas, expressando a negação por meio do pronome indefinido \"nenhuma\" e apresentando sujeito anteposto, verbo de ligação flexionado no singular, em concordância com o núcleo do sujeito, e predicativo do sujeito."
+    },
+    {
+     "letra": "C",
+     "texto": "A reescrita \"Não há duas fogueiras iguais\" preserva o sentido original e mantém a função sintática da expressão \"duas fogueiras iguais\", uma vez que \"haver\" e \"existir\", empregados com sentido existencial, admitem esse termo como sujeito, embora apresentem diferentes regras de concordância."
+    },
+    {
+     "letra": "D",
+     "texto": "A reescrita \"Não pode existir duas fogueiras iguais\" preserva o sentido original e mantém a correção gramatical, pois, nas locuções verbais com o verbo \"existir\", o auxiliar permanece necessariamente no singular quando o sujeito está no plural, uma vez que a presença do verbo auxiliar permite a manutenção da terceira pessoa do singular, independentemente da flexão do núcleo do sujeito."
+    },
+    {
+     "letra": "E",
+     "texto": "A reescrita \"Não existe duas fogueiras iguais\" mantém a correção gramatical e o sentido original, pois a posposição do sujeito permite que o verbo \"existir\" permaneça no singular, independentemente do número do núcleo do sujeito, preservando a negação da existência de fogueiras idênticas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 4,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "2230bc7b0a772262800fa81247a1c9510450c167c7739423dc7a4c1d69ea7496",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "MARAVILHA (SC). Prefeitura Municipal de Maravilha. Instagram, 2026. Disponível em: https://www.instagram.com/municipiodemaravilha/p/De2KvvDmjf-/?img _index=2. Acesso em: 23 out. 2026.",
+   "enunciado": "No anúncio da campanha promovida pelo município de Maravilha, a expressão \"Adote um AU!migo\" apresenta uma construção linguística que explora possibilidades expressivas da formação vocabular. Embora mantenha uma relação reconhecível com uma palavra já existente na língua portuguesa, a forma empregada no anúncio incorpora um elemento associado ao universo dos animais, produzindo efeitos que dependem tanto de sua configuração gráfica quanto das relações sonoras e semânticas estabelecidas. Considerando os mecanismos envolvidos nessa construção e sua contribuição para os sentidos do anúncio, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A construção explora a associação entre a onomatopeia \"AU!\" e o vocábulo \"amigo\", produzindo um jogo gráfico e sonoro que permite reconhecer a palavra original e relacionar a ideia de companheirismo ao universo canino, sem depender de um processo regular de derivação vocabular."
+    },
+    {
+     "letra": "B",
+     "texto": "A construção constitui uma inovação lexical baseada na associação entre uma onomatopeia e uma palavra preexistente, produzindo uma forma que mantém a referência ao companheirismo, mas cuja interpretação depende principalmente da alteração do significado convencional de \"amigo\"."
+    },
+    {
+     "letra": "C",
+     "texto": "A construção caracteriza um processo de criação lexical fundamentado na substituição de unidades fonológicas, em que a aproximação entre \"AU!\" e o segmento inicial de \"amigo\" produz um novo vocábulo com autonomia semântica em relação à palavra original."
+    },
+    {
+     "letra": "D",
+     "texto": "A construção resulta de uma modificação gráfica orientada pela associação sonora entre elementos linguísticos, sendo seu efeito expressivo produzido independentemente da estrutura morfológica e do significado da palavra que lhe serve de base."
+    },
+    {
+     "letra": "E",
+     "texto": "A construção apresenta características de composição por justaposição, uma vez que associa a onomatopeia \"AU!\" ao vocábulo \"amigo\", conservando integralmente a estrutura gráfica dos dois elementos e formando uma unidade lexical cujo significado resulta da combinação de seus sentidos originais."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 5,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "6e7e405450cdcb9cf104b49632e73a1e08f9e5d642110c609b32aa46a17f8d5c",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "MARAVILHA (SC). Prefeitura Municipal de Maravilha. Instagram, 2026. Disponível em: https://www.instagram.com/municipiodemaravilha/p/De2KvvDmjf-/?img _index=2. Acesso em: 23 out. 2026.",
+   "enunciado": "No anúncio de adoção de animais promovida pelo município, a expressão \"Adote um AU!migo\" explora a relação entre escrita, sonoridade e produção de sentidos. Além desse recurso expressivo, outras palavras presentes na peça publicitária permitem observar particularidades do sistema fonológico e das convenções ortográficas da língua portuguesa. Considerando as relações entre letras e fonemas, a representação dos sons da fala e as regras ortográficas vigentes, analise as afirmativas a seguir e registre V, para verdadeiras, e F, para falsas: (__)Na representação onomatopaica \"AU!\", a sequência vocálica corresponde a um ditongo decrescente oral, diferentemente da sequência \"ão\", presente em \"cãozinho\", que representa um ditongo nasal. (__)Nas palavras \"companheiro\" e \"cãozinho\", a sequência gráfica \"nh\" constitui um encontro consonantal, uma vez que as duas letras representam fonemas distintos, preservados na realização fonética de cada vocábulo. (__)Nas palavras \"adote\" e \"identidade\", a letra \"d\" representa o mesmo fonema consonantal /d/, embora sua realização fonética possa variar conforme o contexto fonológico e a variedade linguística do falante. (__)Na palavra \"cãozinho\", a manutenção do til está relacionada à preservação da representação gráfica da nasalidade do ditongo presente na palavra primitiva \"cão\", enquanto o emprego de \"z\" decorre da formação do diminutivo com o sufixo \"-zinho\". (__)Nas palavras \"endereço\" e \"segurança\", o emprego de \"ç\" representa o fonema /s/. Entretanto, sua substituição pela letra \"c\" manteria a representação do mesmo fonema, embora produzisse formas em desacordo com a ortografia oficial. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V −F −V −V −F."
+    },
+    {
+     "letra": "B",
+     "texto": "F −V −V −F −V."
+    },
+    {
+     "letra": "C",
+     "texto": "V −F −V −F −V."
+    },
+    {
+     "letra": "D",
+     "texto": "V −V −F −F −V."
+    },
+    {
+     "letra": "E",
+     "texto": "F −V −F −V −F."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 6,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "504fa27d02a837af305588f22558010a31408591de59e43f17d57171de73816b",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "estavam temporariamente afastadas do trabalho para tratamento, de acordo com estudo antecipado à Folha pela pasta. A fatia de contratos formais encerrados entre trabalhadores desse grupo passou de 35% do total em 2023 para 42,5% em 2025. Ou seja, 4 em cada 10 beneficiários do auxílio por ludopatia saíram de seu emprego formal ao término do ano passado. A maioria, quase 70%, foi a pedido dos trabalhadores ou sem justa causa, seguindo uma tendência padrão do mercado de trabalho. [...] As casas de apostas foram regulamentadas no fim de 2023, quando puderam ampliar a publicidade para conquistar novos jogadores. Em 2024, primeiro ano de vigência das regras, o total de afastamentos do trabalho por vício em bets saltou para 136, mais que o dobro do registrado no ano anterior. Segundo o levantamento, a legalização dos jogos mostra associação estreita com o aumento de casos de ludopatia na população. Há, no entanto, poucos estudos nacionais sobre essa comorbidade. [...] Até a proibição dessas casas de aposta no país (25/09/2026), o governo havia vendido 85 outorgas a R$ 30 milhões cada com permissão para explorar a atividade por cinco anos. 43,8 milhões de brasileiros já tinham apostado até o fim de agosto deste ano. A quantidade de jogadores ativos vinha em queda até a proibição, devido a restrições já implementadas contra beneficiários de programas sociais e do programa Desenrola, contra o endividamento. Os brasileiros depositaram R$ 220,6 bilhões nas bets em 2025. Do total, R$ 36,9 bilhões representaram perdas para os apostadores, que se converteram em receitas para as empresas. O veto às apostas online pode liberar até cerca de R$ 40 bilhões por ano no orçamento das famílias. A estimativa leva em conta o montante da receita bruta obtido em um ano pelas empresas de apostas online até então autorizadas. Ou seja, o valor perdido pelos apostadores. [...]. GALDEANO, Luany. Permissão a bets fez afastamentos do trabalho por vício em jogo aumentar mais de 400% em dois anos. Folha. Brasília. Disponível em: https://www1.folha.uol.com.br/mercado/2026/10/permissao-a-bets-fez-a fastamentos-do-trabalho-por-vicio-em-jogo-aumentar-mais-de-400-emdois-anos.shtml?utm_source=chatgpt.com. Acesso em: 24/10/26. (Adaptado).",
+   "enunciado": "Considere o seguinte trecho da matéria: \"Em 2024, primeiro ano de vigência das regras, o total de afastamentos do trabalho por vício em bets saltou para 136, mais que o dobro do registrado no ano anterior.\" A respeito da organização sintática, do emprego da pontuação e das relações de sentido estabelecidas no trecho, analise as afirmativas a seguir e registre V, para verdadeiras, e F, para falsas: (__)A expressão \"primeiro ano de vigência das regras\", isolada por vírgulas, exerce função de adjunto adverbial temporal, uma vez que delimita o período em que ocorreu o aumento dos afastamentos. (__)A expressão \"mais que o dobro do registrado no ano anterior\" apresenta valor explicativo e poderia ser introduzida pela conjunção \"embora\", sem alteração das relações semânticas estabelecidas no período. (__)A expressão \"primeiro ano de vigência das regras\" exerce função de aposto explicativo, enquanto o segmento \"mais que o dobro do registrado no ano anterior\" acrescenta uma informação comparativa sobre o número de afastamentos. (__)A substituição da vírgula que antecede \"mais que o dobro\" pela locução \"visto que\" preservaria o sentido original, pois a expressão introduzida apresenta a causa do aumento dos afastamentos. (__)A substituição da expressão \"mais que o dobro do registrado no ano anterior\" por \"o dobro do registrado no ano anterior\" manteria a informação quantitativa original, uma vez que ambas indicam crescimento proporcional equivalente. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – F – V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "V – V – V – F – V."
+    },
+    {
+     "letra": "E",
+     "texto": "V – F – F – V – F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 7,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ],
+   "figuras": [
+    "figuras/furb/furb-furb-564-assistente-social-educacao-assistente-social-educacao-1-matriz-pdf-q07.png",
+    "figuras/furb/furb-furb-564-assistente-social-educacao-assistente-social-educacao-1-matriz-pdf-q07-2.png",
+    "figuras/furb/furb-furb-564-assistente-social-educacao-assistente-social-educacao-1-matriz-pdf-q07-3.png"
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "4930d24e5575c933e3163aeb21ef87c9c2c0eed25fe03ef13a6b02ac82ab4b23",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "estavam temporariamente afastadas do trabalho para tratamento, de acordo com estudo antecipado à Folha pela pasta. A fatia de contratos formais encerrados entre trabalhadores desse grupo passou de 35% do total em 2023 para 42,5% em 2025. Ou seja, 4 em cada 10 beneficiários do auxílio por ludopatia saíram de seu emprego formal ao término do ano passado. A maioria, quase 70%, foi a pedido dos trabalhadores ou sem justa causa, seguindo uma tendência padrão do mercado de trabalho. [...] As casas de apostas foram regulamentadas no fim de 2023, quando puderam ampliar a publicidade para conquistar novos jogadores. Em 2024, primeiro ano de vigência das regras, o total de afastamentos do trabalho por vício em bets saltou para 136, mais que o dobro do registrado no ano anterior. Segundo o levantamento, a legalização dos jogos mostra associação estreita com o aumento de casos de ludopatia na população. Há, no entanto, poucos estudos nacionais sobre essa comorbidade. [...] Até a proibição dessas casas de aposta no país (25/09/2026), o governo havia vendido 85 outorgas a R$ 30 milhões cada com permissão para explorar a atividade por cinco anos. 43,8 milhões de brasileiros já tinham apostado até o fim de agosto deste ano. A quantidade de jogadores ativos vinha em queda até a proibição, devido a restrições já implementadas contra beneficiários de programas sociais e do programa Desenrola, contra o endividamento. Os brasileiros depositaram R$ 220,6 bilhões nas bets em 2025. Do total, R$ 36,9 bilhões representaram perdas para os apostadores, que se converteram em receitas para as empresas. O veto às apostas online pode liberar até cerca de R$ 40 bilhões por ano no orçamento das famílias. A estimativa leva em conta o montante da receita bruta obtido em um ano pelas empresas de apostas online até então autorizadas. Ou seja, o valor perdido pelos apostadores. [...]. GALDEANO, Luany. Permissão a bets fez afastamentos do trabalho por vício em jogo aumentar mais de 400% em dois anos. Folha. Brasília. Disponível em: https://www1.folha.uol.com.br/mercado/2026/10/permissao-a-bets-fez-a fastamentos-do-trabalho-por-vicio-em-jogo-aumentar-mais-de-400-emdois-anos.shtml?utm_source=chatgpt.com. Acesso em: 24/10/26. (Adaptado).",
+   "enunciado": "Na matéria, a apresentação de dados estatísticos é acompanhada de informações sobre a regulamentação das apostas e seus possíveis impactos sociais e econômicos. Considerando as características do gênero jornalístico e as funções da linguagem, assinale a alternativa que analisa corretamente os procedimentos discursivos empregados no texto:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A presença da função metalinguística identifica-se na explicação dos indicadores de afastamento e desligamento, pois o texto utiliza dados estatísticos para esclarecer os procedimentos de produção da própria notícia."
+    },
+    {
+     "letra": "B",
+     "texto": "A predominância da função referencial decorre da apresentação de dados quantitativos, cuja organização estabelece uma relação causal comprovada entre a regulamentação das apostas e o aumento dos afastamentos por ludopatia."
+    },
+    {
+     "letra": "C",
+     "texto": "A predominância da função referencial manifesta-se na exposição de informações verificáveis, embora a seleção dos dados e a formulação do título contribuam para orientar a interpretação dos acontecimentos apresentados."
+    },
+    {
+     "letra": "D",
+     "texto": "A presença da função conativa evidencia-se na divulgação dos prejuízos financeiros dos apostadores, uma vez que os valores apresentados constituem argumentos destinados a persuadir diretamente o leitor a rejeitar as apostas."
+    },
+    {
+     "letra": "E",
+     "texto": "A predominância da função emotiva resulta da associação entre os afastamentos e a regulamentação das apostas, uma vez que a escolha das informações expressa explicitamente a opinião pessoal da jornalista sobre o tema."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 8,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "941a0757d22043fc3010cefc3c065219985ad5b3b5878f7ac6e6bfb3cf79d1bf",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": "estavam temporariamente afastadas do trabalho para tratamento, de acordo com estudo antecipado à Folha pela pasta. A fatia de contratos formais encerrados entre trabalhadores desse grupo passou de 35% do total em 2023 para 42,5% em 2025. Ou seja, 4 em cada 10 beneficiários do auxílio por ludopatia saíram de seu emprego formal ao término do ano passado. A maioria, quase 70%, foi a pedido dos trabalhadores ou sem justa causa, seguindo uma tendência padrão do mercado de trabalho. [...] As casas de apostas foram regulamentadas no fim de 2023, quando puderam ampliar a publicidade para conquistar novos jogadores. Em 2024, primeiro ano de vigência das regras, o total de afastamentos do trabalho por vício em bets saltou para 136, mais que o dobro do registrado no ano anterior. Segundo o levantamento, a legalização dos jogos mostra associação estreita com o aumento de casos de ludopatia na população. Há, no entanto, poucos estudos nacionais sobre essa comorbidade. [...] Até a proibição dessas casas de aposta no país (25/09/2026), o governo havia vendido 85 outorgas a R$ 30 milhões cada com permissão para explorar a atividade por cinco anos. 43,8 milhões de brasileiros já tinham apostado até o fim de agosto deste ano. A quantidade de jogadores ativos vinha em queda até a proibição, devido a restrições já implementadas contra beneficiários de programas sociais e do programa Desenrola, contra o endividamento. Os brasileiros depositaram R$ 220,6 bilhões nas bets em 2025. Do total, R$ 36,9 bilhões representaram perdas para os apostadores, que se converteram em receitas para as empresas. O veto às apostas online pode liberar até cerca de R$ 40 bilhões por ano no orçamento das famílias. A estimativa leva em conta o montante da receita bruta obtido em um ano pelas empresas de apostas online até então autorizadas. Ou seja, o valor perdido pelos apostadores. [...]. GALDEANO, Luany. Permissão a bets fez afastamentos do trabalho por vício em jogo aumentar mais de 400% em dois anos. Folha. Brasília. Disponível em: https://www1.folha.uol.com.br/mercado/2026/10/permissao-a-bets-fez-a fastamentos-do-trabalho-por-vicio-em-jogo-aumentar-mais-de-400-emdois-anos.shtml?utm_source=chatgpt.com. Acesso em: 24/10/26. (Adaptado).",
+   "enunciado": "A matéria apresenta dados sobre o crescimento dos afastamentos por ludopatia e seus desdobramentos nas relações de trabalho. Considerando as regras de regência nominal e verbal previstas na norma-padrão da língua portuguesa, assinale a alternativa em que a reescrita das informações apresentadas no texto está integralmente correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O estudo apresentado na matéria refere-se ao crescimento dos afastamentos por ludopatia e destaca que a ampliação das apostas pode contribuir para o agravamento de problemas relacionados à saúde dos trabalhadores."
+    },
+    {
+     "letra": "B",
+     "texto": "Os dados apresentados na matéria evidenciam que o aumento dos afastamentos decorre à ampliação das apostas e indicam que muitos trabalhadores enfrentaram dificuldades para permanecer empregados."
+    },
+    {
+     "letra": "C",
+     "texto": "A pesquisa revela que o número de afastamentos por ludopatia cresceu expressivamente e demonstra que os prejuízos decorrentes das apostas podem resultar consequências significativas para as relações de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "As informações divulgadas pelo Ministério do Trabalho demonstram que o aumento dos afastamentos atingiu aos trabalhadores com ludopatia e apontam que as consequências do vício podem comprometer a manutenção dos vínculos empregatícios."
+    },
+    {
+     "letra": "E",
+     "texto": "O levantamento divulgado pelo Ministério do Trabalho informa que os afastamentos por ludopatia aumentaram significativamente e aponta à necessidade de estudos mais abrangentes sobre o problema."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 10,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "cc840c981e29230e3e4387e34aad1a1cc84f221668aa936426189a91f93c8801",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Maria é gerente de produção em uma confecção de roupa e recebeu um pedido para produzir 150 camisas. Ela já havia calculado que quatro funcionários produzem 100 camisas em cinco horas. Mantendo o ritmo de produção do cenário fictício apresentado, determine em quantas horas cinco funcionários produzem 150 camisas:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Cinco horas."
+    },
+    {
+     "letra": "B",
+     "texto": "Sete horas e 30 minutos."
+    },
+    {
+     "letra": "C",
+     "texto": "Nove horas, 22 minutos e 30 segundos."
+    },
+    {
+     "letra": "D",
+     "texto": "Seis horas."
+    },
+    {
+     "letra": "E",
+     "texto": "Quatro horas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 11,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "312be6aed75f773dbe31473bb54740c464b9546d4976f377a8e0a530b323a88c",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O oeste de Santa Catarina consolidou-se, ao longo da segunda metade do século XX, como um dos principais clusters agroindustriais do Brasil, caracterizado pela integração entre a agricultura familiar e a grande indústria processadora de proteína animal (suínos e aves). Contudo, a sustentabilidade socioambiental desse modelo tem sido objeto de intenso debate acadêmico e técnico. Considerando os limites ambientais e socioeconômicos e os dilemas éticos desse padrão produtivo no oeste catarinense, analise as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)A elevada concentração de plantéis de suínos e aves gera um expressivo volume de resíduos orgânicos (dejetos) que, quando lançados no solo sem o devido tratamento ou excedendo a capacidade de assimilação das lavouras, compromete a qualidade dos mananciais superficiais e contamina lençóis freáticos por efluentes ricos em nitrogênio e fósforo. (__)O confinamento em altíssima densidade no sistema produtivo agroindustrial impõe a suínos e aves privações comportamentais severas e sofrimento físico e psíquico prolongado, refletindo uma estrutura especista na qual os animais não humanos são reduzidos à condição de meras matérias primas de commodities, funcionais ao ciclo de acumulação de capital. (__)O estresse hídrico recorrente e a degradação das bacias hidrográficas no oeste catarinense foram erradicados a partir da transição integral da matriz energética rural para a suinocultura regenerativa e para a instalação generalizada de biodigestores, tornando a região autossuficiente na oferta de água doce potável. (__)A especialização na pecuária intensiva e na monocultura de grãos ampliou o uso de insumos químicos e a pressão sobre a Floresta Ombrófila Mista (Mata de Araucárias), comprometendo a regulação microclimática e a recarga dos aquíferos locais. (__)O modelo de integração agroindustrial estabelecido na região gerou modelos contratuais entre os pequenos produtores integrados e os oligopólios frigoríficos bastante equilibrados, garantindo aos agricultores familiares autonomia técnica absoluta na gestão ecológica de suas propriedades e na fixação de preços de venda. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "F – F – V – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – F – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "V – V – F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – F – V – F."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "a1cf35dc075d0a53fd756d7d3ebcc5ea4418a1d7e0c8e116814fbf212dcad6fa",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Guerra do Contestado (1912–1916), situada na zona de litígio entre Santa Catarina e Paraná, teve desdobramentos territoriais profundos que articularam a destruição das economias caboclas no planalto e a posterior expansão geopolítica do estado de Santa Catarina sobre o seu território ocidental. Considerando esse processo que abrange desde o meio oeste até a projeção rumo ao extremo oeste catarinense, analise as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)O avanço da Estrada de Ferro São Paulo-Rio Grande e a exploração madeireira intensiva pela Southern Brazil Lumber and Colonization Company no oeste catarinense provocaram o cercamento de terras de uso comum e desestruturaram as bases de subsistência e a policultura das comunidades caboclas locais. (__)O extremo oeste catarinense funcionou, durante todo o conflito armado, como o epicentro logístico e principal reduto fortificado das \"Cidades Santas\" (como Taquaruçu e Santa Maria), onde os líderes messiânicos estabeleceram bases diretas de cooperação com os coronéis fronteiriços da Argentina. (__)O desfecho da guerra e a assinatura do Tratado de Limites de 1916 consolidaram a soberania catarinense, viabilizando juridicamente a posterior abertura do oeste e do extremo oeste à colonização privada direcionada, que reordenou o espaço com a chegada de migrantes gaúchos. (__)A incorporação do oeste e do extremo oeste ao mapa político e econômico pós-Contestado representou uma superação serena dos conflitos fundiários, integrando plenamente a totalidade da população cabocla remanescente como pequena proprietária nas novas glebas coloniais. (__)A Guerra do Contestado expressou a violência da modernização conservadora da Primeira República, na qual a aliança entre o capital internacional e os interesses oligárquicos submeteu o território ocidental de Santa Catarina a uma lógica extrativista excludente e de forte repressão militar. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – V – F – V."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – F – V – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – V – F – V – F."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – F – V – F – V."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 18,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "88d3aec446a3878f6b9bd913749c82cfbd990a1f39669972f850ccc2c61125ab",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os municípios de pequeno e médio porte do oeste e\n\nextremo oeste de Santa Catarina – exemplificados por polos regionais e cidades como Maravilha – apresentam indicadores educacionais e de desenvolvimento humano de destaque no cenário estadual e nacional. Contudo, a manutenção desse padrão de qualidade enfrenta transformações demográficas, territoriais e de financiamento que geram desafios. Sobre as características, os avanços e os dilemas da educação nessa região, analise as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)Os municípios do oeste e extremo oeste catarinense registram, de forma consistente, desempenhos acima da média nacional em indicadores como o Índice de Desenvolvimento da Educação Básica (IDEB), fruto do elevado engajamento comunitário e do investimento prioritário das redes municipais na infraestrutura escolar e na Educação Infantil. (__)O processo de nucleação das escolas do campo no interior dos pequenos municípios do oeste foi revertido na última década, resultando na reabertura generalizada de unidades multisseriadas rurais devido ao aumento expressivo da taxa de natalidade nas áreas agrícolas. (__)A presença e a expansão de centros universitários comunitários, institutos federais e campi universitários no oeste catarinense fortaleceram o ecossistema educacional regional, promovendo a qualificação de quadros docentes e a retenção de jovens talentos no interior do estado. (__)A disparidade de arrecadação própria entre os pequenos municípios do oeste torna a gestão da Educação Básica altamente dependente da eficiência redistributiva de fundos como o Fundeb, sem o qual haveria grave comprometimento da paridade de investimentos por aluno e da valorização do magistério local. (__)A oferta de educação profissionalizante no oeste catarinense atua de forma desvinculada das atividades produtivas locais, o que dificulta o alinhamento curricular com as demandas de inovação tecnológica do setor agroindustrial e de serviços regionais. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – F – V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "F – V – F – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "V – F – F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – V – F – V."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 19,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "6cfef9ab4299710556c31ef50c07bde35afe5f2ea3a2a9d905290b743a02323c",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A estrutura político-administrativa do extremo oeste de Santa Catarina é marcada por uma intensa pulverização municipal – fruto do processo de emancipação ocorrido nas décadas de 1980 e 1990 – e pela forte presença do associativismo regional. Em municípios de pequeno porte que compõem microrregiões como a AMERIOS (Associação dos Municípios do Entre Rios, com sede em Maravilha) e a AMEOSC (Associação dos Municípios do Extremo Oeste de Santa Catarina, com sede em São Miguel do Oeste), a cooperação interfederativa tornou-se uma estratégia central de gestão pública. Sobre a organização político-administrativa e o papel dessas associações de municípios na região, analise as afirmativas a seguir. Registre V, para verdadeiras, e F, para falsas: (__)A limitação da capacidade técnica e fiscal dos pequenos municípios do extremo oeste elevou o papel estratégico das associações de municípios (como a AMERIOS), que atuam na prestação de assessoria técnica especializada (engenharia, arquitetura, meio ambiente e gestão fiscal) e na elaboração de projetos de infraestrutura que os municípios isoladamente não conseguiriam custear. (__)O avanço da cooperação intermunicipal na região viabilizou a formação de consórcios públicos (como os consórcios de saúde e de saneamento/meio ambiente), permitindo que os pequenos municípios do extremo oeste ganhem escala, reduzam custos na aquisição de medicamentos e exames e façam a gestão compartilhada de resíduos sólidos. (__)A criação das associações microrregionais de municípios no extremo oeste catarinense permitiu a superação das disputas político-partidárias e dos conflitos locais por recursos públicos, garantindo a distribuição igualitária das verbas estaduais entre as maioria das prefeituras da região. (__)As associações de municípios como a AMERIOS possuem natureza jurídica de entes federativos autônomos e autoridade constitucional para legislar sobre tributos e para arrecadar impostos das cidades associadas. (__)A articulação política promovida pelas associações de municípios do extremo oeste fortalece a capacidade de lobby institucional dos Prefeitos perante os Governos Estadual e Federal, permitindo pactuar investimentos em rodovias regionais e pleitear recursos descentralizados de forma coletiva. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F – V – F – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – V – F – F – V."
+    },
+    {
+     "letra": "C",
+     "texto": "V – F – F – V – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – F – V – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "F – V – V – F – F."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 20,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "b24e9c7f56ae503149f03fcd9b2e1632a61125b4480d584df95b1a7f4ca2f8e2",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Constituição Federal (1988) representou um marco na ampliação dos direitos sociais no Brasil, estabelecendo fundamentos para a organização das políticas públicas e\n\npara a consolidação da Seguridade Social. Considerando essa perspectiva e o Projeto Ético-Político Profissional do Serviço Social, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As políticas públicas devem priorizar ações focalizadas e compensatórias, restringindo a universalização dos direitos sociais aos segmentos comprovadamente incapazes de prover sua subsistência."
+    },
+    {
+     "letra": "B",
+     "texto": "A Seguridade Social articula políticas públicas destinadas à proteção social, enquanto o Projeto Ético-Político do Serviço Social defende equidade, justiça social, universalidade de acesso e qualidade dos serviços prestados."
+    },
+    {
+     "letra": "C",
+     "texto": "A efetivação dos direitos sociais depende prioritariamente da iniciativa privada, cabendo ao Estado regular a prestação dos serviços destinados aos grupos socialmente vulneráveis."
+    },
+    {
+     "letra": "D",
+     "texto": "A questão social resulta principalmente de comportamentos individuais inadequados, devendo as políticas públicas concentrar-se na responsabilização dos indivíduos por sua condição socioeconômica."
+    },
+    {
+     "letra": "E",
+     "texto": "A universalização dos direitos sociais pressupõe a uniformização das necessidades da população, dispensando mecanismos de participação democrática na formulação e gestão das políticas públicas."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 21,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "7bfb0669a942a5cf2786f6a4a7a123ddf28b2dc86324a20c1fca4b6f9404dce5",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Conselho Federal de Medicina, em notícia sobre a cobertura vacinal no Brasil, destaca a necessidade de ampliar a vacinação para alcançar a meta de 95% de cobertura, apontando a desinformação e a hesitação vacinal como desafios para a prevenção de doenças. Considerando essas informações e o Estatuto da Criança e do Adolescente (ECA), instituído pela Lei n.º 8.069/1990, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A baixa cobertura vacinal deve ser enfrentada exclusivamente pelos serviços de saúde, pois a escola, a família e os demais setores da sociedade não possuem responsabilidades relacionadas à promoção do direito à saúde das crianças."
+    },
+    {
+     "letra": "B",
+     "texto": "A vacinação de crianças constitui uma decisão exclusivamente familiar, cabendo aos pais ou responsáveis decidir livremente sobre sua realização, mesmo quando recomendada como obrigatória pelas autoridades sanitárias."
+    },
+    {
+     "letra": "C",
+     "texto": "A vacinação das crianças é obrigatória nos casos recomendados pelas autoridades sanitárias, conforme o ECA, cabendo à família, à sociedade e ao Estado contribuir para a efetivação do direito à saúde e para a proteção individual e coletiva."
+    },
+    {
+     "letra": "D",
+     "texto": "A desinformação sobre vacinas justifica que os profissionais de saúde e as instituições públicas suspendam ações educativas coletivas, priorizando exclusivamente o atendimento individual das crianças que apresentem sintomas de doenças evitáveis pela vacinação."
+    },
+    {
+     "letra": "E",
+     "texto": "A meta de 95% de cobertura vacinal é uma recomendação sem relação com a proteção coletiva, pois a vacinação tem como finalidade exclusiva prevenir doenças em cada indivíduo, sem efeitos para a saúde pública."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 22,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "d4e69bb50b8fb528c0c103f6d8c987f7759790ef5e3b359eb590fc6140f69d9c",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha, para fins desta questão, que uma escola identifique situações recorrentes de bullying, discriminação, preconceito, negligência e conflitos entre estudantes. Diante desse cenário, a equipe responsável pelo trabalho social é acionada para desenvolver ações de prevenção e enfrentamento dessas situações, envolvendo estudantes, famílias e comunidade. Considerando a perspectiva dos direitos humanos e a promoção de um ambiente escolar inclusivo e seguro, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizar a aplicação de sanções disciplinares aos estudantes envolvidos, restringindo a participação das famílias para preservar a autonomia da gestão escolar."
+    },
+    {
+     "letra": "B",
+     "texto": "Tratar os episódios de discriminação e bullying como conflitos interpessoais comuns, priorizando a conciliação entre os envolvidos sem necessidade de acompanhamento posterior."
+    },
+    {
+     "letra": "C",
+     "texto": "Concentrar as intervenções nos estudantes diretamente envolvidos nas agressões, evitando abordar fatores institucionais e sociais que possam contribuir para a reprodução da violência."
+    },
+    {
+     "letra": "D",
+     "texto": "Encaminhar todos os casos aos órgãos externos competentes, atribuindo a esses serviços a responsabilidade principal pela prevenção e resolução dos conflitos escolares."
+    },
+    {
+     "letra": "E",
+     "texto": "Desenvolver ações socioeducativas de prevenção, escuta e orientação, articulando estudantes, famílias, escola e comunidade para identificar as violações de direitos e construir estratégias coletivas de enfrentamento."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 23,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "8c43f48f113c7db8911e937417803cec3ede262b471a924f5f34f45a4a2464e7",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei Federal n.º 8.662/1993 regulamenta a profissão de Assistente Social no Brasil, estabelecendo competências e atribuições privativas que orientam o exercício profissional. Considerando o disposto nessa legislação, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A lei determina que a jornada de trabalho do(a) Assistente Social deve ser definida exclusivamente pelo empregador, sem estabelecer limite semanal específico para o exercício da profissão."
+    },
+    {
+     "letra": "B",
+     "texto": "A lei determina que o exercício profissional pode ocorrer mediante diploma de qualquer curso superior da área de Ciências Humanas, desde que o profissional seja aprovado em concurso público."
+    },
+    {
+     "letra": "C",
+     "texto": "A lei restringe a atuação do(a) Assistente Social à execução de benefícios socioassistenciais, excluindo atividades de planejamento, pesquisa, assessoria e avaliação de políticas sociais."
+    },
+    {
+     "letra": "D",
+     "texto": "A lei estabelece que as atribuições privativas do(a) Assistente Social podem ser exercidas por qualquer profissional da equipe multiprofissional, desde que autorizado pela direção da instituição."
+    },
+    {
+     "letra": "E",
+     "texto": "A lei estabelece que o exercício profissional depende de diploma de graduação em Serviço Social reconhecido e de prévio registro no Conselho Regional de Serviço Social competente."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 24,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "3830ce1bd9ec12978827bd2f3446975b14da97605f448bbc0685b2dd4d8f5d02",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Constituição Federal (1988) representou um marco na consolidação dos direitos sociais no Brasil, reconhecendo a assistência social como direito de cidadania e dever do Estado. Nesse contexto, a Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) integram a organização da proteção social brasileira. Considerando essa perspectiva e o reconhecimento da educação como direito social, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A assistência social permanece vinculada à caridade e à solidariedade voluntária, enquanto a educação constitui um direito social cuja garantia depende principalmente da iniciativa das famílias e das instituições privadas."
+    },
+    {
+     "letra": "B",
+     "texto": "A assistência social e a educação constituem políticas públicas destinadas prioritariamente às pessoas em situação de pobreza, cabendo ao Estado atender somente os grupos que comprovem insuficiência de renda."
+    },
+    {
+     "letra": "C",
+     "texto": "A criação do SUAS transferiu aos municípios e às organizações da sociedade civil a responsabilidade principal pela assistência social, assim como a garantia da educação passou a depender da autonomia de cada instituição de ensino."
+    },
+    {
+     "letra": "D",
+     "texto": "O reconhecimento constitucional da assistência social como direito de cidadania tornou desnecessária a articulação entre políticas públicas, uma vez que o atendimento socioassistencial é suficiente para enfrentar as desigualdades educacionais."
+    },
+    {
+     "letra": "E",
+     "texto": "A assistência social e a educação são direitos sociais que exigem atuação do Estado, sendo a PNAS e o SUAS os instrumentos de organização da proteção socioassistencial e a política educacional o instrumento responsável por assegurar o direito à educação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 25,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "80e4e6fe5616fdfefc7aa60dd6d9401adf4ab0981986393549a053e5650f9e69",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Admita, para fins desta questão, que durante o planejamento de atividades educativas, a equipe de uma escola pública identifique a necessidade de discutir a prevenção da gravidez na adolescência. Alguns profissionais consideram que o tema não deve ser abordado pela escola, por entenderem que a sexualidade e a gravidez são questões restritas à família e aos valores individuais. Considerando as atribuições do(a) Assistente Social na Educação Básica e os princípios do Código de Ética Profissional, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O(A) Assistente Social deve desenvolver ações socioeducativas de prevenção e promoção de direitos, envolvendo estudantes, professores, famílias e comunidade escolar, com informações qualificadas, respeito à diversidade e articulação com a rede de saúde e proteção social."
+    },
+    {
+     "letra": "B",
+     "texto": "O(A) Assistente Social deve transferir integralmente a responsabilidade pela abordagem do tema às famílias, limitando sua atuação ao encaminhamento das estudantes grávidas aos serviços de saúde e à orientação sobre a frequência escolar."
+    },
+    {
+     "letra": "C",
+     "texto": "O(A) Assistente Social deve abordar o tema somente com as estudantes que já vivenciam a gravidez na adolescência, evitando atividades coletivas para não interferir nos valores familiares nem gerar conflitos na comunidade escolar."
+    },
+    {
+     "letra": "D",
+     "texto": "O(A) Assistente Social deve restringir sua atuação aos casos em que as famílias solicitem ajuda, evitando ações preventivas coletivas que possam interferir nas convicções morais e religiosas dos estudantes e de seus responsáveis."
+    },
+    {
+     "letra": "E",
+     "texto": "O(A) Assistente Social deve evitar a abordagem do tema no ambiente escolar, pois a gravidez na adolescência constitui uma questão familiar e de valores individuais, cuja discussão cabe exclusivamente aos responsáveis pelos estudantes."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 26,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "b8fd3de045f9c4a51c5dcb78e1b0cee740c24cd47134db7fe710576c5064eb30",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei n.º 9.394/1996 (Lei de Diretrizes e Bases da Educação Nacional) estabelece as responsabilidades dos entes federativos, das instituições de ensino e dos docentes na organização da educação brasileira. Considerando as competências previstas nessa legislação, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Compete às instituições de ensino estabelecer as diretrizes nacionais da educação, aos docentes administrar os sistemas municipais e aos estados definir exclusivamente as propostas pedagógicas das escolas."
+    },
+    {
+     "letra": "B",
+     "texto": "Compete aos municípios oferecer prioritariamente o Ensino Médio, enquanto os estados são responsáveis exclusivos pela Educação Infantil e a União pela administração direta das escolas municipais."
+    },
+    {
+     "letra": "C",
+     "texto": "Compete aos docentes organizar e manter os sistemas estaduais de ensino, aos municípios prestar assistência técnica à União e às instituições de ensino coordenar a política educacional nacional."
+    },
+    {
+     "letra": "D",
+     "texto": "Compete à União oferecer prioritariamente o Ensino Médio, enquanto aos estados cabe organizar a Educação Infantil e aos municípios coordenar a política nacional de educação."
+    },
+    {
+     "letra": "E",
+     "texto": "Compete aos estados atuar prioritariamente no Ensino Médio, aos municípios oferecer a Educação Infantil e atuar prioritariamente no Ensino Fundamental, e à União coordenar a política nacional de educação."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 27,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "a4f29e3db7662262f6b1740f55812bc75a2f869ef798a81af3dff3b43fdbd8e4",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Constituição Federal (1988) e a Lei Orgânica da Assistência Social (LOAS), instituída pela Lei nº 8.742/1993, representaram marcos importantes na história da política de assistência social brasileira. Considerando as mudanças estabelecidas por esses instrumentos legais, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Constituição Federal (1988) manteve a assistência social como prática de caridade, atribuindo às organizações filantrópicas a responsabilidade principal pelo atendimento às pessoas em situação de vulnerabilidade social."
+    },
+    {
+     "letra": "B",
+     "texto": "A LOAS (1993) estabeleceu que os benefícios socioassistenciais deveriam ser concedidos prioritariamente por indicação de representantes políticos, preservando as relações tradicionais de favor e dependência."
+    },
+    {
+     "letra": "C",
+     "texto": "A Constituição Federal (1988) reconheceu a assistência social como direito social e dever do Estado, enquanto a LOAS (1993) regulamentou sua organização como política pública, contribuindo para superar práticas assistencialistas e clientelistas."
+    },
+    {
+     "letra": "D",
+     "texto": "A Constituição Federal (1988) e a LOAS (1993) determinaram que a assistência social deveria atender exclusivamente pessoas sem vínculo formal de trabalho, excluindo outros grupos em situação de vulnerabilidade ou violação de direitos."
+    },
+    {
+     "letra": "E",
+     "texto": "A LOAS (1993) substituiu a responsabilidade estatal pela assistência social por ações voluntárias da sociedade civil, estabelecendo que o acesso aos benefícios dependesse da contribuição financeira prévia dos usuários."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "a8a3e4359cb38ac0c2c225d366ad13a28df670ae92d7747459868cb44efde64c",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Suponha, para fins desta questão, que uma escola pública identifique que vários estudantes apresentam infrequência escolar, dificuldades de permanência na escola e situações de vulnerabilidade socioeconômica que afetam suas condições de aprendizagem. Diante dessa realidade, a equipe escolar considera a necessidade de encaminhar algumas famílias à Política de Assistência Social. De acordo com os princípios da Política Nacional de Assistência Social (PNAS), e com a organização do Sistema Único de Assistência Social (SUAS), assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A escola deve assumir integralmente o atendimento das famílias em situação de vulnerabilidade, uma vez que a territorialização da PNAS atribui às instituições de ensino a responsabilidade pela execução dos serviços socioassistenciais."
+    },
+    {
+     "letra": "B",
+     "texto": "O encaminhamento deve ser realizado diretamente aos serviços de proteção social especial em todos os casos de infrequência escolar, independentemente da situação identificada e da existência de vínculos familiares e comunitários."
+    },
+    {
+     "letra": "C",
+     "texto": "A situação deve ser analisada considerando as vulnerabilidades e as características sociais do território, promovendo a articulação entre a escola e a rede socioassistencial para identificar necessidades, para realizar encaminhamentos e para desenvolver ações integradas de proteção social."
+    },
+    {
+     "letra": "D",
+     "texto": "O encaminhamento só deve ocorrer quando houver violação grave de direitos, pois a assistência social não contempla ações preventivas relacionadas às condições de vida dos estudantes e de suas famílias."
+    },
+    {
+     "letra": "E",
+     "texto": "A territorialização da PNAS determina que os atendimentos socioassistenciais sejam organizados principalmente com base na renda familiar, sem considerar as condições sociais do território ou a articulação com outras políticas públicas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "ef0afc3e573c5ca108577e537b2afce972de2ddc6beca7d0d796204069170f76",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Estatuto da Criança e do Adolescente (ECA), instituído pela Lei n.º 8.069/1990, estabelece direitos e garantias relacionados à educação, atribuindo responsabilidades à família, à sociedade e ao Estado. Considerando o disposto no art. 53 do ECA, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O direito à educação estabelece acesso universal ao ensino e permite tratamento diferenciado dos estudantes conforme seu desempenho e sua condição socioeconômica."
+    },
+    {
+     "letra": "B",
+     "texto": "O direito à educação assegura igualdade de condições para o acesso à escola, com a permanência condicionada a critérios estabelecidos por cada instituição de ensino."
+    },
+    {
+     "letra": "C",
+     "texto": "O direito à educação garante acesso e permanência na escola, respeito pelos educadores e possibilidade de contestar critérios avaliativos, conforme as garantias legais."
+    },
+    {
+     "letra": "D",
+     "texto": "O direito à educação garante escolarização obrigatória, condicionando a liberdade de organização e participação dos estudantes às normas definidas pela direção escolar."
+    },
+    {
+     "letra": "E",
+     "texto": "O direito à educação assegura matrícula na rede pública, excluindo a participação dos responsáveis no acompanhamento do processo pedagógico."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "746a1d9b0d07a222c7b7497ecb4e68a6c9ee07fa74d201aa67900217a47792ff",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo dados da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua, divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE), o trabalho infantil no Brasil diminuiu 9,2% entre 2024 e 2025. Apesar dessa redução, 1,499 milhão de crianças e adolescentes de cinco a 17 anos ainda estavam nessa situação. A pesquisa também revelou que, entre os adolescentes de 16 e 17 anos em situação de trabalho infantil, 79,6% frequentavam a escola, percentual inferior aos 89,6% observados na população total dessa faixa etária. Considerando a legislação brasileira sobre a proteção ao trabalho de crianças e adolescentes e a garantia do direito à educação, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A legislação brasileira permite o trabalho remunerado a partir dos 12 anos, desde que a atividade seja realizada fora do horário escolar e conte com autorização dos responsáveis."
+    },
+    {
+     "letra": "B",
+     "texto": "A redução do trabalho infantil permite flexibilizar a proteção legal ao trabalho de crianças e adolescentes, desde que permaneçam matriculados na Educação Básica."
+    },
+    {
+     "letra": "C",
+     "texto": "A garantia do direito à educação é suficiente para afastar a responsabilidade do Estado diante do trabalho infantil, cabendo exclusivamente às famílias assegurar a proteção dos filhos."
+    },
+    {
+     "letra": "D",
+     "texto": "A proteção integral exige a prevenção e o enfrentamento do trabalho infantil, respeitando os limites legais para o trabalho adolescente e garantindo o acesso, a permanência e o desenvolvimento escolar."
+    },
+    {
+     "letra": "E",
+     "texto": "A frequência escolar dos adolescentes que trabalham demonstra que o exercício de atividade laboral não interfere no direito à educação, desde que a jornada seja compatível com o horário das aulas."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "beed4c8d9df8172e81075bf48d97d4d9993777dff23e78a81760788ecbf8869a",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto escolar, o(a) Assistente Social pode desenvolver estudos sociais, diagnósticos das condições socioeconômicas dos estudantes e de suas famílias, além de planejar ações voltadas ao enfrentamento das desigualdades e à garantia de direitos. Considerando o Código de Ética Profissional do(a) Assistente Social e a Lei Federal n.º 8.662/1993, que regulamenta a profissão, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O Código de Ética Profissional autoriza o compartilhamento irrestrito das informações obtidas nos atendimentos com a equipe escolar, sempre que a divulgação puder facilitar a gestão administrativa e disciplinar da instituição."
+    },
+    {
+     "letra": "B",
+     "texto": "A atuação profissional deve articular a análise crítica das condições sociais, econômicas e familiares dos estudantes ao planejamento de ações que contribuam para a garantia de direitos, respeitando os princípios éticos da profissão, a autonomia dos sujeitos e o sigilo profissional."
+    },
+    {
+     "letra": "C",
+     "texto": "O estudo social deve restringir-se à verificação da renda familiar, pois a análise de outras dimensões da realidade dos estudantes ultrapassa as atribuições profissionais do(a) Assistente Social no ambiente escolar."
+    },
+    {
+     "letra": "D",
+     "texto": "O planejamento das ações sociais na escola deve ser realizado exclusivamente pela direção, cabendo ao(à) Assistente Social executar os encaminhamentos determinados pela gestão, sem participação na análise das demandas institucionais."
+    },
+    {
+     "letra": "E",
+     "texto": "O diagnóstico social deve priorizar a identificação de comportamentos individuais inadequados, permitindo que a escola responsabilize estudantes e famílias pelas dificuldades de aprendizagem, pela infrequência e pela evasão escolar."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 32,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ddeafd5cce37841b324403916d0c72aff1dce3b4562042e93e2658301b258c72",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A trajetória histórica da política de assistência social no Brasil é marcada pela passagem de práticas predominantemente caritativas e assistencialistas para o reconhecimento da assistência social como um direito do cidadão e uma responsabilidade do Estado. Considerando esse processo histórico, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Constituição Federal de 1988 e a Lei Orgânica da Assistência Social (LOAS) de 1993 representaram marcos fundamentais para o reconhecimento da assistência social como direito social e política pública."
+    },
+    {
+     "letra": "B",
+     "texto": "A criação da Legião Brasileira de Assistência (LBA), em 1942, instituiu imediatamente um sistema universal de proteção social, desvinculado de práticas assistencialistas e de interesses políticos."
+    },
+    {
+     "letra": "C",
+     "texto": "A assistência social brasileira passou a ser compreendida como responsabilidade exclusiva da sociedade civil após a Constituição Federal de 1988, cabendo ao Estado apenas fiscalizar as instituições filantrópicas."
+    },
+    {
+     "letra": "D",
+     "texto": "A assistência social brasileira consolidou-se como política pública na Primeira República, quando o Estado assumiu integralmente a responsabilidade pelo atendimento às pessoas em situação de pobreza."
+    },
+    {
+     "letra": "E",
+     "texto": "A história da assistência social no Brasil foi caracterizada pela ausência de práticas religiosas e filantrópicas, predominando, desde o período colonial, ações estatais universais e sistemáticas."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "edf39d2ff6a2e6f728d25724905a7f74ea0571e62a76a3a376de08ee9f1cda94",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A teoria da proteção integral representou uma ruptura com a antiga doutrina da situação irregular, reconhecendo crianças e adolescentes como sujeitos de direitos. Considerando os princípios do Estatuto da Criança e do Adolescente (ECA) e sua relação com as políticas públicas de educação, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A proteção integral mantém os fundamentos da doutrina da situação irregular, mas amplia a atuação do Poder Judiciário para administrar diretamente as políticas educacionais e os serviços destinados às crianças e aos adolescentes."
+    },
+    {
+     "letra": "B",
+     "texto": "A proteção integral determina que as políticas sociais destinadas à infância sejam organizadas prioritariamente por ações assistenciais emergenciais, reservando os serviços educacionais universais aos casos em que não houver vulnerabilidade social."
+    },
+    {
+     "letra": "C",
+     "texto": "A proteção integral estabelece que o atendimento às crianças e aos adolescentes deve priorizar situações de abandono e pobreza, concentrando a intervenção estatal nos casos em que a família não consiga garantir a escolarização."
+    },
+    {
+     "letra": "D",
+     "texto": "A proteção integral reconhece crianças e adolescentes como sujeitos de direitos e atribui à família, à sociedade e ao Estado o dever de assegurá-los, com prioridade absoluta e por meio de políticas públicas que garantam, entre outros direitos, a educação."
+    },
+    {
+     "letra": "E",
+     "texto": "A proteção integral considera a educação um direito cuja efetivação depende principalmente da iniciativa familiar, cabendo ao Estado intervir de maneira excepcional quando houver comprovação de violação da ordem social."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "a8d01f698cfd5044ef5cdb50594e62f0b45842c188d1629df27d535f12c568c5",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei de Diretrizes e Bases da Educação Nacional (Lei n.º 9.394/1996) estabelece princípios para a organização da educação brasileira, definindo a composição da Educação Básica e suas finalidades. Considerando as disposições dessa legislação, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A Educação Básica compreende a Educação Infantil e o Ensino Fundamental, enquanto o Ensino Médio integra a organização da educação superior."
+    },
+    {
+     "letra": "B",
+     "texto": "A Educação Básica compreende a Educação Infantil, o Ensino Fundamental e a educação profissional, enquanto o Ensino Médio constitui etapa preparatória da educação superior."
+    },
+    {
+     "letra": "C",
+     "texto": "A Educação Básica compreende a Educação Infantil, o Ensino Fundamental e o Ensino Médio, tendo como finalidade principal a preparação profissional para o ingresso imediato no mercado de trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "A Educação Básica compreende a Educação Infantil, o Ensino Fundamental e o Ensino Médio, visando à formação cidadã e à continuidade dos estudos e da vida profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "A Educação Básica compreende o Ensino Fundamental e o Ensino Médio, enquanto a Educação Infantil constitui uma modalidade independente dos níveis escolares."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "0e672c815ac6db6d4b137f0b5c401dc0628640cd32c329bc523547d1c4a8bd20",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Política Nacional de Assistência Social (PNAS) e o Sistema Único de Assistência Social (SUAS) organizam a oferta de serviços socioassistenciais em níveis de proteção, considerando as vulnerabilidades, os riscos sociais e as situações de violação de direitos vivenciadas por indivíduos e famílias. Nesse contexto, assinale a alternativa correta sobre a Proteção Social Especial de Média Complexidade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tem como principal finalidade conceder benefícios financeiros às famílias em situação de pobreza, substituindo o acompanhamento profissional por mecanismos de transferência de renda."
+    },
+    {
+     "letra": "B",
+     "texto": "Oferece atendimento especializado a indivíduos e famílias que vivenciam situações de risco social ou violação de direitos, buscando promover direitos, fortalecer vínculos e articular os serviços socioassistenciais com outras políticas públicas."
+    },
+    {
+     "letra": "C",
+     "texto": "Atende exclusivamente indivíduos cujos vínculos familiares e comunitários foram rompidos, garantindo acolhimento institucional e proteção integral em caráter permanente."
+    },
+    {
+     "letra": "D",
+     "texto": "Organiza serviços de caráter voluntário e filantrópico, cuja oferta depende prioritariamente da iniciativa da sociedade civil, sem responsabilidade direta do poder público."
+    },
+    {
+     "letra": "E",
+     "texto": "Destina-se prioritariamente à prevenção de vulnerabilidades sociais, por meio de ações comunitárias que dispensam o acompanhamento especializado de famílias e indivíduos."
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "4db6f9aa8145f633ff0abf58c95e40420092d0f07b79a4f4a39cfb3ad49e528a",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei n.º 13.146/2015) estabelece direitos fundamentais destinados a assegurar e promover, em condições de igualdade, o exercício dos direitos e das liberdades fundamentais pelas pessoas com deficiência. Considerando os arts. 10 a 52 da referida lei, assinale a alternativa correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O direito à moradia assegura atendimento exclusivamente em instituições especializadas, não abrangendo a possibilidade de residência independente na comunidade."
+    },
+    {
+     "letra": "B",
+     "texto": "O acesso aos serviços de saúde pode ser condicionado à comprovação de incapacidade para o trabalho, desde que a pessoa com deficiência receba benefício assistencial."
+    },
+    {
+     "letra": "C",
+     "texto": "A educação inclusiva constitui uma diretriz facultativa para as instituições privadas de ensino, que podem cobrar valores adicionais para oferecer recursos de acessibilidade."
+    },
+    {
+     "letra": "D",
+     "texto": "A pessoa com deficiência tem direito à igualdade de oportunidades, cabendo ao Estado, à sociedade e à família assegurar, com prioridade, a efetivação de seus direitos fundamentais."
+    },
+    {
+     "letra": "E",
+     "texto": "A inclusão no mercado de trabalho depende da demonstração de autonomia plena da pessoa com deficiência, especialmente para atividades que exijam interação social."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 37,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "9b04c3081ad6d229c81c637c1f65b4d44e10c3aae64d22fe26ce451ae77da4c6",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considere, hipoteticamente, que uma escola pública identifique barreiras arquitetônicas, comunicacionais e pedagógicas que dificultam a participação de estudantes com deficiência nas atividades escolares. Considerando os princípios da Lei Brasileira de Inclusão da Pessoa com Deficiência (Lei n.º 13.146/2015), assinale a alternativa que apresenta a medida mais adequada a ser adotada pela instituição:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Priorizar atendimentos especializados fora da sala comum, mantendo as práticas pedagógicas regulares e adaptando-as somente quando houver solicitação formal da família."
+    },
+    {
+     "letra": "B",
+     "texto": "Estabelecer critérios diferenciados de matrícula e permanência, considerando a capacidade individual dos estudantes de acompanhar as atividades propostas pela instituição."
+    },
+    {
+     "letra": "C",
+     "texto": "Oferecer adaptações exclusivamente aos estudantes com deficiência que apresentem dificuldades de aprendizagem comprovadas por avaliações clínicas e pedagógicas individuais."
+    },
+    {
+     "letra": "D",
+     "texto": "Desenvolver estratégias de acessibilidade e recursos pedagógicos inclusivos, promovendo condições de participação, aprendizagem e desenvolvimento dos estudantes com deficiência."
+    },
+    {
+     "letra": "E",
+     "texto": "Delegar aos profissionais especializados a responsabilidade pela inclusão, preservando a autonomia dos demais professores na definição das práticas pedagógicas convencionais."
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 38,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "966b747793433b4ea75291dad66344823155ec57022b6b07dd220b7194e33014",
+   "cargos": [
+    "ASSISTENTE SOCIAL EDUCACAO (furb-564)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Estatuto dos Servidores Públicos Municipais de Maravilha/SC, instituído pela Lei Complementar n.º 03/2002, o exercício das funções públicas envolve deveres relacionados ao respeito em relações interpessoais e à colaboração no ambiente de trabalho. Considerando o disposto no art. 123 da referida lei, é dever do servidor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O dever de urbanidade está relacionado principalmente ao atendimento aos usuários dos serviços públicos, enquanto a cooperação entre colegas depende das atribuições específicas de cada cargo."
+    },
+    {
+     "letra": "B",
+     "texto": "O cumprimento das atribuições individuais é suficiente para atender aos deveres éticos do cargo, ainda que a conduta do servidor comprometa a cooperação e o respeito nas relações profissionais."
+    },
+    {
+     "letra": "C",
+     "texto": "A preservação da harmonia nas relações de trabalho justifica priorizar a discrição diante de irregularidades, desde que a comunicação à autoridade superior possa gerar conflitos na equipe."
+    },
+    {
+     "letra": "D",
+     "texto": "A cooperação e a solidariedade entre colegas constituem deveres funcionais que podem ser relativizados quando o servidor considera que a colaboração comprometerá sua autonomia profissional."
+    },
+    {
+     "letra": "E",
+     "texto": "Tratar as pessoas com urbanidade e manter espírito de cooperação e solidariedade com os colegas de trabalho são deveres que contribuem para relações profissionais respeitosas e para o adequado funcionamento do serviço público."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6898-ASSISTENTE-SOCIAL-EDUCACAO-1-MATRIZ.pdf",
+     "numero": 39,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ASSISTENTE SOCIAL EDUCACAO",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "704b30ebceb7184022fcd3c5d24e2dbe945ac92fdb7a5fd73a11876220b76e12",
+   "cargos": [
+    "ATENDENTE DE FARMACIA (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. MP proíbe bets e determina encerramento das operações em 30 dias Começou a tramitar no Congresso Nacional a medida provisória que proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa em todo o país. O texto foi publicado na sexta-feira (25) e prevê a extinção, em 30 dias, das autorizações concedidas às empresas que atualmente operam nesse mercado. A MP também estabelece regras para a devolução dos recursos dos apostadores, proíbe publicidade e patrocínio das bets e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas. A medida já está em vigor, mas precisa ser analisada no prazo de 120 dias para se tornar lei em definitivo. A MP 1.394/2026 altera a Lei 14.790, de 2023, e alcança apostas sobre eventos esportivos reais e jogos on-line, tanto em meio físico quanto virtual. A proibição também vale para empresas sediadas no exterior que ofereçam apostas a pessoas localizadas no Brasil. As apostas autorizadas pelos estados e pelo Distrito Federal também serão encerradas. Outras modalidades lotéricas previstas em lei não são atingidas pela medida. Desde a publicação da MP, estão proibidos novos aportes de dinheiro nas plataformas. Os sites e aplicativos poderão permanecer disponíveis para que os apostadores retirem voluntariamente os saldos até as 23h59 de 5 de outubro. A partir de 6 de outubro, as plataformas deverão ficar indisponíveis. As autorizações existentes serão extintas 30 dias depois da publicação da medida, em 25 de outubro. Novas concessões, permissões ou autorizações também estão proibidas. [...] MP proíbe bets e determina encerramento das operações em 30 dias. Agência Senado, Senado Notícias, 28 set. 2026. Disponível em: https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-b ets-e-determina-encerramento-das-operacoes-em-30-dias. Acesso em: 29 set. 26.",
+   "enunciado": "Releia o seguinte trecho do texto motivador: \"A MP também estabelece regras para a devolução dos recursos dos apostadores, proíbe publicidade e patrocínio das bets e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas.\" Com base no trecho, analise as afirmativas relacionadas à regência e à concordância nominal e verbal a seguir. Registre V, para verdadeiras, e F, para falsas: (__)Respeitando a norma padrão da língua portuguesa, é possível reescrever o trecho da seguinte maneira: \"A MP estabelece regras referentes da devolução dos recursos dos apostadores e cria mecanismos destinados ao bloqueio de sites e aplicativos relacionados às apostas.\" (__)Em \"e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas\", se substituirmos \"relacionados\" por \"relacionadas\", manteremos o sentido da frase sem prejudicar a clareza interpretativa. (__)O verbo \"proibir\" é transitivo direto e, por isso, não há o emprego de preposição antes do completo verbal. Assinale a alternativa que apresenta a sequência correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "V – V – F."
+    },
+    {
+     "letra": "B",
+     "texto": "V – F – F."
+    },
+    {
+     "letra": "C",
+     "texto": "F – F – V."
+    },
+    {
+     "letra": "D",
+     "texto": "F – V – F."
+    },
+    {
+     "letra": "E",
+     "texto": "V – F – V."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6899-ATENDENTE-DE-FARMACIA-1-MATRIZ.pdf",
+     "numero": 1,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ATENDENTE DE FARMACIA",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "d6d84a06a3429f7a4f1b639a89199a0402b47fd6b67221b01b5bfc9ad34817c9",
+   "cargos": [
+    "ATENDENTE DE FARMACIA (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. MP proíbe bets e determina encerramento das operações em 30 dias Começou a tramitar no Congresso Nacional a medida provisória que proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa em todo o país. O texto foi publicado na sexta-feira (25) e prevê a extinção, em 30 dias, das autorizações concedidas às empresas que atualmente operam nesse mercado. A MP também estabelece regras para a devolução dos recursos dos apostadores, proíbe publicidade e patrocínio das bets e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas. A medida já está em vigor, mas precisa ser analisada no prazo de 120 dias para se tornar lei em definitivo. A MP 1.394/2026 altera a Lei 14.790, de 2023, e alcança apostas sobre eventos esportivos reais e jogos on-line, tanto em meio físico quanto virtual. A proibição também vale para empresas sediadas no exterior que ofereçam apostas a pessoas localizadas no Brasil. As apostas autorizadas pelos estados e pelo Distrito Federal também serão encerradas. Outras modalidades lotéricas previstas em lei não são atingidas pela medida. Desde a publicação da MP, estão proibidos novos aportes de dinheiro nas plataformas. Os sites e aplicativos poderão permanecer disponíveis para que os apostadores retirem voluntariamente os saldos até as 23h59 de 5 de outubro. A partir de 6 de outubro, as plataformas deverão ficar indisponíveis. As autorizações existentes serão extintas 30 dias depois da publicação da medida, em 25 de outubro. Novas concessões, permissões ou autorizações também estão proibidas. [...] MP proíbe bets e determina encerramento das operações em 30 dias. Agência Senado, Senado Notícias, 28 set. 2026. Disponível em: https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-b ets-e-determina-encerramento-das-operacoes-em-30-dias. Acesso em: 29 set. 26.",
+   "enunciado": "De acordo com Piacentini (2022), a vírgula \"não é usada simplesmente para marcar uma pausa\"; \"A vírgula é gramatical\". PIACENTINI, Maria Tereza de Queiroz. Só vírgula: método fácil em vinte lições. 4 ed. São Carlos: EdUFSCar, 2022. Além disso, podem existir pausas na leitura onde sequer houve vírgula, embora ela também marque um realce ou inflexão. Tendo isso em vista, considere o trecho a seguir, extraído do texto motivador: \"O texto foi publicado na sexta-feira (25) e prevê a extinção, em 30 dias, das autorizações concedidas às empresas que atualmente operam nesse mercado.\" Sobre o emprego das vírgulas, assinale a alternativa mais correta:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "As vírgulas, que devem ser empregadas como uma pausa para respirar, possibilitam, nesse trecho, uma leitura mais cadenciada."
+    },
+    {
+     "letra": "B",
+     "texto": "Adjuntos de tempo precisam estar separados do restante da frase, em qualquer posição que ocupem, por serem um termo acessório da oração."
+    },
+    {
+     "letra": "C",
+     "texto": "A expressão isolada entre as vírgulas corresponde ao sujeito da oração, que sofreu um movimento de sua ordem natural, exigindo isolamento por meio de vírgulas."
+    },
+    {
+     "letra": "D",
+     "texto": "No trecho destacado, as vírgulas foram empregadas para separar o objeto direto do verbo."
+    },
+    {
+     "letra": "E",
+     "texto": "A expressão \"em 30 dias\" corresponde a um adjunto adverbial de tempo e está intercalada na estrutura sintática da oração, sendo delimitada por vírgulas."
+    }
+   ],
+   "gabaritoOficial": "E",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6899-ATENDENTE-DE-FARMACIA-1-MATRIZ.pdf",
+     "numero": 2,
+     "gabarito": "E",
+     "anulada": false,
+     "cargo": "ATENDENTE DE FARMACIA",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "35167fdec67fba87ebc006f4001b46259646f3e024cf5840fb0508414b804fcd",
+   "cargos": [
+    "ATENDENTE DE FARMACIA (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. MP proíbe bets e determina encerramento das operações em 30 dias Começou a tramitar no Congresso Nacional a medida provisória que proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa em todo o país. O texto foi publicado na sexta-feira (25) e prevê a extinção, em 30 dias, das autorizações concedidas às empresas que atualmente operam nesse mercado. A MP também estabelece regras para a devolução dos recursos dos apostadores, proíbe publicidade e patrocínio das bets e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas. A medida já está em vigor, mas precisa ser analisada no prazo de 120 dias para se tornar lei em definitivo. A MP 1.394/2026 altera a Lei 14.790, de 2023, e alcança apostas sobre eventos esportivos reais e jogos on-line, tanto em meio físico quanto virtual. A proibição também vale para empresas sediadas no exterior que ofereçam apostas a pessoas localizadas no Brasil. As apostas autorizadas pelos estados e pelo Distrito Federal também serão encerradas. Outras modalidades lotéricas previstas em lei não são atingidas pela medida. Desde a publicação da MP, estão proibidos novos aportes de dinheiro nas plataformas. Os sites e aplicativos poderão permanecer disponíveis para que os apostadores retirem voluntariamente os saldos até as 23h59 de 5 de outubro. A partir de 6 de outubro, as plataformas deverão ficar indisponíveis. As autorizações existentes serão extintas 30 dias depois da publicação da medida, em 25 de outubro. Novas concessões, permissões ou autorizações também estão proibidas. [...] MP proíbe bets e determina encerramento das operações em 30 dias. Agência Senado, Senado Notícias, 28 set. 2026. Disponível em: https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-b ets-e-determina-encerramento-das-operacoes-em-30-dias. Acesso em: 29 set. 26.",
+   "enunciado": "Com base na leitura do texto motivador, analise as sentenças a seguir:\n\nI.O texto apresenta características do gênero notícia, pois tem como finalidade principal informar o leitor sobre uma medida provisória e seus efeitos, apresentando informações de maneira predominantemente objetiva. II.O texto pertence ao gênero reportagem opinativa, pois apresenta informações sobre a medida provisória a partir da defesa explícita de um posicionamento contrário às empresas de apostas. III.O texto pertence ao gênero editorial, pois representa a posição institucional do veículo de comunicação acerca da proibição das apostas e procura orientar a opinião do leitor. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6899-ATENDENTE-DE-FARMACIA-1-MATRIZ.pdf",
+     "numero": 3,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ATENDENTE DE FARMACIA",
+     "certame": "furb-564"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "08d85006ff8dba12e695102c8e593771ba5d0cd79f22630e3cc38caacc181250",
+   "cargos": [
+    "ATENDENTE DE FARMACIA (furb-564)"
+   ],
+   "textoApoio": "O texto seguinte servirá de base para responder às questões de 1 a 4. MP proíbe bets e determina encerramento das operações em 30 dias Começou a tramitar no Congresso Nacional a medida provisória que proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa em todo o país. O texto foi publicado na sexta-feira (25) e prevê a extinção, em 30 dias, das autorizações concedidas às empresas que atualmente operam nesse mercado. A MP também estabelece regras para a devolução dos recursos dos apostadores, proíbe publicidade e patrocínio das bets e cria mecanismos para bloquear sites, aplicativos e transações financeiras relacionados às apostas. A medida já está em vigor, mas precisa ser analisada no prazo de 120 dias para se tornar lei em definitivo. A MP 1.394/2026 altera a Lei 14.790, de 2023, e alcança apostas sobre eventos esportivos reais e jogos on-line, tanto em meio físico quanto virtual. A proibição também vale para empresas sediadas no exterior que ofereçam apostas a pessoas localizadas no Brasil. As apostas autorizadas pelos estados e pelo Distrito Federal também serão encerradas. Outras modalidades lotéricas previstas em lei não são atingidas pela medida. Desde a publicação da MP, estão proibidos novos aportes de dinheiro nas plataformas. Os sites e aplicativos poderão permanecer disponíveis para que os apostadores retirem voluntariamente os saldos até as 23h59 de 5 de outubro. A partir de 6 de outubro, as plataformas deverão ficar indisponíveis. As autorizações existentes serão extintas 30 dias depois da publicação da medida, em 25 de outubro. Novas concessões, permissões ou autorizações também estão proibidas. [...] MP proíbe bets e determina encerramento das operações em 30 dias. Agência Senado, Senado Notícias, 28 set. 2026. Disponível em: https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-b ets-e-determina-encerramento-das-operacoes-em-30-dias. Acesso em: 29 set. 26.",
+   "enunciado": "Segundo Koch (2021), \"o conceito de coesão textual diz respeito a todos os processos de sequencialização que asseguram (ou tornam recuperável) uma ligação linguística significativa entre os elementos que ocorrem na superfície textual\". KOCH, Ingedore Grunfeld Villaça. A coesão textual. 22. ed., 7ª reimpressão. São Paulo: Contexto, 2021. Dentre os mecanismos utilizados para garantir a coesão textual, destacam-se: referência, substituição, elipse, conjunção, coesão lexical (repetição, sinonímia, hiperonímia, uso de nomes genéricos). Considerando os mecanismos de coesão textual empregados no primeiro parágrafo do texto, analise as sentenças a seguir: I.Em \"A medida já está em vigor\", presente na última frase do primeiro parágrafo, ocorre coesão textual, pois a expressão retoma \"A MP\" por meio de outra expressão nominal, evitando a repetição do mesmo termo. II.A expressão \"O texto\", presente na segunda frase do primeiro parágrafo, retoma a expressão \"a medida provisória\" e contribui para a continuidade do referente sem a repetição do termo anteriormente empregado. III.Na terceira frase do primeiro parágrafo, observamos a elipse do sujeito \"a devolução dos recursos dos apostadores\" nas orações coordenadas iniciadas pelos verbos \"estabelece\", \"proíbe\" e \"cria\", evitando sua repetição desnecessária. É correto o que se afirma em:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I e II, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II, III."
+    },
+    {
+     "letra": "E",
+     "texto": "I e III, apenas."
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://anexos-r2.selecao.net.br/uploads/342/concursos/564/anexos/c5a8da88-91ff-455d-a7e4-19d71dfb7d13.zip#6899-ATENDENTE-DE-FARMACIA-1-MATRIZ.pdf",
+     "numero": 4,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "ATENDENTE DE FARMACIA",
+     "certame": "furb-564"
+    }
+   ]
+  }
+ ]
+}

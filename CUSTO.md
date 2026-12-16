@@ -89,3 +89,4 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 2026-12-16 | estudegratis | 15 | 296 | 24 em revisão |
 | 2026-12-16 | fepese | 0 | 0 | 60 em revisão |
 | 2026-12-16 | estudegratis | 16 | 422 | 23 em revisão |
+| 2026-12-16 | furb | 203 | 5847 | 22 em revisão |

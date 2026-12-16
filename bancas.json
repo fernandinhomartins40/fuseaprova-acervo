@@ -369,8 +369,8 @@
       "prioridade": 1,
       "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele.",
       "onda": 1,
-      "bloqueada": false,
-      "motivo_bloqueio": null,
+      "bloqueada": true,
+      "motivo_bloqueio": "O servidor respondeu HTTP 403 para http://2026seletivocomcap.fepese.org.br/?go=download&path=2&inline=1&arquivo=G1.pdf.",
       "verificado_em": "2026-12-16",
       "coleta": {
         "max_certames": 60,
