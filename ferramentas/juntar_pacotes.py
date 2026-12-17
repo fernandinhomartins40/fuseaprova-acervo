@@ -1,5 +1,6 @@
 # Junta todos os lotes prontos de uma banca (lotes/<banca>/lote-*.json) num pacote conteudo@1 só.
-# Uso: python -I -X utf8 juntar_pacotes.py <raiz do acervo> <banca> <saida.json>
+# Uso: python -I -X utf8 juntar_pacotes.py <raiz[,raiz2...]> <banca> <saida.json>
+# Mais de uma raiz (ex.: .,selecoes/furb-agregadores): a ordem decide qual cópia fica publicada.
 # A banca repete a mesma questão em vários cargos e certames, às vezes com as alternativas embaralhadas.
 # Só a primeira cópia fica `publicada`, com as áreas de todas; as outras viram `rascunho` (guardam a
 # origem). A ordem dos lotes é fixa, então juntar de novo com mais lotes mantém a mesma cópia publicada.
@@ -56,8 +57,8 @@ def juntar(pacotes):
 
 
 if __name__ == '__main__':
-    raiz, banca, saida = pathlib.Path(sys.argv[1]), sys.argv[2], pathlib.Path(sys.argv[3])
-    arquivos = sorted((raiz / 'lotes' / banca).glob('lote-*.json'))
+    raizes, banca, saida = sys.argv[1].split(','), sys.argv[2], pathlib.Path(sys.argv[3])
+    arquivos = [f for r in raizes for f in sorted((pathlib.Path(r) / 'lotes' / banca).glob('lote-*.json'))]
     r = juntar([json.loads(f.read_text(encoding='utf-8')) for f in arquivos])
     saida.write_text(json.dumps(r, ensure_ascii=False), encoding='utf-8')
     print(f'{len(arquivos)} lotes, {len(r["provas"])} provas,', dict(Counter(q['status'] for q in r['questoes'])))
