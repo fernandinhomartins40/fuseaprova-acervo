@@ -1,0 +1,1627 @@
+{
+ "lote": "lote-3054",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_009_08_SUPER_40.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40",
+   "ano": 2017,
+   "orgao": "STM 2017",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+   "ano": 2017,
+   "orgao": "STM 2017",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+   "ano": 2017,
+   "orgao": "STM 2017",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "a641d50ec01f7183f3658673c623a97cb02682796f3568102275727f34899817",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": "<?php class A { public function _call($f, $arg) { return static::who(); } static function who () { print _CLASS_; } }\n\nclass B extends A { static function who() { print _CLASS_; } }",
+   "enunciado": "$b = new B(); $b->teste(); ?>\n\nNo Hibernate, o valor 1 atribuído à propriedade hbm2ddl.auto permite o autocommit para conexões JDBC.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 96,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "7bdb86935c7a19ba75c14614ea6664e3d3d72672c3399d61c400dae7475aacc9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": "<?php class A { public function _call($f, $arg) { return static::who(); } static function who () { print _CLASS_; } }\n\nclass B extends A { static function who() { print _CLASS_; } }",
+   "enunciado": "$b = new B(); $b->teste(); ?>\n\nA anotação JPA @PrimaryKeyJoinColumn especifica uma coluna de chave primária que é usada como uma chave externa para se juntar a outra tabela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 97,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "aea34cfe764e1b268dc0fd3ff22a776665cde1d7d70735e0fd9db4defece9103",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito de frameworks de apresentação.\n\nNo Symfony, devem-se atribuir os logins dos usuários no atributo access_control no arquivo php.ini para controlar as autorizações para cada módulo do sistema desenvolvido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 98,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "85c2f99f458e7a9f8b17ef20307243869f29c22532669dd45e3201afe8f23d6a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito de frameworks de apresentação.\n\nNo padrão MVC, a camada de controle é responsável pelo controle da persistência dos controles da aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 99,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "8e3f7b432e02b7817e2ef08d9a8c611baa5dde50af3d557692cf95242ffa0bc2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito de frameworks de apresentação.\n\nO CodeIgniter é dotado de um filtro Cross Site Scripting.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 100,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "31873e589d17935e556e1e176ebc465cd115aadcc71eac36e9f4a5f8aa2a4f4b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de ETL, julgue os itens a seguir.\n\nEm processos ligados a ETL, os dados são identificados e extraídos de diferentes fontes, incluindo sistemas de banco de dados e aplicações.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 101,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 101,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "6c8bfafe1f65d16e1615f796691105376a60d7578a9152186bb703ec7ac81c6a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de ETL, julgue os itens a seguir.\n\nO ambiente ETL permite a visualização dos dados para análise de maneira multidimensional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 102,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "51f6dee4e4860ae1612660cc2dc9365318141c91ea9f6f2fd9047ed61336a37e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de XML e SOAP, julgue os próximos itens.\n\nO SOAP é um tipo de modelo de dados XML elaborado para facilitar a inserção de campos HTML em páginas web.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "0e222b552fa2c9066088bae1a145806b5854584cd9dc9b2af07d960769fcbb7b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de XML e SOAP, julgue os próximos itens.\n\nO scritp XML a seguir, que faz referência ao esquema verifica.xsd, está sintaticamente incorreto porque UTF-8 não é suportado no XML.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 104,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "414e2251b68b5c43d2cc4e4452002087327611698aeec87482547a1398e31e37",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <addresses xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation='verifica.xsd'> <endereco> <nome>JoaoTestador</nome> <rua>CPD Informatica 00</rua> </endereco> Julgue os itens seguintes, a respeito de comandos usados na ferramenta SVN, muito utilizada para manter cópia e controle de modificação de códigos em ambientes de desenvolvimento Linux.\n\nO comando seguinte cria um dono (create owner) no servidor SVN em questão.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 105,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "7d769515c646066c8152a428b3098e35224a18c650596469c1cd60daa70c3f57",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "svn co <servidor/caminho> <caminholocalprojeto>\n\nO comando a seguir lista a raiz de um projeto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 106,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "35d2480b0cc441515339edda14ce367ebb6bd1a52d6506c9abb8c6238a4e2360",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "svn list <servidor/caminho> Em relação a conceitos de segurança da informação, julgue os itens que se seguem.\n\nCom fins de garantia da confidencialidade, o uso do algoritmo AES permite cifrar um arquivo com senha, de forma a torná-lo ilegível a terceiros que não conheçam a senha.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "6a92170dff0463ba4701ab04fa01048d39549c56f7094a484831ceb22884f983",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "svn list <servidor/caminho> Em relação a conceitos de segurança da informação, julgue os itens que se seguem.\n\nAo se utilizar o mesmo algoritmo de hash para verificação de integridade, dois arquivos com nomes diferentes, mas idênticos em termos binários, terão o mesmo resultado de hash.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 108,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "a4975e4922a0a6ee43320ca73a6415c7b9c4e3bf33c3e16260c83612cc28f36c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de criptografia assimétrica, julgue os itens subsequentes.\n\nAo se utilizar um sistema de criptografia assimétrica, deve-se conhecer, no mínimo, a chave pública do destinatário da mensagem; além disso, um usuário pode ter quantas chaves públicas julgar necessárias.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 109,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "e04a24b9c67ba0bee9cda7ce41e75f06d659905fe3ae3833610ba88d0946392f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de criptografia assimétrica, julgue os itens subsequentes.\n\nO algoritmo RSA gera um par de chaves privadas por meio de uma operação matemática do tipo logaritmo de curva simples.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 110,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "33f93c2067bf69929c6f884f411325052b01d61869d17fb7809549e3acad3d49",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um órgão da justiça militar federal fará a contratação, por inexigibilidade, do desenvolvimento de um sistema de informação estratégico, julgue os itens a seguir à luz das Resoluções CNJ n.º 182/2013 e n.º 211/2015.\n\nA fase de elaboração dos estudos preliminares será opcional, sendo dispensada a etapa de estratégia para a contratação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 113,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "c2e224fbb04a8da14b6dedcaf379a46ad82331580ff192b929f5a9dc2515040b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um órgão da justiça militar federal fará a contratação, por inexigibilidade, do desenvolvimento de um sistema de informação estratégico, julgue os itens a seguir à luz das Resoluções CNJ n.º 182/2013 e n.º 211/2015.\n\nO projeto básico, a ser elaborado pela área demandante, deverá conter modelo de execução e gestão do contrato que contemple a forma de transferência de conhecimento da contratada para o órgão contratante.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "953391ec3db7edbdf9780f65983644c5caf39ae8dc245c672c2f53e72dac57a8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que um órgão da justiça militar federal fará a contratação, por inexigibilidade, do desenvolvimento de um sistema de informação estratégico, julgue os itens a seguir à luz das Resoluções CNJ n.º 182/2013 e n.º 211/2015.\n\nComo forma de garantir a continuidade dos serviços, o instrumento contratual deverá prever a manutenção de equipe de suporte por parte do prestador do serviço pelo período em que o sistema se mantiver operacional.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 113,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "0070b0725c69dc7cb9d066d1439285b8c1326ebbd461e1095cfcd19b3a7df31c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a processo unificado.\n\nNa fase de construção, na qual o produto é de fato construído, pode haver ajustes ou pequenas mudanças na arquitetura do software.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 114,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "dd047a5ed60f57b3f2df84e6c43187494b6323fde4929f250fb4167264041dbc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os seguintes itens, relativos a processo unificado.\n\nO produto de software é desenvolvido em iterações; o final de cada iteração é marcado por um ponto de verificação e disponibilização de artefatos que representem o atingimento do marco.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "133d1b49bede03a46c8d2f946c7a9d56477ec5040bd48aa324c837cf7bdd950b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito das metodologias ágeis Scrum e Kanban.\n\nA implementação de um Kanban pressupõe a definição de um fluxo de trabalho pela equipe, o qual poderá ser revisto, mediante a inclusão ou a retirada de estágios, à medida que o trabalho evoluir.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "04e78e32ce6dde78c780a61bf10f13e67806c7edeaea28840cf877d73c90d4c7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito das metodologias ágeis Scrum e Kanban.\n\nEm um desenvolvimento ágil sob a metodologia Scrum, deve-se fazer uma reunião diária, chamada daily Scrum, que terá a finalidade de resolver os problemas que forem identificados e não solucionados no dia de trabalho anterior.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 117,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "4af358f17aae2b15d4a6958070242a1cc829a71bb51aaa97476511dd79e61f8b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, durante o processo de desenvolvimento de software em que se está utilizando a UML (Unified Modeling Language), é necessário avaliar a vantagem em usar alguns de seus diagramas, julgue os itens a seguir.\n\nO diagrama de caso de uso, cuja principal finalidade é auxiliar na comunicação com o usuário do sistema, deve retratar o que o sistema vai fazer, sem especificar como isso será realizado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 118,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "49ce6e76ed4bd1735fcedcb418a205dfe9bd9a5f216e932b7f8e78f4a3fb3267",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, durante o processo de desenvolvimento de software em que se está utilizando a UML (Unified Modeling Language), é necessário avaliar a vantagem em usar alguns de seus diagramas, julgue os itens a seguir.\n\nO diagrama de estados é utilizado para representar os diversos estados pelos quais um objeto pode passar ao longo de sua vida em decorrência de qualquer alteração em seus atributos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "030346df01fe33e05ec27e138a62c702997f18daaa2c326dff072f7df27423bd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando que, durante o processo de desenvolvimento de software em que se está utilizando a UML (Unified Modeling Language), é necessário avaliar a vantagem em usar alguns de seus diagramas, julgue os itens a seguir.\n\nUm diagrama de colaboração é uma opção de diagrama quando se tem a necessidade de demonstrar um processo na lógica do programa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_03_ADAPTADA.PDF",
+     "numero": 120,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10 - ADAPTADA",
+     "certame": "stm_17_analista_tecnico"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 120,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "dcaf741235028fcb679abb73fe420eafb8a535c60328b626856118057d3cb88b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as informações apresentadas na figura precedente (captura de tela de uma sessão do SQL*Plus), relativas a comandos SQL, julgue os itens que se seguem.\n\nA instrução contida na linha 3 possibilita a inserção de informações em um buffer que poderá ser lido por outro procedimento ou pacote.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "afc30cfa203462a26e0dbb414b1f317637438f845cfb16dfa2363e0abb9956f1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as informações apresentadas na figura precedente (captura de tela de uma sessão do SQL*Plus), relativas a comandos SQL, julgue os itens que se seguem.\n\nEmpregada de forma correta no código em questão, pois se relaciona a um bloco anônimo de PL/SQL, a variável &numero_proc, na linha 2, não pode ser utilizada em comandos DML.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 72,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "af7aaab7d4e55ba94d86ed74f19aa726ff9d05ecf656bb33643c830dafcd0c00",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as informações apresentadas na figura precedente (captura de tela de uma sessão do SQL*Plus), relativas a comandos SQL, julgue os itens que se seguem.\n\nO código em tela não criará nenhum objeto no banco de dados, como, por exemplo, procedure, triggers, packages e functions.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "09fc94a512fac207b900e0613e3f745a571706e286097cd53f9fe6c5242a503e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as informações apresentadas na figura precedente (captura de tela de uma sessão do SQL*Plus), relativas a comandos SQL, julgue os itens que se seguem.\n\nAo se fechar a sessão do SQL*Plus na qual foi capturada a tela em apreço, a variável definida na linha 2 persistirá no banco de dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ed75faf6b966d226f3997795049b13e885f28f9e93b9f5583891dbf94d3e7704",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando as informações apresentadas na figura precedente (captura de tela de uma sessão do SQL*Plus), relativas a comandos SQL, julgue os itens que se seguem.\n\nNa linha 2, o trecho &numero_proc constitui uma variável do tipo bind.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 75,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "e873a1f5948f8d9b40c444cbae6cea9ac85f49e6c1253ced3964f59ece42d0be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": "$final = \"abc\" . \"efg\";",
+   "enunciado": "Julgue os itens subsequentes, a respeito de programação web.\n\nEm HTML5, a tag <output> fornece uma indicação ao usuário do que pode ser inserido no campo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "2a29034925e571c71e3f4e576690ce4311d091a24f457e1e1ad511763a865bdc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de Bootstrap e Javascript, julgue os próximos itens.\n\nEm Javascript, a função top (5,7) é usada para encontrar o maior valor entre 5 e 7.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "bed143ce4ec7f0b89b0ae772c7a97cc967d633ac0b1532ebfac2e1828236f239",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de Bootstrap e Javascript, julgue os próximos itens.\n\nUtilizando-se o Bootstrap, a expressão a seguir insere o ícone no leiaute.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 88,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "9f9a9318074ac5faedb5e421e11f755b6fa966da26f6f5de2a416fd34f13e9aa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<span class=\"glyphicon-search\"></span>\n\nO código Javascript a seguir altera a palavra Pergunta para Resposta quando o evento onclick é disparado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "67554ec8309cb60c9306e607d6e02b4bd92bf36bf572ce9cd5f53817217136b4",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <body> <p id='q1'>Pergunta</p> <input type='button' value='clique' onclick='javascript:document.getElementById (\"q1\").innerHTML = \"Resposta\";'> </body> </html> Julgue os itens que se seguem, relativos a Java SE.\n\nOs membros de uma classe definidos como PUBLIC não podem ser acessados ou usados por nenhuma outra classe.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "41dec8aa43ebc79f631f346974446beacb164e3f10c587886fa5be32a8cff9a0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "<html> <body> <p id='q1'>Pergunta</p> <input type='button' value='clique' onclick='javascript:document.getElementById (\"q1\").innerHTML = \"Resposta\";'> </body> </html> Julgue os itens que se seguem, relativos a Java SE.\n\nO código Java a seguir, após ser executado, resultará na apresentação do seguinte trecho: Java SE.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "2dd2917d8bbac0698b0c793053d8efd5866142150e7a525ff73110c7531542b2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 10 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens subsecutivos, a respeito das camadas de persistência.\n\nA anotação JPA @PrimaryKeyJoinColumn especifica uma coluna de chave primária que é usada como uma chave externa para se juntar a outra tabela.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_010_01.PDF",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 10",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "747adbe7ed086649f6ce130ad01fcc5a348a6171115ceaeac06dab14edd1a283",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de princípios arquivísticos, julgue os itens que se seguem.\n\nO ciclo vital dos documentos de arquivo compreende três idades. A primeira delas é a idade corrente, durante a qual os documentos têm localização física mais próxima ao acumulador do documento.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_009_08_SUPER_40.PDF",
+     "numero": 51,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "0e06c327e3443bf2e087a0455a3b230517b80143b3dd77fa132a492f4766486a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de princípios arquivísticos, julgue os itens que se seguem.\n\nO princípio da ordem original, utilizado na organização interna de um fundo de arquivo, determina que os documentos devam ser reclassificados por assunto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_009_08_SUPER_40.PDF",
+     "numero": 52,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "7c807c03c6053177782c29c1926334cf3adaa27d4347635b6da9247392b5b4c0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40 (stm_17_analista_tecnico)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de princípios arquivísticos, julgue os itens que se seguem.\n\nOs documentos formados por documentos em suportes sintéticos, em papel emulsionado ou não, contendo imagens estáticas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/STM_17_ANALISTA_TECNICO/arquivos/375_STM_009_08_SUPER_40.PDF",
+     "numero": 53,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 9 - SUPERAMPLIADA_40",
+     "certame": "stm_17_analista_tecnico"
+    }
+   ]
+  }
+ ]
+}

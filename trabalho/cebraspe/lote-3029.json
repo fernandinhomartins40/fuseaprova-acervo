@@ -1,0 +1,1347 @@
+{
+ "lote": "lote-3029",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+   "ano": 2017,
+   "orgao": "ABIN 2017",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "85b3e9506cade20bddbad1df273f46885f232ab56451e84190435188601611a2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a injeção de código, engenharia reversa e exfiltração (ou desinfiltração) de dados.\n\nSituação hipotética: Para um programa, foram realizadas duas engenharias reversas, com técnicas distintas, ambas a partir do programa executável. Na primeira, obteve-se o código-fonte em linguagem Assembly; na segunda, obteve-se o código-fonte na linguagem C, na qual o software foi originalmente desenvolvido. Assertiva: Essa situação descreve as técnicas de engenharia reversa conhecidas, respectivamente, como análise de propriedades estáticas e comportamento dinâmico.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "8d3ba56198721f0e7591937343c34dac473bd8e9b3d424e1a0c7ac2a8ced01af",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a injeção de código, engenharia reversa e exfiltração (ou desinfiltração) de dados.\n\nSituação hipotética: Na coleta de informações de um sistema atacado pelo malware Y, observou-se que as chamadas às APIs do Windows estavam sendo redirecionadas para o software de monitoramento antes que o código da API fosse efetivamente chamado, criando informações sobre a sequência das operações do sistema executadas pela amostra de malware. Assertiva: Essa situação descreve um ataque do tipo API hooking, cuja característica é a garantia de que o comportamento do nível do sistema (que, em algum momento no tempo, deve usar uma chamada de API) não é ignorado, a menos que a chamada da API correspondente não seja conectada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "9db64ee2260dd69e848ca604589e67398f2cff6dbe7dd930345efa8b47dd95cb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, relativos a injeção de código, engenharia reversa e exfiltração (ou desinfiltração) de dados.\n\nSituação hipotética: Uma mudança maliciosa da chamada ao sistema web ocorreu por meio de substituição de valor de uma variável e inserção de outra, conforme a manipulação de URL a seguir. de http://www.site.com.br/script?variavel=X para http://www.site.com.br/script?variavel=ABC&varia",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "d55c7772d4203d0a48cadda6f78e6a3610ba3e8694099ac578865d0337ec2947",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": "vel_2=123 Assertiva: Essa situação descreve respectivamente um ataque por meio da técnica de persistência — em que há mudança no valor dos parâmetros ou variáveis — e da técnica de lateralidade — em que há a inserção de outras variáveis e(ou) parâmetros.",
+   "enunciado": "A respeito de inteligência de ameaças em fontes abertas (OSINT), julgue os itens a seguir.\n\nOSINT é potencialmente uma fonte de informação rápida e economicamente viável, e a informação e a inteligência derivadas de OSINT podem ser potencialmente compartilhadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "9a56d9daefd947e2fd25b0b4164cf90a5e55dc706e77ece9823f069c6e01c9a6",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": "vel_2=123 Assertiva: Essa situação descreve respectivamente um ataque por meio da técnica de persistência — em que há mudança no valor dos parâmetros ou variáveis — e da técnica de lateralidade — em que há a inserção de outras variáveis e(ou) parâmetros.",
+   "enunciado": "A respeito de inteligência de ameaças em fontes abertas (OSINT), julgue os itens a seguir.\n\nInformações obtidas por meio de OSINT são menos confiáveis e menos precisas que aquelas obtidas usando-se disciplinas de inteligência tradicionais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 91,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "bf7e44c2a706ebf2b7bdcd26549ca53026be866ee6608cfa198cf3a974afff18",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de indicadores de comprometimento (IOC), julgue os próximos itens.\n\nUma das características de TAXII é a disponibilização de métodos de autenticação, autorização e acesso separados para produtores e consumidores, o que permite a proteção de informações relacionadas a ameaças cibernéticas que se desejem manter privadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 92,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "2207290eb01c425b86d6509827bcc40554ffae197d4b74f226d2bc9b632cd9be",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de indicadores de comprometimento (IOC), julgue os próximos itens.\n\nCaracterísticas técnicas que definem ameaças cibernéticas, metodologias de ataques e artefatos consequentes de intrusões são exemplos de informações compartilhadas como indicadores de comprometimento pelo framework OpenIOC.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 93,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "6369212fa0b091e60b948edc28cf821bcb84a8c295dbf4fe86b21a6535648597",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de indicadores de comprometimento (IOC), julgue os próximos itens.\n\nCybOX é uma linguagem padronizada para codificação e comunicação de informações direcionada a eventos cibernéticos específicos ou casos de uso únicos de segurança cibernética para os quais são registradas observações simples, individualizadas e rigidamente estruturadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 94,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "0593e96439836c85232b6ded961436c4cc291009aac3e000876b78d0470017ee",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de estruturas de comando e controle de artefatos maliciosos, julgue os itens subsequentes.\n\nA estrutura de comando e controle do malware Taidoor é conectada pelas máquinas comprometidas por meio de uma DLL camuflada em dados aparentemente aleatórios de um post de um blogue do Yahoo, criptografados por RC4, codificados em base64 e baixados por um malware auxiliar.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 95,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "aeda2b86812184d89ee0f9628dc9c45c000c1c957c9ce87c9c0b84879a8fc4f7",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de estruturas de comando e controle de artefatos maliciosos, julgue os itens subsequentes.\n\nUma das características das estruturas de comando e controle de malware descentralizadas é a garantia da existência de uma quantidade significativa de nós redundantes que devem ser atacados para que a rede de comando e controle associada ao malware seja desativada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 96,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "e007c1833035806177c2a076b4a36a708d33f778b203349a2600c8e0c6a5fe3c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao redirecionamento de tráfego malicioso, julgue o item seguinte.\n\nAs principais atribuições de um servidor DNS sinkhole incluem detectar e analisar comunicações maliciosas vindas da Internet e direcionadas a servidores corporativos legítimos, redirecionar esse tráfego e enviar regras para bloqueio prévio dos endereços IP nos firewalls corporativos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 97,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "39f11a69210c7543b3c90daedee8c8ca3bdafcc00c34e7271edc6c677a1c002c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das ameaças persistentes avançadas (APT), vulnerabilidades zero day e engenharia social, julgue os itens a seguir.\n\nUm exploit elaborado para um ataque direcionado e com base em uma vulnerabilidade zero day permanece efetivo até que a vulnerabilidade seja publicamente revelada e a correção de software seja produzida, distribuída e aplicada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 98,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b92d8bc6ec6ba5bae62cb2ee3ca5dc19b48901bc282db997ac3cbc9962475e5b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca das ameaças persistentes avançadas (APT), vulnerabilidades zero day e engenharia social, julgue os itens a seguir.\n\nO uso de engenharia social e o envio de mensagens contendo links para websites hospedeiros de código malicioso a fim de explorar vulnerabilidades zero day para pessoas cuidadosamente selecionadas e conectadas a redes corporativas são maneiras comuns de iniciar ataques de APT.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 99,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "53c896c72b6850ee4c6bece6b64c364881c23b24874976583a7e7e217b15f01d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito dos ataques distribuídos de negação de serviço (DDoS), julgue o próximo item.\n\nOs testes CAPTCHA são eficientes contra os ataques DDoS volumétricos e os de exaustão das conexões TCP, mas são inócuos contra os ataques DDoS de camada de aplicação.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 100,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "78e4c99797bb5b99b4332037b1563392ced3116865ef7dad4e86ab681a9d2529",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de artefatos maliciosos, julgue os itens que se seguem.\n\nRootkits executando em modo usuário são difíceis de detectar, possuem acesso irrestrito ao hardware e operam tipicamente subvertendo o fluxo de execução, ocultando-se e substituindo por código malicioso as chamadas do sistema que manipulam arquivos, processos, memória, controle de acesso e comunicações de rede.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 101,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "05d6f24f9219d258eaadbcaa24672297ca351547fb9de994f6bc76626bb17121",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de artefatos maliciosos, julgue os itens que se seguem.\n\nO spyware Flame, também conhecido por sKyWIper, foi descrito como um dos mais complexos códigos maliciosos já descobertos, sendo a ele atribuída a capacidade de coletar informações da máquina infectada por meio de teclado, tela, microfone, dispositivos de armazenamento, rede, wi-fi, Bluetooth, USB e processos do sistema.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 102,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "2992b91aee124b04170adc6ae904e4e9d82d211a7abc28cd304aa4587fc804a3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A respeito de artefatos maliciosos, julgue os itens que se seguem.\n\nO instalador do ransomware WannaCry executa dois componentes: o primeiro usa o exploit EternalBlue para explorar uma vulnerabilidade do RDP (remote desktop protocol) do Windows e propagar o malware; o segundo é um componente de criptografia.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 103,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "828c77f602be83b48d81798bfb1679cd967b363bc680d4d670e66bb0b34b6907",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a botnets e phishing, julgue os itens a seguir.\n\nUm dos motivos para o deslocamento das ocorrências de phishing para as redes sociais é a usabilidade dessas redes como canais de comunicação legítimos e familiares aos usuários, o que torna mais difícil distinguir mensagens de phishing de mensagens genuínas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 104,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "b124949ba690a1802fbcab58721c5a31f128074215d99237c13d3b6b08aef1ca",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a botnets e phishing, julgue os itens a seguir.\n\nA atual geração de dispositivos IOT (Internet das coisas) não foi concebida com foco em segurança do software, o que os torna candidatos prováveis a integrar gigantescas botnets que, entre outras atividades rentáveis, podem ser usadas para acelerar quebras de senhas para invadir contas online, minerar bitcoins e realizar ataques de negação de serviço sob encomenda.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 105,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "98a8f5dcbf40edc9c71568c0662bfb3286cd5a06dc1d0515c707a6e844064500",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": "Com o objetivo de direcionar testes de penetração a ser executados em uma organização, um analista deve considerar os seguintes requisitos.\n\nI Devem ser realizados ataques sem que o testador tenha conhecimento prévio acerca da infraestrutura e(ou) aplicação. II Devem ser enviadas ao testador informações parciais e(ou) limitadas sobre os detalhes internos do programa de um sistema, simulando, por exemplo, um ataque de hacker externo.",
+   "enunciado": "Tendo como referência a situação hipotética apresentada, julgue os itens que se seguem.\n\nO requisito II é uma descrição do teste de penetração do tipo white-box, que é normalmente considerado uma simulação de ataque por fonte interna e(ou) usuário privilegiado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 106,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "559ed1ded121fca4d36e705c00dd2fac28daabd2a307cae32e0dc2ba36409898",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": "Com o objetivo de direcionar testes de penetração a ser executados em uma organização, um analista deve considerar os seguintes requisitos.\n\nI Devem ser realizados ataques sem que o testador tenha conhecimento prévio acerca da infraestrutura e(ou) aplicação. II Devem ser enviadas ao testador informações parciais e(ou) limitadas sobre os detalhes internos do programa de um sistema, simulando, por exemplo, um ataque de hacker externo.",
+   "enunciado": "Tendo como referência a situação hipotética apresentada, julgue os itens que se seguem.\n\nO requisito I é uma descrição do teste de penetração do tipo black-box, que pode ser realizado com ferramentas de descoberta de vulnerabilidade para a obtenção das informações iniciais sobre o sistema e a organização de fontes públicas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 107,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "cd97c7720f92331fdb83b52159173cdead16f166d14d0b5b11a514b14621ab92",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de testes de penetração, julgue os itens seguintes.\n\nSituação hipotética: O acesso a uma aplicação web com permissão de administrador é realizado por meio do valor informado em uma variável, conforme a seguir. http://www.site.com.br/aplicacacao?profile=as cs23f8g7por04 Assertiva: Nesse caso, de acordo com a OWASP (Open Web Application Security Project), o teste de penetração black-box automatizado é efetivo para encontrar uma vulnerabilidade, dados o valor fixo para a variável e a forma de passagem: pedido via GET.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 108,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "8e4c54f593e75bb562cb2fa56327fb6f496369de07e99bef69ebdf4e86868610",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de testes de penetração, julgue os itens seguintes.\n\nNa situação apresentada na figura a seguir, de acordo com o OSSTMM (The Open Source Security Testing Methodology Manual), seria correto classificar o teste de penetração como um teste do tipo tandem, mas não como um teste double blind, haja vista que, na técnica tandem, o alvo não recebe notificação prévia referente ao alcance da auditoria, aos canais testados e aos vetores de teste.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 109,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "3d07801963c0da7da237492724373c8db5ecfca62214b94492a379eff260c914",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de testes de penetração, julgue os itens seguintes.\n\nNa análise de vulnerabilidades, uma das fases da execução do teste de penetração de acordo com o PTES (Penetration Testing Execution Standard), a varredura de porta é uma técnica que ajuda a obter uma visão geral básica do que pode estar disponível na rede de destino ou no host; na exploração, outra fase da execução de tal teste, o fuzzing visa recriar um protocolo ou aplicativo e enviar dados no aplicativo com o intuito de identificar uma vulnerabilidade.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 110,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "676ec336bd3d1a8abbe08d80b482f03fa995d9e13913e01782d81df7c2a75ad0",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de testes de penetração, julgue os itens seguintes.\n\nTcpdump é um aplicativo que recupera o conteúdo dos pacotes em uma interface de rede e permite, entre outras ações, o armazenamento dos dados do pacote em arquivo para análise posterior e a interrupção da comunicação entre emissor e receptor por meio de envio de kill (-k).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 111,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "6c86dca300822ea247482ff5da07f3c814a6c91098f631442580f1962df0c15a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito da identificação de condições de erro.\n\nSituação hipotética: Um servidor de banco de dados para utilização de web services foi configurado com a porta padrão indicada pelo fabricante, sendo somente por meio dessa porta que as aplicações farão acesso ao servidor. Assertiva: Nessa situação, se a porta de acesso ao banco de dados for alterada, recomenda-se não atualizar as aplicações, para garantir maior segurança dos dados trafegados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 112,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "62b882c1c9654cc7a878c6fca70018150b226847b4a7daedb6e36e0951136bf2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito da identificação de condições de erro.\n\nSituação hipotética: A administração de um sítio — mudança do conteúdo e alteração dos arquivos — é realizada por meio de console. No primeiro acesso, embora seja solicitado que o administrador altere a senha inicial, que é padrão para todos os clientes, ele pode manter a senha padrão para administração do sítio por tempo indeterminado. Assertiva: Nessa situação, é indicado o envio, para o administrador, de uma senha específica e aleatória, válida por tempo determinado, e que deve ser obrigatoriamente alterada no primeiro acesso.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 113,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "8682eead626de96049c9f4f011957480391a1d04c7f2ab76977f51d5150343db",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens a seguir, a respeito da identificação de condições de erro.\n\nNa instalação de um servidor Apache, caso as classes Java compiladas fiquem em um dos diretórios padrões instalados, um ataque não conseguirá ver o código e nem terá acesso às regras de negócios encontradas nessas classes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 114,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "bf274869e4e0c97e4ca859d51c713f6367759f7907128700cc1b2fe6eeda4225",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Devido ao baixo custo, o fuzzing é bastante utilizado pelas empresas de segurança e hackers, para testar aplicações web e listar suas vulnerabilidades. A esse respeito, julgue os itens a seguir.\n\nOs fuzzers black-box de aplicações web, por questão de segurança, não permitem requisições que mostrem os valores de resposta na URL, o que impede a avaliação das respostas retornadas pelo servidor por meio de expressões regulares ou de funções hash, sem o conhecimento prévio dos valores da resposta.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 115,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "51faae5215912fcabd4c4e4edc2ba25c00182165768339fb9c6fa9d1fd329095",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Devido ao baixo custo, o fuzzing é bastante utilizado pelas empresas de segurança e hackers, para testar aplicações web e listar suas vulnerabilidades. A esse respeito, julgue os itens a seguir.\n\nNa técnica conhecida como fuzzy white-box, a equipe de teste possui acesso ao código fonte da aplicação no servidor local e consegue executar os testes fuzzing por meio de algoritmos com casos de teste gerando resultado mais rápido e preciso para o gestor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 116,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "d7c309f9486d7ec21c611f7bcf0edbcb3b2e8a9f19fc71588f10de633dd2b0ff",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os itens a seguir apresentam uma situação hipotética seguida de uma assertiva a ser julgada a respeito de identificação de vulnerabilidades por inspeção de código.\n\nUm arquivo de configuração é acessado por uma classe Java que guarda, em um objeto em memória, o acesso ao dataSource do banco de dados do servidor. Quando compilado, esse arquivo é criptografado. Nesse caso, para evitar alteração ou modificação do arquivo por terceiros, uma solução seria guardar o arquivo no repositório GIT, de forma privada.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 117,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "6180d7df60daa8e0b4b044671c403721ddb5db156d32a4c4988aed08fcfe29c2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os itens a seguir apresentam uma situação hipotética seguida de uma assertiva a ser julgada a respeito de identificação de vulnerabilidades por inspeção de código.\n\nA arquitetura dos sistemas de uma organização utiliza uma mesma base de dados, ou seja, todos os sistemas acessam e gravam no mesmo banco de dados. Nessa arquitetura, todos os dados de acesso, como login e senha, estão armazenados em um arquivo .txt de configuração padrão no repositório central. Nessa situação, visando diminuir a fragilidade da arquitetura, é indicado que todos os sistemas tenham um dataSource específico de acesso aos seus dados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 118,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "81f7bda3fbd1115100c81e5a522e55a03c4b3457bdb2a684243a26d3d7b33dcb",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o acesso a um sítio de uma empresa, desenvolvido em arquitetura Web/PHP, julgue os itens a seguir, a respeito de segurança de aplicações web.\n\nNa situação de um URL/PHP que receba upload de arquivos, a maneira mais indicada de evitar um ataque de inclusão de arquivo é validar a URL que está subindo o arquivo junto com um token.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 119,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "b7acbfaa496e3fcda3062c93b54f18d1672b1c5c3bfae07374a18882a649b64b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o acesso a um sítio de uma empresa, desenvolvido em arquitetura Web/PHP, julgue os itens a seguir, a respeito de segurança de aplicações web.\n\nSituação hipotética: Navegando-se pelo sítio, descobriu-se o test=Query por meio de um método GET na URL, a qual foi usada para pesquisar o banco de dados e suas colunas, utilizando-se a ferramenta SQLMap. Assertiva: Essa situação ilustra uma forma de se explorar a fragilidade do sítio por meio de SQL injection.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 120,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "562f351877430ebc6f70a6e476edf30c2fa97e4bee90506aacbb2511956cec17",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o acesso a um sítio de uma empresa, desenvolvido em arquitetura Web/PHP, julgue os itens a seguir, a respeito de segurança de aplicações web.\n\nSituação hipotética: Um empregado da empresa que deveria ter acesso apenas a seu contracheque, ao inspecionar o código, observou que é possível alterar os seus dados GET de busca e acessar o contracheque de outro empregado, do qual conhece o user, que é o filtro do sistema. Assertiva: Essa situação ilustra um problema de cross-site scripting (XSS), que pode ser resolvido alterando-se o método do formulário para post.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 121,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "8c60b0e600a7a24aa74f34523fad3b21bdc5bd7b384c2bf1f403e06b5e797ae3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à vulnerabilidade em navegadores web, julgue os seguintes itens.\n\nNo ambiente Windows 10, a opção de atualização automática não está disponível para o Edge, então, para que o navegador seja atualizado, é necessário solicitação do administrador de redes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 122,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "c2f49dd04e35e02b94c4fc060bf87f3a94dedf6067a36c6a7a0fa5ef6785015a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à vulnerabilidade em navegadores web, julgue os seguintes itens.\n\nSituação hipotética: Após a instalação de um plugin do navegador, um usuário, ao tentar acessar sua conta bancária online, verificou que a URL do banco tinha sido modificada e o acesso estava sendo direcionado para outro domínio; verificou também que arquivos do sistema Windows tinham sido modificados. Assertiva: Essa situação ilustra um problema que pode ser resolvido alterando-se a segurança do navegador para máxima, sem a necessidade de atualização do antivírus.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 123,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "7f5777ee77e5da91a9f3c51f7b60053e681f549efac79b3bfc6fd696febfb722",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que se refere à vulnerabilidade em navegadores web, julgue os seguintes itens.\n\nPara permitir a correção automática de eventuais falhas de segurança encontradas no Google Chrome, é necessário que o administrador libere o download das atualizações do navegador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 124,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "f546dcb01f1b931b0c031ed6c1f67f914f8225b28a5c6d063665f62f5f74df53",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do armazenamento de dados na plataforma Android, julgue os seguintes itens.\n\nO Android disponibiliza um banco de dados público local, orientado a objetos, para o armazenamento de dados estruturados, o que possibilita o gerenciamento das aplicações e dos dados de forma rápida e segura.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 125,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "f619436578477fac954486513e6ce41cd9ad46f00a4859bf4237dcb8458dfe26",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca do armazenamento de dados na plataforma Android, julgue os seguintes itens.\n\nOptando-se por external storage, os dados de uma aplicação serão armazenados no cartão de memória do celular, o que permite espaço extra para o aplicativo, além de acesso rápido aos dados da App.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": null,
+   "anulada": true,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_004_01.PDF",
+     "numero": 126,
+     "gabarito": null,
+     "anulada": true,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 1 - ÁREA 4",
+     "certame": "abin_17"
+    }
+   ]
+  }
+ ]
+}

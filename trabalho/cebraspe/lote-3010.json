@@ -1,0 +1,1408 @@
+{
+ "lote": "lote-3010",
+ "provas": {
+  "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+   "ano": 2017,
+   "orgao": "ABIN 2017",
+   "banca": "Cebraspe"
+  },
+  "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF": {
+   "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+   "ano": 2017,
+   "orgao": "ABIN 2017",
+   "banca": "Cebraspe"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "90faa6e7a2c7c8c64c87b36d64afc29a7618b98a22ed8fa3cc1baac655c1796a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": "SELECT nome FROM funcionario WHERE area = 'INTELIGENCIA' AND endereco LIKE '%BRASILIA,DF%';",
+   "enunciado": "Tendo como referência o código SQL precedente, julgue os itens a seguir.\n\nA palavra INTELIGENCIA está entre aspas simples por pertencer a um atributo, area, o qual tem o tipo de dados definido como caractere.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 144,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 146,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "6a799819f94d0433355f555609e14928810c7821ffc70ad9a70ebabcb0b544e3",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": "SELECT nome FROM funcionario WHERE area = 'INTELIGENCIA' AND endereco LIKE '%BRASILIA,DF%';",
+   "enunciado": "Tendo como referência o código SQL precedente, julgue os itens a seguir.\n\nEm LIKE '%BRASILIA,DF%', o recurso LIKE foi definido de forma incorreta, uma vez que a utilização da vírgula (,), sem a inclusão da palavra-chave ESCAPE, impedirá que o código seja executado.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 145,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 147,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "5f135e9e534b2c98b333192724a8303d8302df60c40c71cefbd5876deadb4b30",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": "SELECT nome FROM funcionario WHERE area = 'INTELIGENCIA' AND endereco LIKE '%BRASILIA,DF%';",
+   "enunciado": "Tendo como referência o código SQL precedente, julgue os itens a seguir.\n\nNa cláusula WHERE, a condição de seleção area = 'INTELIGENCIA' escolhe a tupla de interesse em particular na tabela funcionario, pois area é um atributo de funcionario.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 146,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 144,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4fa2f26beaffc9937bc1ea343359fead551cc94efae75f864289b53d2f6fc6b5",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": "SELECT nome FROM funcionario WHERE area = 'INTELIGENCIA' AND endereco LIKE '%BRASILIA,DF%';",
+   "enunciado": "Tendo como referência o código SQL precedente, julgue os itens a seguir.\n\nO código em apreço realiza uma consulta que mostra o nome dos funcionários da área de INTELIGENCIA e que têm, como parte do endereço, a cidade de BRASILIA,DF.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 147,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 145,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "1aa623d91c058138410733f659fd0e6688028371be41c33c9826b0e596fb9ae8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de conceitos e comandos PostgreSQL e MySQL.\n\nNo programa psql do PostgreSQL, a instrução \\h permite mostrar o histórico de comandos SQL na sessão atual.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 148,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 149,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "b612c2e06c84f9b22b592e0d2ea92e0aac775f2daca917eb4d73179f8d69ef25",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de conceitos e comandos PostgreSQL e MySQL.\n\nPor se tratar de um sistema gerenciador de banco de dados de código aberto, o MySQL não oferece suporte a conexões criptografadas entre clientes e o servidor.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 149,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 148,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "e3e26bbd30d1079e92ebb006c0261a81b26bc2018246d9801b263a24e931938f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)",
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os próximos itens, a respeito de conceitos e comandos PostgreSQL e MySQL.\n\nNo MySQL, a instrução CALL é usada para chamar os procedimentos armazenados.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_04_SUPER.PDF",
+     "numero": 150,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 - SUPERAMPLIADA",
+     "certame": "abin_17"
+    },
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 150,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "d6403b273831cfb9a034afe34786e3e2f0f281916fa1ab89230fb7f3e31e9e18",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de organização e arquitetura de computadores, julgue os itens a seguir.\n\nRegistradores são memórias internas do processador, entre as quais se incluem o registrador de endereços da memória (REM), que contém o endereço do dado a ser lido ou escrito na memória, e o registrador de dados da memória (RDM), que contém o dado a ser escrito na memória, no caso de uma operação de escrita.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 61,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "2e2424d8d293084adda5483f515bff316168d9d152694ff36bebcbb4ed24c47a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de organização e arquitetura de computadores, julgue os itens a seguir.\n\nNa arquitetura de Von Neumann, o caminho único de dados é o barramento físico, que liga a memória diretamente aos dispositivos de entrada e saída (E/S): o objetivo desse barramento é a troca de dados externos com a máquina, enquanto a memória guarda os dados de forma temporária no computador.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 62,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "8a28fbb38b8f53598d38205e31db34bd345a52771ab50f4ea30162eae75dc36c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de organização e arquitetura de computadores, julgue os itens a seguir.\n\nA BIOS gerencia tanto a placa-mãe quanto o boot do sistema operacional, além de ser responsável pelo gerenciamento de processamento e pela troca de dados entre o PC (program counter) e a memória RAM.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 63,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "0bf685403921718664cd861b12b12bba5cc70b988d0716650477de705a5bb991",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "CONHECIMENTOS ESPECÍFICOS Acerca de organização e arquitetura de computadores, julgue os itens a seguir.\n\nMBR (master boot record) é um firmware gravado na placa-mãe e que tem por objetivo guardar, na BIOS, as configurações realizadas pelo usuário por meio do programa SETUP, como, por exemplo, a data/hora do sistema e a ordem do boot.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 64,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1d0993064a7d02cb3de8706041422ba8bda550f185f1bc8be6fdf26b66581965",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, a respeito da aritmética computacional e dos princípios de sistemas operacionais.\n\nConsiderando-se que, nas igualdades a seguir, W, Y e Z receberão o resultado da conversão para a base decimal dos números apresentados, é correto afirmar que W > Z > Y.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 65,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "b5e117f4dd27b6bf2dc9922b45d2b93a6162356893d5b620989af32bd0dfddef",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "W = 137 (na base octal) Y = 1011101 (na base binária) Z = 5E (na base hexadecimal)\n\nConsiderando-se que, nas igualdades a seguir, X e T receberão o resultado da conversão para base octal dos números apresentados, é correto afirmar que X + T = 521 (na base octal).",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 66,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "54c07869fc654e5c31a54746d74f2292bec6a9f5f29347d586d93a899f1b64d9",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "X = 106 (na base decimal) T = E7 (na base hexadecimal)\n\nNo escalonamento de processos do tipo SJF (shortest job first), o tempo de ocupação de CPU é determinado para cada processo; assim, quando a CPU está livre, o processo que irá utilizar a CPU é selecionado pelo critério de menor tempo, formando-se uma fila de processos por ordem crescente de tempo de execução.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 67,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "f4bc17f551c733ec45eab15fcbdb6a25d34d01e516a68319845f5cd060c9a47f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito da construção de algoritmos, dos conceitos de variáveis e de bloco de comandos e das estruturas de controle.\n\nNa lógica de programação, um bloco de comando é definido como um conjunto de ações para determinada função e tem como delimitadores as palavras reservadas INPUT e OUTPUT.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 68,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "ef490cd5fdae6f534a2a742a8f2534411d30ceeace754297b9babf806bd61168",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito da construção de algoritmos, dos conceitos de variáveis e de bloco de comandos e das estruturas de controle.\n\nO laço de repetição na estrutura de repetição para será executado pelo menos uma vez.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 69,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "ad7ad95d1f4256ede4fdc8f3f049c8f65f97e58b127250fd4d1e6c51ed372bbd",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito da construção de algoritmos, dos conceitos de variáveis e de bloco de comandos e das estruturas de controle.\n\nA estrutura de controle seleção não pode ser utilizada nas situações em que duas alternativas dependam de uma mesma condição — uma de a condição ser verdadeira e outra de a condição ser falsa.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 70,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "a32cd59dd057a73fedd37f1ee0d0a55e7771a8c698200f759ce240812a25618c",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito da construção de algoritmos, dos conceitos de variáveis e de bloco de comandos e das estruturas de controle.\n\nUma das vantagens de se construir um algoritmo por meio do pseudocódigo é o fato de que a passagem do algoritmo para uma linguagem de programação qualquer se torna uma atividade quase que instantânea.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 71,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "bf7fc410fce47a2a0b0a18aa70b680d8190cddede2dfb702bc2d0cdf13e49b49",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes a respeito da construção de algoritmos, dos conceitos de variáveis e de bloco de comandos e das estruturas de controle.\n\nDurante a execução de um programa, o conteúdo de uma variável pode mudar ao longo do tempo, no entanto ela só pode armazenar um valor por vez.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 72,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "e532247eef5ad9055e50484a2083d666e50c54fd55b3a0d9d14e0d396b36730b",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nNa programação orientada a objetos, uma das características do polimorfismo é a independência do software que invoca o comportamento polimórfico em relação aos tipos de objeto para os quais as mensagens são enviadas.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 73,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "1a8f7a2a761695658e086ba597c3220136342859404f1353cec277ea0a20f1aa",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nO método de ordenação conhecido como quick sort utiliza o maior elemento, o qual é sempre colocado ao final do vetor, para garantir que a ordenação seja realizada em ordem decrescente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 74,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "c965b3277a42fcae229a0fc64e497b9ac0e983a1f584c193b88e3990c791059f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nNa pesquisa do tipo sequencial, há aumento do desempenho se a tabela estiver ordenada pelo valor da chave.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 75,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "901f2e7fea596130f80ef105047c0d1d0804f8e6a8d2d9a56f68379bebbde631",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nOs elementos-chave nas funções de hashing são sempre números naturais.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 76,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "cf1953682365ed701fd2e568cfdde6f38a8f08beaa9bcfbf1130dfe3488d5cfe",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nA programação estruturada é altamente eficiente no desenvolvimento de programas grandes e complexos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 77,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "656dc9acad7419f7b68551a7abc6d0d4e09f9a6f3e5522d10adcf368ef33ac29",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens seguintes, quanto aos conceitos da programação estruturada e da programação orientada a objetos e aos métodos de ordenação, pesquisa e hashing.\n\nNa programação orientada a objetos, ao se definir uma classe, não há obrigatoriedade de se criarem objetos pertencentes a essa classe.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 78,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "9b46769c13fc929b30b41b38b9686cb0726f054f4c9fb8acdb5e30eb78b908bf",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de arquitetura cliente-servidor e TCP/IP.\n\nEm uma arquitetura cliente-servidor, a aplicação utiliza comunicação direta entre duplas de servidores (hospedeiros) conectados alternadamente, denominados pares-clientes, tal como ocorre nas aplicações web, nas quais um servidor web fornece dados para vários pares.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 79,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "2ab38734c3773bc9674404ece34dae598b695a80f7eef6f665d5cc24d429a8a2",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de arquitetura cliente-servidor e TCP/IP.\n\nO TCP, um protocolo da camada de transporte do TCP/IP, oferece à aplicação solicitante um serviço confiável, orientado à conexão, além de controle de congestionamento para evitar que outra conexão TCP encha os enlaces e roteadores entre hospedeiros comunicantes com uma quantidade excessiva de tráfego.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 80,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "6ef7c78bb1a3b4a43cf84a75f10cc7ec583936305a4ef06f61d079969bbdf55f",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de arquitetura cliente-servidor e TCP/IP.\n\nO IP oferece serviço de entrega de melhor esforço, uma vez que seus datagramas não são fragmentados e, como o serviço não é confiável, há necessidade de serem reconstruídos pelos roteadores antes que cheguem à camada de transporte no destino.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 81,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "4785dea864057b0d52fc983204db0b12a57cf67b867c6c8ffa494b653c6d97bc",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de arquitetura cliente-servidor e TCP/IP.\n\nO roteamento é um serviço provido pela camada de rede, por exemplo, pelo algoritmo de vetor de distâncias (DV), que é iterativo — o processo continua até que mais nenhuma informação seja trocada entre vizinhos — e assíncrono — não requer que todos os nós rodem simultaneamente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 82,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "851db26afea5da5335de7dcdf69854c8a4c128da6b5e0ee3c315b8c063c9b783",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Julgue os itens que se seguem, a respeito de arquitetura cliente-servidor e TCP/IP.\n\nEm uma aplicação web tradicional, o usuário requisita uma página web constituída de objetos (por exemplo, arquivo HTML, imagem JPEG ou um clipe de vídeo), o navegador envia ao servidor mensagens de requisição HTTP para os objetos da página e, ao receber as requisições, esse servidor responde com mensagens de resposta HTTP por meio do TCP ativado pela máquina que queira receber o arquivo, seja em uma intranet, seja na Internet.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "pode depender de figura ou tabela: confira com o PDF"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 83,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "afc7b8c6b17707fbe80226f52ae80e89fd67e89a7fc95c2175d82e981f71c5c8",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de OAuth e LDAP (Lightweight Directory Access Protocol), julgue os itens seguintes.\n\nLDAP é um protocolo de diretórios que provê repositórios de informações de recursos de sistemas e serviços dentro de um ambiente centralizado e estritamente relacionado ao servidor. Por questão de limitação do padrão x.500, do qual foi originado, o LDAP não suporta funções de segurança e de acesso de cliente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 84,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "4ebed948b87a27d8c362d31bdc302d820991a4825620e191598a8090a9c400e1",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca de OAuth e LDAP (Lightweight Directory Access Protocol), julgue os itens seguintes.\n\nOAuth é um nó de uma árvore LDAP cujo objetivo é prover segurança nos acessos aos dados contidos na árvore, de modo a validar os tokens trocados entre as aplicações e(ou) autenticações envolvidas no processo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 85,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "f0a56f6a6fea32758ea820074ad4975b0034c59446a8af355f9ca0448b721a2a",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nNo processo de elicitação de requisitos, há atividades relacionadas a identificação, rastreabilidade e mudanças em requisitos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 86,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "7c019c68dedc776400c67c94b5b2218c87e0fabdbbb7c829b2888a708d078e83",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nO objetivo do processo de desenvolvimento de requisitos, conforme as melhores práticas e processos de mercado, é definir os requisitos do cliente, do projeto e do processo.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 87,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "1619a06fa4666245b479ab9bb4d211e5355a84e0aed42ce5b9c89f7435374d66",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nUma forma de diminuir os riscos resultantes da evolução contínua dos requisitos é a combinação dos processos de gerência e de desenvolvimento de requisitos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 88,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9f551fe2e725f6cfbd1969e67d78d75cadb32861b0732a1a4ea987759cfc7466",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nDe acordo com as técnicas facilitadoras de especificação de aplicação, recomenda-se que a descrição de requisitos e regras seja feita diretamente pela equipe técnica, sem a participação do cliente.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 89,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "d7c6e5a26e91473a5cb1e89cfbf4789c4f9041b06876e8a2bf232a772c433787",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nNas atividades de desenvolvimento de software, a validação consiste em assegurar que se está desenvolvendo o produto de acordo com o desejo do cliente; na verificação, busca-se avaliar se o produto está sendo desenvolvido conforme os requisitos.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 90,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "047a0055977449c4585c50dac0f184641bc7b08fecda29432ee06e20829b2a1d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Acerca da engenharia de requisitos no desenvolvimento de software, julgue os itens a seguir.\n\nProtótipos descartáveis são os que não são utilizados posteriormente; protótipos evolutivos são aqueles que podem ser utilizados como base de parte ou de todo o software a ser desenvolvido.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 91,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "95b6287a6696c5b2010b2255338033d70de00ea2991020e4ade1660a46f0e75e",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que o processo de gerência de requisitos controla todos os requisitos recebidos ou gerados, entre os quais estão os funcionais e os não funcionais, bem como os requisitos impostos pela organização, julgue os itens que se seguem, relativos a esses aspectos.\n\nPara que os requisitos sejam refinados e sejam gerados modelos de análise e projeto para codificação, apenas a avaliação e a aprovação por parte do cliente — mesmo após o entendimento dos requisitos — não são suficientes.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 92,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "9a09031110dd832eee972d1ef82e3ed764e0dd5c32400473714ac50b5c40f50d",
+   "cargos": [
+    "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9 (abin_17)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Tendo em vista que o processo de gerência de requisitos controla todos os requisitos recebidos ou gerados, entre os quais estão os funcionais e os não funcionais, bem como os requisitos impostos pela organização, julgue os itens que se seguem, relativos a esses aspectos.\n\nDefinir e manter matriz de rastreabilidade dos requisitos permite controlar e tratar as mudanças em requisitos durante o processo de elicitação e especificação do produto.",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Certo"
+    },
+    {
+     "letra": "B",
+     "texto": "Errado"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://cdn.cebraspe.org.br/concursos/ABIN_17/arquivos/378_ABIN_013_01.PDF",
+     "numero": 93,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "CONHECIMENTOS ESPECÍFICOS - CARGO 2 - ÁREA 9",
+     "certame": "abin_17"
+    }
+   ]
+  }
+ ]
+}
