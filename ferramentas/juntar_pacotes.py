@@ -31,11 +31,15 @@ def juntar(pacotes):
             q['status'] = 'revisao'
     grupos = defaultdict(list)
     for q in questoes:
-        if q['status'] in ('publicada', 'rascunho'):
+        if q['status'] in ('publicada', 'rascunho', 'revisao'):
             grupos[(norm(q['enunciado']), tuple(sorted(norm(a['texto']) for a in q['alternativas'])))].append(q)
     for g in grupos.values():
         publicadas = [q for q in g if q['status'] == 'publicada']
         if not publicadas:
+            continue
+        if any(q['status'] == 'revisao' for q in g):  # uma cópia em revisão (figura, lei) segura todas
+            for q in publicadas:
+                q['status'] = 'revisao'
             continue
         certas = {norm(next(a['texto'] for a in q['alternativas'] if a['letra'] == q['gabarito'])) for q in g}
         if len(certas) > 1:

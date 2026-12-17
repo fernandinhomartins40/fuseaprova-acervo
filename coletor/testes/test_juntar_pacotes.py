@@ -25,3 +25,8 @@ def test_gabaritos_diferentes_vao_para_revisao_e_contas_diferentes_nao_se_mistur
     assert [x['status'] for x in juntar([pac(q('p1', 'A'), q('p2', 'B'))])['questoes']] == ['revisao', 'revisao']
     r = juntar([pac(q('p1', 'A', ('x-2', '3')), q('p2', 'A', ('x+2', '3')))])['questoes']
     assert [x['status'] for x in r] == ['publicada', 'publicada']
+
+
+def test_copia_em_revisao_segura_as_outras():
+    r = juntar([pac(q('p1', 'A', status='revisao'), q('p2', 'A'))])['questoes']
+    assert [x['status'] for x in r] == ['revisao', 'revisao']
