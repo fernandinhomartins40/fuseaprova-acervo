@@ -23,7 +23,8 @@ for n in range(ini, fim + 1):
         x = e[q['numero']]
         if q.get('anulada'):
             status = 'anulada'
-        elif x.get('img') or x.get('des') or x.get('rev') or q.get('conflito'):
+        # O pacote não leva a figura: a questão só sai quando a imagem for anexada e conferida.
+        elif x.get('img') or x.get('des') or x.get('rev') or q.get('conflito') or q.get('figuras'):
             status = 'revisao'
         elif x.get('r') == q['gabaritoOficial'] or x.get('seg') == q['gabaritoOficial']:
             status = 'publicada'
