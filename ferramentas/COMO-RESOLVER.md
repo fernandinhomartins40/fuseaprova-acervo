@@ -33,6 +33,11 @@ gabarito **nunca** mudam; só questões novas entram; nada de PDF no repositóri
 7. Atualize o item da `FILA.json` para `conferido` (ou `revisao`/`descartado` com o motivo) e some o lote em `CUSTO.md`.
 8. Commit no acervo (`feat(acervo): lote NNN da banca B`) e push. **Quem publica é o workflow `acervo-aplicar.yml`**, com backup e `--simular`. Você nunca aplica em produção.
 
+## Provas antigas (D76: valem desde 2010)
+- **Ortografia:** prova anterior a 2016 pode cobrar a regra antiga (trema, acento de "idéia" e "vôo", hífen antigo). Se a resposta depende da regra antiga, `des:true` e `obs`.
+- **Lei que mudou:** confira se a lei cobrada ainda vale como a prova diz (licitações 8.666 → 14.133, reforma trabalhista, CPC de 2015, LGPD, Novo Ensino Médio, reforma tributária). Mudou: `des:true` e `obs`.
+- **Atualidades:** "atual" é o ano da prova; questão que só faz sentido naquela época: `des:true`.
+
 ## Formatos de questão
 - **5 ou 4 alternativas:** responda com a letra, só entre as que existem na questão.
 - **Certo/errado (Cebraspe):** a questão vem com duas alternativas, A) Certo e B) Errado. O enunciado é o comando

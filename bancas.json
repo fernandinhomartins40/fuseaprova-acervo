@@ -60,7 +60,7 @@
       "verificado_em": "2026-12-16",
       "coleta": {
         "max_certames": 400,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "API JSON pública usada pelo próprio site: apis.cebraspe.org.br/cebraspe/eventos/tipo/concursos (todas as fases: Novos, Inscrições Abertas, Em Andamento e Encerrados; PF 2025 e TCU 2025 ainda estão em 'Em Andamento') e /eventos/<eventoURL>; PDFs em cdn.cebraspe.org.br/concursos/<evento>/arquivos/<nome>. Caderno 'PROVA OBJETIVA – <bloco>' + 'GABARITO DEFINITIVO – <bloco>' por bloco/cargo. Adaptador coletor/bancas/cebraspe.py. Cobre 2021-2026 (INSS, PF, PRF, TCU, Bacen, Serpro, CNU-judiciário, Petrobras, Banrisul...). Prova de certo/errado: o app aceita como A) Certo / B) Errado; a extração é feita à parte."
     },
@@ -123,7 +123,7 @@
       "motivo_bloqueio": null,
       "so_local": true,
       "coleta": {
-        "ano_minimo": 2021,
+        "ano_minimo": 2010,
         "max_certames": 200,
         "max_paginas": 8
       },
@@ -374,7 +374,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 200,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/fepese.py (16/12/2026): lista oficial na API do WordPress e site próprio de cada concurso, com provas e gabarito definitivo abertos. O reCAPTCHA da página inicial é do formulário; o coletor não passa por ele. Os sites de 2021 a 2024 não abrem do GitHub (o endereço não é encontrado lá), mas abrem do PC."
     },
@@ -474,7 +474,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 200,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/selecon.py (plataforma selecao.net.br, bancas/selecao_net.py): subdomínios selecon e selecon-mt, /index/1|2|3 e /informacoes/N. 124 certames com caderno (2023-2026), 345 cadernos, 175 gabaritos definitivos. Testado em 13/12/2026."
     },
@@ -496,7 +496,7 @@
       "verificado_em": "2026-12-16",
       "coleta": {
         "max_certames": 20,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/iades.py. /inscricao/?v=encerrado|andamento lista ~330 processos; só ~1 em 8 publica o caderno (\"Prova objetiva aplicada em...\"). 24 certames com caderno (2021-2025), 87 cadernos, 28 gabaritos definitivos. Residência e cursos de formação ficam de fora. Testado em 13/12/2026."
     },
@@ -624,7 +624,7 @@
       "observacoes": "Adaptador coletor/bancas/ncufpr.py. /ConcursosAndamento?ano=AAAA -> Concurso?concurso=ID -> provas/definitivo/*.html (cargo -> PDF; o gabarito vem marcado na própria prova, então o PDF entra como caderno e gabarito definitivo). 10 certames 2021-2026, 394 cadernos. Vestibular e processos seletivos da UFPR ficam de fora. Testado em 13/12/2026.",
       "coleta": {
         "max_certames": 40,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "verificado_em": "2026-12-15",
       "bloqueada": true,
@@ -911,7 +911,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 200,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/igeduc.py (plataforma selecao.net.br, igeduc.selecao.net.br). 116 certames com caderno (2023-2026), 1.420 cadernos por cargo, 134 gabaritos definitivos. Testado em 13/12/2026."
     },
@@ -934,7 +934,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 200,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/indepac.py (plataforma selecao.net.br, indepac.selecao.net.br). 83 certames com caderno (2024-2026), 155 cadernos, 170 gabaritos definitivos. Testado em 13/12/2026."
     },
@@ -982,7 +982,7 @@
       "motivo_bloqueio": null,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/furb.py (16/12/2026): certames pelo sitemap.xml; cadernos num .zip por certame (1 PDF por cargo). Anexos em anexos.cdn.selecao.net.br são recusados pelo robots (Disallow: /); só os de anexos-r2 entram (2026 em diante). Pedido do dono: Itapema, IMA-SC, Balneário Camboriú, Porto Belo e Bombinhas."
     },
@@ -1005,7 +1005,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/ameosc.py (16/12/2026), plataforma selecao.net.br: 1 zip por cargo com tipos 1 a 4 (só entra o 1). Anexos antigos em anexos.cdn são recusados pelo robots."
     },
@@ -1028,7 +1028,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2021
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/univali.py (16/12/2026), plataforma selecao.net.br: 1 PDF por cargo na seção PROVAS. Anexos antigos em anexos.cdn são recusados pelo robots."
     },
@@ -1049,7 +1049,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2022
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/access.py (16/12/2026), plataforma selecao.net.br. RESERVA: nenhum concurso da lista do dono em 16/12/2026."
     },
@@ -1072,7 +1072,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2022
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/gama.py (16/12/2026), plataforma selecao.net.br. RESERVA: nenhum concurso da lista do dono em 16/12/2026."
     },
@@ -1095,7 +1095,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2022
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/univida.py (16/12/2026), site próprio, provas e gabarito definitivo abertos de 2023 em diante. Banca de Piraquara-PR."
     },
@@ -1118,7 +1118,7 @@
       "so_local": true,
       "coleta": {
         "max_certames": 80,
-        "ano_minimo": 2022
+        "ano_minimo": 2010
       },
       "observacoes": "Adaptador coletor/bancas/educa_pb.py (16/12/2026), WordPress, provas e gabarito oficial abertos de 2022 em diante. Banca de Santa Luzia-PB."
     },
@@ -1137,7 +1137,7 @@
       "publica_gabarito_definitivo": true,
       "coleta": {
         "max_certames": 300,
-        "ano_minimo": 2015,
+        "ano_minimo": 2010,
         "aceitar_gabarito_oficial": true
       },
       "observacoes": "Agregador aberto (robots libera tudo), achado em 16/12/2026. Cerca de 270 páginas de provas com caderno e gabarito em /wp-content/uploads/, muitas de prefeituras de SC (FURB, FEPESE, Access, IBAM...). O site não rotula o gabarito. Banca real em bancaNome. Pula FAU. Adaptador coletor/bancas/jrconcursos.py."
