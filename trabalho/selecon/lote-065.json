@@ -1,0 +1,1676 @@
+{
+ "lote": "lote-065",
+ "provas": {
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf": {
+   "cargo": "Técnico de Informática (Rede de Computadores)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf": {
+   "cargo": "Técnico de Segurança do Trabalho",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf": {
+   "cargo": "Técnico Eletrônica",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "134ca5c79c9252319c8b4cf9408bf62a0ad9bdf31dba9f24b1e9caea6c1273c0",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos conceitos e características das redes de computadores, para minimizar problemas relacionados à falta de endereços IP nas redes baseadas na arquitetura TCP/IP com acesso à internet, foi criado um mecanismo baseado nas características listadas a seguir. Ÿ Utiliza endereços privados, que fazem a tradução dos endereços IP e portas TCP da rede local para a Internet. Ÿ Assim, o pacote enviado ou a ser recebido do microcomputador na rede local, vai até o servidor onde é trocado pelo IP desse computador, validando o envio do pacote na internet. Ÿ No retorno do pacote ocorre procedimento semelhante, o pacote chega e o IP do servidor é trocado pelo IP do microcomputador de destino que fez a requisição do pacote. Ÿ Para esse recurso, foi destinada na classe A a faixa de IP de 10.0.0.0 a 10.255.255.255. Esse recurso é conhecido pela seguinte sigla:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "NAT"
+    },
+    {
+     "letra": "B",
+     "texto": "NIS"
+    },
+    {
+     "letra": "C",
+     "texto": "NFC"
+    },
+    {
+     "letra": "D",
+     "texto": "NFS"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 44,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "bbd6d3972493abe388f786319b82dcb45d8ed752943c179312042b1d2d8bee91",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os protocolos IP, TCP e SNMP operam nas seguintes camadas da arquitetura TCP/IP:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "física, enlace e aplicação"
+    },
+    {
+     "letra": "B",
+     "texto": "rede, transporte e aplicação"
+    },
+    {
+     "letra": "C",
+     "texto": "rede, enlace e apresentação"
+    },
+    {
+     "letra": "D",
+     "texto": "física, transporte e apresentação"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 45,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "9eaace4d3c6dd5334def1b788089df36387a044c6413eab8f058903e7c7125d1",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na implementação de redes locais Fast Ethernet, através de par trançado, as guias do conector RJ-45 que são utilizadas para transmissão / recepção e o valor nominal da taxa de transferência por especificação das normas em vigor são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1 e 3 / 5 e 7 e 1 Gb/s"
+    },
+    {
+     "letra": "B",
+     "texto": "1 e 2 / 3 e 6 e 1 Gb/s"
+    },
+    {
+     "letra": "C",
+     "texto": "1 e 3 / 5 e 7 e 100 Mb/s"
+    },
+    {
+     "letra": "D",
+     "texto": "1 e 2 / 3 e 6 e 100 Mb/s"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "84444de2ffbe368b567cba7147aaed36bad2b2d0411fbbe970c9bf4bb3122618",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Atualmente as redes wifitêm sido bastante utilizadas no acesso aos recursos da internet, seja por meio de microcomputadores e notebooks, seja por meio dos celulares e smartphones. Wifi representa um conjunto de especificações para redes locais sem fio (WLAN - Wireless Local Area Network), baseada em um padrão conhecido por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "IEEE-802.12"
+    },
+    {
+     "letra": "B",
+     "texto": "IEEE-802.11"
+    },
+    {
+     "letra": "C",
+     "texto": "IEEE-802.3"
+    },
+    {
+     "letra": "D",
+     "texto": "IEEE-802.5"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "a96014633257eada8d999db57dee1e3ac1e64e8b48bef4dbd70f04e60d7e8cc7",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao navegar em sites da internet nos browsers Edge, Google Chrome e Mozilla Firefox nas versões atuais de 32 e 64 bit em português, a navegação pode ser feita no modo tela cheia, por meio do acionamento de uma tecla de função específica. Essa tecla de função é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "F2"
+    },
+    {
+     "letra": "B",
+     "texto": "F3"
+    },
+    {
+     "letra": "C",
+     "texto": "F11"
+    },
+    {
+     "letra": "D",
+     "texto": "F12"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "f3896ca61758e5fbd715a4a8263ad66d00067c733d3bee74a39f990366ca86f8",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A EMGEPRON possui em suas instalações uma rede de computadores com as seguintes características:\nI. Suporta a tecnologia wireless por meio do emprego de um roteador padrão IEEE-802.11/ac, que possui um serviço habilitado para atribuir dinamicamente endereços IP aos dispositivos conectados.\nII. Suporta a implementação de cabeamento estruturado UTP por meio do uso do conector RJ45 e de uma topologia física que usa um concentrador para o qual convergem as ligações físicas, tendo como vantagem manter a rede ativa, mesmo que uma das máquinas esteja inativa. A sigla que identifica o serviço em I, a figura que identifica, em II, o conector RJ45 e a denominação da topologia utilizada são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DHCP, e estrela"
+    },
+    {
+     "letra": "B",
+     "texto": "DNS, e estrela"
+    },
+    {
+     "letra": "C",
+     "texto": "DHCP, e anel"
+    },
+    {
+     "letra": "D",
+     "texto": "DNS, e anel"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 49,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "dd185fab68419f182b759a34818b1e63934e9c686be7a34f488c2ab7d519c823",
+   "cargos": [
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um técnico de informática realizou a instalação física de uma impressora integrando-a a um microcomputador. Consequência da existência de um recurso nos sistemas operacionais atuais, de imediato, o sistema “enxergou” o novo hardware, tendo instalado os drivers do equipamento, tornando possível o uso da impressora a partir desse momento. A grande vantagem desse recurso é que ele soluciona problemas relacionados a conflitos de interrupções. Tecnicamente, esse recurso é conhecido por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "setup"
+    },
+    {
+     "letra": "B",
+     "texto": "dashboard"
+    },
+    {
+     "letra": "C",
+     "texto": "plug and play"
+    },
+    {
+     "letra": "D",
+     "texto": "balance scoreboard RASCUNHO"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 50,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "82f3e67ca7314adf553b7cdc8cdd440294f591d168de42da248b14a1b1e18126",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo os diplomas legais estabelecidos na NR 15 (Atividades e Operações Insalubres), a correta correlação ao adicional de insalubridade é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "10% - calor"
+    },
+    {
+     "letra": "B",
+     "texto": "20 % - pressões anormais"
+    },
+    {
+     "letra": "C",
+     "texto": "40 % - manganês e seus compostos"
+    },
+    {
+     "letra": "D",
+     "texto": "40 % - cemitérios (exumação de corpos)"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "f22222ed34e01e4519078710980143a5daa04e52d7bab070f96b2828145280e6",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O técnico de segurança do trabalho, ao realizar avaliações do índice de temperatura efetiva em quatro salas de desenvolvimento/análise de projetos, onde são executadas atividades que exijam solicitação intelectual e atenção constantes, encontrou, em uma das salas, um valor em desacordo com a NR 17 (Ergonomia). O índice de temperatura efetiva encontrado em desacordo aos diplomas legais foi o de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dezenove graus centígrados"
+    },
+    {
+     "letra": "B",
+     "texto": "vinte graus centígrados"
+    },
+    {
+     "letra": "C",
+     "texto": "vinte e um graus centígrados"
+    },
+    {
+     "letra": "D",
+     "texto": "vinte e dois graus centígrados"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "d7ce879f91c916a05d0ba6a06c3ee78922b4e6fa9d7ed496d030b1eceba7cb47",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O chuveiro projetado para ser instalado em paredes e descarregar água em direção oposta à parede em que esteja instalado é denominado chuveiro:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "oculto"
+    },
+    {
+     "letra": "B",
+     "texto": "lateral"
+    },
+    {
+     "letra": "C",
+     "texto": "pendente"
+    },
+    {
+     "letra": "D",
+     "texto": "embutido"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 28,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "8cdced67e51122b79257b598f5b1f3daa6e5c74e8f7e0afc549b148ffb377a14",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A NR 11 (Transporte, movimentação, armazenagem e manuseio de materiais), em seus diplomas legais, estabelece que os operadores de equipamentos de transporte motorizado deverão ser habilitados e só poderão dirigir, durante o horário de trabalho, se portarem um cartão de identificação com o nome e fotografia, em lugar visível. O prazo de validade desse cartão é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "seis meses"
+    },
+    {
+     "letra": "B",
+     "texto": "doze meses"
+    },
+    {
+     "letra": "C",
+     "texto": "dezoito meses"
+    },
+    {
+     "letra": "D",
+     "texto": "vinte e quatro meses"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "f991c353d20f1d36116b1c31d111de547343e71a41776dc9e4188ff4ed6863da",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A NR 5 (Comissão Interna de Prevenção de Acidentes - CIPA) em suas atribuições, estabelece que a CIPA deve ter assessoramento do Serviço Especializado em Engenharia de Segurança e em Medicina do Trabalho, onde houver, na elaboração:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do Mapa de Riscos"
+    },
+    {
+     "letra": "B",
+     "texto": "do Programa de Prevenção de Riscos Ambientais"
+    },
+    {
+     "letra": "C",
+     "texto": "das Campanhas de Prevenção de Doenças Sexualmente Transmissíveis"
+    },
+    {
+     "letra": "D",
+     "texto": "do Programa de Condições e Meio Ambiente de Trabalho na Indústria da Construção"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "d4e58dfd19e503e4b774034c9e2eb6f201d893be037ca5e567a21ad3f8331a23",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Anexo 7 (Radiações Não Ionizantes) da NR 15 (Atividades e Operações Insalubres) estabelece quais são as radiações consideradas como não ionizantes. NÃO faz parte desse anexo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o laser"
+    },
+    {
+     "letra": "B",
+     "texto": "a ultravioleta"
+    },
+    {
+     "letra": "C",
+     "texto": "as micro-ondas"
+    },
+    {
+     "letra": "D",
+     "texto": "os raios gama"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "8ac7d0525d1139bc01edbf1d5658dfcabb8d311ad7055c7268d3cb7469fd805b",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao realizar uma dosimetria de ruído, o técnico de segurança do trabalho encontrou no aparelho uma dose de 200 %. Essa dose representa o nível de pressão sonora equivalente a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "90 dB(A)"
+    },
+    {
+     "letra": "B",
+     "texto": "95 dB(A)"
+    },
+    {
+     "letra": "C",
+     "texto": "100 dB(A)"
+    },
+    {
+     "letra": "D",
+     "texto": "105 dB(A)"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "8cee79e72decd6f41ab70b430c6615175f3c6e1133a4de87173b017529ce21a0",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação aos diplomas legais estabelecidos na NR 7 (Programa de Controle Médico de Saúde Ocupacional – PCMSO), pode-se afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inexistindo médico do trabalho na localidade, a organização pode contratar médico de outra especialidade como responsável pelo PCMSO"
+    },
+    {
+     "letra": "B",
+     "texto": "os registros dos exames médicos deverão ser mantidos por período de quinze anos após o desligamento do trabalhador"
+    },
+    {
+     "letra": "C",
+     "texto": "o atestado de saúde ocupacional deverá ser emitido em três vias, e a segunda via deve ser encaminhada ao sindicato de classe do trabalhador"
+    },
+    {
+     "letra": "D",
+     "texto": "no exame de retorno ao trabalho, o exame clínico deve ser realizado em até três dias após o empregado ter assumido suas funções, quando ausente por período igual ou superior a quarenta e cinco dias por motivo de doença ou acidente"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "af815f21a3f71c97abe0016ad2e8ad3ce4076cd2f3383832be8ad05fd7e52500",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a NR 4, compete ao profissional integrante dos Serviços Especializados em Engenharia de Segurança e em Medicina do Trabalho:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "colaborar, quando solicitado, nos projetos e na implantação de novas instalações físicas e tecnológicas da empresa"
+    },
+    {
+     "letra": "B",
+     "texto": "divulgar e promover o cumprimento das Normas Regulamentadoras, bem como cláusulas de acordos e convenções coletivas de trabalho relativas a segurança e saúde no trabalho"
+    },
+    {
+     "letra": "C",
+     "texto": "participar da implementação e do controle da qualidade das medidas de prevenção necessárias, bem como da avaliação das prioridades de ação nos locais de trabalho"
+    },
+    {
+     "letra": "D",
+     "texto": "realizar, periodicamente, verificações nos ambientes visando a identificação de situações que venham a trazer riscos para a segurança e saúde dos trabalhadores"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "4b6032a3a14a823c57f4fdcc60cecd5ef200aaf6ed63955d81b7fb07d8b7c8be",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo os diplomas legais, a temperatura extrema (calor) é considerada como um risco:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de acidentes"
+    },
+    {
+     "letra": "B",
+     "texto": "biológico"
+    },
+    {
+     "letra": "C",
+     "texto": "químico"
+    },
+    {
+     "letra": "D",
+     "texto": "físico"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "c4af4b434889fd8c684c46cc5cf8b12abf85b795ecc0358f1ccd67f2823ee0a8",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação a caldeiras, os diplomas legais sobre segurança e saúde no trabalho estabelecem que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a área de caldeiras instaladas em ambiente aberto deve estar afastada de, no mínimo, 2 metros de outras instalações do estabelecimento"
+    },
+    {
+     "letra": "B",
+     "texto": "a caldeira de categoria B deve sofrer inspeção de segurança periódica, constituída por exames externos a cada 24 meses"
+    },
+    {
+     "letra": "C",
+     "texto": "as caldeiras de categoria A são aquelas cuja pressão de operação é igual ou superior a 10 kgf/cm², com volume superior a 50 litros"
+    },
+    {
+     "letra": "D",
+     "texto": "as caldeiras devem ser dotadas de instrumento que indique a pressão do vapor acumulado"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 36,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "f851f4173b798156fbaacd7d7ae856d4e5b33d7b75484baeb451866884a99ee3",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O deslocamento do trabalhador do seu posto de trabalho até a instalação sanitária mais próxima, segundo a NR 18, deve ser de no máximo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "150 metros"
+    },
+    {
+     "letra": "B",
+     "texto": "200 metros"
+    },
+    {
+     "letra": "C",
+     "texto": "350 metros"
+    },
+    {
+     "letra": "D",
+     "texto": "400 metros"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "2193f5455846778773eb260d85edbd08f2759cdcc066c32cc2d168bb996e16e9",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à NR 6 (Equipamentos de Proteção Individual), NÃO cabe ao órgão regional do MTE (Ministério do Trabalho e Emprego):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aplicar, na sua esfera de competência, as penalidades cabíveis pelo descumprimento desta NR"
+    },
+    {
+     "letra": "B",
+     "texto": "e s t a b e l e c e r, q u a n d o n e c e s s á r i o , o s regulamentos técnicos para ensaios de EPI"
+    },
+    {
+     "letra": "C",
+     "texto": "fiscalizar e orientar quanto ao uso adequado e à qualidade do EPI"
+    },
+    {
+     "letra": "D",
+     "texto": "recolher amostras de EPI"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 38,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "c883d9a6bc4e7f7fe0d9f82dfb6bf8790e1650ff47dc8276d012486c8f734ae0",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação à Proteção Contra Incêndio em Instalações Nucleares e ao Ciclo do Combustível, a rede de água de incêndio no interior dos edifícios da instalação deve ser projetada e executada de maneira que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ao lado dos hidrantes internos estejam disponíveis as respectivas caixas de incêndio e, equipadas com esguichos de jato sólidos, mangueiras com engate rosca de 2 1/2”"
+    },
+    {
+     "letra": "B",
+     "texto": "qualquer ponto das zonas de avaliação, em extensão e em altura, deve ser alcançado por jato de água originário de linha de mangueira com, no máximo, 50 metros"
+    },
+    {
+     "letra": "C",
+     "texto": "cada ponto a ser coberto esteja no máximo a 20 metros dos esguichos quando as mangueiras estiverem esticadas"
+    },
+    {
+     "letra": "D",
+     "texto": "os hidrantes internos devem ser dotados de sinalização vertical e horizontal 8"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 39,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "f42b113439a49856b05e667e86e606be3dc9ac9f01986a629d052a9128cecc91",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com relação ao agente ruído, a NR 9 estabelece, em seus diplomas legais, que o nível de ação a ser adotado para fins de medidas de prevenção deve ser maior ou igual a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "75 dB(A)"
+    },
+    {
+     "letra": "B",
+     "texto": "80 dB(A)"
+    },
+    {
+     "letra": "C",
+     "texto": "85 dB(A)"
+    },
+    {
+     "letra": "D",
+     "texto": "90 dB(A)"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "ab365eb83089bf3ac847344ef509c1891525865b8b0f89c342e38a293c841961",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As normas técnicas estabelecem orientações para que os projetistas de instalações estabeleçam, previamente no projeto, medidas de confinamento para o caso de ocorrência de incêndios. O conjunto de medidas de proteção contra incêndio que tem por finalidade evitar a propagação do fogo, fumaça ou gases de um pavimento para o outro, interna ou externamente, é denominado compartimentação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "horizontal"
+    },
+    {
+     "letra": "B",
+     "texto": "inclinada"
+    },
+    {
+     "letra": "C",
+     "texto": "vertical"
+    },
+    {
+     "letra": "D",
+     "texto": "lateral"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e003d3e069427fb990df30d1d63c94223ff52342fa3c8948d56f4fa3bf4f25e3",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo a NR 10 (Segurança em Instalações e Serviços em Eletricidade), o estado de instalação desenergizada deve ser mantido até a autorização para reenergização, devendo ser reenergizada respeitando uma sequência de procedimentos. O segundo procedimento da sequência a ser realizado é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "retirada das ferramentas, utensílios e equipamentos"
+    },
+    {
+     "letra": "B",
+     "texto": "remoção da sinalização de impedimento de reenergização"
+    },
+    {
+     "letra": "C",
+     "texto": "remoção do aterramento temporário, da equipotencialização e das proteções adicionais"
+    },
+    {
+     "letra": "D",
+     "texto": "retirada da zona controlada de todos os trabalhadores não envolvidos no processo de reenergização"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "c8bb7ac054ab9636c6b37555c99e716e5b1939bfb7a1a93adfd30082b43499ba",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Todo circuito supervisionado no qual não existe fiação de retorno à central, de forma que uma eventual interrupção desse circuito implique paralisação parcial ou total de seu funcionamento, é classificado pela norma ABNT NBR 17240: 2010 (Sistemas de detecção e alarme de incêndio – Projeto, instalação, comissionamento e manutenção de requisitos de detecção e alarme de incêndio – Requisitos) como circuito da:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "classe A"
+    },
+    {
+     "letra": "B",
+     "texto": "classe B"
+    },
+    {
+     "letra": "C",
+     "texto": "classe C"
+    },
+    {
+     "letra": "D",
+     "texto": "classe D"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 43,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "48646f22a217352b056ac903e9eac7cf121a1bcf0445305dfc742c96eec4e4ad",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O técnico de segurança do trabalho, ao analisar o projeto do plano de proteção contra incêndio de uma instalação, encontrou o símbolo abaixo: Segundo a norma ABNT NBR 14100: 1998 (Proteção contra incêndio – Símbolos gráficos para projeto), esse símbolo representa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a bomba de recalque de água"
+    },
+    {
+     "letra": "B",
+     "texto": "o detector de fumaça pontual"
+    },
+    {
+     "letra": "C",
+     "texto": "o extintor portátil de água pressurizada"
+    },
+    {
+     "letra": "D",
+     "texto": "a central do sistema de iluminação de emergência"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 44,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-tecnico-de-seguranca-do-trabalho-m-tecnico-de-segura-q44.png"
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "fffef25eacdc20ef7fd01f0f4bd12825c0339a14ae3f502a8cff0ec551f472c9",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os candidatos a brigadistas de incêndio devem ser selecionados atendendo ao maior número de critérios estabelecidos por normas, instruções ou notas técnicas. NÃO é considerado um critério para ser brigadista:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apresentar ao empregador atestado médico apto a realizar esforços físicos"
+    },
+    {
+     "letra": "B",
+     "texto": "possuir registro no Cadastro de Pessoa Física (CPF)"
+    },
+    {
+     "letra": "C",
+     "texto": "ter a idade mínima de 18 anos"
+    },
+    {
+     "letra": "D",
+     "texto": "ter o ensino médio completo"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "b9894807c87607f5f59c3036648504aa49033e5b55568a7e2c9048a6887de1cd",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Após a ocorrência de um incêndio em uma fábrica, foi instalada uma comissão técnica no órgão central da empresa para realizar a análise do incêndio. O técnico de segurança do trabalho da fábrica informou por telefone a essa comissão que o incêndio ocorrido era da classe C. Essa comissão, que possuía membros com conhecimento da empresa, e que se dirigiu para o local da ocorrência, rapidamente concluiu que o incêndio só poderia ter ocorrido no:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "depósito de armazenamento de madeira"
+    },
+    {
+     "letra": "B",
+     "texto": "grupo de transformadores energizados"
+    },
+    {
+     "letra": "C",
+     "texto": "local de armazenamento de alumínio"
+    },
+    {
+     "letra": "D",
+     "texto": "tanque de gasolina"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 46,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "b33d2045e384816b731bdb1d60753f74d00f18c836e2e55590b32043d9ba9980",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A cor azul, estabelecida no Mapa de Risco, visa identificar o risco ocupacional ao(s) agente(s):",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "bactérias"
+    },
+    {
+     "letra": "B",
+     "texto": "eletricidade"
+    },
+    {
+     "letra": "C",
+     "texto": "pressões anormais"
+    },
+    {
+     "letra": "D",
+     "texto": "jornada de trabalho prolongada"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "depende de figura e a figura não foi recortada"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 47,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "ae69927d2b8b8ca460e2819cd755e3a1d9c08f3f78e8d417439d0b694fb5dae9",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em edificações de reunião de público, as vias de escape devem satisfazer a determinadas condições estabelecidas em legislações e normas técnicas. Uma dessas condições vem a ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "p e r m a n e c e r 5 0 % d e s o b s t r u í d a s d e obstáculos em todos os pavimentos"
+    },
+    {
+     "letra": "B",
+     "texto": "ter declividade transversal da superfície de até 10% para pisos internos e externos"
+    },
+    {
+     "letra": "C",
+     "texto": "permitir o escoamento fácil de todos os ocupantes da edificação"
+    },
+    {
+     "letra": "D",
+     "texto": "ter pé-direito de 2,00 m, com exceção de obstáculos representados por vigas, vergas de portas e outros, cuja altura mínima livre deve ser de 1,80 m"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "7ee3da7b71bbf484aa23ec1351744ab282d250869b5e718fa20e988a45f32c29",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nas operações de transporte de inflamáveis gasosos liquefeitos, em quaisquer vasilhames e a granel, a NR 16 (Atividades e Operações Perigosas) estabelece um valor limite com o qual essas operações podem ser realizadas e não são consideradas como de periculosidade. Esse valor limite é de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cem quilos"
+    },
+    {
+     "letra": "B",
+     "texto": "cento e trinta e cinco quilos"
+    },
+    {
+     "letra": "C",
+     "texto": "cento e setenta e cinco quilos"
+    },
+    {
+     "letra": "D",
+     "texto": "duzentos quilos"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "60ab3b732c2ccd58253b13a15e0aeceefbbdbf74c9adbf13fc65221dca3d33d1",
+   "cargos": [
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Vasos de pressão são equipamentos que contêm fluidos sob pressão interna ou externa, diferente da atmosférica. Eles são classificados em categorias segundo a classe de fluido e o potencial de risco. Segundo os diplomas legais, considera-se um fluido da classe B:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o acetileno"
+    },
+    {
+     "letra": "B",
+     "texto": "os gases asfixiantes simples"
+    },
+    {
+     "letra": "C",
+     "texto": "os fluidos combustíveis com temperatura superior ou igual a 200 ºC"
+    },
+    {
+     "letra": "D",
+     "texto": "os fluidos tóxicos com limite de tolerância superior a 20 ppm"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "45e37ff8e922d8a7932ca8646d274610ebb7a197a355f5a0174100cade60fbfc",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma instalação elétrica industrial apresentava, inicialmente, apenas motores elétricos. Os responsáveis decidem expandir sua produção, planejando instalar fornos elétricos a resistência. Sobre o fator de potência dessa instalação elétrica, é possível afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumentará, pela inclusão de cargas com natureza capacitiva"
+    },
+    {
+     "letra": "B",
+     "texto": "diminuirá, pela inclusão de cargas com natureza indutiva"
+    },
+    {
+     "letra": "C",
+     "texto": "permanecerá constante, pela inclusão de cargas com natureza resistiva"
+    },
+    {
+     "letra": "D",
+     "texto": "aumentará, pela inclusão de cargas com natureza resistiva"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 26,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "62bb802e8019ac4880ab2453c0c21906a82a3c04a6857581cb8ca1e314643ba7",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma fonte de tensão de corrente contínua ideal de 20V alimenta um resistor de 10Ω. A adição de um novo resistor de mesmo valor no circuito irá fazer com que a potência sobre o resistor original:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "aumente, se o novo resistor for adicionado em série"
+    },
+    {
+     "letra": "B",
+     "texto": "diminua, se o novo resistor for adicionado em série"
+    },
+    {
+     "letra": "C",
+     "texto": "aumente, se o novo resistor for adicionado em paralelo"
+    },
+    {
+     "letra": "D",
+     "texto": "diminua, se o novo resistor for adicionado em paralelo"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "ddd6bf5e3b4739806214a655536f1313200697fca7d91ddf83e1839bd5b82b92",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um circuito RC, composto por um capacitor de 10µF e um resistor de 10kΩ, o capacitor encontrase completamente carregado. Supondo que a . descarga completa deste capacitor acontece após cinco constantes de tempo, o valor de um resistor adicional e sua forma de associação ao resistor de 10kΩ original, para que o tempo de descarga aumente por um fator de 2, deve ser:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "20 kΩ em série"
+    },
+    {
+     "letra": "B",
+     "texto": "20 kΩ em paralelo"
+    },
+    {
+     "letra": "C",
+     "texto": "10 kΩ em série"
+    },
+    {
+     "letra": "D",
+     "texto": "10 kΩ em paralelo"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "9fa5e85e47b0fc868fe5fff4c8e591edf4ae448f1d81dfca79a131cfd5d3b05d",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura 1 apresenta uma ponte de Wheatstone. Figura 1. Ponte de Wheatstone Os parâmetros do circuito equivalente de Thevenin desta ponte de Wheatstone, a tensão de circuito aberto e a resistência equivalente, em relação aos terminais a-b, são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "v = 6 V e R = 20,6 kΩ OC eq"
+    },
+    {
+     "letra": "B",
+     "texto": "v = 6 V e R = 22,5 kΩ OC eq"
+    },
+    {
+     "letra": "C",
+     "texto": "v = 12 V e R = 26,7 kΩ OC eq"
+    },
+    {
+     "letra": "D",
+     "texto": "v = 9 V e R = 29,2 kΩ OC eq"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-tecnico-eletronica-m-tecnico-eletronica-1-pdf-q29.png"
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "23e376d4fd51380327c3432952a67ed9bd8d61ee2841dd44ac1260401653ce59",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um filtro RC passa-baixa tem frequência de corte de 10 kHz utilizando um capacitor de 50 µF. Para que a frequência de corte aumente para 20 kHz é necessário adicionar um capacitor de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "50 µF em paralelo com o atual e medir a tensão no capacitor original"
+    },
+    {
+     "letra": "B",
+     "texto": "25 µF em série com o atual e medir a tensão no capacitor original"
+    },
+    {
+     "letra": "C",
+     "texto": "50 µF em série com o atual e medir a tensão em ambos"
+    },
+    {
+     "letra": "D",
+     "texto": "25 µF em paralelo com o atual e medir a tensão no capacitor original"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 30,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "7f04ff895c620d18ac437dbf2acefff9f767e086ad5f653ac249baa6ce9fe4eb",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em um circuito RL alimentado por um gerador de sinais, a relação entre o período do sinal de entrada (T) e sua constante de tempo (t), para que a forma de onda da tensão sobre o indutor seja a derivada do sinal de entrada é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "T < t"
+    },
+    {
+     "letra": "B",
+     "texto": "t < T < 3t"
+    },
+    {
+     "letra": "C",
+     "texto": "3t < T < 5t"
+    },
+    {
+     "letra": "D",
+     "texto": "T > 10t"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 31,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "61dbc415395cf0785444af894fbf724a97bc1f30b447f684245ee88efb837d44",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Uma indústria produz um dispositivo eletrônico composto por diversas placas de circuito, sendo que uma delas é um circuito RLC paralelo. Os componentes deste circuito foram projetados para que apresentasse resposta superamortecida. Caso essa placa seja substituída por uma contendo um circuito RLC série, mantendo os valores de indutância e capacitância da placa original, para que a r e s p o s t a d o c i r c u i t o c o n t i n u e s e n d o superamortecida, o valor:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nominal do resistor deve ser maior"
+    },
+    {
+     "letra": "B",
+     "texto": "nominal do resistor deve ser menor"
+    },
+    {
+     "letra": "C",
+     "texto": "nominal do resistor pode ser mantido"
+    },
+    {
+     "letra": "D",
+     "texto": "do resistor não influencia na resposta"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 32,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "da6162d44e7a42f3ba313a587295f29238af7ccae860e958e582ce67118f3d23",
+   "cargos": [
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um transformador foi submetido ao ensaio de curto-circuito, feito no lado de baixa tensão. Com as medições desse ensaio, é possível determinar, em relação ao circuito equivalente, a impedância:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "série referida ao lado de baixa tensão"
+    },
+    {
+     "letra": "B",
+     "texto": "de magnetização referida ao lado de alta tensão"
+    },
+    {
+     "letra": "C",
+     "texto": "série referida ao lado de alta tensão"
+    },
+    {
+     "letra": "D",
+     "texto": "de magnetização, referida ao lado de baixa tensão"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 33,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  }
+ ]
+}

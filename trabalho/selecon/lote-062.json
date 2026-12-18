@@ -1,0 +1,1929 @@
+{
+ "lote": "lote-062",
+ "provas": {
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf": {
+   "cargo": "Almoxarife",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf": {
+   "cargo": "Assistente Administrativo (Administração)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-LICITACOES-.pdf": {
+   "cargo": "Assistente Administrativo (Licitações)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-METROLOGISTA.pdf": {
+   "cargo": "Metrologista",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf": {
+   "cargo": "Técnico de Informática (Rede de Computadores)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf": {
+   "cargo": "Técnico de Segurança do Trabalho",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf": {
+   "cargo": "Técnico Eletrônica",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA-NAVAL.pdf": {
+   "cargo": "Técnico Eletrotécnica (Naval)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA.pdf": {
+   "cargo": "Técnico Eletrotécnica",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "6577c22a81f64bbd1718b7d51896b4cffdc5a48b9ee92e332ba5eb09bec50ecd",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)",
+    "Assistente Administrativo (Licitações) (selecon-site-emgepron-2021-rj)",
+    "Metrologista (selecon-site-emgepron-2021-rj)",
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A planilha da figura foi criada no software Calc da suíte LibreOffice 7.0,64 bits, versão em português, tendo sido realizados os procedimentos a seguir.\nI. Em E7 foi inserida uma expressão para determinar o menor entre todos os números nas células A5, A6, A7 e A8, havendo a possibilidade de se utilizar as funções MENOR e MÍNIMO.\nII. Em E9 foi inserida uma expressão usando as funções SE e MOD para mostrar uma das mensagens “PAR” ou 'ÍMPAR”, a partir da avaliação do número digitado na célula A8. As expressões válidas a serem inseridas em E7 e em E9, que atendam às condições estabelecidas em I e em II são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "= M E N O R (A5:A8), = M Í N I M O (A5:A8) e =SE(MOD(A8;2)=1;”PAR”;”ÍMPAR”))"
+    },
+    {
+     "letra": "B",
+     "texto": "= M E N O R (A5:A8), = M Í N I M O (A5:A8) e =SE(MOD(A8;2)=1;”ÍMPAR”;”PAR”))"
+    },
+    {
+     "letra": "C",
+     "texto": "=MENOR(A5:A8;1), =MÍNIMO(A5:A8) e =SE(MOD(A8;2)=1;”PAR”;”ÍMPAR”))"
+    },
+    {
+     "letra": "D",
+     "texto": "=MENOR(A5:A8;1), =MÍNIMO(A5:A8) e =SE(MOD(A8;2)=1;”ÍMPAR”;”PAR”))"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-LICITACOES-.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Licitações)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-METROLOGISTA.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Metrologista",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-almoxarife-m-almoxarife-pdf-q23.png"
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "1e490435f8442a6af27430c5ba713626668891ce85a1682dc3a739743ffdfed4",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)",
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)",
+    "Assistente Administrativo (Licitações) (selecon-site-emgepron-2021-rj)",
+    "Metrologista (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (Naval) (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)",
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)",
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Com a finalidade de prover segurança aos equipamentos de informática, atualmente é necessário dotar os sistemas computacionais, notadamente os servidores de rede, de um sistema alternativo de energia, que constitui um dispositivo destinado a suprir a alimentação elétrica dos equipamentos a ele acoplados quando é interrompido o fornecimento pela concessionária de energia elétrica, evitando a paralisação da atividade realizada nesses equipamentos. Para isso, esse acessório utiliza baterias de 12 volts de corrente contínua que são transformados em 110 ou 220 volts de corrente alternada, sendo que o tempo de funcionamento durante a falta de energia da rede elétrica dependerá da potência das baterias. Esse acessório de proteção é conhecido por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "no break"
+    },
+    {
+     "letra": "B",
+     "texto": "disjuntor termomagnético"
+    },
+    {
+     "letra": "C",
+     "texto": "interruptor diferencial residual"
+    },
+    {
+     "letra": "D",
+     "texto": "dispositivo de proteção contra surtos e sobrecargas 6"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-LICITACOES-.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Licitações)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-METROLOGISTA.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Metrologista",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA-NAVAL.pdf",
+     "numero": 24,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica (Naval)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "2a4263338e8a8c4034e862b945ba4e8a7bbf35b9b26b78ae6834eb8137ff0c84",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)",
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)",
+    "Assistente Administrativo (Licitações) (selecon-site-emgepron-2021-rj)",
+    "Metrologista (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (Naval) (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)",
+    "Técnico de Informática (Rede de Computadores) (selecon-site-emgepron-2021-rj)",
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito ao uso dos recursos do browser Google Chrome, versão em português, um funcionário de nível médio está acessando o site da e m p r e s a p o r m e i o d a U R L https://www.marinha.mil.br/emgepron/pt-br e precisou realizar uma pesquisa na página visualizada na tela do monitor de vídeo do notebook. Para isso, ele executou um atalho de teclado que exibiu a janela de diálogo , no canto superior direito da tela, na qual ele digitou a palavra NAVAL a ser pesquisada. O atalho de teclado é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ctrl + P"
+    },
+    {
+     "letra": "B",
+     "texto": "Ctrl + F"
+    },
+    {
+     "letra": "C",
+     "texto": "Alt + P"
+    },
+    {
+     "letra": "D",
+     "texto": "Alt + F"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-LICITACOES-.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Licitações)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-METROLOGISTA.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Metrologista",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-INFORMATICA-REDES-DE-COMPUTADORES.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Informática (Rede de Computadores)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA-NAVAL.pdf",
+     "numero": 25,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica (Naval)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-almoxarife-m-almoxarife-pdf-q25.png"
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "4cb4414903d0f9a3577bf4a2e369376fb35db7a887846864037889de466f3a32",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A gestão de almoxarifado/armazém envolve várias operações, conforme demonstra a figura a seguir. Inicia na recepção dos produtos e termina na expedição quando são requeridos pelo cliente interno e/ou externo. O almoxarifado deve pautar em controles formais, regras claras e metodologias específicas para dimensionamento correto de quantitativos demandados. Cabe ao almoxarife:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "manter condições de trabalho, mesmo com estresse e exaustão"
+    },
+    {
+     "letra": "B",
+     "texto": "receber, conferir, armazenar e registrar materiais em estoque"
+    },
+    {
+     "letra": "C",
+     "texto": "receber produto com defeito, atestar nota sem necessidade de registrar inconformidade, considerando o fornecedor conhecido na empresa"
+    },
+    {
+     "letra": "D",
+     "texto": "arranjar carga, mesmo em paletes com defeito, para acelerar o carregamento da equipe de transporte e terminar tarefa de forma rápida e aumentar a produtividade"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 26,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-almoxarife-m-almoxarife-pdf-q26.png"
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "2dca8a6a77b6671b231f25b2ed07e98e72c79fcd76f9ce1ba2bce07f46b88d83",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação aos padrões mínimos de adaptação ergonômica de atividades, há equipamentos e ferramentas para elevar as condições de trabalho, reduzindo o estresse e exaustão, além de trazer melhor desempenho do colaborador. Portanto, a equipe de almoxarifado deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "receber treinamento sobre os métodos de trabalho que irá realizar"
+    },
+    {
+     "letra": "B",
+     "texto": "realizar o transporte manual de materiais pesados, que possam ou não causar danos à saúde do trabalhador"
+    },
+    {
+     "letra": "C",
+     "texto": "manter uma iluminação artificial, distribuída de forma não uniforme, que permita ofuscamento e sombras para as atividades desenvolvidas"
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que mulheres ou trabalhadores jovens designados ao transporte manual de cargas admitam o peso máximo, igual ou superior ao admitido pelos trabalhadores masculinos para que não comprometa sua saúde e segurança"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "31155aa9941625fbd2800ef33b561db6c90869b87011d3919810a837ec6f6cd2",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em atividades no segmento naval, o responsável do almoxarifado deve estar atento às recomendações sobre transporte, movimentação, armazenagem e manuseio de materiais, visando produtividade e segurança para colaboradores. A equipe de almoxarifado/armazém deve, dentre outras atividades:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inspecionar equipamentos utilizados na movimentação de materiais, tais como ascensores, elevadores de carga, guindastes, monta-carga, pontes-rolantes, talhas e empilhadeiras"
+    },
+    {
+     "letra": "B",
+     "texto": "inspecionar, eventualmente, cabos de aço, cordas, correntes, roldanas e ganchos, sem necessidade de substituição de partes defeituosas"
+    },
+    {
+     "letra": "C",
+     "texto": "indicar, em lugar não visível, a carga máxima de trabalho permitida para não preocupar funcionários da equipe"
+    },
+    {
+     "letra": "D",
+     "texto": "possuir protetores de mãos para transporte de carga, mas em carros manuais não é preciso, pois são equipamentos destinados à movimentação do pessoal que exigem condições especiais de segurança"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 28,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "c2581ba1f97d904339b884b3d4ff1f0efcb8fddce87677118d379511571b65d5",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação a Preparação e Expedição, em que o operador, após recolher produtos e redigir nota de saída, indica a quantidade levantada e localização de produtos, pode-se afirmar que cabe, também ao operador:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "encaminhar à expedição sem a necessidade de qualquer conferência"
+    },
+    {
+     "letra": "B",
+     "texto": "arquivar pedido, sem obrigatoriedade de lançamento no sistema de controle"
+    },
+    {
+     "letra": "C",
+     "texto": "preparar encomenda no palete adequado, proceder a contagem ou filmagem do palete e encaminhar à expedição"
+    },
+    {
+     "letra": "D",
+     "texto": "permitir que a pessoa responsável pelo transporte carregue o veículo sem necessidade de acompanhamento"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 29,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "288eb6d7aad84cfd21e7a96cb9c5b85023de35c8ebb84f64f383aeba00fa81fd",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Constitui-se como o estudo do princípio das ações, representado nos costumes e hábitos sociais e no caráter individual e coletivo:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ética"
+    },
+    {
+     "letra": "B",
+     "texto": "a estética"
+    },
+    {
+     "letra": "C",
+     "texto": "a sensibilidade"
+    },
+    {
+     "letra": "D",
+     "texto": "o autoritarismo"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 30,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "a2f13844e4c7ef7c2e55d32aa2d2f158cb47b3d31864b76832a436d88195cadb",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os setores envolvidos no controle de estoque deverão providenciar justificativas para variações ocorridas entre estoque contábil e inventariado/físico. O departamento de controle de estoque, dependendo da empresa, utiliza algum modelo de controle de diferença de inventário. A figura abaixo é um exemplo. Fonte: Ana Greco, Dissertação de mestrado, Gestão de Stocks e Armazém de Matérias-Primas (2014). Após o término do inventário e baseado no modelo acima, o gestor deverá:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "providenciar valorização do inventário, preenchendo planilha “controle das diferenças de inventário” e arquivar"
+    },
+    {
+     "letra": "B",
+     "texto": "procurar sempre justificar o motivo da diferença para itens classe A, não devendo ser aceitos ajustes de inventário"
+    },
+    {
+     "letra": "C",
+     "texto": "procurar sempre justificar o motivo da diferença para itens classe B, não devendo ser aceitos ajustes de inventário"
+    },
+    {
+     "letra": "D",
+     "texto": "procurar sempre justificar o motivo da diferença para itens classe C, não devendo aceitar ajustes de inventário"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 31,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-almoxarife-m-almoxarife-pdf-q31.png"
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "87d7e9596e725bf0ccf1bb1255a24be179131cf62d97dc6b54103a1815b35e6e",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Toda movimentação do estoque deve ser registrada por documentos adequados e, periodicamente, a empresa deve efetuar contagens físicas de seus itens. Um bom planejamento e preparação para o processo de inventário é imprescindível para obtenção de bons resultados. O gestor do almoxarifado deverá:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "providenciar folhas de serviços, precisando definir os convocados no dia previsto para o inventário"
+    },
+    {
+     "letra": "B",
+     "texto": "realizar apenas uma única conferência de estoque, independente do resultado"
+    },
+    {
+     "letra": "C",
+     "texto": "evitar movimentação de materiais que serão inventariados"
+    },
+    {
+     "letra": "D",
+     "texto": "ignorar revisão da arrumação física dos produtos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "ecb82a08c99e34cddb4f1e7bc4db4437cb807489659f9f444c30c3eff39014be",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com Júnior (2019), entre os documentos usados no almoxarifado para atender às diversas rotinas de trabalho, encontra-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a comunicação de irregularidades"
+    },
+    {
+     "letra": "B",
+     "texto": "o relatório de localização"
+    },
+    {
+     "letra": "C",
+     "texto": "a ficha de suprimentos"
+    },
+    {
+     "letra": "D",
+     "texto": "o controle de pesagem"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "0ec27933ebacef9a3f626a1f312dbe60fa01513db1b84287d656313c81e19df0",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O processo de inventário se caracteriza por:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ser executado rotativamente uma vez por ano"
+    },
+    {
+     "letra": "B",
+     "texto": "efetuar contagens diárias dos produtos durante o ano fiscal"
+    },
+    {
+     "letra": "C",
+     "texto": "realizar conferência mais frequente nos produtos classe C, itens de maior valor no almoxarifado, segundo a curva ABC"
+    },
+    {
+     "letra": "D",
+     "texto": "abranger, através de contagens programadas, todos os itens por categorias de estoque, matériaprima, embalagens, suprimentos, produtos em processo e produtos acabados"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 34,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "8ff9b7d7b9ba2ff2556a800456d5f7aa300a2bfa471d5ecca8a2f8f97b35158a",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para Peixoto (2001), a cidadania é uma questão política porque define o fato de o indivíduo pertencer a um Estado e a maneira pela qual ele se relaciona com esse Estado. Dessa forma, nessa relação, se estabelecem:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os debates e as culturas"
+    },
+    {
+     "letra": "B",
+     "texto": "os direitos e os deveres"
+    },
+    {
+     "letra": "C",
+     "texto": "a liberdade e a sociedade"
+    },
+    {
+     "letra": "D",
+     "texto": "o poder e a educação 8"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 35,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "99c7707a55895e970f5eac723b5fff2c06da57235258ca5041085bcb145b5720",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O responsável pelo almoxarifado deve estar atento às normas aplicáveis no local de trabalho, visando segurança e operação de pessoas e produtos. Profissionais que atuam no processo de m o v i m e n t a ç ã o e a r m a z e n a g e m e m almoxarifado/armazém precisam:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "monitorar movimentos perigosos dos transportadores contínuos de materiais, acessíveis durante operação normal, que devem ser protegidos, especialmente, nos pontos de esmagamento, agarramento e aprisionamento"
+    },
+    {
+     "letra": "B",
+     "texto": "utilizar transportadores de materiais (ex. empilhadeira) para qualquer tipo e capacidade de carga, independente da especificação"
+    },
+    {
+     "letra": "C",
+     "texto": "permitir permanência e circulação de pessoas sobre partes e corredores, em movimento de transportadores de materiais"
+    },
+    {
+     "letra": "D",
+     "texto": "consertar máquinas e equipamentos utilizados no setor de trabalho, sem necessidade de chamar profissional legalmente habilitado"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 36,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "2c471c6e7a41694114d9f225a96805e0b41978d6d850f7c5c4e6180be8da9b26",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando o processo de paletização em um arranjo típico de padronização, indicado nas operações com cargas, para garantir a segurança, cabe observar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "compacidade e métodos de amarração"
+    },
+    {
+     "letra": "B",
+     "texto": "tamanho independente do peso da carga"
+    },
+    {
+     "letra": "C",
+     "texto": "carga unitária independente da área ocupada"
+    },
+    {
+     "letra": "D",
+     "texto": "para carga unitária, o comprimento, largura, independente da altura da carga"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "5c769a60a9a2cb21b7ab7dc225cce914446fbb408e6a61600748220e80c018d0",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para a logística, é possível fazer armazenagem inteligente e eficiente, tornando a empresa mais competitiva. Atingir esse objetivo se torna mais fácil por meio da aplicação de algumas ações importantes, o que facilita a rotina do almoxarife. Entre essas ações, destaca-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fazer inventários sem interromper a operação do armazém/almoxarifado"
+    },
+    {
+     "letra": "B",
+     "texto": "elaborar mapas de entrega para atendimento apenas para clientes internos"
+    },
+    {
+     "letra": "C",
+     "texto": "implantar indicadores de desempenho definidos pela organização"
+    },
+    {
+     "letra": "D",
+     "texto": "utilizar as metodologias de controle Curva ABC, Kanban e KPI, o que não interfere no processo de melhoria da organização"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "b5241a14fe7248ad087f7ada1e6d3f0213620bdf781f95c1a74bc84614801eb7",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No caso de armazém/almoxarifado, cabe aos trabalhadores:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "colaborar com o empregador na implementação de rotinas para organização do trabalho"
+    },
+    {
+     "letra": "B",
+     "texto": "não comunicar ao superior imediato algum dispositivo de segurança danificado ou sem função"
+    },
+    {
+     "letra": "C",
+     "texto": "cobrar utilização de medidas de proteção individual, exceto as coletivas, na execução das tarefas"
+    },
+    {
+     "letra": "D",
+     "texto": "facultar participação de treinamentos pelo empregador para atendimento às exigências"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 39,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "fc481b584f6ce60310426a53e65d514baf1df7adf036dba84ed4b9063da54776",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As atividades de recebimento abrangem desde a recepção de material entregue pelo fornecedor à entrada no estoque. A interação entre áreas acontece através do processo de comunicação oficial da Organização, que pode ser por correspondência interna (CI), ofício, ou qualquer meio digital. A área de recebimento tem, entre suas principais funções:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "realizar somente a conferência qualitativa dos materiais recebidos e liberar pagamento ao fornecedor direcionando para estoque no almoxarifado"
+    },
+    {
+     "letra": "B",
+     "texto": "coordenar e controlar as atividades de recebimento e devolução de materiais, além de registrar em sistema próprio as notas fiscais dos materiais recebidos"
+    },
+    {
+     "letra": "C",
+     "texto": "proceder à conferência visual e ignorar as condições de embalagem quanto a possíveis avarias na carga transportada"
+    },
+    {
+     "letra": "D",
+     "texto": "comprar, pagar e conferir os materiais destinados à empresa"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 40,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "68f7ca380d87fbfc3762d964afa70a1ad28c22ce710c9d2ab42909195b5ad112",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre os deveres considerados universais que cabem ao cidadão, destacam-se:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "votar e ser votado"
+    },
+    {
+     "letra": "B",
+     "texto": "usufruir e não precisar preservar o meio ambiente"
+    },
+    {
+     "letra": "C",
+     "texto": "praticar voto eleitoral e cumprir as leis"
+    },
+    {
+     "letra": "D",
+     "texto": "cuidar exclusivamente do espaço domiciliar,e deixar o espaço público e social do País por conta do governo"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 41,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "27b49a70ec423e2480041729db8d691fd35b8e18b086ce17006988c618f7a03f",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os cidadãos devem ter seus direitos respeitados. Entre estes direitos, pode-se destacar:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a liberdade de expressão controlada"
+    },
+    {
+     "letra": "B",
+     "texto": "o respeito, a crença e fé quando se trata de pessoas que congregam a mesma religião"
+    },
+    {
+     "letra": "C",
+     "texto": "o exercício de qualquer trabalho, ofício ou profissão, desde que a pessoa tenha uma certificação oficial"
+    },
+    {
+     "letra": "D",
+     "texto": "o acesso a saúde, moradia, alimentação, trabalho, liberdade, previdência social, lazer e educação"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 42,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "47a6202ac04673127b18369e2b72c1cc6dc8117fb3c6fb4996c2e48920b8d224",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Para um atendimento ao público, seja ele interno ou externo, o profissional necessita, dentre outras atitudes:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tratar a todos de forma diferenciada, de acordo com a classe social"
+    },
+    {
+     "letra": "B",
+     "texto": "ser carinhoso e usar palavras no diminutivo para demonstrar isso"
+    },
+    {
+     "letra": "C",
+     "texto": "manter a calma mesmo com pessoas menos educadas"
+    },
+    {
+     "letra": "D",
+     "texto": "transmitir as informações de forma mais rápida possível"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "6a43b4f6d985d04c8a52d374d110521e324558ef5cfcec150b1b4d849f7605dd",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No atendimento telefônico, é preciso ter mais concentração do que pessoalmente, por isso o profissional:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deve anotar os recados e guardá-los para entregar no fim do expediente"
+    },
+    {
+     "letra": "B",
+     "texto": "pode deixar a pessoa esperar na linha até obter todas as informações"
+    },
+    {
+     "letra": "C",
+     "texto": "pode ficar mais íntimo da pessoa que está do outro lado da linha"
+    },
+    {
+     "letra": "D",
+     "texto": "deve falar com voz tranquila e agradável e sem conversas pessoais"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 44,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "10f1e0fbb882227209d71c31b1022b3fd19e886782436629086f30cbe194bca6",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em relação ao público interno, é importante demonstrar entusiasmo e atitudes de cordialidade ao atendê-lo. Uma conduta correta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deixá-lo esperando pelo atendimento porque trabalha na mesma empresa"
+    },
+    {
+     "letra": "B",
+     "texto": "não precisa ajudá-lo porque é de outro setor e não tem nada a ver com o seu serviço"
+    },
+    {
+     "letra": "C",
+     "texto": "respeitar o espaço do colega, sem misturar assuntos profissionais com os pessoais"
+    },
+    {
+     "letra": "D",
+     "texto": "dar informações de todos os setores, mesmo que sejam sigilosas"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 45,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "ebfa2846a0b6a140e2fecf7145a20bb36ef3e8b20017d2a4f08f6f48db0b3d1b",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Grandes transformações sociais influíram no conceito de cidadania. O debate e ampliação de direitos foi de suma importância considerando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o poder absolutista que definia os limites dos direitos de cidadãos"
+    },
+    {
+     "letra": "B",
+     "texto": "o direito de voto, por ser a única maneira de debater e criar direitos"
+    },
+    {
+     "letra": "C",
+     "texto": "o cumprimento de normas estabelecidas, sem questionamentos"
+    },
+    {
+     "letra": "D",
+     "texto": "a atuação de movimentos sociais e de classe"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 46,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "65ad456ff45dd51cf4511d94eb5a163094efaacc9da12c01525ba549442a98a5",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "É considerada um marco para a cidadania como política de proteção e redução das desigualdades a criação:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "do Sistema Único de Saúde"
+    },
+    {
+     "letra": "B",
+     "texto": "do Auxílio Especial do Trabalho"
+    },
+    {
+     "letra": "C",
+     "texto": "da Campanha Estadual de Vacinação"
+    },
+    {
+     "letra": "D",
+     "texto": "do Programa de Proteção Familiar"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 47,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "2b2aba07ce1620db7063a56ff1cdb2ec5dff6c887d0ed0d219ad5889aad00c64",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A pessoa está impedida do direito à cidadania política quando:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é afiliada a partido político"
+    },
+    {
+     "letra": "B",
+     "texto": "exerce o direito à liberdade de expressão"
+    },
+    {
+     "letra": "C",
+     "texto": "tem negado o direito de voto ou de participação em sindicatos e movimentos sociais"
+    },
+    {
+     "letra": "D",
+     "texto": "possui direitos políticos e os meios necessários para participação efetiva na sociedade"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "7c47d24009a6a0b7867347ddeb9469013744ff8b0da7d972fec7eaac28ab7cab",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Considerando os princípios de estocagem, alguns dispositivos são importantes para manuseio, movimentação, transporte e armazenagem de carga. A figura a seguir mostra um palete, modelo fabricado em madeira. Fonte: Marco Aurélio Dias. São Paulo: Atlas, 2017. Cap.4. Em relação ao palete, é possível afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é compatível com a unitização de cargas"
+    },
+    {
+     "letra": "B",
+     "texto": "é obrigatório o uso de palete de madeira em armazéns frigoríficos"
+    },
+    {
+     "letra": "C",
+     "texto": "é fabricado em madeira e, exclusivamente, há modelos de duas entradas"
+    },
+    {
+     "letra": "D",
+     "texto": "há diferentes tipos e aplicações, em função da carga, permitindo carga unitária e medidas básicas de 1.000 mm × 1.200 mm 10"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 49,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-almoxarife-m-almoxarife-pdf-q49.png"
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "884119a9d756bacba87bd1c3128e911d8bfac0705ab69f752fb7fbd7728a162c",
+   "cargos": [
+    "Almoxarife (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Segundo Ballou (1993), a armazenagem inclui a administração do espaço necessário para manter os estoques, envolvendo problemas relacionados com a localização, dimensionamento da área, arranjo físico e a configuração do armazém. O gestor, para justificar a avaliação de estoque, deve:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fazer inventário de forma não programada"
+    },
+    {
+     "letra": "B",
+     "texto": "desconsiderar a curva ABC na armazenagem de produtos"
+    },
+    {
+     "letra": "C",
+     "texto": "assegurar que o capital imobilizado seja mínimo, em desacordo com a política da empresa"
+    },
+    {
+     "letra": "D",
+     "texto": "garantir que a valorização do estoque reflita exatamente seu conteúdo evitando desperdícios como obsolescência, roubos e extravios RASCUNHO RASCUNHO"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ALMOXARIFE.pdf",
+     "numero": 50,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Almoxarife",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "05c382e274fef6470ae95e2fc0a2e935d3f100cc63e2e12fb8582cf68cb0faa5",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (Naval) (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrotécnica (selecon-site-emgepron-2021-rj)",
+    "Técnico Eletrônica (selecon-site-emgepron-2021-rj)",
+    "Técnico de Segurança do Trabalho (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A planilha da figura foi criada no software Calc . da suíte LibreOffice 7.0,64 bits, versão em português, tendo sido realizados os procedimentos a seguir.\nI. Em E7 foi inserida uma expressão para determinar o menor entre todos os números nas células A5, A6, A7 e A8, havendo a possibilidade de se utilizar as funções MENOR e MÍNIMO.\nII. Em E9 foi inserida uma expressão usando as funções SE e MOD para mostrar uma das mensagens “PAR” ou 'ÍMPAR”, a partir da avaliação do número digitado na célula A8. As expressões válidas a serem inseridas em E7 e em E9, que atendam às condições estabelecidas em I e em II são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "= M E N O R (A5:A8), = M Í N I M O (A5:A8) e =SE(MOD(A8;2)=1;”PAR”;”ÍMPAR”))"
+    },
+    {
+     "letra": "B",
+     "texto": "= M E N O R (A5:A8), = M Í N I M O (A5:A8) e =SE(MOD(A8;2)=1;”ÍMPAR”;”PAR”))"
+    },
+    {
+     "letra": "C",
+     "texto": "=MENOR(A5:A8;1), =MÍNIMO(A5:A8) e =SE(MOD(A8;2)=1;”PAR”;”ÍMPAR”))"
+    },
+    {
+     "letra": "D",
+     "texto": "=MENOR(A5:A8;1), =MÍNIMO(A5:A8) e =SE(MOD(A8;2)=1;”ÍMPAR”;”PAR”))"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-DE-SEGURANCA-DO-TRABALHO.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico de Segurança do Trabalho",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETRONICA-1.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Eletrônica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-ELETROTECNICA-NAVAL.pdf",
+     "numero": 23,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Eletrotécnica (Naval)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-assistente-administrativo-administracao-m-assistente-q23.png"
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "283bf95827d81270fb58468f5894c151135e6c921fa8e7a804949c468226b5f2",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A teoria clássica, ao definir administração, preocupou-se em distingui-la do conceito de organização. Assim, para Fayol, diz respeito ao conceito de administração afirmar que esta é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ação de estabelecer as atribuições de cada órgão e as relações entre eles"
+    },
+    {
+     "letra": "B",
+     "texto": "o ato de organizar, estruturar e alocar os recursos e relacionar os órgãos encarregados de sua gestão"
+    },
+    {
+     "letra": "C",
+     "texto": "o conjunto de processos entrosados e unificados, envolvendo aspectos como previsão, comando e controle"
+    },
+    {
+     "letra": "D",
+     "texto": "a entidade social em que as pessoas interagem para o alcance de objetivos específicos, envolvendo qualquer empreendimento humano moldado intencionalmente para atingir objetivos"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "9b7abf603e40ee3f1cbd62a6c687423878ddbfc022a1545807ff1d51083a2c9f",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Os processos de liderança, motivação e gestão de pessoas, com os quais os administradores lidam no desenvolvimento de suas tarefas e atividades, estão relacionados com a seguinte função da administração:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direção"
+    },
+    {
+     "letra": "B",
+     "texto": "controle"
+    },
+    {
+     "letra": "C",
+     "texto": "organização"
+    },
+    {
+     "letra": "D",
+     "texto": "planejamento"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 27,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "af0ca40159ebd073aa72e8081454fa8861375564b6cad1b67cb88e7564a3e117",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A abordagem técnica de medição do desempenho organizacional, de acordo com Gareth Jones, avalia a capacidade da organização em converter habilidades e recursos em bens e serviços de maneira eficaz. Assim, com relação à abordagem técnica, é correto afirmar que:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "diminui conflitos e aumenta o Market share"
+    },
+    {
+     "letra": "B",
+     "texto": "aumenta a coordenação e a motivação dos funcionários"
+    },
+    {
+     "letra": "C",
+     "texto": "reduz o tempo para o mercado e baixa os custos dos insumos"
+    },
+    {
+     "letra": "D",
+     "texto": "baixa o custo de produção e aumenta a qualidade dos produtos"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 28,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "7ec303f8c2965d639a526438added64b9fdc1db6bd3f193b275d77b835e15c58",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A habilidade mais necessária ao gerente de nível administrativo intermediário, que consiste no discernimento para trabalhar com pessoas, comunicar, compreender suas atitudes e motivações e aplicar uma liderança eficaz, é a denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "técnica"
+    },
+    {
+     "letra": "B",
+     "texto": "humana"
+    },
+    {
+     "letra": "C",
+     "texto": "abstrata"
+    },
+    {
+     "letra": "D",
+     "texto": "conceitual"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "957b58d52f694ea606462b91656ac62ea2110459fe6cf6463a331ddc1b2e2ad0",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "De acordo com o Managerial Grid, um tipo de gerência parte do princípio de que os administradores se voltam, em suas ações, para duas preocupações básicas: as pessoas ou a produção. O modelo em que a eficiência das operações resulta de se fazer um arranjo das condições de trabalho de tal modo que o elemento humano interfira num grau mínimo diz respeito ao estilo gerencial:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "1.1"
+    },
+    {
+     "letra": "B",
+     "texto": "1.9"
+    },
+    {
+     "letra": "C",
+     "texto": "9.9"
+    },
+    {
+     "letra": "D",
+     "texto": "9.1"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "7ffc39fae34ba2cd506365ac61fb7abf0ffb375654c8a01725e081599d90e524",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Nos antecedentes históricos, reconhecida é a participação da Igreja Católica no desenvolvimento da ciência da Administração, cuja influência nas organizações é a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "hierarquia de autoridade, o estado-maior e a coordenação funcional"
+    },
+    {
+     "letra": "B",
+     "texto": "organização linear, o princípio da unidade de comando e a escala hierárquica"
+    },
+    {
+     "letra": "C",
+     "texto": "centralização do comando, a descentralização da execução e o princípio da direção"
+    },
+    {
+     "letra": "D",
+     "texto": "simplificação das operações, o sindicalismo e o princípio da prevalência do principal sobre o acessório"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "69196e552d8c5910fc606e4e0e9383c3167189a92d6af949cf604ad03d06562a",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O ambiente organizacional que é composto por força de trabalho, gestores, tecnologia e estrutura organizacional é o:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "externo"
+    },
+    {
+     "letra": "B",
+     "texto": "global"
+    },
+    {
+     "letra": "C",
+     "texto": "interno"
+    },
+    {
+     "letra": "D",
+     "texto": "contextual"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 32,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "13126d046831525e0db98df8502659906c94f5b8e8c7cec6f77bce6b8b211af5",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na cultura organizacional, as atividades repetidas que expressam e reforçam os valoreschaves da organização, como os treinamentos, programas de integração de novos funcionários, festas de aniversário de colegas de trabalho, dentre outras, são exemplos de elementos de visualização e da prática do processo de aprendizagem da cultura organizacional denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "perpetuação de mitos"
+    },
+    {
+     "letra": "B",
+     "texto": "ritos coletivos"
+    },
+    {
+     "letra": "C",
+     "texto": "existência de tabus"
+    },
+    {
+     "letra": "D",
+     "texto": "atos simbólicos"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 33,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "a5365ddee734adf5d240f1253ddcf5307b59f31c784c81131baff0d48f464393",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entender as diferenças existentes entre os dilemas éticos e práticas violentas, que infelizmente permeiam as organizações, são aspectos fundamentais para o desenvolvimento do pluralismo e da diversidade que se deseja, bem como dos esforços que devem ser despendidos para minimizar práticas nocivas às pessoas e às organizações. Assim, a atitude de um superior, que adota como rotina não repassar o trabalho a uma funcionária, gerando sentimento de inutilidade, como também, com a mesma frequência, ignora sua presença ou a despreza, seja através de brincadeiras de mau gosto, deboche ou uso de palavras irônicas, caracteriza:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assédio moral"
+    },
+    {
+     "letra": "B",
+     "texto": "assédio sexual"
+    },
+    {
+     "letra": "C",
+     "texto": "transgressão ética"
+    },
+    {
+     "letra": "D",
+     "texto": "abuso de autoridade"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "3f449548f4333fc7bc7a9d344742a0a6d0e6936c0f1b09381a9733deeabb8df5",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conjunto de ações adotadas pelas organizações visando, além das obrigações exigidas pela lei e pela economia, objetivos de longo prazo de desenvolvimento, bem-estar e melhoramento da qualidade de vida de seus empregados, suas famílias, comunidade do entorno e sociedade em geral, diz respeito ao conceito de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ética empresarial"
+    },
+    {
+     "letra": "B",
+     "texto": "ética profissional"
+    },
+    {
+     "letra": "C",
+     "texto": "responsabilidade social"
+    },
+    {
+     "letra": "D",
+     "texto": "responsabilidade administrativa"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "419c7679b3222e73184d35fe7be1e8a9dd74d5d86f792b47075465267ccedbc3",
+   "cargos": [
+    "Assistente Administrativo (Administração) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um tipo de planejamento, que normalmente é de responsabilidade dos níveis mais altos da organização, tem foco na organização como um todo e não em partes, com forte orientação para o ambiente externo da organização; além disso, caracteriza-se por se referir ao longo prazo e dizer respeito à definição da missão, visão, valores e objetivos da organização. Trata-se do planejamento:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tático"
+    },
+    {
+     "letra": "B",
+     "texto": "gerencial"
+    },
+    {
+     "letra": "C",
+     "texto": "estratégico"
+    },
+    {
+     "letra": "D",
+     "texto": "operacional"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-ASSISTENTE-ADMINISTRATIVO-ADM.pdf",
+     "numero": 36,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Assistente Administrativo (Administração)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  }
+ ]
+}
