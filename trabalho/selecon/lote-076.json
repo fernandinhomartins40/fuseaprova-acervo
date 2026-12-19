@@ -1,0 +1,1771 @@
+{
+ "lote": "lote-076",
+ "provas": {
+  "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf": {
+   "cargo": "Analista de Sistemas (Auditoria)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf": {
+   "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  }
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "chave": "e1489f96031dcc4a384a3c554f54864e7ccbd8920a7e58a778f1dd4f53d062b3",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que tange à abstração de dados, um sistema de BD deve garantir uma visão totalmente abstrata do banco de dados para o usuário, ou seja, para esse usuário pouco importa qual unidade de armazenamento está sendo usada para guardar seus dados, desde que estes estejam disponíveis no momento necessário. A figura abaixo tem por foco a abstração do BD em três níveis. De acordo com a figura, destacam-se três níveis:\nI. Este nível é o de mais alto nível de abstração, correspondendo a um modelo que independe da implementação em um SGBD. No contexto do projeto de BD, emprega uma técnica de modelagem baseada na representação por meio do diagrama entidade-relacionamento.\nII. Este nível refere-se a uma descrição do BD, correspondendo a um modelo que considera a abstração na visão do usuário do SGBD. Pode-se concluir que o projeto depende do SGBD em uso, além de definir como será a implementação em um SGBD específico.\nIII. Este nível é o nível mais baixo de abstração, correspondendo a um modelo que descreve como os dados estão realmente armazenados. Pode-se concluir que engloba estruturas complexas de baixo nível e descreve os detalhes completos do armazenamento de dados e o caminho de acesso ao banco de dados. Nessas condições, os níveis I, II e III são denominados, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "conceitual, lógico e físico"
+    },
+    {
+     "letra": "B",
+     "texto": "conceitual, físico e lógico"
+    },
+    {
+     "letra": "C",
+     "texto": "lógico, conceitual e físico"
+    },
+    {
+     "letra": "D",
+     "texto": "lógico, físico e conceitual"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 33,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q33.png"
+   ]
+  },
+  {
+   "numero": 2,
+   "chave": "2b88acce90198da09875878e1256511317212264cb8bd8c834167277e3b7600e",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que tange aos projetos lógico e físico de BD, a modelagem assume papel de extrema importância. Entre as ferramentas disponíveis, o Modelo Entidade Relacionamento (MER) é um modelo utilizado na Engenharia de Software para descrever as entidades envolvidas em um domínio de negócios, com seus atributos e os relacionamentos. Esse modelo representa de forma abstrata a estrutura que possuirá o banco de dados da aplicação, sendo o Diagrama Entidade-Relacionamento (DER) a representação gráfica do MER. Na elaboração de um DER, de acordo com a notação Peter Chen para representar entidades, atributos, relacionamentos e especialização, respectivamente, foram padronizados os seguintes símbolos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 34,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q34.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q34-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q34-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q34-4.png"
+   ]
+  },
+  {
+   "numero": 3,
+   "chave": "bb9b8b3f0b8ec9627dd0b3642ae93f20d81ed86a578ba02295f54d401addd737",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A sigla SGBD tem por significado Sistema de Gerenciamento de Banco de Dados, definido como o conjunto de programas para gerenciamento de uma base de dados, tendo como principal objetivo retirar da aplicação cliente a responsabilidade de gerenciar o acesso, a manipulação e a organização dos dados. Qualquer banco de dados que seja utilizado por mais de um usuário terá que realizar um controle de acesso entre as informações que estão sendo acessadas pelos usuários. Neste contexto, os SGBD implementam um recurso no qual usuários distintos tentam acessar a mesma informação e então é feito um controle entre essas transações. E, para a solução deste problema, existem diversas técnicas que são utilizadas como forma de assegurar a propriedade de não interferência entre uma operação e outra, ou o isolamento das transações executadas ao mesmo tempo. Grande parte dessas técnicas garante a serialização, que é a execução das transações de forma serial. Para isso, é necessário saber que transações são todas as operações executadas entre o início e o fim da transação. Esse recurso é conhecido por Controle de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Recuperação"
+    },
+    {
+     "letra": "B",
+     "texto": "Redundância"
+    },
+    {
+     "letra": "C",
+     "texto": "Consistência"
+    },
+    {
+     "letra": "D",
+     "texto": "Concorrência"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 35,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "chave": "b2fc864253397cee7b360d20a1abd966a3479d0ec38573dfee78490056955cbc",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A segurança de um banco de dados herda as mesmas dificuldades que a segurança da informação enfrenta, que é garantir a integridade, a disponibilidade e a confidencialidade. Um SGBD deve fornecer mecanismos que auxiliem nesta tarefa, sendo três deles descritos a seguir.\nI. É todo controle feito por meio de regras de restrição, implementadas nas contas dos usuários. O DBA é o responsável por declarar as regras dentro do SGBD, sendo o responsável por conceder ou remover privilégios, criar ou excluir usuários, e atribuir um nível de segurança aos usuários do sistema, de acordo com a política da empresa.\nII. É um mecanismo para BD estatísticos, que atua protegendo informações estatísticas de um indivíduo ou de um grupo. Estes tipos de BD são usados principalmente para produzir estatísticas sobre populações, podendo conter informações confidenciais. Os usuários têm permissão apenas para recuperar informações estatísticas sobre populações e não para recuperar dados individuais, como, por exemplo, a renda de uma pessoa específica.\nIII. É um mecanismo que previne que as informações fluam por canais secretos e violem a política de segurança ao alcançarem usuários não autorizados. Ele regula tráfego de dados entre um objeto ALFA para outro BETA, que ocorre quando um programa lê valores de ALFA e escreve valores em BETA. Os três mecanismos descritos em I, II e III são denominados, respectivamente, controle de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "acesso, fluxo e inferência"
+    },
+    {
+     "letra": "B",
+     "texto": "acesso, inferência e fluxo"
+    },
+    {
+     "letra": "C",
+     "texto": "fluxo, inferência e acesso"
+    },
+    {
+     "letra": "D",
+     "texto": "fluxo, acesso e inferência"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "chave": "2b29a2625d253111c6db24ed9e2bd71b25f1666954dfd9c53b3ef48ff6f48a36",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de um Banco de Dados, é realizada, no Projeto Lógico, a seguinte atividade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "São criados os modelos internos de bancos de d a d o s , c o m d e t a l h e s s o b r e t a b e l a s , relacionamentos, regras e visões."
+    },
+    {
+     "letra": "B",
+     "texto": "É criada a visão macro do banco de dados como uma descrição de baixo nível da estrutura, a partir da especificação de requisitos."
+    },
+    {
+     "letra": "C",
+     "texto": "São implementadas as tabelas e visões do banco de dados e a permissão de acesso de usuário, finalizando pela otimização de desempenho do banco de dados."
+    },
+    {
+     "letra": "D",
+     "texto": "É feita a identificação dos requisitos que o banco de dados deve atender, a partir do levantamento de dados e da descrição textual macro do banco de dados."
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 37,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "chave": "1f8e4c6fac37afe823558dfeb9d0b2b796d319010ab671973dfd9c0b6789e950",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto de bancos de dados, um tipo de restrição de integridade assegura que valores de uma coluna em uma tabela são válidos baseados nos valores em uma outra tabela relacionada. Por exemplo, se um produto de COD $75DF foi cadastrado em uma tabela de Vendas, então um produto com COD $75DF deve existir na tabela de produtos relacionada. Resumindo, cada valor de uma chave estrangeira deve corresponder a um valor de uma chave primária existente, servindo para manter a consistência entre tuplas de duas relações, existindo em consequência dos relacionamentos entre entidades. O tipo de restrição é denominado integridade:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de chave"
+    },
+    {
+     "letra": "B",
+     "texto": "de domínio"
+    },
+    {
+     "letra": "C",
+     "texto": "referencial"
+    },
+    {
+     "letra": "D",
+     "texto": "transacional"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "chave": "7531aab66970b78c564b2f235db97233996f5dc8c217df719eeebcec607e0c88",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A tabela abaixo, faz parte de um banco de dados relacional PostgreSQL............................................... Para obter o nome e cargo de todos os funcionários, ordenando o resultado por celular em ordem alfabética de nome das pessoas que tenham celulares cadastrados, a sintaxe correta para o comando SQL a ser executado é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": "10"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 39,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q39.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q39-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q39-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q39-4.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q39-5.png"
+   ]
+  },
+  {
+   "numero": 8,
+   "chave": "bccf413df6a907b8e135b64a3664e7727846214dde3bc18ac0704739ac8bc43f",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto dos bancos de dados relacionais SQL, muitas vezes surge a necessidade de se realizar uma determinada ação, de acordo com algum evento que acontecer e é isso que o Trigger viabiliza. No que diz respeito à sintaxe para criação de um trigger, observam-se os parâmetros descritos a seguir.\nI. NOME DO TRIGGER – identifica o nome da trigger como objeto do banco de dados, devendo seguir as regras básicas de nomenclatura de objetos.\nII. NOME DA TABELA – identifica o nome da tabela à qual o trigger estará ligado, para ser disparado mediante ações de insert, update ou delete.\nIII. Opção X/Y/Z – escolhida para definir o momento em que o trigger será disparado, onde X representa o valor padrão e faz com o que o gatilho seja disparado junto da ação, Y faz com que o disparo se dê somente após a ação que o gerou ser concluída, e Z faz com que o trigger seja executado no lugar da ação que o gerou.\nIV. Opção M/N/P – escolhida entre as instruções DML para indicar e informar ao banco qual ação irá disparar o gatilho.\n\nOs parâmetros que devem substituir X/Y/Z em III e M/N/P em IV são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "FOR/AFTER/INSTEAD OF e SELECT/ALTER/DROP"
+    },
+    {
+     "letra": "B",
+     "texto": "TO/BEFORE/RATHER THEN e SELECT/ALTER/DROP"
+    },
+    {
+     "letra": "C",
+     "texto": "FOR/AFTER/INSTEAD OF e INSERT/UPDATE/DELETE"
+    },
+    {
+     "letra": "D",
+     "texto": "TO/BEFORE/RATHER THEN e INSERT/UPDATE/DELETE"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 40,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "chave": "434d7ae400b1b51e591489b651b631fa5262c683de74347f0706be544388f4ea",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A SQL é conhecida comercialmente como uma “linguagem de consulta” padrão utilizada para manipular bases de dados relacionais, possuindo diversos recursos na definição da estrutura de dados para modificação de dados no banco de dados e para a especificação de restrições de segurança. A SQL integra três sub-linguagens, descritas a seguir.\nI. Suporta comandos para manipular dados, como select, insert, update e delete.\nII. Suporta comandos para supervisionar o acesso aos dados, como grant e revoke.\nIII. Suporta comandos para criação de objetos e administração do banco de dados, como alter e drop. As sub-linguagens descritas em I, II e III são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Data Definition Language - DDL, Data Manipulation Language – DML e Data Control Language - DCL"
+    },
+    {
+     "letra": "B",
+     "texto": "Data Manipulation Language – DML, Data Control Language – DCL e Data Definition Language - DDL"
+    },
+    {
+     "letra": "C",
+     "texto": "Data Manipulation Language – DML, Data Definition Language - DDL e Data Control Language - DCL"
+    },
+    {
+     "letra": "D",
+     "texto": "Data Definition Language - DDL, Data Control Language - DCL e Data Manipulation Language - DML"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 41,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "chave": "133f4466f20dbb3950cd11ad8c92ea7404a01ca0a8e77036c2c5fcfd1b13d85e",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto dos métodos criptográficos, a assinatura digital permite comprovar dois aspectos da segurança da informação: a primeira que qualifica se a informação é documentada ou certificada como verdadeira ou certa e a segunda que qualifica se uma informação não foi alterada de forma não autorizada ou indevida. A assinatura digital baseia-se no fato de que apenas o dono conhece a chave privada e que, se ela foi usada para codificar uma informação, então apenas seu dono poderia ter feito isto. A verificação da assinatura é feita com o uso da chave pública, pois se o texto foi codificado com a chave privada, somente a chave pública correspondente pode decodificá-lo. Os dois aspectos de segurança da informação mencionados acima, são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autenticidade e integridade"
+    },
+    {
+     "letra": "B",
+     "texto": "confidencialidade e integridade"
+    },
+    {
+     "letra": "C",
+     "texto": "autenticidade e irretratabilidade"
+    },
+    {
+     "letra": "D",
+     "texto": "confidencialidade e irretratabilidade"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 42,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "chave": "f23f27904a8e5425e19911e8bb7336a87c1c10bdbf5dee28735911d86d4bb974",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito à análise das informações e tomada de decisões, um termo possui as características listadas a seguir. Ÿ É um sistema utilizado para armazenar dados, de uma maneira organizada. Ÿ Pode guardar informações relativas às atividades de uma organização em bancos de dados, de forma consolidada. O desenho da base de dados favorece os relatórios, a análise de grandes volumes de dados e a obtenção de informações estratégicas que podem facilitar a tomada de decisão. Ÿ Centraliza e consolida grandes quantidades de dados de várias fontes. Seus recursos analíticos permitem que as organizações obtenham informações de negócios úteis de seus dados para melhorar a tomada de decisões. Esse termo é conhecido como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Business Intelligence"
+    },
+    {
+     "letra": "B",
+     "texto": "Market Intelligence"
+    },
+    {
+     "letra": "C",
+     "texto": "Data Warehouse"
+    },
+    {
+     "letra": "D",
+     "texto": "Data Mart"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 43,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "chave": "1bdd6706648325a931c4ec072dff1d04bf947ab6672d8d3cf5999997041a0434",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que concerne à arquitetura de sistemas de bancos de dados Oracle, existem diversos termos específicos, siglas e nomes de serviços e aplicações. Entre estes termos, dois são descritos a seguir.\nI. Arquivos físicos de log que permitem a recuperação da instância do banco de dados. Esses arquivos contêm um registro de todas as alterações feitas nos dados nas tabelas e índices do banco, assim como mudanças realizadas na estrutura do banco de dados em si. A instância pode recuperar o banco com as informações contidas nesses arquivos – se os datafiles não forem perdidos.\nII. Área da SGA que armazena dados como declarações SQL executadas, cópias do dicionário de dados do banco e cache de resultados de consultas SQL e PL/SQL para reuso. Também contém dados das tabelas de sistema, como informações do conjunto de caracteres e informações de segurança. Os termos descritos em I e em II são denominados, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Redo log files e Shared Pool"
+    },
+    {
+     "letra": "B",
+     "texto": "Redo Log Buffer e Shared Pool"
+    },
+    {
+     "letra": "C",
+     "texto": "Redo log files e Shared SQL Area"
+    },
+    {
+     "letra": "D",
+     "texto": "Redo Log Buffer e Shared SQL Area"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 44,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "chave": "5130aa530f57f6abf215c3f5ea2583c67a2639042e8e66db647f05dad9df74aa",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A SQL oferece a possibilidade de uso de uma cláusula no comando SELECT para eliminar repetições em consultas, considerando as colunas informadas na listagem de colunas do comando SELECT que contenham valores iguais como o mesmo registro. Considere o caso descrito a seguir. Ÿ A figura refere-se a uma tabela AUTO de um banco de dados relacional. Ÿ Para saber as marcas de automóveis envolvidas nesse caso, foi utilizada uma query SQL, que retorna essas marcas, sem repetição, indicada na tabela SAIDA - . O comando SQL empregado foi:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 45,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q45.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q45-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q45-3.png"
+   ]
+  },
+  {
+   "numero": 14,
+   "chave": "4fb363fc638ff7c505caffa88b5b02c111c9cd99ea70ec23076f7a9d5de668e6",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conceito que está diretamente associado ao termo software livre é:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Software cujo livre acesso ao código-fonte é d e s a u t o r i z a d o a s e u s u s u á r i o s e desenvolvedores, de modo a evitar alterações na estrutura original."
+    },
+    {
+     "letra": "B",
+     "texto": "Software isento de licença de uso, que necessita do pagamento de taxas para autorização do proprietário, descartando a realização de cópias de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "Software de computador que pode ser executado, copiado, modificado e redistribuído sem que haja a necessidade da autorização do seu proprietário para isso."
+    },
+    {
+     "letra": "D",
+     "texto": "Software cujas cópias podem ser distribuídas a outras pessoas, desde que mantenham a originalidade, sem alterações que possam comprometer a reputação dos autores. 12"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 46,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "chave": "6bfd57758bb2c6b47f780f7d4f88439b7e657b81a4ea6c0825802ca2e7fc9bb0",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A modelagem de dados e os conceitos classes e pacotes estão diretamente relacionados na metodologia UML, uma tecnologia que se presta à modelagem de estruturas que irão compor uma aplicação, estando fortemente amparada em conceitos de Orientação a Objetos. Os diferentes diagramas que compõem a UML podem ser agrupados em categorias, levando em consideração o contexto do sistema em desenvolvimento. Entre os diagramas, dois são caracterizados a seguir.\nI. São diagramas estruturais que fornecem uma visão clara da estrutura hierárquica dos variados elementos UML dentro de um determinado sistema, sendo usados para mostrar a organização e disposição de vários elementos de modelos, onde cada elemento é representado como uma pasta de arquivo dentro do diagrama, e depois organizado hierarquicamente no diagrama. São bastante usados para proporcionar uma organização visual de uma arquitetura em camadas de qualquer classificador UML, por exemplo, um sistema de software.\nII. São diagramas que permitem a visualização de um conjunto de classes, detalhando atributos e o p e r a ç õ e s , a s s i m c o m o p r o v á v e i s relacionamentos entre as estruturas, possibilitando ainda as definições de interfaces. Ilustra graficamente como será a estrutura do software, em nível micro ou macro e como cada um dos componentes da sua estrutura estarão interligados. As ferramentas caracterizadas em I e em II são denominados diagramas de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atividades e componentes"
+    },
+    {
+     "letra": "B",
+     "texto": "pacotes e componentes"
+    },
+    {
+     "letra": "C",
+     "texto": "atividades e classes"
+    },
+    {
+     "letra": "D",
+     "texto": "pacotes e classes"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 47,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "chave": "b9291fda461b768e5da6db88950599b7e60407ad62f9c742d9c330ddd8dcda0d",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "As figuras mostram em (I) um algoritmo que gera uma sequência de números, usando a estrutura de controle para... faca e em (II) o resultado da execução. (I) (II) Duas estruturas equivalentes a para ... faca ... fimpara, que geram o mesmo resultado, a primeiro usando repita ... ate que... e a segunda enquanto... faca..., são mostradas, respectivamente, na seguinte opção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 48,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48-4.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48-5.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-auditoria-s-analista-de-sistema-q48-6.png"
+   ]
+  },
+  {
+   "numero": 17,
+   "chave": "303f79094fb203c5fcab595fffb462f4001786aa13d063be105078e5c4059130",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito à manipulação de dados em bancos de dados relacionais, Stored Procedure é um bloco de código PL/SQL armazenado no servidor com as seguintes características:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "passivo, ou seja, alguma aplicação precisa solicitar sua execução, que retorna valor"
+    },
+    {
+     "letra": "B",
+     "texto": "passivo, ou seja, alguma aplicação precisa solicitar sua execução, que não retorna valor"
+    },
+    {
+     "letra": "C",
+     "texto": "ativo, ou seja, algum evento que representa uma tabela aciona sua execução, que retorna valor"
+    },
+    {
+     "letra": "D",
+     "texto": "ativo, ou seja, algum evento que representa uma tabela aciona sua execução, que não retorna valor"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 49,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "chave": "be42be5ffca0c9d30ae31a2f39146d726b493ea51ae3bd8da2def58e2806e2d6",
+   "cargos": [
+    "Analista de Sistemas (Auditoria) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito à mineração de dados, Data Mining é um processo para explorar grandes quantidades de dados à procura de padrões consistentes, visando transformar dados em informações úteis, e que utiliza diversas técnicas de análise e mineração de dados, das quais três são caracterizadas a seguir.\nI. É direcionada ao agrupamento de dados, com base em um critério de identificação de dados semelhantes, fundamental para a seleção de grupos e posterior geração de insights.\nII. São utilizadas com mais frequência nos estágios iniciais do processo de Data Mining que servem para modelar relações entre os dados que entram e saem do processo de mineração. Por meio do uso de algoritmos, podem reconhecer padrões escondidos e correlações em dados brutos, agrupá-los e classificá-los e, com o tempo, aprender e melhorar continuamente.\nIII. É uma ferramenta para ajudar uma pessoa, ou um grupo de pessoas, a tomarem uma decisão ao visualizar as suas ramificações e consequências. É uma ferramenta de suporte bastante útil para orientar discussões e guiar um grupo na resolução de um problema ou, até mesmo, na elaboração de um plano de ação. É de fácil interpretação dos dados e mostra o caminho a ser percorrido para alcançar determinado objetivo. Essas técnicas em I, II e III, são conhecidas, respectivamente, como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "visualização, redes neurais e gráfico de Pareto"
+    },
+    {
+     "letra": "B",
+     "texto": "clusterização, redes neurais e árvore de decisão"
+    },
+    {
+     "letra": "C",
+     "texto": "visualização, regras de associação e árvore de decisão"
+    },
+    {
+     "letra": "D",
+     "texto": "clusterização, regras de associação e gráfico de Pareto"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-AUDITORIA.pdf",
+     "numero": 50,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Auditoria)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "chave": "176e0cb481f8a0e28cdb735c9daea1f65278dff4d1c4d2ac9ed6a45203ffda17",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No contexto da Análise e Projeto de Sistemas e do processo de desenvolvimento de software, a UML reconhece três tipos mais importantes de relações, conceituadas a seguir.\nI. São relacionamentos estruturais entre instâncias e especificam que objetos de uma classe estão ligados a objetos de outras classes, podendo existir entre classes ou entre objetos.\nII. São relacionamentos de utilização no qual uma mudança na especificação de um elemento pode alterar a especificação do elemento dependente. Este tipo de relação entre classes indica que os objetos de uma classe usam serviços dos objetos de outra classe.\nIII. São relacionamentos entre um elemento mais geral e um mais específico. O elemento mais específico herda as propriedades e métodos do elemento mais geral. Este tipo de relação é também conhecida como herança no modelo a objetos, existindo só entre as classes. Os tipos descritos em l, ll e lll são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "generalização, agregação e associação"
+    },
+    {
+     "letra": "B",
+     "texto": "dependência, generalização e agregação"
+    },
+    {
+     "letra": "C",
+     "texto": "associação, dependência e generalização"
+    },
+    {
+     "letra": "D",
+     "texto": "agregação, associação e dependência"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 21,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "chave": "a90e4473207e78b9e6f8163b40c3398500c5709a19f6a7dd27ef638837bc1a3e",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na implementação de bancos de dados relacionais, busca-se solucionar ou minimizar dois problemas, descritos a seguir.\nI. Está associado à ocorrência de informações armazenadas em arquivos separados, com conteúdos diferentes.\nII. Está associado à existência das mesmas informações em aplicações diferentes, como por exemplo, em arquivos de material e de registros de projetos. As descrições em I e em I I referem-se, respectivamente, aos seguintes termos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "inconsistência e redundância"
+    },
+    {
+     "letra": "B",
+     "texto": "inconsistência e dependência"
+    },
+    {
+     "letra": "C",
+     "texto": "integridade e redundância"
+    },
+    {
+     "letra": "D",
+     "texto": "integridade e dependência"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 22,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "chave": "a1760b8368974992681e40862378b809141febc52504b36bf56ece6fdfe2c73d",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Ao iniciar o desenvolvimento de um novo sistema, um dos primeiros passos a ser executado é o estudo e levantamento dos requisitos necessários para a construção do produto final. A partir das informações obtidas, desenvolve-se um modelo conceitual que será utilizado para orientar o desenvolvimento propriamente dito, fornecendo informações sobre os aspectos relacionados ao domínio do projeto em questão. Esse modelo é baseado na percepção do mundo real, consistindo de um conjunto de objetos, elaborado para facilitar o projeto do banco de dados, possibilitando especificar a estrutura lógica geral do BD. A figura abaixo ilustra esse modelo conceitual, empregado na Engenharia de Software para descrever os objetos envolvidos em um domínio de negócios, com seus atributos e como eles se relacionam entre si. código nome código e-mail (1,n) e-mail (1,n) rg rua cep bairro Cliente Autores nome endereço (0,n) (1,n) data aquisição código (0,n) Exemplares Empréstimo (0,n) Acervo Autoria data código (1,1) (0,n) nome ISBN edição custo Editora (0,n) (1,1) Publicação Livros título Essa figura representa uma ferramenta conhecida por Modelo ou Diagrama:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "de Casos de Uso"
+    },
+    {
+     "letra": "B",
+     "texto": "Entidade-Relacionamento"
+    },
+    {
+     "letra": "C",
+     "texto": "de Funções de Processos"
+    },
+    {
+     "letra": "D",
+     "texto": "Estados-Atividades 6"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 23,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q23.png"
+   ]
+  },
+  {
+   "numero": 22,
+   "chave": "60151838b795ca5d1538ca6b44505c4e275c903af12531b542b871672048f4aa",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Um processo de desenvolvimento de software pode ser visto como um conjunto de fases organizadas, usadas para definir, desenvolver, testar e manter um software. Existem diversos processos, cabendo destacar que há algumas fases básicas comuns à grande parte dos existentes. Em uma dessas fases, o sistema é codificado a partir da descrição computacional da fase de projeto em uma outra linguagem, onde se torna possível a compilação e geração do código-executável para o desenvolvimento software. Em um processo de desenvolvimento orientado a objetos, essa etapa ocorre definindo as classes de objetos do sistema em questão, fazendo uso das linguagens de programação. Pode-se também utilizar ferramentas de software e bibliotecas de classes preexistentes para agilizar a atividade, como também o uso de ferramentas CASE, que dinamizam o processo de desenvolvimento, nas várias atividades, onde incluise geração de código-fonte e documentação. Essa fase é denominada:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Implantação"
+    },
+    {
+     "letra": "B",
+     "texto": "Manutenção"
+    },
+    {
+     "letra": "C",
+     "texto": "Homologação"
+    },
+    {
+     "letra": "D",
+     "texto": "Implementação"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 24,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "chave": "9d05828527d4dfb50e80fbf32a8ed4f58843ed16440dbdda1bca654f75c74b27",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No desenvolvimento de software, o início para toda a atividade parte do levantamento de requisitos, sendo repetida em todas as demais etapas da engenharia de requisitos. Sommerville propõe um processo genérico de levantamento e análise que contém diversas atividades, sendo três delas detalhadas a seguir.\nI. É o processo de interagir com os stakeholders do sistema para descobrir seus requisitos, e a compreensão do domínio se desenvolve mais durante essa atividade.\nII. É um estágio que envolve interação com os stakeholders para a definição dos requisitos mais importantes, considerando que, em qualquer conjunto de requisitos, alguns serão mais importantes do que outros.\nIII. É o processo que realiza uma análise dos requisitos para descobrir se estão completos e consistentes e se estão em concordância com o que os stakeholders desejam do sistema. As atividades detalhas em I, II e III são conhecidas, respectivamente, como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Verificação de Requisitos, Resolução de Conflitos e Coleta de Requisitos"
+    },
+    {
+     "letra": "B",
+     "texto": "Definição das Prioridades, Verificação de Requisitos e Resolução de Conflitos"
+    },
+    {
+     "letra": "C",
+     "texto": "Coleta de Requisitos, Definição das Prioridades e Verificação de Requisitos"
+    },
+    {
+     "letra": "D",
+     "texto": "Resolução de Conflitos, Coleta de Requisitos e Definição das Prioridades"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 25,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "chave": "e2e6d51088d9a5c6a299e02c08a7742288dc8d476576a59f115402793ac68296",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em bancos de dados relacionais, para obter uma nova tabela ordenada ascendente por CODIGO a partir de uma tabela FUNCIONARIOS, deve-se utilizar o seguinte comando SQL:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "SELECT * FROM FUNCIONARIOS SORT WITH CODIGO"
+    },
+    {
+     "letra": "B",
+     "texto": "SELECT * FROM FUNCIONARIOS ORDER WITH CODIGO"
+    },
+    {
+     "letra": "C",
+     "texto": "SELECT * FROM FUNCIONARIOS ORDER BY CODIGO"
+    },
+    {
+     "letra": "D",
+     "texto": "SELECT * FROM FUNCIONARIOS SORT BY CODIGO"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 26,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "chave": "05a527a6990ebf0d5fb734c34c12260dd7545939e80940317227b2be47be2c0d",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O Sistema de Gestão Integrada é um conjunto de partes interagentes e interdependentes que, conjuntamente, forma um todo unitário com objetivo determinado e realiza sua função com eficiência, alcançando resultados concretos. Os sistemas de gestão têm por objetivo prover as organizações de elementos de um modelo de gestão eficaz que possa ser integrado a outros requisitos da gestão. Esse fator de integração é o ponto chave na gestão da organização. As estruturas das normas de gestão são semelhantes e fundem-se num único modelo de gestão. As normas de gestão seguem a estruturação do modelo baseado no ciclo PDCA, uma ferramenta que traz uma sequência de passos que auxiliam no controle de qualidade da sua empresa, além de auxiliar na organização de um projeto ou processo que precisa ser melhorado. Nesse sentido, são afirmativas que correspondem às etapas do ciclo:\nI. corrigir o que deu errado e promover melhorias no processo\nII. estabelecer metas e definir como o processo será executado\nIII. verificar se os resultados foram alcançados conforme o planejado\nIV. ocorrência da ação, na qual a equipe implementará o que foi planejado As afirmativas em I, II, III e IV estão direta e respectivamente associadas a:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Do ou Fazer; Act ou Agir; Plan ou Planejar; Check ou Checar"
+    },
+    {
+     "letra": "B",
+     "texto": "Act ou Agir; Plan ou Planejar; Check ou Checar; Do ou Fazer"
+    },
+    {
+     "letra": "C",
+     "texto": "Plan ou Planejar; Check ou Checar; Do ou Fazer; Act ou Agir"
+    },
+    {
+     "letra": "D",
+     "texto": "Check ou Checar; Do ou Fazer; Act ou Agir; Plan ou Planejar"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 27,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "chave": "4cf166b189c5bda7b4e1aa8d28918c375b742034cf75da413df13e4b13100c08",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O pseudocódigo abaixo refere-se a um algoritmo conhecido por Triângulo de Pascal. O resultado impresso, gerado pelo algoritmo, está indicado na seguinte alternativa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": "8"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 28,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q28.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q28-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q28-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q28-4.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q28-5.png"
+   ]
+  },
+  {
+   "numero": 27,
+   "chave": "f1c6da3d4cc8e20ba4a98f4e7b54d54f2dcb02ddb6b7c67e5910c19fd890010b",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura mostra um algoritmo para realizar a troca de valores entre duas variáveis: primeiro por meio do auxílio da variável TOCA e, em seguida, sem essa variável. Os blocos de instruções que devem substituir as referências..............................e são, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 29,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q29.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q29-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q29-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q29-4.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q29-5.png"
+   ]
+  },
+  {
+   "numero": 28,
+   "chave": "95a6d05799e2fac5cec0c668f42f55ff9b1249b5e9daf91441ae65a9155febb7",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O algoritmo abaixo contém a função FNC21(X). Após a execução, as variáveis N e S mostrarão, respectivamente, os seguintes valores:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "5 e 15"
+    },
+    {
+     "letra": "B",
+     "texto": "5 e 51"
+    },
+    {
+     "letra": "C",
+     "texto": "8 e 15"
+    },
+    {
+     "letra": "D",
+     "texto": "8 e 51"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 30,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q30.png"
+   ]
+  },
+  {
+   "numero": 29,
+   "chave": "e1e23c9d9bc35bb131f7ed197f76728f8872deb87afb5afb6946676e23ef4d6b",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O pseudocódigo a seguir é referente a um algoritmo com passagem de parâmetros por valor de ALFA para X e por referência de BETA para Y. Após a execução, para as variáveis ALFA e BETA mostrarão, respectivamente, os seguintes conteúdos:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "DF e 2021"
+    },
+    {
+     "letra": "B",
+     "texto": "DF e 2020"
+    },
+    {
+     "letra": "C",
+     "texto": "RJ e 2021"
+    },
+    {
+     "letra": "D",
+     "texto": "RJ e 2020"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 31,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q31.png"
+   ]
+  },
+  {
+   "numero": 30,
+   "chave": "9feb4ed82c5e7687afcf2dd3217b827ff20896fb8e8e1f0cc19511be774d6dda",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura mostra o resultado da execução de um código HTML em um browser, com os detalhes descritos a seguir. Ÿ Em primeiro lugar é exibida a imagem..................., que corresponde ao arquivo . . Se CLUSTER PNG clicar sobre ela, por meio do ponteiro do\n\nmouse, nada acontece, pois não foi codificado um hiperlink. Ÿ Em segundo lugar, é exibida a sigla..................... com a palavra grifada, significando que ali há um hiperlink e, se o usuário passar o cursor de mouse sobre a sigla, surgirá uma “mãozinha” sobre ela, comprovando o hiperlink. Ao clicar na sigla, será mostrada, numa nova janela, a homepage da E M G E P R O N que corresponde à U R L https://www.marinha.mil.br/emgepron/pt-br. Nessas condições, o código HTML para essa situação está indicado na seguinte alternativa:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": ""
+    },
+    {
+     "letra": "B",
+     "texto": ""
+    },
+    {
+     "letra": "C",
+     "texto": ""
+    },
+    {
+     "letra": "D",
+     "texto": ""
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "alternativa sem texto (pode ser imagem)",
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 32,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32-2.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32-3.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32-4.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32-5.png",
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q32-6.png"
+   ]
+  },
+  {
+   "numero": 31,
+   "chave": "2d1897aab820c0cebd958b0929c5a2a2b74b1e2823549f7cd7b5a96a035348bb",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A sigla CSS, que tem por significado Cascading Style Sheet, é uma linguagem que cuida da apresentação visual de páginas por meio de web regras de estilos. CSS oferece sintaxes variadas para se definir cor, como descrito a seguir.\nI. A sintaxe RGBA é especificada por rgba(red, green, blue, alpha) e constitui um extensão do RGB, com o uso do parâmetro alpha, que especifica a opacidade de uma cor, um número entre 0.0 para totalmente transparente e 1.0 para totalmente opaca.\nII. A sintaxe HSL é especificada por hsl(hue, saturation, lightness), onde “hue” fornece a cor por meio de valor entre 0 e 360, sendo 0 para vermelho, 120 para verde e 240 para azul. O parâmetro “saturation” é definido por meio de percentagem na qual 100% é cor cheia e “lightness” é também uma percentagem, com 0% para preto e 100% para branco. Nesse contexto, as figuras demonstram a sintaxe C S S no código em (a) e o resultado do processamento em (b), a seguir. Nessas condições, as siglas SP e RJ serão mostradas com fonte na cor preta, mas com fundos, respectivamente, nas seguintes cores:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "vermelho e azul"
+    },
+    {
+     "letra": "B",
+     "texto": "vermelho e verde"
+    },
+    {
+     "letra": "C",
+     "texto": "amarelo e azul"
+    },
+    {
+     "letra": "D",
+     "texto": "amarelo e verde 10"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 33,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q33.png"
+   ]
+  },
+  {
+   "numero": 32,
+   "chave": "4fe1e6e9b6f11c49fc9cc46f2e73581c398ce293b7aa3e713cf9316f2ac4c7ad",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Em Java, é uma tecnologia de desenvolvimento, sendo simultaneamente, uma linguagem e uma plataforma. Nesse contexto, apresenta-se o código a seguir. Após a execução, a saída gerada será:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "0 1 3"
+    },
+    {
+     "letra": "B",
+     "texto": "0 1 3 4"
+    },
+    {
+     "letra": "C",
+     "texto": "0 1 2 3"
+    },
+    {
+     "letra": "D",
+     "texto": "0 1 2 3 4"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 34,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q34.png"
+   ]
+  },
+  {
+   "numero": 33,
+   "chave": "3d8377b6812dba3596b543f4ed3d2bbd942409999711de4f7c76f11b0b69752f",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura mostra um código em PHP. Após a execução, a saída está indicada na seguinte opção:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "16 MARINHA!"
+    },
+    {
+     "letra": "B",
+     "texto": "15 MARINHA!"
+    },
+    {
+     "letra": "C",
+     "texto": "16 EMGEPRON!"
+    },
+    {
+     "letra": "D",
+     "texto": "15 EMGEPRON!"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 35,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q35.png"
+   ]
+  },
+  {
+   "numero": 34,
+   "chave": "aeeff7c5a7d4ce350f1c8558f4799f9af02a02ec921d281d971284b50090dcb0",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A figura abaixo, associada ao modelo em cascata ou ciclo de vida clássico, apresenta uma abordagem sistemática e sequencial para o desenvolvimento de projetos de software. Sendo a fase E1 a da COMUNICAÇÃO, as demais E2, E3, E4 e E5 são denominadas, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I M P L A N TA Ç Ã O , P L A N E J A M E N T O , MODELAGEM e CONSTRUÇÃO"
+    },
+    {
+     "letra": "B",
+     "texto": "P L A N E J A M E N T O , M O D E L A G E M , CONSTRUÇÃO e IMPLANTAÇÃO"
+    },
+    {
+     "letra": "C",
+     "texto": "M O D E L A G E M , C O N S T R U Ç Ã O , IMPLANTAÇÃO e PLANEJAMENTO"
+    },
+    {
+     "letra": "D",
+     "texto": "C O N S T R U Ç Ã O , I M P L A N T A Ç Ã O , PLANEJAMENTO e MODELAGEM"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 36,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q36.png"
+   ]
+  },
+  {
+   "numero": 35,
+   "chave": "a1f63d21b77887c3286177f6e1c2071dea1d7daf314658af0ab6cd1b56346c76",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "A UML especifica diversos tipos de diagramas para modelagem de sistemas e cada um deles modela uma característica distinta da estrutura ou do comportamento de um sistema. Dois desses diagramas são caracterizados a seguir.\nI. Representa o fluxo de tarefas que podem ser executadas pelo sistema ou por um ator e tem por finalidade modelar o fluxo de trabalho de um objeto durante a execução do programa, sendo mesmo um fluxograma que modela as ações que o objeto vai executar e em que ordem.\nII. Representa uma coleção de componentes de software e seus inter-relacionamentos e tem por finalidade modelar recursos que incluem gráficos, áudio e pacotes que são grupos de classes e que constituem o sistema. E s s e s d i a g r a m a s s ã o d e n o m i n a d o s , respectivamente, Diagramas de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "atividades e colaboração"
+    },
+    {
+     "letra": "B",
+     "texto": "atividades e componentes"
+    },
+    {
+     "letra": "C",
+     "texto": "pacotes e colaboração"
+    },
+    {
+     "letra": "D",
+     "texto": "pacotes e componentes"
+    }
+   ],
+   "gabaritoOficial": "B",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 37,
+     "gabarito": "B",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "chave": "413b723ee358c3ecfc88cfbda7504f93f65858b59491318ae4270b7a62fc19c8",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Na notação UML para descrição de modelos de sistemas orientado a objetos, em cenários para elicitação de requisitos, uma técnica utiliza uma ferramenta que identifica o tipo de interação, representado por elipses - e os agentes ........... envolvidos, representados por bonecos - . ........ Essa ferramenta é conhecida por Diagrama de:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Contexto"
+    },
+    {
+     "letra": "B",
+     "texto": "Entidades"
+    },
+    {
+     "letra": "C",
+     "texto": "Casos de uso"
+    },
+    {
+     "letra": "D",
+     "texto": "Fluxo de Dados"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 38,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "chave": "580dc50a3c2b8f1cbc57fd61eab05087aa1eeac848c809f11896daf73554c069",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "Entre os processos ágeis de desenvolvimento de software, SCRUM é um framework, algo como uma caixa de ferramentas, dentro do qual pessoas podem tratar e resolver problemas complexos e adaptativos, enquanto produtiva e criativamente entregam produtos com o mais alto valor possível. De acordo com a terminologia Scrum, eventos são chamados time-boxes, uma vez que são duração fechada e sprints são time-boxes de 1 mês ou menos e constituem o coração do Scrum. Entre os tipos de Sprint, três são detalhados a seguir.\nI. É um time-box de 8h para uma sprint de um mês; uma reunião é onde o Product Owner é ouvido em relação às prioridades e aos objetivos da sprint. É nela também onde o time irá deliberar sobre o que conseguem fazer nesta sprint em relação às necessidades, formalizando o Sprint Backlog, ou lista de coisas que serão feitas no próximo mês.\nII. É um time-box de 15 min que deve acontecer diariamente, sempre no mesmo local e horário para gerar consistência e evitar perda de tempo, facilitada pelo Scrum Master. Nesta reunião, que deve ser muito dinâmica e que popularmente é feita em pé para evitar prolongamentos e distrações, cada membro do time deve responder apenas três perguntas: o que eu fiz ontem, o que eu vou fazer hoje e se tem algo me impedindo. Os tipos detalhados em I e em II são denominados, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Sprint Planning e Sprint Retrospective"
+    },
+    {
+     "letra": "B",
+     "texto": "Sprint Review e Sprint Retrospective"
+    },
+    {
+     "letra": "C",
+     "texto": "Sprint Planning e Daily Scrum"
+    },
+    {
+     "letra": "D",
+     "texto": "Sprint Review e Daily Scrum"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 39,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "chave": "8b643699b0d4f1b07c70f47af293dedada296b9ab5ae6a0755fdb38b7d5af5a2",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "No que diz respeito à qualidade de software, o termo “maturidade” deve ser compreendido como a capacidade de se repetir uma série de resultados de uma maneira previsível. Os modelos CMMI e MPS- BR contemplam diferentes níveis de maturidade, disponibilizando-se assim uma forma de mensurar o grau de progresso atingido por uma organização na implementação de projetos de software. Entre os sete níveis de maturidade previstos pelo CMMI, três são caracterizados a seguir.\nI. Os projetos têm seus requisitos gerenciados, havendo o planejamento, a medição e o controle dos diferentes processos.\nII. Os processos já estão claramente estabelecidos e são compreendidos dentro da organização; os procedimentos se encontram padronizados, além de ser preciso prever sua aplicação em diferentes projetos.\nIII. Existe uma melhoria contínua dos processos. Os níveis caracterizados em I, II e IIl são denominados, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "3 – Definido, 5 – Otimizado e 2 – Gerenciado"
+    },
+    {
+     "letra": "B",
+     "texto": "3 – Definido, 2 – Gerenciado e 5 - Otimizado"
+    },
+    {
+     "letra": "C",
+     "texto": "2 – Gerenciado, 5 – Otimizado e 3 – Definido"
+    },
+    {
+     "letra": "D",
+     "texto": "2 – Gerenciado, 3 – Definido e 5 - Otimizado"
+    }
+   ],
+   "gabaritoOficial": "D",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 40,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "chave": "2018ddd600832b435959f7d815e4df1ec1e072ceb93894da16d18b35dba434fa",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "O conceito principal do modelo MVC é utilizar uma solução já definida para separar partes distintas do projeto, reduzindo suas dependências ao máximo. A utilização do padrão MVC apresenta como benefício isolar as regras de negócios da lógica de apresentação, a interface com o usuário. A figura abaixo ilustra o Diagrama de Fluxo MVC, com destaque para seus componentes. Ÿ ALFA – Representa a interface gráfica, com a qual o usuário interage. Ÿ BETA – Representa um intermediador que interage com a interface gráfica. Ÿ GAMA BETA – Representa a interação com e executa as regras de negócios do sistema Nesse contexto, ALFA, BETA e GAMA são denominados, respectivamente:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "VIEW, CONTROLLER e MODEL"
+    },
+    {
+     "letra": "B",
+     "texto": "VIEW, MODEL e CONTROLLER"
+    },
+    {
+     "letra": "C",
+     "texto": "MODEL, CONTROLLER e VIEW"
+    },
+    {
+     "letra": "D",
+     "texto": "MODEL, VIEW e CONTROLLER 12"
+    }
+   ],
+   "gabaritoOficial": "A",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [
+    "figura recortada: confira se o recorte está completo"
+   ],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 41,
+     "gabarito": "A",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ],
+   "figuras": [
+    "figuras/selecon/selecon-selecon-site-emgepron-2021-rj-analista-de-sistemas-desenvolvimento-de-sistemas-ana-q41.png"
+   ]
+  },
+  {
+   "numero": 40,
+   "chave": "b7a7a1c8b8a872f56de304c0e1c618b412b60c2a633a79bf8dff5e281e8a07e2",
+   "cargos": [
+    "Analista de Sistemas (Desenvolvimento de Sistemas) (selecon-site-emgepron-2021-rj)"
+   ],
+   "textoApoio": null,
+   "enunciado": "OLAP é uma ferramenta de Business Inteligente utilizada para apoiar as empresas na análise de suas informações, visando obter novos conhecimentos que são empregados na tomada de decisão. Uma das características que devem estar presentes em ferramentas OLAP é a capacidade de efetuar algumas operações, como:\nI. Ocorre quando o usuário pula um nível intermediário dentro de uma mesma dimensão, por exemplo, a dimensão tempo é composta por ano, semestre, trimestre, mês e dia. Essa operação é executada quando o usuário passa de ano direto para trimestre ou mês.\nII. Ocorre quando o usuário aumenta o nível de detalhe da informação, diminuindo a granularidade, um conceito que determina quais os tipos de consultas podem ser feitas no Datawarehouse. Essa operação influencia diretamente na velocidade do acesso às informações e no volume de dados armazenados.\nIII. Ocorre quando o usuário aumenta a granularidade, diminuindo o nível de detalhamento da informação.\nIV. Ocorre quando o usuário passa de uma informação contida em uma dimensão para uma outra, como por exemplo, inicia na dimensão do tempo e no próximo passo analisa a informação por região. As operações definidas em I, II, III e IV são conhecidas, respectivamente, como:",
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "drill Up, drill Throught, drill Across e drill Down"
+    },
+    {
+     "letra": "B",
+     "texto": "drill Throught, drill Across, drill Down e drill Up"
+    },
+    {
+     "letra": "C",
+     "texto": "drill Across, drill Down, drill Up e drill Throught"
+    },
+    {
+     "letra": "D",
+     "texto": "drill Down, drill Up, drill Throught e drill Across"
+    }
+   ],
+   "gabaritoOficial": "C",
+   "anulada": false,
+   "conflito": false,
+   "avisos": [],
+   "ocorrencias": [
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/S-ANALISTA-DE-SISTEMAS-DESENV-SISTEMAS.pdf",
+     "numero": 42,
+     "gabarito": "C",
+     "anulada": false,
+     "cargo": "Analista de Sistemas (Desenvolvimento de Sistemas)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    }
+   ]
+  }
+ ]
+}

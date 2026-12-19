@@ -10,6 +10,21 @@
    "cargo": "Técnico Eletrotécnica",
    "ano": 2021,
    "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-INDUSTRIAL-ESTRUTURAS.pdf": {
+   "cargo": "Técnico Industrial Estruturas",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-MECANICA-NAVAL.pdf": {
+   "cargo": "Técnico Mecânica (Naval)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
+  },
+  "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-QUIMICA-LABORATORIO-FARMACEUTICO.pdf": {
+   "cargo": "Técnico Química (Laboratório Farmacêutico)",
+   "ano": 2021,
+   "orgao": "EMGEPRON/2021/RJ"
   }
  },
  "questoes": [
@@ -111,7 +126,10 @@
    "numero": 3,
    "chave": "b2591936c73dedd71c8d7ba5c60ddf87f6d7f3e0aaaacb7b4d5f32f4ccfa0dff",
    "cargos": [
-    "Técnico Eletrotécnica (Naval) (selecon-site-emgepron-2021-rj)"
+    "Técnico Eletrotécnica (Naval) (selecon-site-emgepron-2021-rj)",
+    "Técnico Industrial Estruturas (selecon-site-emgepron-2021-rj)",
+    "Técnico Mecânica (Naval) (selecon-site-emgepron-2021-rj)",
+    "Técnico Química (Laboratório Farmacêutico) (selecon-site-emgepron-2021-rj)"
    ],
    "textoApoio": null,
    "enunciado": "O sistema de processamento de dados da EMGEPRON opera com base nas características listadas a seguir.\nI. O sistema implantado funciona 24 horas por dia, possibilita a interação operador-máquina, não existindo armazenamento intermediário de dados.\nII. Não há necessidade de agrupar as tarefas para posterior processamento,pois todas as transações alimentam o sistema central de imediato, no momento em que ocorrem. O processamento está sempre atualizado e as informações são processadas no mesmo momento em que são registradas. São exemplos os créditos de celulares, as operações financeiras, e as operações com cartões de crédito e débito para o usuário.\nIII. O tempo de resposta do sistema é o menor possível, sendo preocupação do administrador do sistema manter esse parâmetro com requisito básico a ser atendido. O dado é processado no momento em que é informado. O processamento é imediato, as informações são processadas no momento em que são registradas, gerando um novo processamento subsequente. São exemplos os sistemas de piloto automático, os de reserva de passagens aéreas e o de GPS. Essas caraterísticas indicam que o sistema opera na seguinte modalidade:",
@@ -144,6 +162,30 @@
      "gabarito": "D",
      "anulada": false,
      "cargo": "Técnico Eletrotécnica (Naval)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-INDUSTRIAL-ESTRUTURAS.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Industrial Estruturas",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-MECANICA-NAVAL.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Mecânica (Naval)",
+     "certame": "selecon-site-emgepron-2021-rj"
+    },
+    {
+     "url": "https://selecon.org.br/wp-content/uploads/2021/03/M-TECNICO-QUIMICA-LABORATORIO-FARMACEUTICO.pdf",
+     "numero": 17,
+     "gabarito": "D",
+     "anulada": false,
+     "cargo": "Técnico Química (Laboratório Farmacêutico)",
      "certame": "selecon-site-emgepron-2021-rj"
     }
    ]
