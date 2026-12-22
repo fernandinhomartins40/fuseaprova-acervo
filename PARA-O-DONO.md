@@ -203,3 +203,9 @@ No caderno https://anexos-r2.selecao.net.br/uploads/602/concursos/43/anexos/4e20
 
 ## 2026-12-16 — access:concursos-180:professor-ii:a7346565-bb56-428e-aa74-72c52142a7ca-pdf: definitivo contradiz o preliminar
 No caderno https://anexos-r2.selecao.net.br/uploads/422/concursos/180/anexos/a7346565-bb56-428e-aa74-72c52142a7ca.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 2, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-21 — iades:iades-e351ccad:codigo-116-turno-matutino:20160321172439668-pdf: definitivo contradiz o preliminar
+No caderno https://www.iades.com.br/inscricao/upload/141/20160321172439668.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 43, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-21 — iades:iades-e351ccad:codigo-117-turno-matutino:20160321172759526-pdf: definitivo contradiz o preliminar
+No caderno https://www.iades.com.br/inscricao/upload/141/20160321172759526.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 42, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
