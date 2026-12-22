@@ -209,3 +209,6 @@ No caderno https://www.iades.com.br/inscricao/upload/141/20160321172439668.pdf, 
 
 ## 2026-12-21 — iades:iades-e351ccad:codigo-117-turno-matutino:20160321172759526-pdf: definitivo contradiz o preliminar
 No caderno https://www.iades.com.br/inscricao/upload/141/20160321172759526.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 42, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
+
+## 2026-12-22 — iades:iades-a29783ea:hfa-hospital-das-forcas-armadas-processo-seletivo-publico:201512141725579-pdf: definitivo contradiz o preliminar
+No caderno https://www.iades.com.br/inscricao/upload/137/201512141725579.pdf, o gabarito definitivo traz outra letra que o preliminar nas questões 23, sem marcar alteração e sem retificação publicada. O item ficou em revisao.
