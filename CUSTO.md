@@ -105,3 +105,4 @@ Estimativa grosseira pelo volume de tokens (Opus 5.5: US$ 4 por milhão de entra
 | 2026-12-23 | iades | 0 | 0 |  |
 | 2026-12-23 | iades | 3 | 69 |  |
 | 2026-12-23 | cebraspe | 0 | 0 |  |
+| 2026-12-24 | iades | 0 | 0 | 1 em revisão |
